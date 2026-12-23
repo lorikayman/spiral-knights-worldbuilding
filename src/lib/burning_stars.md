@@ -7521,7 +7521,7 @@ This framework of curse as an element of fantasy-flavoured thermodynamics would 
 
 ### _Chapter `IX`_ Gremlin Empire
 
-> _"It is power you seek? A fury of a burning star bound in steel? I will show you both!"_
+> _"Is it power you seek? A fury of a burning star bound in steel? I will show you both!"_
 
 We were noting different elements of Gremlin technology, society, and what came of them. But in order to attain the fullest and deepest understanding of Gremlin civilization, we need to analyze its history, its past and present.
 
