@@ -1068,7 +1068,7 @@ The connection between Wildwoods and Ancient Grove is found in the similarity of
 
 It must be also noted that Starlight Cradle, Gloaming Wildwoods and Aurora Isles all have large rectangular indestructible blocks made of dark stone with the **glowing Valestone-like spiral carved in its' sides**, _glowing only at night time_ of encompassing the areas skydomes. Cultural and spiritual meaning of this symbol will be explored further as we find it in different contexts, this depiction being no less important.
 
-It is unknown whether those regions could be considered the `veiled homeland,` given the view of tortodrones still at their migration at the end of Call of The Colossi. So, there are a few interpretation we can suggest, given current conclusions:
+It is unknown whether those regions could be considered the `veiled homeland,` given the view of tortodrones still at their migration at the end of Call of the Colossi. So, there are a few interpretation we can suggest, given current conclusions:
 
 - The distant location of the veiled homeland is temporal -- it does not exist as a unified landmass, but rather it is split into smaller regions and only identified by a common archeological stratum.
 - Veiled homeland is a region left unseen or undiscovered due to greater scope of Cradle in the same manner as Gremlins' Great Colony was not yet explored in-game and a suggestion of a biotech in the Haven Laboratory regarding Almire, `there were massive citadels housing Almire's armed forces and great estates for its noble houses ... We assume the kingdom is still a smoldering ruin somewhere,` as so far only single Citadel was explored properly during The King of Ashes.
@@ -1235,7 +1235,7 @@ As in the case of floating islands of [veiled tortodrone homeland proposal](#vei
 
 - [Royal Jelly Palace](https://wiki.spiralknights.com/Royal_Jelly_Palace).
 - [Cryptic Statuary](https://wiki.spiralknights.com/The_Silent_Legion/Cryptic_Statuary), apart from being similar to Royal Jelly Palace, has a few instances of large carved monoliths found across the floating islands' ruins.
-- [Candlestick Keep](https://wiki.spiralknights.com/Candlestick_Keep) or [Owlite Academy](https://wiki.spiralknights.com/Owlite) has in a few instances large coffins spread across the connected grounds identical, to ones of graveyards. Scarlet fortress in particular has a lockdown map `Fortress` with large presence of torn pages and bookshelves -- similar to libraries of Candlestick Keep, notably ones found with accompanied presence of black kats.
+- [Candlestick Keep](https://wiki.spiralknights.com/Candlestick_Keep) or [Owlite Academy](https://wiki.spiralknights.com/Owlite) has in a few instances large coffins spread across the connected grounds identical, to ones of graveyards. Scarlet Fortress in particular has a lockdown map `Fortress` with large presence of torn pages and bookshelves -- similar to libraries of Candlestick Keep, notably ones found with accompanied presence of black kats.
 - [Moorcroft Manor](https://wiki.spiralknights.com/Moorcraft_manor) in great capacity is reminiscent of Candlestick Keep, and has a separate most east area for stone coffins.
 - [Gauntlet](https://wiki.spiralknights.com/The_Gauntlet/Last_Stand), or rather, [arenas](https://wiki.spiralknights.com/Arena) in general, all have a unique red and brown tapestry, yet possessing architecture of Scarlet Fortress.
 
@@ -1264,7 +1264,7 @@ We propose that **graveyards belong to the kingdom of Almire**. While we do leav
 
 [▄▀▌▙▖▚▌▛▌▟▌▞ ▘▌▜▜ ▄▖▘▌▜▜▚▘▌▟▙]{.conlang}
 
-Architecture attributed to Owlites -- as Candlestick Keep, and Almire -- as graveyards and its variations such as Necropolis grounds, contain crypt-like areas.
+Architecture attributed to Owlites -- as Candlestick Keep, and Almire -- as graveyards and its variations such as Necropolis Grounds, contain crypt-like areas.
 
 When viewed in the context of corresponding locations, this scenery elaborates on cultures' traditions and customs regarding perception of death and burial. Moreover, in the context of spirits returning to the material realm it poses a question whether return of spirits to material realm is a new phenomenon.
 
@@ -1336,7 +1336,7 @@ Application of an eye for those gates is particularly interesting to us due to c
 
 Disappearance of Tortomega at some point had happened, same as dragons, remaining only in crafting materials and environment, more subtle compared to relatively distinct sequence of events which had caused disappearance of Owlites, being the Kataclysm. Coupled with the context of Underworld's presence in the Ancient Grove, Spiral Order provides a distinct and refined, yet implicit explanation of Tortomega disappearance: `leading Spiral HQ to believe that the Fiends are somehow linked to the disappearance of those once-mythical beings. In order to discover what the Fiends are up to, you will need to find a way to unlock one of their Grim Gates and travel through it` ([March of the Tortodrones](<https://wiki.spiralknights.com/March_of_the_Tortodrones_(Mission)>)).
 
-<!--Based on this as well as overall state of the castles, it is plausible that the main part of the heavenly kingdom of Valkyries, with its unique tapestry and carpet designs, represented as a [tower, bastion, or a rook](https://wiki.spiralknights.com/Scarlet_Fortress), if [Owlite/Candlestick keep](https://wiki.spiralknights.com/Candlestick_Keep) icon and chess theme to be considered, _belongs to a greater structure in possession of Valkyries, as part of physical heavenly kingdom carved from stone, considering the size of the Scarlet Fortress alone_.-->
+<!--Based on this as well as overall state of the castles, it is plausible that the main part of the heavenly kingdom of Valkyries, with its unique tapestry and carpet designs, represented as a [tower, bastion, or a rook](https://wiki.spiralknights.com/Scarlet_Fortress), if [Owlite/Candlestick Keep](https://wiki.spiralknights.com/Candlestick_Keep) icon and chess theme to be considered, _belongs to a greater structure in possession of Valkyries, as part of physical heavenly kingdom carved from stone, considering the size of the Scarlet Fortress alone_.-->
 
 #### Draconic Designs, Tortomega, and Norse Mythology
 
@@ -1773,10 +1773,10 @@ Isorans have auras and, possibly, souls. Auras are mentioned a dialogue with [Pe
 
 Cradle has property of allowing spirits return to material realm: `Why spirits return to the material realm is unknown, though it is clear that many of the spirits within the Clockworks have come from other worlds` ([Weight of Darkness](https://wiki.spiralknights.com/Weight_of_Darkness)). The [souls](https://wiki.spiralknights.com/Soul) are observed for the first time at [Blades of the Fallen](https://wiki.spiralknights.com/Blades_of_the_Fallen) and later in a few other locations:
 
-- [Static souls](https://wiki.spiralknights.com/Soul#Static_Soul) in the [Dry Docks](https://wiki.spiralknights.com/Ghosts_in_the_Machine/Dry_Dock) of [Ghost in the Machine](https://wiki.spiralknights.com/Ghosts_in_the_Machine).
+- [Static souls](https://wiki.spiralknights.com/Soul#Static_Soul) in the [Dry Docks](https://wiki.spiralknights.com/Ghosts_in_the_Machine/Dry_Dock) of [Ghosts in the Machine](https://wiki.spiralknights.com/Ghosts_in_the_Machine).
 - [Frozen souls](https://wiki.spiralknights.com/Soul#Frozen_Soul).
 
-  Frozen Souls near Amu-Sol in [Heart of Ice](https://wiki.spiralknights.com/Heart_of_Ice). They are confirmed to come from Underworld, wherein Everfrost had contained them, with Everfrost tower transported to material realm being demolished by Maulos:
+  Frozen Souls near Amu-Sol in [Heart of Ice](https://wiki.spiralknights.com/Heart_of_Ice). They are confirmed to come from Underworld, wherein Everfrost had contained them, with Everfrost Tower transported to material realm being demolished by Maulos:
   - `The intel we've collected so far suggests that fiends utilize large deposits of the stuff to trap the souls of the lost within it, like some kind of icy prison. It would seem that Maulos, that horrible arch-fiend you just took down, had a different use in mind and was actually destroying this everfrost to unleash ... souls into the Clockworks` ([Recon Ranger](https://wiki.spiralknights.com/Heart_of_Ice/Everfrost_Tower)).
   - `A 'towering pillar' of everfrost and 'all the frozen souls it brings forth'` ([Fiendish Memo](https://wiki.spiralknights.com/Heart_of_Ice/Amu-Sol)).
 
@@ -2009,7 +2009,7 @@ Currently it is known that the Knights have incorporated concept of spiral at so
 - Back wings of [nature sprites](https://wiki.spiralknights.com/Nature_Sprite) have imagery of a spiral.
 - Construct, [lumbers](https://wiki.spiralknights.com/Lumber) are constructed from a tree with spiral pattern on its bark. Same trees are seen in the [Jigsaw Valley](https://wiki.spiralknights.com/Jigsaw_Valley).
 - Tier 3 elemental [gun puppies](https://wiki.spiralknights.com/Gun_Puppy#Sick_Puppy) have a dark stone slab on top of their heads with a glowing carved spiral, above which an elemental essence-like object is permanently present.
-- Clockwork tunnels' floor tiles are supposedly built by Gremlins, which would mean that Gremlins are aware of this concept, as they keep presence of spiral imagery consistent across the depths and tunnels' status effect themes.
+- Clockwork Tunnels' floor tiles are supposedly built by Gremlins, which would mean that Gremlins are aware of this concept, as they keep presence of spiral imagery consistent across the depths and tunnels' status effect themes.
 - Stone monoliths within the [Ancient Grove](https://wiki.spiralknights.com/Ancient_Grove) possess glowing spirals.
 - Whitespace of the Core has imagery and structures resembling spirals:
   - Walkways' square spiral patterns between level sections.
@@ -2236,7 +2236,7 @@ Although addressed earlier, if Spiral Order did arrive on Cradle, they must have
 
 By presence of primordial dragons, Isorans would discover shadow and elemental damage on their own far in the past. As for Spiral Order to extract Dragon Scales for the Azure Guardian Armor, some traces of dragons had to exist. A suggestion we would propose here, is that _only one family of dragons was present on Isora_ -- such as dragons of rage as ones most related to normal damage, and not associated with frenzy or shadow, nor divinity, storms, or elemental damage.
 
-Based on that knowledge, we lean to an idea of Isorans being an extraterrestrial to Cradle species. Cradle does not have technology more advanced than of Almire or of Gremlins found on Cradle, apart from the events of the [Ghost in the Machine](https://wiki.spiralknights.com/Ghosts_in_the_Machine). Cradle is not Isoran homeworld, but _its inhabitants have similar myths and folklore to Isoran culture_. It is a different framing of the same idea of Valkyries and Isorans being similar in their cultures at least from that perspective of corresponding military organizations.
+Based on that knowledge, we lean to an idea of Isorans being an extraterrestrial to Cradle species. Cradle does not have technology more advanced than of Almire or of Gremlins found on Cradle, apart from the events of the [Ghosts in the Machine](https://wiki.spiralknights.com/Ghosts_in_the_Machine). Cradle is not Isoran homeworld, but _its inhabitants have similar myths and folklore to Isoran culture_. It is a different framing of the same idea of Valkyries and Isorans being similar in their cultures at least from that perspective of corresponding military organizations.
 
 <!--And, relating back to dragons, on Isora there were dragons of rage, demons within mountains, mythical personifications of Death.
 
@@ -2302,15 +2302,15 @@ The ability to create bombs of this magnitude would also give a better understan
 
 It is known that Euclid survived: `Euclid volunteered to help The Sleeper. I'm sure he's in here somewhere battling The Swarm even as we speak` ([Dreams and Nightmares, Refuge, Parma's Scout](https://wiki.spiralknights.com/Refuge)).
 
-Yet, the reasons for Morai war to erupt, remain unknown. In the context of Morai and Isorans one element in particular is left, a context of the [Ghost in the Machine](https://wiki.spiralknights.com/Ghosts_in_the_Machine) danger mission and technology of battlepods.
+Yet, the reasons for Morai war to erupt, remain unknown. In the context of Morai and Isorans one element in particular is left, a context of the [Ghosts in the Machine](https://wiki.spiralknights.com/Ghosts_in_the_Machine) danger mission and technology of battlepods.
 
 ##### Ghosts in the Machine
 
 [▄█▙▌▚▌▞▌▟▌▞ ▞▌▜ ▌▟▙▚ ▄▌▀▘▀▙▞▌▜▚]{.conlang}
 
-Depth of [Iron Hulk](https://wiki.spiralknights.com/Iron_Hulk) is located in the [Dry Docks](https://wiki.spiralknights.com/Ghosts_in_the_Machine/Dry_Dock) of the Clockworks. Dry docks are build in similar manner as Clockwork tunnels and deconstruction zones, both of which are presumably constructed by Gremlins and contained within their corresponding individual skydomes.
+Depth of [Iron Hulk](https://wiki.spiralknights.com/Iron_Hulk) is located in the [Dry Docks](https://wiki.spiralknights.com/Ghosts_in_the_Machine/Dry_Dock) of the Clockworks. Dry Docks are build in similar manner as Clockwork Tunnels and Deconstruction Zones, both of which are presumably constructed by Gremlins and contained within their corresponding individual skydomes.
 
-In that context, paired with the [Cargo Bay](https://wiki.spiralknights.com/Cargo_Bay) and bridge-like room at the end of iron hulk behind the Big Iron battlepod, _we can identify the entire structure as a_ **spacefaring vessel**.
+In that context, paired with the [Cargo Bay](https://wiki.spiralknights.com/Cargo_Bay) and bridge-like room at the end of Iron Hulk behind the Big Iron battlepod, _we can identify the entire structure as a_ **spacefaring vessel**.
 
 Moreover, uniform of pilots on the bridge is extremely similar to Isoran armors, such as [Stellar Sentinel Suit](https://wiki.spiralknights.com/Stellar_Sentinel_Suit), which may prove that the spacecraft belong to Isoran or, potentially, even Morai.
 
@@ -2330,11 +2330,11 @@ Or, if we lean into more grounded interpretation of such type of interstellar tr
 
 Across both cases the state of haunting by undeath on Cradle would exist at least as old as this vessel.
 
-Iron Hulk -- the vessel -- either has crash-landed or was captured on Cradle, as there are [identified Dry Docks](https://wiki.spiralknights.com/Ghosts_in_the_Machine/Dry_Dock) within which the vessel is placed. Whether dry docks were constructed for the ship, while it was transported at lower depths, or the ship safely arrived there, is unknown. Given hostile nature of Gremlins, we would suggests that the vessel was also shot down by Gremlins in a manner, similar to Skylark.
+Iron Hulk -- the vessel -- either has crash-landed or was captured on Cradle, as there are [identified Dry Docks](https://wiki.spiralknights.com/Ghosts_in_the_Machine/Dry_Dock) within which the vessel is placed. Whether Dry Docks were constructed for the ship, while it was transported at lower depths, or the ship safely arrived there, is unknown. Given hostile nature of Gremlins, we would suggests that the vessel was also shot down by Gremlins in a manner, similar to Skylark.
 
 Considering sheer amount of resources required to build Clockworks, the ship and its layout had remained mostly untouched, but rather sealed in the docks, with the Cargo Bay remaining as it was. Its undisturbed state may point to an idea that it was a risky operation to disassemble it. There are constructs surrounding the ship which are of Gremlin origin, as well presence of souls and undead, including [undead static dreadnaughts](https://wiki.spiralknights.com/Static_Deadnaught).
 
-The only reason why Gremlins had to contain the vessel rather than disassemble it similar to deconstruction zones, is likely due to a greater risk introduced by the souls and Gremlin vulnerability to shadow damage -- the latter _property explicitly weaponized_ by Seerus through [Dark Retribution](https://wiki.spiralknights.com/Dark_Retribution).
+The only reason why Gremlins had to contain the vessel rather than disassemble it similar to Deconstruction Zones, is likely due to a greater risk introduced by the souls and Gremlin vulnerability to shadow damage -- the latter _property explicitly weaponized_ by Seerus through [Dark Retribution](https://wiki.spiralknights.com/Dark_Retribution).
 
 #### Cradle Metaphysics: Part 1: Death-Undeath Boundary
 
@@ -2376,7 +2376,7 @@ The case of Firestorm Citadel may be seen here as an exception, which may be exp
 
 Such interpretation grants depth to Lord Vanaduke's character as a determinator, but this is a different topic which involved a deeper analysis of Kingdom of Almire in general, yet elaborates on the conclusive nature of Lord Vanaduke's character.
 
-#### Ghost in the Machine: Duality of Souls' Intent
+#### Ghosts in the Machine: Duality of Souls' Intent
 
 [▄█▙▌▚▌▞▌▟ ▞▌▜ ▌▟▙▚ ▄▌▀▘▀▙▞▌▜▚▝▝▀ ▄▜▖▘▘▌▗▞▌▟▖▚ ▌▚▛ ▄▌▞▌▚▖▘▌▗▌▞▖▖▘ ▄▞▌▜▌▟▚▌▜▌▟]{.conlang}
 
@@ -2384,7 +2384,7 @@ Considering it, the battlepod may be seen as a _security measure installed by Gr
 
 In relation to Gremlins, due to lack of any candidates, "they" are the ones referred to as "they" by the machine, rather than "WE" (`Do not hold back` / `WE WILL NOT HOLD BACK`): `THEY WILL KILL US THEY WILL KILL YOU.`
 
-As it was established by the lowercase ghosts' quotes, their "they" is _the machine itself_. The machine referring to somebody else, _other then themselves_, should point to a _presence of a third party_. Based on a conclusion that the battlepod and constructs of the cargo bay may belong to Gremlins, we propose that machine's **`THEY` refers to Gremlins**.
+As it was established by the lowercase ghosts' quotes, their "they" is _the machine itself_. The machine referring to somebody else, _other then themselves_, should point to a _presence of a third party_. Based on a conclusion that the battlepod and constructs of the Cargo Bay may belong to Gremlins, we propose that machine's **`THEY` refers to Gremlins**.
 
 Alternatively, the other explanation may be derived from the initial motive of the second voice:
 
@@ -2451,7 +2451,7 @@ We will start from a _white ritual circle around inactive tortodrone_ near the e
 
 This circle has same _Fiendish Sigils_, used across Clockworks in locations _containing mineral pillars_ -- this configuration introduces a pattern of ritual circles being composed of minerals, _other than Dark Matter_.
 
-Circle of the same color -- pale white -- but significantly smaller and lacking fiendish sigils could be found before the Call of The Colossi arena _surrounding an inactive tortodrone part_.
+Circle of the same color -- pale white -- but significantly smaller and lacking fiendish sigils could be found before the Call of the Colossi arena _surrounding an inactive tortodrone part_.
 
 Based on the notion of fiends having in possession working, but modified tortodrones, earlier referred to as corrupted, we can suggest that those circles of different color, currently unknown mineral, through encircling of non-corrupt tortodrone parts allow us for vague identification of their functional purpose.
 
@@ -2459,7 +2459,7 @@ Based on the notion of fiends having in possession working, but modified tortodr
 
 [▄▖▀▘▌▙▜▞▌▜█ ▄▀▞▌▙▀▌▗▚▌▞]{.conlang}
 
-There are instances of Dark Matter circles which establish the observed _location as under Devilite control_. Then there are rooms across Clockwork tunnels which contain mineral pillars placed within mineral circles of the same design as ones found across Dark Cities. The purpose of this pattern of placement of objects within the circles, herein being mineral pillars, we propose, is identical to one of encircled tortodrone parts -- a **metaphysical warding quality** _of those ritual circles_.
+There are instances of Dark Matter circles which establish the observed _location as under Devilite control_. Then there are rooms across Clockwork Tunnels which contain mineral pillars placed within mineral circles of the same design as ones found across Dark Cities. The purpose of this pattern of placement of objects within the circles, herein being mineral pillars, we propose, is identical to one of encircled tortodrone parts -- a **metaphysical warding quality** _of those ritual circles_.
 
 Yet the pale circles found in Call of the Colossi are made of a different mineral, which we may suggest, implies a _different party responsible for their creation_ in conjunction with the fact of tortodrone parts within, as within this base system of relations, _there is no distinct reason for Devilites specifically to establish those warding sites_.
 
@@ -2485,7 +2485,7 @@ This leads us back to the importance of Dark Matter mineral to Devilites. Fiendi
 
 This practice of using different color is observed in other locations:
 
-- At the [Everfrost Tower](https://wiki.spiralknights.com/Everfrost_Tower) across Amu Sol, and more distinctly around the Everfrost Pillar, encircling prize boxes.
+- At the [Everfrost Tower](https://wiki.spiralknights.com/Everfrost_Tower) across Amu-Sol, and more distinctly around the Everfrost Pillar, encircling prize boxes.
 - In a [Margrel ritual circle at the Moorcroft Manor](https://wiki.spiralknights.com/File:Konjuring_Kat-Overworld.png).
 - [Inner Sanctum](https://wiki.spiralknights.com/Inner_Sanctum), wherein a Valestone-like circle surrounds a tome stand with Almirian Codex.
 - _Gold circles_ at the [Departure within the Shroud of Apocrea](https://wiki.spiralknights.com/File:SotA-Gameplay_End.png)
@@ -2631,7 +2631,7 @@ The act of summoning is not observed in-game, compared to summoning of Margrel, 
 
 In the Moorcroft Manor, black kat Margrel of the Kat Tribe is summoned through the process of applying incantation from the [Book of Dark Rituals](https://wiki.spiralknights.com/Book_of_Dark_Rituals) to the [ritual circle](https://wiki.spiralknights.com/File:Konjuring_Kat-Overworld.png).
 
-Margrel summoning is characterized by a formation of a _dark-pink maelstrom_ enveloping the space below the manor. The maelstrom itself is practically identical to one later observed across the Grim Gates of Call of the Colossi, once [their open portal is destroyed at the end of Devilite onslaught, with a blue-purple core](#grim-gates-portal-collapse). That same pattern of activation and deactivation is found across event-tied fiend danger rooms across Clockwork tunnels.
+Margrel summoning is characterized by a formation of a _dark-pink maelstrom_ enveloping the space below the manor. The maelstrom itself is practically identical to one later observed across the Grim Gates of Call of the Colossi, once [their open portal is destroyed at the end of Devilite onslaught, with a blue-purple core](#grim-gates-portal-collapse). That same pattern of activation and deactivation is found across event-tied fiend danger rooms across Clockwork Tunnels.
 
 ##### Summoning of Devilites
 
@@ -2642,7 +2642,7 @@ We will look into Grim Gates, as technology, soon enough. But, as of currently, 
 - Ritual circles are identified as alchemical Circles of Art, and possess a capacity to be used in means of _summoning from Underworld_ and in means of _spiritual, metaphysical protection_ of an encircled object.
 - Through ritual circles entities _can be brought in_ from Underworld, surpassing their sealed state within Underworld, such being trojans of Legion of Ur.
 - Grim Gates possess a link to ritual circles as, seemingly, a more refined and scalable solution, but without an ability to summon considered sealed entities and requires a distinct power source from transmuted fiendish glyphs.
-- Grim Gates can link not only material realm and Underworld, but also _different points of material realm_, as seen in the transition between Grim Gates of Ancient Grove and Call of The Colossi.
+- Grim Gates can link not only material realm and Underworld, but also _different points of material realm_, as seen in the transition between Grim Gates of Ancient Grove and Call of the Colossi.
 
 In both cases we are presented with a scenario of Underworld reaching material realm through means which utilize metaphysics of that Universe. And, due to existence of this notion across multiple missions, we should suggest a motivation behind those acts -- _why Underworld or Undercorp had to reach material realm, and, potentially, Cradle specifically_?
 
@@ -2686,7 +2686,7 @@ Based on a few such instances, it is most likely that Grim Totems and Grim Gates
 
 Finally, the [Grim Gates](https://wiki.spiralknights.com/March_of_the_Tortodrones/Call_of_the_Colossi) were introduced to the material realm if not constructed in place, as means of large-scale transportation between Underworld and material realm with the base of operation at [Call of the Colossi](https://wiki.spiralknights.com/Call_of_the_Colossi), Ancient Grove.
 
-Call of The Colossi **depth is referred to as the** `staging area` in [Morgral'm's memo](https://wiki.spiralknights.com/March_of_the_Tortodrones/Ancient_Grove): `An ID Card is required to access the staging area. Properly presenting the ID Card will consume it to power the Grim Gate,` highly suggesting that this area had its own dedicated role for Undercorp's operations in material realm.
+Call of the Colossi **depth is referred to as the** `staging area` in [Morgral'm's memo](https://wiki.spiralknights.com/March_of_the_Tortodrones/Ancient_Grove): `An ID Card is required to access the staging area. Properly presenting the ID Card will consume it to power the Grim Gate,` highly suggesting that this area had its own dedicated role for Undercorp's operations in material realm.
 
 The term `staging area` is usually used in relation to logistics, construction, aviation and military -- _a point of arrival, departure, or transit_, **wherein preparations and strategic grouping is made**.
 
@@ -2994,7 +2994,7 @@ _When tortodrone is defeated, it turns to, or, more likely, has stone exterior, 
 
 With this notion considered, Dark Matter and general relation to minerals may hint at a capacity to induce this process of petrification. Another interpretation may be seen from a perspective of _natural stone to be more stable when coupled with a mineral_. But, as inactive tortodrones are also found across Clockworks, and they are not seen as corrupted, we lean to tortodrones being constructed from stone in the first place, rather than becoming one through destruction of the supposed Dark Matter crystals.
 
-Why tortodrones were manufactured? Most of the hints are located at the ancient grove and depth below -- Call of The Colossi, as well as Morgral'm memos.
+Why tortodrones were manufactured? Most of the hints are located at the Ancient Grove and depth below -- Call of the Colossi, as well as Morgral'm memos.
 
 In the same memos a staging area is mentioned, `An ID Card is required to access the staging area` ([Fiendish Memo (from Morgral'm)](https://wiki.spiralknights.com/Ancient_Grove)), it is a location through which both Devilites and tortodrones are transported, as on the other side of the Grim Gates a Dark City interior with vials and an inactive tortodrone is presented.
 
@@ -3039,7 +3039,7 @@ Tortodrones, as constructs, drop [Sun Silver](https://wiki.spiralknights.com/Sun
 Based on corrupted tortodrones' design, it can be concluded with certainty that their shells were deconstructed and _then stitched back together_. There are a few such locations seemingly designed to modify tortodrones with Dark Matter:
 
 - [Drudgery](https://media3.spiralknights.com/wiki-images/1/1b/Scenario_Room-DevilishDrudgery_2.png).
-- [Clockwork tunnels](https://media3.spiralknights.com/wiki-images/a/a1/Scenario_Room-Clockworks_18.png).
+- [Clockwork Tunnels](https://media3.spiralknights.com/wiki-images/a/a1/Scenario_Room-Clockworks_18.png).
 - Imagery of opened portals within the Grim Gates containing vials and Dark Matter ritual circle.
 - Several location of tortodrones placed into ritual circles across Clockworks.
 
@@ -3107,7 +3107,7 @@ Based not on color but application through items' description we can make an ext
 
 The charge, a capacity to contain an amount of energy, potentially may be understood through a particular similarity between minerals and Everfrost, in particular, the _physical and narrative properties of Everfrost_.
 
-Everfrost becomes central to the narrative of danger mission [Heart Of Ice](https://wiki.spiralknights.com/Heart_of_ice) in the form of [Everfrost Tower](https://wiki.spiralknights.com/Heart_of_Ice/Everfrost_Tower): `Spiral HQ has detected a sudden climate shift emanating from deep within the Clockworks. Freak snowstorms and blizzards have begun surging through the depths seeming to originate from an inhospitable, fiendish city known as 'Amu-Sol.' The Recon Rangers have been dispatched to infiltrate Amu-Sol and discover the source of these freezing storms` ([Heart of ice](https://wiki.spiralknights.com/Heart_of_ice)):
+Everfrost becomes central to the narrative of danger mission [Heart of Ice](https://wiki.spiralknights.com/Heart_of_ice) in the form of [Everfrost Tower](https://wiki.spiralknights.com/Heart_of_Ice/Everfrost_Tower): `Spiral HQ has detected a sudden climate shift emanating from deep within the Clockworks. Freak snowstorms and blizzards have begun surging through the depths seeming to originate from an inhospitable, fiendish city known as 'Amu-Sol.' The Recon Rangers have been dispatched to infiltrate Amu-Sol and discover the source of these freezing storms` ([Heart of Ice](https://wiki.spiralknights.com/Heart_of_ice)):
 
 - `large deposits of the stuff to trap the souls of the lost within it, like some kind of icy prison` ([Everfrost Tower, Recon Ranger](https://wiki.spiralknights.com/Heart_of_Ice/Everfrost_Tower)).
 - `A 'towering pillar' of everfrost and 'all the frozen souls it brings forth'` ([Fiendish Memo](https://wiki.spiralknights.com/Heart_of_Ice/Amu-Sol)).
@@ -3250,7 +3250,7 @@ While preserving _electrical motif_, those writings could be either of Everfrost
 
   Among other encounters of Everfrost, [Triglav](https://wiki.spiralknights.com/Triglav) is one most reminiscent of Amu-Sol's writings, as its core is exposed in _pale blue light_. Despite its lack of electrical motif, its [charge](https://wiki.spiralknights.com/File:Triglav_Charge_Attack.png) is most similar to cases of magic found in Amu-Sol up to formations of ice.
 
-- Rock Salt is seen in the [Pinch of Salt](https://wiki.spiralknights.com/A_Pinch_of_Salt) at the [Research Site](https://wiki.spiralknights.com/A_Pinch_of_Salt#Gate_Map), wherein it is depicted exactly as on the inventory icon.
+- Rock Salt is seen in [A Pinch of Salt](https://wiki.spiralknights.com/A_Pinch_of_Salt) at the [Research Site](https://wiki.spiralknights.com/A_Pinch_of_Salt#Gate_Map), wherein it is depicted exactly as on the inventory icon.
 
   A conflict may arise here, one related to the design of [Rock Salt Bomb](https://wiki.spiralknights.com/Rock_Salt_Bomb), as it is very similar to [Deadly Splinter Bomb](https://wiki.spiralknights.com/Deadly_Splinter_Bomb), which uses Luminite, but also is referred to as made of a synthetic mineral, yet capable of charge: `A large chunk of synthetic mineral primed with a potent explosive` ([Splinter Bomb](https://wiki.spiralknights.com/Deadly_Splinter_Bomb)). This can be resolved through an assumption that the bombs also utilize charged minerals. Then, salt would change its color as seen with other minerals.
 
@@ -3258,7 +3258,7 @@ While preserving _electrical motif_, those writings could be either of Everfrost
 
   Moonstone is deeply related to electricity through the [recipes](https://wiki.spiralknights.com/Blue_Shard#Usage). And yet, all of its items have a teal hue or [deep blue of Neutralizer](https://wiki.spiralknights.com/Neutralizer), compared to the color of writings found in Amu-Sol.
 
-  Rock Salt of [Pinch of Salt](https://wiki.spiralknights.com/A_Pinch_of_Salt) at the [Research Site](https://wiki.spiralknights.com/A_Pinch_of_Salt#Gate_Map) does not glow which would exclude it as a candidate for nature of glow at Amu-Sol and Ancient Grove.
+  Rock Salt of [A Pinch of Salt](https://wiki.spiralknights.com/A_Pinch_of_Salt) at the [Research Site](https://wiki.spiralknights.com/A_Pinch_of_Salt#Gate_Map) does not glow which would exclude it as a candidate for nature of glow at Amu-Sol and Ancient Grove.
 
 Due to Everfrost's themes and more explored applications of Moonstone, we suggest that an underlying logic connects the two, but, as far as designs go, specifically of Triglav, mentioned earlier, we consider writings of Amu-Sol to be made of Everfrost through its reaffirmation of the similarity of Everfrost to minerals.
 
@@ -3346,7 +3346,7 @@ While so far we have omitted the appearance and description of [freed souls](htt
 
 Owlites, Valkyries, and Kingdom of Almire are all far more aware of special damage types by the time Spiral Order discovers them in an environment where souls don't leave material realm on Cradle, and Spiral Order with Isorans existing for eons was not aware of supernatural aspect of nature of shadow nor elemental damage.
 
-Then we have proposed that energy of the Core is the primary candidate for altered metaphysics of Cradle, as [explored through other than Skylark Isoran vessel during Ghost in The Machine danger mission](#cradle-metaphysics-part-1-death-undeath-boundary). More so, the spirits might not only return to material realm, but when their bodies perish on Cradle, they are either not allowed to move on into afterlife being Underworld or return back by instinct, causing haunting and reanimation as variants of zombies.
+Then we have proposed that energy of the Core is the primary candidate for altered metaphysics of Cradle, as [explored through other than Skylark Isoran vessel during Ghosts in the Machine danger mission](#cradle-metaphysics-part-1-death-undeath-boundary). More so, the spirits might not only return to material realm, but when their bodies perish on Cradle, they are either not allowed to move on into afterlife being Underworld or return back by instinct, causing haunting and reanimation as variants of zombies.
 
 In order to draw out a single principle behind this effect of Core's activity, we have proposed that _the Core had_ **thinned the boundary between states of the living and death** which would allow a gap of possibility for undeath to exist beyond Cradle without Core's presence and without causing inconsistency of internal logic, as well as acknowledge at that point the outliers such as permanent undeath of kingdom of Almire.
 
@@ -3388,9 +3388,9 @@ With this we should focus on the nature and function of _consoles as interfaces 
 
 [▄▀▌▚▌▜▌▞▌▚▌▗▚▌▞▝▝▀ ▄▌▛▘▌▙▌▟ ▝▄▘▝▝▀ ▄█▌▙▚▌▀▌▗▞▌▜ ▄▀▌▚▌▜▌▟▘▞▌▜▌▀▚▌▜▌▟▌▞ ▘▌▜▜ ▄▀▌▚▌▜▌▞▌▚▌▗▚▌▞]{.conlang}
 
-Gauntlet's second depth is a deconstruction zone with a name `Reign of Fire` and characteristic presence of Gremlins. It is followed by Gauntlet's last depth -- [Last Stand](https://wiki.spiralknights.com/The_Gauntlet/Last_Stand). It has architecture of the Scarlet Fortress and has Gremlins present at the final, fire-themed arena, accompanied by constructs.
+Gauntlet's second depth is a Deconstruction Zone with a name `Reign of Fire` and characteristic presence of Gremlins. It is followed by Gauntlet's last depth -- [Last Stand](https://wiki.spiralknights.com/The_Gauntlet/Last_Stand). It has architecture of the Scarlet Fortress and has Gremlins present at the final, fire-themed arena, accompanied by constructs.
 
-As in the [analysis of Ghost in the Machine danger mission](#ghosts-in-the-machine), we propose that Gremlins' presence connects the corresponding location to them. We propose that this pattern of Gremlin presence is not a coincidence, but an intentional design choice guided by a yet unfolding narrative, part of which constitutes _Gremlins to guard the Firestorm Citadel at the_ [Gauntlet](https://wiki.spiralknights.com/Gauntlet), **as a point of interest harboring undeath**.
+As in the [analysis of Ghosts in the Machine danger mission](#ghosts-in-the-machine), we propose that Gremlins' presence connects the corresponding location to them. We propose that this pattern of Gremlin presence is not a coincidence, but an intentional design choice guided by a yet unfolding narrative, part of which constitutes _Gremlins to guard the Firestorm Citadel at the_ [Gauntlet](https://wiki.spiralknights.com/Gauntlet), **as a point of interest harboring undeath**.
 
 This hypothetical practice exists along with a different tendency -- of a specific placement of consoles.
 
@@ -3651,7 +3651,7 @@ Strangers are one of more illusive civilizations on Cradle despite direct intera
 
 In order to understand them, we will start from their currently known town, Haven.
 
-Haven itself is a rather unique location. It is a small town seemingly built on the slope of a mountain. Inside the mountain is the Arcade -- a _large Clockwork terminal_ with an access to the Clockwork gates, which pathways eventually _converge at the Core Terminal_.
+Haven itself is a rather unique location. It is a small town seemingly built on the slope of a mountain. Inside the mountain is the Arcade -- a _large Clockwork Terminal_ with an access to the Clockwork gates, which pathways eventually _converge at the Core Terminal_.
 
 We can suggest the Arcade being inside of the mountain based on the goal of Project Roarmulus:
 
@@ -3665,7 +3665,7 @@ While this a different topic, the fact of all rotating through the Arcade gates 
 
 Haven is surrounded by a brick wall, with a central entrance guarded by a _sliding mechanical gates_, identified by a gear track and a gear itself, serving as a large vault-like blast-protected door.
 
-Below main entrance to Haven a large chasm with a set of Clockwork tunnels containing [Razwog's power complex facility](#consoles-part-3-artifact-console-and-a-hatch). We will keep this placement in mind for the analysis of Gremlins and [logistics of the Artifact](#chronology-of-the-core-opening-part-1).
+Below main entrance to Haven a large chasm with a set of Clockwork Tunnels containing [Razwog's power complex facility](#consoles-part-3-artifact-console-and-a-hatch). We will keep this placement in mind for the analysis of Gremlins and [logistics of the Artifact](#chronology-of-the-core-opening-part-1).
 
 ##### Guild Hall and Spiral Order Headquarters
 
@@ -3684,8 +3684,8 @@ Reinforced, ribbed walls are designed to enhance structural integrity. A partial
 The Laboratory, while it contains an on-site Isoran research facility, also has an underground level. We make such guess based on 2 elements:
 
 - An unlit pit below the secondary Skylark reactor and an empty space around and below the room where Artifact was held.
-- The mechanical, Clockwork tunnels-like design and the events of [A New Threat](https://wiki.spiralknights.com/A_New_Threat/Lobby), `we're starting to get an alarming number of reports of gremlins mobilizing in the Clockworks below Haven` -- [A New Threat, Kora](https://wiki.spiralknights.com/A_New_Threat/Lobby), suggest that the lower layers of the Laboratory are directly connected to Clockwork tunnels similar to _breached floors of Rescue Camp_.
-- Haven has a location of exposed metal-plated floor similar to the Rescue Camp. The latter case has a direct exposed pit, while in Haven the place being the forge with Vise and Punch located there. Considering the earlier argument of a direct connection to Clockwork tunnels, due to this pattern, such proposal seems to us as particularly plausible.
+- The mechanical, Clockwork Tunnels-like design and the events of [A New Threat](https://wiki.spiralknights.com/A_New_Threat/Lobby), `we're starting to get an alarming number of reports of gremlins mobilizing in the Clockworks below Haven` -- [A New Threat, Kora](https://wiki.spiralknights.com/A_New_Threat/Lobby), suggest that the lower layers of the Laboratory are directly connected to Clockwork Tunnels similar to _breached floors of Rescue Camp_.
+- Haven has a location of exposed metal-plated floor similar to the Rescue Camp. The latter case has a direct exposed pit, while in Haven the place being the forge with Vise and Punch located there. Considering the earlier argument of a direct connection to Clockwork Tunnels, due to this pattern, such proposal seems to us as particularly plausible.
 
 ##### Culture of Strangers
 
@@ -3707,9 +3707,9 @@ This makes us think of a region with a warm, possibly dry climate, and, while no
 
 We can suggest that Cradle at that point in time is still being built, although there is an instance of revealed to the surface Clockwork depths being a location of [planetary defenses](#cradle-defenses-shadow-damage-warfare), we will keep it in mind, as it was the reason behind Skylark crash-landing.
 
-Nomadic lifestyle of Stranger can be attributed to a risk of Cradle incorporating more matter to its surface, so this might lead to nearby population centers to embark through arcade and underlying Clockwork tunnels to a different location or mining operations. Those inspirations might have been considered, due to disclosed inspiration behind Haven: `Haven's original look resembled something similar to a Ald'ruhn from The Elder Scrolls: Morrowind. As you might imagine, it really didn't look right` ([10 things you didn't know about Spiral Knights](https://forums.spiralknights.com/en/node/20773)).
+Nomadic lifestyle of Stranger can be attributed to a risk of Cradle incorporating more matter to its surface, so this might lead to nearby population centers to embark through arcade and underlying Clockwork Tunnels to a different location or mining operations. Those inspirations might have been considered, due to disclosed inspiration behind Haven: `Haven's original look resembled something similar to a Ald'ruhn from The Elder Scrolls: Morrowind. As you might imagine, it really didn't look right` ([10 things you didn't know about Spiral Knights](https://forums.spiralknights.com/en/node/20773)).
 
-Outside of Haven there is a [graveyard](https://wiki.spiralknights.com/Blades_of_the_Fallen), which contains the first instance of lost souls. This particular graveyard differs drastically from the rest of graveyards, as it is characterized by a field fo revered arms, a military funeral, _most likely attributed to Spiral Order_. Yet, the fact lost souls to persist there, we link to the [same phenomenon as Isorans of the Iron Hulk during Ghost in The Machine danger mission](#ghosts-in-the-machine).
+Outside of Haven there is a [graveyard](https://wiki.spiralknights.com/Blades_of_the_Fallen), which contains the first instance of lost souls. This particular graveyard differs drastically from the rest of graveyards, as it is characterized by a field fo revered arms, a military funeral, _most likely attributed to Spiral Order_. Yet, the fact lost souls to persist there, we link to the [same phenomenon as Isorans of the Iron Hulk during Ghosts in the Machine danger mission](#ghosts-in-the-machine).
 
 During the events of [Breaking in the Recruits](https://wiki.spiralknights.com/Breaking_In_the_Recruits) the Collector fight happens at a location similar to Haven town square. Collector's arena is a distinct city square with a building at its north _featuring armaments within, nearly identical to the auction house_ -- suggesting this being town's center, as auction house and a community center as central to city's plan.
 
@@ -3729,7 +3729,7 @@ Given mine railing in the Arcade, as well as a few storages of minerals, includi
 In this context of exploration done by Strangers, we believe, lockdown maps are to be attributed to those areas. Most of those maps have regular Clockwork designs, implying their position below the ground in a similar manner to Guild Hall and Laboratory being located within the mountain and below it. While we won't list all of those maps, as those are redundant, several instances expand on earlier established concepts:
 
 - There are `Mines,` which incorporate stoney surface landscape above Clockwork walls in similar design to the Arcade, implying its position as a cavern.
-- The `Reactor` and `Facility` have Clockwork tunnels' designs, but given its name, and position as an arena, we can assume that this is Haven's energy production plant.
+- The `Reactor` and `Facility` have Clockwork Tunnels' designs, but given its name, and position as an arena, we can assume that this is Haven's energy production plant.
 - The `Furnace` serves the same function as Clockworks' `Blast Furnaces,` with a difference of the lockdown map having a burning cavern underneath it. The appearance of the cavern is identical to one of Firestorm Citadel. But, given the context, we a leaning to the idea of this place related to Strangers' mining operations, specifically for smelting.
 - `Rampants,` while unrelated to Haven, further expand on the Scarlet Fortress's design.
 
@@ -3764,7 +3764,7 @@ The name of the company presents a case of such organizations being not restrict
 
 There are a few celebrations in Haven, attributed to Strangers' culture:
 
-- `The Dark Harvest Festival is now being celebrated in Haven and will end on November 1st! This annual event honors the mischievous Punkin King in order to ensure a healthy fall harvest for Haven. All Clockwork Tunnels-style levels like Power Complexes and Blast Furnaces now have a chance of featuring special rooms inhabited by the Punkin King. Simply hop on the party pad and discover if the Punkin King has candy tokens or something else in store for you!` ([The Dark Harvest Festival](https://forums.spiralknights.com/en/node/66484)) -- [Dark harvest](https://wiki.spiralknights.com/The_Dark_Harvest).
+- `The Dark Harvest Festival is now being celebrated in Haven and will end on November 1st! This annual event honors the mischievous Punkin King in order to ensure a healthy fall harvest for Haven. All Clockwork Tunnels-style levels like Power Complexes and Blast Furnaces now have a chance of featuring special rooms inhabited by the Punkin King. Simply hop on the party pad and discover if the Punkin King has candy tokens or something else in store for you!` ([The Dark Harvest Festival](https://forums.spiralknights.com/en/node/66484)) -- [The Dark Harvest](https://wiki.spiralknights.com/The_Dark_Harvest).
 
   Strangers are aware of such entities as [phantoms](https://wiki.spiralknights.com/Phantom) of [graveyard](#graveyards), [scarabs](https://wiki.spiralknights.com/Scarab), and [Pumpkin King](https://wiki.spiralknights.com/Pumpkin_King), as seen from the masks obtained from [Maskwell](https://wiki.spiralknights.com/Maskwell):
   - `A high quality Spookat mask made to celebrate the Dark Harvest Festival. It's very well made and lasts forever!` ([Authentic Spookat Mask](https://wiki.spiralknights.com/Authentic_Spookat_Mask)).
@@ -4254,7 +4254,7 @@ Lastly, there is the motif of dreams, but before we discuss it, we will recap ex
 
 Finally it is important to specify connection of Underworld and Apocrean realm in their common relation to souls, partially covered in the [minerals and souls](#minerals-and-souls-part-1-an-introduction).
 
-Everfrost tower brought from Underworld functions as a prison for souls. Then there are auras, which black kats consume. Apocrea creates dimensional traps, a shroud, across Clockworks, which lead up to the plateau -- the hunting grounds of Apocrean harvester.
+Everfrost Tower brought from Underworld functions as a prison for souls. Then there are auras, which black kats consume. Apocrea creates dimensional traps, a shroud, across Clockworks, which lead up to the plateau -- the hunting grounds of Apocrean harvester.
 
 <!--In relation to Apocrea, one entity may be seen as native to Underworld [Scarabs](https://wiki.spiralknights.com/Scarab), as they can be coupled with even Devilites across [Grasping Plateau](https://wiki.spiralknights.com/Shroud_of_the_Apocrea/The_Grasping_Plateau).-->
 
@@ -4435,7 +4435,7 @@ We have previously proposed identity of Almire as Isorans [through distinction o
 
 We propose those 2 kingdoms are related to northern Raiders, first introduced [in the context of Isorans general](#mythological-framing-of-spiral-raiders), and the kingdom of Ironmight -- one not mentioned yet, but one we will explore in detail.
 
-This proposal at its base stems from the idea of all 3 kingdoms being descendants of ancient, but already spacefaring [Isorans](#spacefarers-of-old) -- we have discussed plausibility of this concept in the [analysis of Ghost in the Machine](#ghosts-in-the-machine). The general idea behind this logic is based on the context and designs of [Iron Hulk](#ghosts-in-the-machine) _as being an Isoran or Morai vessel_.
+This proposal at its base stems from the idea of all 3 kingdoms being descendants of ancient, but already spacefaring [Isorans](#spacefarers-of-old) -- we have discussed plausibility of this concept in the [analysis of Ghosts in the Machine](#ghosts-in-the-machine). The general idea behind this logic is based on the context and designs of [Iron Hulk](#ghosts-in-the-machine) _as being an Isoran or Morai vessel_.
 
 And, as Iron Hulk is at least hundred years old, while greater Isoran spacefaring civilization is far older, `eons,` specifically, this would allow for a plausible narrative of Isoran vessel to be on a planet preceding Cradle within a certain circumstances, which would allow for Almire and other kingdoms to emerge within a far more primitive technological era, identified by the designs of [Raider equipment](#mythological-framing-of-spiral-raiders).
 
@@ -4544,7 +4544,7 @@ This framework can be applied onto the [Volcanic Plate Shield](https://wiki.spir
 
 A connection can be drawn with the concept introduced in the [minerals and souls section](#minerals-and-souls-part-1-an-introduction) between minerals capable of containing energy and essence of fire being present within metal. [Fire souls](https://wiki.spiralknights.com/Soul#Fire_Soul) themselves, we suggest, are aggravated [Flame Souls](https://wiki.spiralknights.com/Flame_Soul), as Flame Souls are inherently linked to the elemental nature of enemies, and potentially, Lord Vanaduke's curse and fire deity within the mountain, as their influence, as the curse of that origin, had bound Almirian Souls to material realm and [corporeal bodies](#corporeal-body) in the similar manner to [static souls being bound to machinery across Iron Hulk](#ghosts-in-the-machine).
 
-In case of Iron Hulk, the souls were haunting the vessel without external will of supernatural force, while Flame Souls, Almirians, are bound to their bodies by malign presence of curse. The [Ghost in The Machine narrative](#ghosts-in-the-machine) we have initially [explored in means of establishing a foundation for present metaphysical framework](#cradle-metaphysics-part-1-death-undeath-boundary), wherein we have noted on the presence of lost souls both for Firestorm Citadel and Dry Docks.
+In case of Iron Hulk, the souls were haunting the vessel without external will of supernatural force, while Flame Souls, Almirians, are bound to their bodies by malign presence of curse. The [Ghosts in the Machine narrative](#ghosts-in-the-machine) we have initially [explored in means of establishing a foundation for present metaphysical framework](#cradle-metaphysics-part-1-death-undeath-boundary), wherein we have noted on the presence of lost souls both for Firestorm Citadel and Dry Docks.
 
 By following this logic, we can identify _elemental alignment of lost souls hinting at specifics of their death or undead affliction_.
 
@@ -4751,7 +4751,7 @@ Among all existing species, we suggest it is only Tortomega who are capable of w
 
 While stars are not commonly associated with Valkyries nor heavenly kingdom, we may think of Valkyries as Isorans, but currently, we are unable to present an explanation to the meaning of stars on the sword other than an elaboration of the true nature of heavenly kingdom, higher realm or paradise (`A cursed suit of armor once worn by a celestial being cast down from paradise` -- [Armor of the Fallen](https://wiki.spiralknights.com/Armor_of_the_fallen)) itself as a discrete, celestial location or realm.
 
-So far we have proposed a scenario of Isorans being stranded on a planet, which was at some point incorporated into Cradle. Such case seems to us relatively plausible also due to the fact that presence of Clockworks should then be recorder by, at least, people of Almire -- based on the position of Haven, Clockwork tunnels are not particularly deep below the ground, which should've been recounted.
+So far we have proposed a scenario of Isorans being stranded on a planet, which was at some point incorporated into Cradle. Such case seems to us relatively plausible also due to the fact that presence of Clockworks should then be recorder by, at least, people of Almire -- based on the position of Haven, Clockwork Tunnels are not particularly deep below the ground, which should've been recounted.
 
 In this regard only Valkyries remain as the only species possessing a history with Underworld and only Tortomega capable of wielding this sword.
 
@@ -5107,7 +5107,7 @@ In continuation of the theme of silence, the [Silent Nightblade](https://wiki.sp
 
 [▄▙▘▖▘▌▜▌▟▞▌▜█ ▌▚▛ ▄▌▀▘▀▙▞▌▜▚▌▙▖▚]{.conlang}
 
-A different type of presence, a proper haunting, is found during [Ghost in the Machine danger mission](#ghosts-in-the-machine), as those souls communicate with the living. _A benevolent intent is seen there_.
+A different type of presence, a proper haunting, is found during [Ghosts in the Machine danger mission](#ghosts-in-the-machine), as those souls communicate with the living. _A benevolent intent is seen there_.
 
 At Iron Hulk, souls trapped in the machine were assisting the knight.
 
@@ -5433,7 +5433,7 @@ This can be further affirmed by the description of Citadel being cursed, as if t
 
 Then, by the fact of Citadel being cursed, we can suggest that slag walkers became carnavons through this curse.
 
-Not all members of legion of Almire are burning in darkfire, leaving crusaders and royal guards as ones transformed through Lord Vanaduke's initial arrival from the mountains, as they retain their primarily red color scheme.
+Not all members of Legion of Almire are burning in darkfire, leaving crusaders and royal guards as ones transformed through Lord Vanaduke's initial arrival from the mountains, as they retain their primarily red color scheme.
 
 This would also suggest that **Dark Matter of claws, which were the primary reason for our proposal of ruinous crystal forming, are either not made of Dark Matter or Crimsonite, or the curse can change the minerals' composition**, as if Dark Matter is a residue chaotic residue of mineral being altered which may be the reason for its nature as `said to contain the essences of both chaos and nothingness` ([Dark Matter](https://wiki.spiralknights.com/Dark_Matter#Dark_Matter)).
 
@@ -6446,7 +6446,7 @@ While Konjuring Kat may have summoned Margrel by accident, _the accidental natur
 Considering the lack of relation of Konjuring Kat to Devilites, a ritual required to be performed to summon entities from Underworld, we propose that there is a faction associated with Underworld which had summoned black kats. As much as those quotes allow us to create a timeline of events, we can identify the `dark portal` in this quote:
 
 - It may be a Grim Gates portal, as it fits the description.
-- It may be a portal identical or similar to the maelstrom below moorcroft Manor, as:
+- It may be a portal identical or similar to the maelstrom below Moorcroft Manor, as:
   - Kats may be explicitly banished, which relates them to trojans which were be able to be summoned only though ritual circles.
   - Ritual circle is used at least ones to summon Margrel.
   - As Maelstrom persists, black kats are summoned to accompany Margrel from purple projectiles floating across the depth, appearing only with the maelstrom.
@@ -6856,7 +6856,7 @@ Remaining spookats, the undead Kat Tribe, has established the Moorcroft Manor wi
 
 _This makes it seem as if the Manor is one of the remaining distinctly conscious faction of Kat species after the Kataclysm._ Even more so, the existence of the [Restless Railroad](https://wiki.spiralknights.com/Angels_from_Antiquity/Restless_Railroad) suggests that there are potentially other locations which had withstood in undeath the events of Kataclysm, unrelated to the Undercorp specifically.
 
-Apart from Moorcroft Manor there exist other manors, populated by more hostile spookats, such is the [Retchwell Manor](https://wiki.spiralknights.com/Scared_to_Death#Gate_Map) and its [Iron Courtyards](https://wiki.spiralknights.com/Scared_to_Death#Gate_Map). Given the design choice of the mission to contain rotating elemental variants of the manor, we can suspect the **Retchwell manor itself being much larger compared to the Moorcroft Manor** even with the Restless Railroad included.
+Apart from Moorcroft Manor there exist other manors, populated by more hostile spookats, such is the [Retchwell Manor](https://wiki.spiralknights.com/Scared_to_Death#Gate_Map) and its [Iron Courtyards](https://wiki.spiralknights.com/Scared_to_Death#Gate_Map). Given the design choice of the mission to contain rotating elemental variants of the manor, we can suspect the **Retchwell Manor itself being much larger compared to the Moorcroft Manor** even with the Restless Railroad included.
 
 As far as Kataclysm allows to look into Owlites' past, we do not have information, whether culture of manors was present back then or it was a post-Kataclysmic culture shift among undead spookats. The Retchwell Manor is implicitly referred to as an Owlite castles in its mission:
 
@@ -6866,7 +6866,7 @@ As far as Kataclysm allows to look into Owlites' past, we do not have informatio
 
 But as it is stated to be haunted, could there be a time, when it was a regular castle-like manor?
 
-As far as our current understanding of the Kat civilization allows, the Kat Tribe seem to be _non-existent within greater society of undead across Clockworks_, most distinctly evident by the inhabitants of Smile Casinos found across Clockwork tunnels.
+As far as our current understanding of the Kat civilization allows, the Kat Tribe seem to be _non-existent within greater society of undead across Clockworks_, most distinctly evident by the inhabitants of Smile Casinos found across Clockwork Tunnels.
 
 #### Tome of Rage and Alchemy
 
@@ -7096,7 +7096,7 @@ To analyze nature of this variant of the Citadel, we have to start by isolating 
 
 [▄█▌▙▘▌▜▜ ▄▀▞▌▟▘▜▚▌▗ ▌▚▛ ▄▘▌▗▌▀▞▌▙▚]{.conlang}
 
-It is known that Firestorm CItadel was the Grand Citadel of Almire:
+It is known that Firestorm Citadel was the Grand Citadel of Almire:
 
 - `From atop the highest tower of the Grand Citadel of Almire, Vanaduke watched his kingdom crumble. ... Many days later the citizens of Almire watched as fire began to erupt from the mountains. Leading an army of terrible fiends, Vanaduke returned to his kingdom, destroying the occupied forces of the two opposing kingdoms in a single day. In time the two kingdoms fell, Vanaduke's legion burning everything in their path. When he returned to Almire, it burned as well, for everywhere he went, and everything he touched was doomed to ash. With nothing left to destroy, his legions left him and returned to the mountains, leaving the king to sit in his throne of ash and cinder, all the people of Almire dead around him` ([Almire's Fall](https://wiki.spiralknights.com/Firestorm_Citadel#Almire.27s_Fall)).
 - `You stand before the gates of the Firestorm Citadel, the former heart of the great Kingdom of Almire, now a dominion twisted by fire and malice` ([King of Ashes, Blackstone Bridge, Lost Soul](<https://wiki.spiralknights.com/Lost_Soul_(Blackstone_Bridge)>)).
@@ -7123,7 +7123,7 @@ Large number of followed up missions were concerned with getting in proximity of
 
 - `The Spookats of Moorcroft Manor have another valuable piece of intel for us that is worth investigating. They say that a lost soul of the former Kingdom of Almire resides in a soldier's graveyard near the Firestorm Citadel. This soul is willing to provide us with the information on the nature of the citadel as well as how we can get through it and reach the Core` ([Alone in the Dark](https://wiki.spiralknights.com/Alone_in_the_Dark)).
 
-  It contain both remains of Owlite Academy and Cooling Chambers of Clockwork tunnels, leading into the Almirian graveyards.
+  It contain both remains of Owlite Academy and Cooling Chambers of Clockwork Tunnels, leading into the Almirian graveyards.
 
 - The [Gauntlet](https://wiki.spiralknights.com/Gauntlet) itself is accessed through the Owlite Academy, transitioning, again, into the depth in proximity of Scarlet Fortress.
 
@@ -7219,7 +7219,7 @@ There are notable elements within the Shadow Firestorm Citadel which characteriz
 - Much larger in quantity presence of _metal chains_. All chains, both positioned in the same places as in the regular citadel and ones appearing in those depth are much larger. Those chains also possess a darker color, reminiscent of the Blackened Crest by its name.
 - More arches present across the buildings surrounding the main area of depth, a less notable architectural change, but one that exists.
 - Far more areas are blocked off by wooden and stone debris. Those areas were designated to be specific routes to traverse the citadel. Now they are collapsed while **extending passages at the edges of the citadel are broken off**.
-- Presence of wooden watchtowers and their usage as, seemingly, _structural reinforcements for the crumbling brickwork of the buildings_, as it is seen across a few instances of choice to traverse the Firestorm citadel being severed in case of Shadow Firestorm Citadel.
+- Presence of wooden watchtowers and their usage as, seemingly, _structural reinforcements for the crumbling brickwork of the buildings_, as it is seen across a few instances of choice to traverse the Firestorm Citadel being severed in case of Shadow Firestorm Citadel.
 - Almirian tapestry in several instances across the Shadow Firestorm Citadel is much larger in scale, as much as the aforementioned chains.
 - Most of fire bowls have their yellow fire replaced with purple which we initially suggested to be Dark Embers, as the same design is present in relation to undead locations, which also was a contributor to nature of darkfire as a regular phenomenon out of Underworld.
 - Grim Totems are more _deeply integrated into the architecture_ of Shadow Firestorm Citadel. They are secured in-place.
@@ -7561,7 +7561,7 @@ Most of the general and relatively direct trivia regarding Gremlins is found in 
 
   Here it is phrased as if Tinkinzar is still present and directly oversees the plan, mentioned by Pakrat, in order to order Emberlight destruction.
 
-  It is also unknown whether EMberlight is in fact concealed within Clockworks as elements of kingdom of Almire were until appearing above the Core. We may suggest that since all paths from the Arcade gates cross Emberlight, acquisition of Haven during events of Projects R may serve the means of also accessing Emberlight. The phrase `fearful that one day` suggests an always looming danger of this event which makes it unclear why Great Colony, given its resources, would not attack Emberlight earlier, as it invaded Haven through Herex when the Artifact was stollen.
+  It is also unknown whether Emberlight is in fact concealed within Clockworks as elements of kingdom of Almire were until appearing above the Core. We may suggest that since all paths from the Arcade gates cross Emberlight, acquisition of Haven during events of Projects R may serve the means of also accessing Emberlight. The phrase `fearful that one day` suggests an always looming danger of this event which makes it unclear why Great Colony, given its resources, would not attack Emberlight earlier, as it invaded Haven through Herex when the Artifact was stollen.
 
 - `We believe they are developing some kind of weapon they're calling 'Project R' that will be targeting Haven itself. Spiral HQ and the Strangers themselves are requesting that you investigate the matter given your performance in the Royal Jelly Palace` ([An Explosive Plot, Kora](https://wiki.spiralknights.com/An_Explosive_Plot)).
 
@@ -7661,9 +7661,9 @@ Though this relation we can formulate a relation within the persistent triad of 
 
 [▄▞▌▀▌▛▌▗▞▚▜ ▄▌▟▞▌▀▚ ▄▌▛▚▌▙▞▌▚▜▌▞]{.conlang}
 
-We will return to a different interpretation of the king within the analysis of Crimson Order, but currently, we have to consider this time discrepancy as intentional and as an argument in favour of our explanation of events of [Ghost in the Machine](#ghosts-in-the-machine) and [unresolved ancient existence of laser technology in battlepods](#battlepods-and-laser-technology).
+We will return to a different interpretation of the king within the analysis of Crimson Order, but currently, we have to consider this time discrepancy as intentional and as an argument in favour of our explanation of events of [Ghosts in the Machine](#ghosts-in-the-machine) and [unresolved ancient existence of laser technology in battlepods](#battlepods-and-laser-technology).
 
-The idea of an assumed to be immortal king also ties in with a concept first established during the [analysis of Ghost in The Machine danger mission](#ghosts-in-the-machine) that Ironclaw Munitions Factory is the assembly line not only for Roarmulus Twins but other technology -- the shock-themed lasers, the same ones present on Big Iron battlepod. [This battlepod secures the bridge of Isoran Vessel in the Iron Hulk](#ghosts-in-the-machine).
+The idea of an assumed to be immortal king also ties in with a concept first established during the [analysis of Ghosts in the Machine danger mission](#ghosts-in-the-machine) that Ironclaw Munitions Factory is the assembly line not only for Roarmulus Twins but other technology -- the shock-themed lasers, the same ones present on Big Iron battlepod. [This battlepod secures the bridge of Isoran Vessel in the Iron Hulk](#ghosts-in-the-machine).
 
 We have noted in [the analysis of Big Iron battlepod that presence of wires](#battlepods-and-laser-technology) and battlepod itself suggests Gremlins' involvement, a containment measure and one established over a hundred years ago. This large time span is based of the fact the bodies of space jockeys to that point had turned to dust, haunting the space vessel, while Gremlins had to contain the ship in the Dry Docks with their own machinery and constructs.
 
@@ -7791,7 +7791,7 @@ Yet, there are rare ghostmane Gremlins which possess characteristic mane reflect
 
 [▄▞▌▜▌▟▌▙▌▚▜▖▘▀▌▟▞▌▚▌▜ ▌▟▌▚ ▄▌▞▌▘▖▚▜▌▚▌▀▚▌▞]{.conlang}
 
-Presence of substitute Sun and Moon plates within Clockworks' skydomes majorly expands on their purpose within larger Clockworks. The moon is identical to one on Cradle's orbit, as both have a characteristic spiral on the near side. The fact those systems, with a proper _mounting and rotary mechanism take a significant amount of the skydome machinery_, leaves us to suggest that **skydomes are built to house biospheres**, juxtaposed to regular Clockwork tunnels which were not intended for such function, being _service tunnels_.
+Presence of substitute Sun and Moon plates within Clockworks' skydomes majorly expands on their purpose within larger Clockworks. The moon is identical to one on Cradle's orbit, as both have a characteristic spiral on the near side. The fact those systems, with a proper _mounting and rotary mechanism take a significant amount of the skydome machinery_, leaves us to suggest that **skydomes are built to house biospheres**, juxtaposed to regular Clockwork Tunnels which were not intended for such function, being _service tunnels_.
 
 It is also within those skydomes Gremlin facilities -- the compounds -- are present on par with other strata, such as Tortomega ruins in their different states of preservation, from Wild Path to Slumbering Sanctuary.
 
@@ -7825,7 +7825,7 @@ One of more characteristic elements of Gremlins is their skillful creation of co
 
 We will return to gun puppies' designs later, as they were already present as creations of Tortomega but now we will focus on mecha knights.
 
-One of such factories is found during [Toy Soldiers mission](https://wiki.spiralknights.com/Toy_Soldiers): `Recon Knights ... have discovered a mecha knight production facility close to Haven. Mecha Knights are believed to be gremlin-engineered sentries of the construct family that share many of the capabilities of a Spiral Knight.`  This factory, as suggested by the layout of [Factory Floor](https://wiki.spiralknights.com/Toy_Soldiers#Gate_Map), is located within Clockwork tunnels outside of skydomes. Deeper into the factory the [Production Center](https://wiki.spiralknights.com/Toy_Soldiers/Production_Center) itself is located.
+One of such factories is found during [Toy Soldiers mission](https://wiki.spiralknights.com/Toy_Soldiers): `Recon Knights ... have discovered a mecha knight production facility close to Haven. Mecha Knights are believed to be gremlin-engineered sentries of the construct family that share many of the capabilities of a Spiral Knight.`  This factory, as suggested by the layout of [Factory Floor](https://wiki.spiralknights.com/Toy_Soldiers#Gate_Map), is located within Clockwork Tunnels outside of skydomes. Deeper into the factory the [Production Center](https://wiki.spiralknights.com/Toy_Soldiers/Production_Center) itself is located.
 
 The Production Center is represented by the battlepod surrounded by a _hexagonal shield_. As this shielding pattern is also present on modified Proto Shields:
 
@@ -7849,7 +7849,7 @@ The fact of its belonging is later confirmed by the dialogue between [Sputterspa
 
 The facility itself houses a stationary device referred to as `Sparkcaster,` whose purpose, judging by the second encounter during [The Great Escape](https://wiki.spiralknights.com/The_Great_Escape) in the prison [yard](https://wiki.spiralknights.com/The_Great_Escape/The_Yard), is to **hinder enemy movement on the frontlines by remote generation of artificial lightning from the rear**.
 
-Considering that the facility is marked as secret, it is plausible that Sparkcaster is of the same purpose as compound 42 of Herex of Crimson Order, `Production of Compound 42 is to cease immediately. While a formidable poison and no doubt useful in achieving a... 'higher' power amongst the Order, it seems to have formed an intelligence well beyond the scope of a standard bio-toxin` ([Compound 42, Containment](https://wiki.spiralknights.com/Compound_42/Containment)), one of Crimson Order secret research facility.
+Considering that the facility is marked as secret, it is plausible that Sparkcaster is of the same purpose as Compound 42 of Herex of Crimson Order, `Production of Compound 42 is to cease immediately. While a formidable poison and no doubt useful in achieving a... 'higher' power amongst the Order, it seems to have formed an intelligence well beyond the scope of a standard bio-toxin` ([Compound 42, Containment](https://wiki.spiralknights.com/Compound_42/Containment)), one of Crimson Order secret research facility.
 
 The second iteration of the device is labelled as `Sparkcaster 9000 Deluxe.`  Considering that it is stated as a `triumph in gremlin engineering` ([The Great Escape, The Yard, Sputterspark](https://wiki.spiralknights.com/The_Great_Escape/The_Yard)), we may read it in 2 ways: a comical hyperbole for the narrative and an actual analysis of the device.
 
@@ -7889,7 +7889,7 @@ Existence of Crimson Order hideouts is established during the events of [Spark a
 
 T reach the facility around the hideout found in [The Bitter Battle](https://wiki.spiralknights.com/Spark_and_Roar/The_Bitter_Battle), knights had to traverse a [march](https://wiki.spiralknights.com/Spark_and_Roar#Gate_Map) and a [tundra](https://wiki.spiralknights.com/Spark_and_Roar#Gate_Map), referred to as `Cold March` and `Iron Tundra` respectively.
 
-While Iron Tundra is a deconstruction zone and Cold March is a compound, we have to consider general theme of the _hideout being a small facility of a member of Crimson Order deep into the frozen wasteland_, potentially in proximity to arctic circle, or, given context of Clockworks, [Cooling Chambers'](https://wiki.spiralknights.com/Cooling_Chamber) effects onto the surroundings. The _artificial nature of Cradle creates a far more complex environment for weather patterns to emerge_, as for artificial biosphere of the megastructure the source of cold, as noted, would be as artificial as the rest of the environment, here suggested to be Cooling Chambers.
+While Iron Tundra is a Deconstruction Zone and Cold March is a compound, we have to consider general theme of the _hideout being a small facility of a member of Crimson Order deep into the frozen wasteland_, potentially in proximity to arctic circle, or, given context of Clockworks, [Cooling Chambers'](https://wiki.spiralknights.com/Cooling_Chamber) effects onto the surroundings. The _artificial nature of Cradle creates a far more complex environment for weather patterns to emerge_, as for artificial biosphere of the megastructure the source of cold, as noted, would be as artificial as the rest of the environment, here suggested to be Cooling Chambers.
 
 The arena of [The Bitter Battle](https://wiki.spiralknights.com/Spark_and_Roar/The_Bitter_Battle) depth suggests it being a _primary road_ to the hideout itself, as it is built from a series of gates, connected by a single road. Notably, it is the last gateway, which has blown open fenced gates and _active, triggered alarms_.
 
@@ -7898,7 +7898,7 @@ The hideout proper in its design suggests it being personal quarters in case of 
 - A yard with a Crimson Order insignia.
 - Workstation with vials and a recon module.
 - Entrance and exit elevators connected to the system of Clockwork gates.
-- The cisterns and the main structure of the hideout behind the exit elevator. The location's design itself resembles Gremlin town of [Emberlight](https://wiki.spiralknights.com/Emberlight), as the hull of what is considered Clockwork tunnels is habitable and likely contains proper living quarters, which would suffice a few Gremlins for a limited time, as it is first and foremost a hideout.
+- The cisterns and the main structure of the hideout behind the exit elevator. The location's design itself resembles Gremlin town of [Emberlight](https://wiki.spiralknights.com/Emberlight), as the hull of what is considered Clockwork Tunnels is habitable and likely contains proper living quarters, which would suffice a few Gremlins for a limited time, as it is first and foremost a hideout.
 
 We also propose that it is potentially a bunker, considering the metal beam extending upwards, suggesting a reinforced structure, similar to the deepest location of [Ironclaw Munitions Factory](https://wiki.spiralknights.com/Ironclaw_Munitions_Factory) with a giant support beam directed upwards.
 
@@ -7906,7 +7906,7 @@ We also propose that it is potentially a bunker, considering the metal beam exte
 
 [▄▀▌▚▌▀▌▛▌▚▖▘▌▜▜ ▝▄▜▗ ▘▌▜▜ ▄▌▞▌▗▞▌▀▚ ▄█▚▌▜▚▌▙▘▌▟▌▚▌▙▌▞]{.conlang}
 
-As for the rest of military research facilities, there is compound 42, which specializes in production of bioweapons. It is described as `a gremlin bioweapons facility deep within the Clockworks. It is believed that this facility belongs to a member of the Crimson Order known only as Herex. The Recon Rangers have been tasked with infiltrating the facility and uncovering the nature of Herex's bioweapons before they are put to use` ([Compound 42](https://wiki.spiralknights.com/Compound_42)).
+As for the rest of military research facilities, there is Compound 42, which specializes in production of bioweapons. It is described as `a gremlin bioweapons facility deep within the Clockworks. It is believed that this facility belongs to a member of the Crimson Order known only as Herex. The Recon Rangers have been tasked with infiltrating the facility and uncovering the nature of Herex's bioweapons before they are put to use` ([Compound 42](https://wiki.spiralknights.com/Compound_42)).
 
 When it is infiltrated, it is discovered that Herex had already ordered to burn it, removing all of evidence of its existence:
 
@@ -7948,7 +7948,7 @@ The other notion, which was not covered in relation to maskeraith's analysis is 
 
 With the current framework we propose that drakons have specifically settled in [Sunset Steppes](https://wiki.spiralknights.com/Sunset_Steppes), as this area was also part of dragons' descendants -- Tortomega, specifically the part of larger shattered landmass of Tortomega homeland.
 
-As for maskeraith, they are found hear the pile of bones within the facility. The facility itself in its design is similar to the _Haven Mines_ which are visited in Lockdown mode -- with Clockwork tunnels being placed within the _overgrown stone interior of a cavern_. And, as the facility is referred to as the [Creeping Cavern](https://wiki.spiralknights.com/The_Phantom_Mask/Creeping_Cavern), we can confirm that the mines are also a subterranean location.
+As for maskeraith, they are found hear the pile of bones within the facility. The facility itself in its design is similar to the _Haven Mines_ which are visited in Lockdown mode -- with Clockwork Tunnels being placed within the _overgrown stone interior of a cavern_. And, as the facility is referred to as the [Creeping Cavern](https://wiki.spiralknights.com/The_Phantom_Mask/Creeping_Cavern), we can confirm that the mines are also a subterranean location.
 
 It is then the relation between poison, chemicals and undeath which is established here.
 
@@ -8023,14 +8023,14 @@ But, there is another instance of Spiral Order detecting significant Gremlin act
 - `One moment everything was fine and the next thing we know gremlins are bursting out of the ground` ([Morlin](https://wiki.spiralknights.com/A_New_Threat/Lobby)).
 - `They burst out of the ground all around us...` ([The Collector, Camp Crimson, Nameless knight right of the Veteran Knight](https://wiki.spiralknights.com/The_Collector/Camp_Crimson)).
 
-This, we propose, establishes **Gremlins' strategy of infiltrating enemy facilities by traversing Clockwork tunnels below**. As the events of the attack on the Laboratory, Herex is familiar with such approach.
+This, we propose, establishes **Gremlins' strategy of infiltrating enemy facilities by traversing Clockwork Tunnels below**. As the events of the attack on the Laboratory, Herex is familiar with such approach.
 
 As Spiral Order hadn't discovered any sudden activity, it may be interpreted in 2 ways:
 
 - The facility had already contained poison-themes constructs.
 - While the facility was monitored, the infiltration had taken place with poison-themed constructs being remaining, left behind forces of the infiltration by Herex.
 
-Given sudden decline in facility's activity, we can image how it had happened only based on the events of [A New Threat](https://wiki.spiralknights.com/A_New_Threat) mission. [A New Threat](https://wiki.spiralknights.com/A_New_Threat) is the only direct instance of Herex's plan being witnessed first-hand -- as a sudden assault performed through underlying Clockwork tunnels below Haven Laboratory.
+Given sudden decline in facility's activity, we can image how it had happened only based on the events of [A New Threat](https://wiki.spiralknights.com/A_New_Threat) mission. [A New Threat](https://wiki.spiralknights.com/A_New_Threat) is the only direct instance of Herex's plan being witnessed first-hand -- as a sudden assault performed through underlying Clockwork Tunnels below Haven Laboratory.
 
 If we attempt to extrapolate this strategy onto the complex, we can resolve the issue of a transportation of a squad of constructs into the facility under the logic of those belonging to Herex similar to this army's presence during Shadowplay.
 
@@ -8072,7 +8072,7 @@ This narrative also fits with Spiral Order, as Isorans had arrived near the begi
 
 With aforementioned notions considered, we must analyze the state of the complex itself. The complex lacks any visual signs of being Crimson Order facility apart from a few monitors depicting its insignia. This is important in terms of consistency, as other signs affirming facility's ownership tend to exist.
 
-We have previously seen Herex's compound 42 and Crimson Order hideout containing _Crimson Order insignia of green hue_, specifically, the [final arena of Containment of Compound 42](https://wiki.spiralknights.com/Compound_42/Containment), and [Hidden Hideout of Spark and Roar](https://wiki.spiralknights.com/Hidden_Hideout). As such design pattern in absent in complex 357, we may assume that **complex 357 does not belong to Herex**.
+We have previously seen Herex's Compound 42 and Crimson Order hideout containing _Crimson Order insignia of green hue_, specifically, the [final arena of Containment of Compound 42](https://wiki.spiralknights.com/Compound_42/Containment), and [Hidden Hideout of Spark and Roar](https://wiki.spiralknights.com/Hidden_Hideout). As such design pattern in absent in complex 357, we may assume that **complex 357 does not belong to Herex**.
 
 Yet this approach does not expand on presence of constructs:
 
@@ -8084,7 +8084,7 @@ Yet this approach does not expand on presence of constructs:
 
 - There are 2 elite [poison knight](https://wiki.spiralknights.com/Poison_Knight#Poison_Knight) respawn pads by the sides of central battlepod in the final arena and, seemingly, a courtyard of the complex.
 
-  We will return to this pattern in the context of Ironclaw Munitions factory, but here it is notable to establish a patten of a battlepod surrounded by respawn pads of elite constructs. By that we refer to [Production Center](https://wiki.spiralknights.com/Production_Center) of [Toy Soldiers](https://wiki.spiralknights.com/Toy_Soldiers) mission. But, compared to the Production Center, given a path to an elevator and potential location of schematics behind the battlepod, it is unlikely that it serves as a primary operational element of the facility, but rather its inner yard.
+  We will return to this pattern in the context of Ironclaw Munitions Factory, but here it is notable to establish a patten of a battlepod surrounded by respawn pads of elite constructs. By that we refer to [Production Center](https://wiki.spiralknights.com/Production_Center) of [Toy Soldiers](https://wiki.spiralknights.com/Toy_Soldiers) mission. But, compared to the Production Center, given a path to an elevator and potential location of schematics behind the battlepod, it is unlikely that it serves as a primary operational element of the facility, but rather its inner yard.
 
 The central entrance of 9 tiles width to the first gatehouse surrounded by 2 armored watchtowers and accompanied by metal pillars on the sides, is severely damaged.
 
@@ -8256,7 +8256,7 @@ Once inside the walls, the factory separates into 2 wings, both of which contain
 
 [▄▖▀▘▌▙▛▘▌▙▚ ▄▖▀▌▚▌▙▌▘▌▞▙▌▚▌▛]{.conlang}
 
-Within the Warfare Workshop another feature of the factory becomes more prevalent -- pools of [quicksilver](https://wiki.spiralknights.com/Lichen#Quicksilver) slime. Those are reminiscent of previously discussed compound 42's likely artificially created [toxoils](https://wiki.spiralknights.com/Lichen#Toxoil). We will [return to the nature of Quicksilvers](#quicksilver-lichens-and-mercury) in the [analysis of the Jelly kingdom](#jelly-kingdom-and-slimes).
+Within the Warfare Workshop another feature of the factory becomes more prevalent -- pools of [quicksilver](https://wiki.spiralknights.com/Lichen#Quicksilver) slime. Those are reminiscent of previously discussed Compound 42's likely artificially created [toxoils](https://wiki.spiralknights.com/Lichen#Toxoil). We will [return to the nature of Quicksilvers](#quicksilver-lichens-and-mercury) in the [analysis of the Jelly kingdom](#jelly-kingdom-and-slimes).
 
 As for the workshop's layout, it has a larger central hall, separated from the wings by walls. During infiltration it is notable that western wing of the workshop was not visited, while the path their remains intact.
 
@@ -8384,7 +8384,7 @@ Apart from those design, we should look at both Roarmulus Twins and Red Roarmulu
 
 In this context, we reiterate on the specificity of their design, as far more hazardous, as they seem structurally unstable, as well as lacking any Gremlin language labels present on regular Roarmulus Twins.
 
-The description of the Shadow Ironclaw Munition Factory with the design of its enemies seem mat mean that it is not an uncommon design choice, but rather extrapolated of present Gremlin technology utilizing fire onto larger constructs, reminiscent of more deteriorated state of corrupted tortodrones and elemental gun puppies, _as if the introduction of elemental powers closer to magic amplifies some aspects of the being and reduces the other_, similar to the effects of curse onto beings of material realm.
+The description of the Shadow Ironclaw Munitions Factory with the design of its enemies seem mat mean that it is not an uncommon design choice, but rather extrapolated of present Gremlin technology utilizing fire onto larger constructs, reminiscent of more deteriorated state of corrupted tortodrones and elemental gun puppies, _as if the introduction of elemental powers closer to magic amplifies some aspects of the being and reduces the other_, similar to the effects of curse onto beings of material realm.
 
 And it is through gun puppies we can observe an extent to which Gremlin technology utilizes elemental properties, which will be important in relation to the magitech of Clockworks proper.
 
@@ -8516,7 +8516,7 @@ More so, the color scheme of Grand Solstice Ring is of _red and white which are 
 On the other hand, there are minis, [shankles](https://wiki.spiralknights.com/Shankle), and [glop drops](https://wiki.spiralknights.com/Glop_Drop) which _lack a visually identifiable core_:
 
 - Minis originate from polyps, as implied by the throne room of the Royal Jelly Palace.
-- Drops are widespread in compounds and treasure vaults which contain a third species of slimes -- shankles. Yet, based on the tier 3 designs, there is a possibility of them possessing a core, which can be reshaped, or at least, an inner glow, which is more probable since [blast cubes](https://wiki.spiralknights.com/Jelly#Blast_Cube) possess a glowing core.
+- Drops are widespread in Compounds and Treasure Vaults which contain a third species of slimes -- shankles. Yet, based on the tier 3 designs, there is a possibility of them possessing a core, which can be reshaped, or at least, an inner glow, which is more probable since [blast cubes](https://wiki.spiralknights.com/Jelly#Blast_Cube) possess a glowing core.
 - Shankles are only species which have a distinct biological features, such as an eye, eyes, or a mouth.
 
 Considering the behavior of mimics, we can suggest those to inhabit the outskirts of Gremlin settlements and facilities. But, they do have an implication of an existing hierarchy, as [treasure mimic's](https://wiki.spiralknights.com/Treasure_Mimic) tendrils have a crown of an imperial design. Through the presence of tendrils and their behavior -- as ones emerging from the ground -- we can confirm that shankles are sub-species of slimes.
@@ -8579,7 +8579,7 @@ Events of The Vile Engine imply that the slime generator, while in-game were see
 
 The [oilers](https://wiki.spiralknights.com/Lichen#Oiler), evident by the tubes of dark liquid being potentially the very oil-like mixture are found in the end of Compound 42 and cisterns in the final arena of [Terminal Meltdown, Fuel Depot Entrance](https://wiki.spiralknights.com/File:Terminal_Meltdown_Fuel_Depot_Entrance.png), we propose, provide evidence of oilers' artificial nature.
 
-And lastly, the fact [toxigels](https://wiki.spiralknights.com/Toxigel#Toxigel) and oilers were mixed to create [toxoils](https://wiki.spiralknights.com/Toxigel#Toxoil), unique subspecies to compound 42, suggests in most direct manner **capacity of Gremlin researchers to create engineered subspecies of slimes**.
+And lastly, the fact [toxigels](https://wiki.spiralknights.com/Toxigel#Toxigel) and oilers were mixed to create [toxoils](https://wiki.spiralknights.com/Toxigel#Toxoil), unique subspecies to Compound 42, suggests in most direct manner **capacity of Gremlin researchers to create engineered subspecies of slimes**.
 
 Notably, when oiler is ignited, its core also burns, making it visible only in such state. This industrial motif is also present for quicksilver lichens.
 
@@ -8979,13 +8979,13 @@ It is also used in creation of [Voltedge](https://wiki.spiralknights.com/Voltedg
 
 This demonstrates the applied power of this elemental and potentially the rest of 5-star essences.
 
-Due to this, we can extrapolate this concept onto [Red Roarmulus Twins](https://wiki.spiralknights.com/Red_Roarmulus_Twins), by which they had to utilize [Flame Souls](https://wiki.spiralknights.com/Flame_Soul), as **fiery counterparts** within fire-themed ironclaw Munitions Factory.
+Due to this, we can extrapolate this concept onto [Red Roarmulus Twins](https://wiki.spiralknights.com/Red_Roarmulus_Twins), by which they had to utilize [Flame Souls](https://wiki.spiralknights.com/Flame_Soul), as **fiery counterparts** within fire-themed Ironclaw Munitions Factory.
 
 ##### Blast Furnaces
 
 [▄▗▌▗▘▌▞▌▟ ▄▛▖▘▌▙▌▜▘▀▚▌▞]{.conlang}
 
-Utilization of Flame Souls across heavy industry is further affirmed by alchemy and description of [Combuster](https://wiki.spiralknights.com/Combuster): `Combining the principles of the Skylark's engines with the technology powering the Blast Furnace produced this brutal blade, which can ignite even the most flame-retardant materials at a distance.`  We can identify the technology powering blast furnaces through the analysis of the rest of alchemy line of Combuster: `An upgraded Brandish infused with the elemental essence of fire` ([Fireburst Brandish](https://wiki.spiralknights.com/Fireburst_Brandish)).
+Utilization of Flame Souls across heavy industry is further affirmed by alchemy and description of [Combuster](https://wiki.spiralknights.com/Combuster): `Combining the principles of the Skylark's engines with the technology powering the Blast Furnace produced this brutal blade, which can ignite even the most flame-retardant materials at a distance.`  We can identify the technology powering Blast Furnaces through the analysis of the rest of alchemy line of Combuster: `An upgraded Brandish infused with the elemental essence of fire` ([Fireburst Brandish](https://wiki.spiralknights.com/Fireburst_Brandish)).
 
 Given defined name of the facility, a blast furnace, we can suggest that they are used to process debris from excavation of Cradle and later creation of metals comprising the Clockworks, its skydomes, pillars, and tunnels.
 
@@ -9069,11 +9069,11 @@ It is the definition of the concept of magitech, dependent on the definition of 
 
 In order to maintain Clockworks, several complexes are built across it.
 
-- Blast furnaces of Clockworks are built and used to melt raw planetary debris. They were built with the application of _Flame Souls_.
+- Blast Furnaces of Clockworks are built and used to melt raw planetary debris. They were built with the application of _Flame Souls_.
 - Cooling Chamber to maintain stability of Clockworks facilities, such as Power Complexes across the Clockworks, through application of _Everfrost_.
 - Power Complexes are used to wire and distribute energy of the Core across the Clockworks and to the surface, with _Storm Chasers being an essential element of this process_.
 - Wasteworks were collecting residue from smelting and general operation of Clockworks. As there is an aspect of magic present at the industrial scale, _the residue is also unnatural_, occasionally causing emergence of undeath without proper darkness of Underworld. The magical and technological _waste is infused with supernatural properties_, manifested as the [Plague Essence](https://wiki.spiralknights.com/Plague_Essence): `A powerful essence left behind when a creature perishes from a particularly putrid disease.`
-- The regular Clockwork tunnels are the network of pathways which connects the megastructure and its facilities.
+- The regular Clockwork Tunnels are the network of pathways which connects the megastructure and its facilities.
 
 ##### Clockwork Pillars and Skydomes
 
@@ -9095,7 +9095,7 @@ Evidently, some structure of Cradle before its transformation into megastructure
 
 Gremlin compounds, despite their role and purpose, remain _incorporated into natural environments of skydomes_ which, when considered without their wilderness of undeath, seem as a generally better alternative to towns and settlements within Clockworks proper, its tunnels, such cases being Emberlight. Whether Great Colony is also located outside of skydomes, is a valid question.
 
-Contents of **skydomes possess their own center of gravity**, as from the perspective of this landmass it is skydome which rotates, identified by the open gap top of the skydome. From the outside perspective of Clockwork tunnels all skydomes within the rotary gears of the pillars are oriented so their crane locking mechanism is always on top, allowing a crane from other pillars to transport them.
+Contents of **skydomes possess their own center of gravity**, as from the perspective of this landmass it is skydome which rotates, identified by the open gap top of the skydome. From the outside perspective of Clockwork Tunnels all skydomes within the rotary gears of the pillars are oriented so their crane locking mechanism is always on top, allowing a crane from other pillars to transport them.
 
 With addition of [Clockworks Prize Box](https://forums.spiralknights.com/en/node/125127), `The Clockworks Prize Boxes are packed with some of the gear that rivals anything to ever to roll off the Gremlin assembly line!`, we can identify the gears of the equipment as ones meant to evoke design of Clockworks. [Deconstruction Rig](https://wiki.spiralknights.com/Deconstruction_Rig) is described as `An exosuit of structural iron and comfortable conduit crafted from the very bones of Cradle.`  This framing, coupled with the phrase `packed with some of the gear that rivals anything to ever to roll off the Gremlin assembly line` may suggest that the structural iron is the material utilized in construction of skydomes and Clockwork pillars, as well as the gears they carry. Compared to Ironwood and even Wyrmwood, this material is one to be present in abundance in order to build Clockworks, and therefore it is referred as such -- `bones of Cradle.`
 
@@ -9113,13 +9113,13 @@ This means that the events of [Crossing the Chasm](https://wiki.spiralknights.co
 
 [▄▙▘▖▘▌▜▌▟▚▜ ▄▀▌▗▌▚▀▌▘▖▀▌▚▌▙▌▘▌▞ ▘▌▜▜ ▄▖▘▌▜▜▚▌▙▖▀▌▚▌▙▌▗▜▖▖▘▌▞ ▄▌▞▞▚█▚ ▌▚▛ ▄▀▌▙▘▜▌▗▚]{.conlang}
 
-And yet, despite this guess of Clockworks engineering, the undead-themed depths of Clockwork tunnels, being the Haunted Passage, apart from being vaguely reminiscent of the Unknown Passage with its regular design of tunnels and an intruder, has one peculiar design choice -- **the skydomes nor Clockwork pillars are lit** -- a pattern seen nowhere else, as even the Swarm within its most distinct observed presence _within the skydome of the_ **Unknown Passage has electrical power, and in excess, given pink lightning arcs appearing regularly across the volume of the skydome reminiscent of Clockworks' Power Complexes**.
+And yet, despite this guess of Clockworks engineering, the undead-themed depths of Clockwork Tunnels, being the Haunted Passage, apart from being vaguely reminiscent of the Unknown Passage with its regular design of tunnels and an intruder, has one peculiar design choice -- **the skydomes nor Clockwork pillars are lit** -- a pattern seen nowhere else, as even the Swarm within its most distinct observed presence _within the skydome of the_ **Unknown Passage has electrical power, and in excess, given pink lightning arcs appearing regularly across the volume of the skydome reminiscent of Clockworks' Power Complexes**.
 
 This allows us to suggest that despite thematic difference from other undead locations -- Graveyards and Owlite Academy -- **Clockworks are influenced by the close presence of Underworld**, _resulting in near-total shutdown of its sections, allowing only for its elevators to operate_.
 
-The passage in this context may be interpreted as a location containing an _unthemed, yellow Clockworks tunnels_ as the Unknown Passage, so the passage term here refers to the _service tunnels of the megastructure_. And, as haunted passages contain unlit Clockworks, we can further suggest that this paradigm shift -- of Clockworks being in such state -- of haunting being present had to happen _after Clockworks' completion_.
+The passage in this context may be interpreted as a location containing an _unthemed, yellow Clockworks tunnels_ as the Unknown Passage, so the passage term here refers to the _service tunnels of the megastructure_. And, as Haunted Passages contain unlit Clockworks, we can further suggest that this paradigm shift -- of Clockworks being in such state -- of haunting being present had to happen _after Clockworks' completion_.
 
-Those areas can be linked to the Infernal Passages, a Clockwork tunnels inhabited by fiends of Underworld. Their presence, we suggest, both showcases the extent of presence of Undercorp and Underworld, while affirming that Gremlins indeed work with Devilites.
+Those areas can be linked to the Infernal Passages, a Clockwork Tunnels inhabited by fiends of Underworld. Their presence, we suggest, both showcases the extent of presence of Undercorp and Underworld, while affirming that Gremlins indeed work with Devilites.
 
 Given prior discussions of the everpresent role of Underworld on Cradle and the events of [Shadow Lairs as happening after Dreams and Nightmares](#canon-of-shadow-firestorm-citadel), we propose that **Underworld had already claimed under its control a significant volume of the megastructure**, _while Gremlins, even without dangers of the Swarm, Apocrea, and Herex_, **are being cornered within their own domain** as Herex's plot against Crimson Order progresses relying on Isorans' descend to the Core.
 
@@ -9127,7 +9127,7 @@ Given prior discussions of the everpresent role of Underworld on Cradle and the 
 
 [▄▖▀▚▘▌▛▌▚▌▜▞▖▛▘▌▟▞▌▚▌▜ ▌▚▛ ▄▖▘▌▜▜▚▘▜]{.conlang}
 
-Given this context of Underworld-controlled Clockworks, a specific type of undead had to be explored, seen and related, in particular, to the [sealed Isoran vessel in the events of Ghost in the Machine](#ghosts-in-the-machine) -- the [static dreadnoughts](https://wiki.spiralknights.com/Static_Deadnaught#Static_Deadnaught) and [frankenzoms](https://wiki.spiralknights.com/Frankenzom#Frankenzom).
+Given this context of Underworld-controlled Clockworks, a specific type of undead had to be explored, seen and related, in particular, to the [sealed Isoran vessel in the events of Ghosts in the Machine](#ghosts-in-the-machine) -- the [static dreadnoughts](https://wiki.spiralknights.com/Static_Deadnaught#Static_Deadnaught) and [frankenzoms](https://wiki.spiralknights.com/Frankenzom#Frankenzom).
 
 Both of those seem to be manufactured, artificial entities, as we explore them. We start with [frankenzoms](https://wiki.spiralknights.com/Frankenzom#Frankenzom), as they may be seen as more of a gimmick, the dreadnoughts raise more question. As we have covered in the context of Graveyards, only carnavons and slag walkers have a distinct armor, reminiscent of Almire.
 
@@ -9166,7 +9166,7 @@ This description is reminiscent of Grantz's description of Firestorm Citadel, sp
 >
 > Their broken, burnt frames crumbling and rising once more, ready for another battle. And just as they refuse to fall, so does the burning ruin around them. It is almost as if this whole realm is trapped in a single moment from some forgotten time, never changing, never allowing itself to finally turn to ash. ... You can feel it in the smoldering air - an eternal will holding this place together, never allowing its inhabitants to rest.
 
-If we also refer to the idea of spirits returning to material realm on Cradle, we may operate in terms of spirit leaving and returning to the body, [haunting it](#lost-souls-with-skulls), allowing resurrection to happen, as it was observed in case of fallen Isoran vessel during events of [Ghost in The Machine](#ghosts-in-the-machine) danger mission.
+If we also refer to the idea of spirits returning to material realm on Cradle, we may operate in terms of spirit leaving and returning to the body, [haunting it](#lost-souls-with-skulls), allowing resurrection to happen, as it was observed in case of fallen Isoran vessel during events of [Ghosts in the Machine](#ghosts-in-the-machine) danger mission.
 
 <!--As zombies emerge from the graves only as a living being passes nearby them, we may suggest that the souls are not present up to that moment in time. We know, based on instances of Lost Souls, that those are attracted to the living [ones the souls are released proper]().-->
 
@@ -9306,7 +9306,7 @@ This leaves us with the last notion we have kept in mind -- as alchemy works as 
 
 Lastly, there are Alchemy Stations themselves. There are predominantly only 4 arguments in favour of Alchemy Stations being designed and built by Gremlins, contrary to a belief that only Isorans had relied on alchemy, while there were no information of Gremlins using it:
 
-- Clockwork tunnel-like design of station of 2-layers design.
+- Clockwork Tunnel-like design of station of 2-layers design.
 - Presence of monitors is not associated with Spiral Order but Gremlins.
 - Mysterious Alchemy Station had to possess an explanation for its appearance and lack of blueprints.
 - Sanctuary Alchemy Station replicates the design of Clockworks' Alchemy Stations.
@@ -9391,18 +9391,18 @@ Yet, to understand this relation and its precise effects, we are required to be 
 
 First, 3 new concepts are introduced by Whitespace, assumed to be located within the Core during the events of [Dreams and Nightmares](https://wiki.spiralknights.com/Dreams_and_nightmares):
 
-- Existence of _White Clockwork_ or _Whitespace Clockwork tunnels_ at the start of the [Step Beyond](https://wiki.spiralknights.com/Dreams_and_Nightmares/A_Step_Beyond), a platform, reminiscent of the beginning of the [Unknown Passage](https://wiki.spiralknights.com/Unknown_Passage):
+- Existence of _White Clockwork_ or _Whitespace Clockwork Tunnels_ at the start of the [Step Beyond](https://wiki.spiralknights.com/Dreams_and_Nightmares/A_Step_Beyond), a platform, reminiscent of the beginning of the [Unknown Passage](https://wiki.spiralknights.com/Unknown_Passage):
   - Both platform have similar proportions: 9 tiles width, and 9 tiles depth, Whitespace version has depth of 10 tiles.
-  - Both versions have 4 by 4 tiled 4 Clockworks tunnel pillars on each angle of the main platform. This designs choice _is consistent across most Clockwork tunnels_.
+  - Both versions have 4 by 4 tiled 4 Clockworks tunnel pillars on each angle of the main platform. This designs choice _is consistent across most Clockwork Tunnels_.
   - Through the border of the platform connected to the pillars over the ground goes a single pipe.
   - But, Unknown Passage's platform has 3 paths extending from it, except south, behind the knight.
   - Whitespace platform has only a single path and one of four pillars obscured by the different material comprised of physical Whitespace matter.
-  - The Clockwork tunnels' exit platforms also possess mounted floodlights, one by each side of the platform.
+  - The Clockwork Tunnels' exit platforms also possess mounted floodlights, one by each side of the platform.
 
-- Transition from the metal design of Clockwork tunnels to an abstract shapes of Whitespace proper:
+- Transition from the metal design of Clockwork Tunnels to an abstract shapes of Whitespace proper:
   - It is reminiscent of the design present at the Unknown Passage, as portion of the tunnel was destroyed, Whitespace forms, as the cubes, filled in the gap in order for the knight to pass over the destroyed bridge.
 
-White Clockwork tunnels are seen **only once** _outside of the Core_ -- as the [divine theme](<https://wiki.spiralknights.com/Theme_(Guild_Hall)>) of the Guild Hall. It is the last and most expensive upgrade, requiring most of the Guild Hall to be unlocked and active. This connection of Whitespace theme being referred to as the divine **establishes a relation between the nature of divine color scheme and divine nature of Whitespace**. This connection will be the foundation for our further analysis. But, on its own it could've been written off as an asset reuse, a scenario we won't currently commit to.
+White Clockwork Tunnels are seen **only once** _outside of the Core_ -- as the [divine theme](<https://wiki.spiralknights.com/Theme_(Guild_Hall)>) of the Guild Hall. It is the last and most expensive upgrade, requiring most of the Guild Hall to be unlocked and active. This connection of Whitespace theme being referred to as the divine **establishes a relation between the nature of divine color scheme and divine nature of Whitespace**. This connection will be the foundation for our further analysis. But, on its own it could've been written off as an asset reuse, a scenario we won't currently commit to.
 
 Instead, our investigation of Nameless realm and other deific figures from the other chapters, which revolve around Owlites, becomes relevant. Particularly, it is the nature of heavenly kingdom, also identified as related to the paradise, whose role was important in relation to Fallen Valkyrian is what interests us _as a preestablished metaphysical system prior to arrival of Gremlin empire_. There were also noted other [instances of divinity](#cradle-metaphysics-part-4-universal-laws), such as the materials and being of celestial origin related to heavens. And there was [Chaotic motif](#chaotic-motif) which included curse as part of its nature.
 
@@ -9621,7 +9621,7 @@ There is a quote regarding Razwog's power complex: `Our scans have located an an
 
 Yet, it is unknown whether generator was originally found in Razwog's facility or was relocated there in order to be recharged.
 
-Moreover, it is stated that its power is being diverted from being sent to the surface. The only lead here is the quote from Feron, `We had believed this entire complex was derelict until the elevator leading to it suddenly surged to life. Upon investigating the whole place soon went up in a blaze!` ([Crossing the Chasm, The Journey to Haven, Feron](https://wiki.spiralknights.com/Crossing_the_Chasm/The_Journey_to_Haven)). This complex connects the chasm between rescue camp and south of Haven. It is suggested that this facility is connected to Razwog's complex as he is present there. Whether this complex was reactivated by the Artifact at Razwog's facility or just by the fact of confrontation with the knights, is also unknown.
+Moreover, it is stated that its power is being diverted from being sent to the surface. The only lead here is the quote from Feron, `We had believed this entire complex was derelict until the elevator leading to it suddenly surged to life. Upon investigating the whole place soon went up in a blaze!` ([Crossing the Chasm, The Journey to Haven, Feron](https://wiki.spiralknights.com/Crossing_the_Chasm/The_Journey_to_Haven)). This complex connects the chasm between Rescue Camp and south of Haven. It is suggested that this facility is connected to Razwog's complex as he is present there. Whether this complex was reactivated by the Artifact at Razwog's facility or just by the fact of confrontation with the knights, is also unknown.
 
 Then it is the other matter is of the fact that Herex warned off Razwog, `The Order must never know we have the artifact` ([Crossing the Chasm, The Journey to Haven, Herex](https://wiki.spiralknights.com/Crossing_the_Chasm/The_Journey_to_Haven)). This quote has several important implication in regards to Herex's plot:
 
@@ -9832,7 +9832,7 @@ Throughout terminals' analysis we will identify common architectural elements pr
 
 Primary element of all Clockwork Tunnels, Terminals, the Arcade, Unknown Passage, and elevator of the Rescue Camp is the usage of _regular Clockworks tiles with no regional status effect_. Terminals specifically are located outside of skydomes.
 
-Given presence of many other regions and areas with defined status effects, regular tunnels, despite them being encountered on par with other, considering the setting of Clockworks as of the megastructure, [they would function primarily as a transportation system across different functional regions](#clockwork-pillars-and-skydomes), connecting megastructure's facilities, such as cooling chambers, wasteworks, and blast furnaces. Terminals, contrary to the volatile layout of Clockworks, given their name and purpose, remain static locations at set intervals across the variability of Clockworks' network of connections.
+Given presence of many other regions and areas with defined status effects, regular tunnels, despite them being encountered on par with other, considering the setting of Clockworks as of the megastructure, [they would function primarily as a transportation system across different functional regions](#clockwork-pillars-and-skydomes), connecting megastructure's facilities, such as Cooling Chambers, Wasteworks, and Blast Furnaces. Terminals, contrary to the volatile layout of Clockworks, given their name and purpose, remain static locations at set intervals across the variability of Clockworks' network of connections.
 
 ##### Introduction to the Core Terminal
 
@@ -9850,13 +9850,13 @@ Based on the designs of Grand Arsenal, briefing room at the Aftermath, we can co
 
 In case of the Unknown Passage, despite it being infested by the Swarm, a design element can be seen through depth's layout -- **an inexplicably irregular placement of the 3-tile widthwalkways with a few defined looping sections separated by the switch gates and irregularly placed 1-tile platforms mostly within the loops** from which Swarm turrets strategically emerge.
 
-The pattern of 1-tile structures being placed nearby the tunnels' main passage is not a patterns restricted to Unknown Passage, but rather _it is observed across all Clockwork tunnels, placed in a symmetrical pattern_.
+The pattern of 1-tile structures being placed nearby the tunnels' main passage is not a patterns restricted to Unknown Passage, but rather _it is observed across all Clockwork Tunnels, placed in a symmetrical pattern_.
 
 The layout of Unknown Passage has a distinct beginning and end, with established 5-tile width road leading to and from the platforms with corresponding elevators, located on a single line of sight. The starting platform is located slightly below the passage and the exit elevator with its series of gates is located directly on the norse, with the space between those points being the looping layout of 3-tile width roads.
 
 Entirety of west and east sides of larger structure of the passage is missing.
 
-Noted initially in [relation to Whitespace Clockwork tunnels](#divine-clockwork-tunnels-and-whitespace), all tunnels possess a specific layout of the entrance elevator platform, while the exit platform has mounted projectors -- those elements are characteristic of most Clockwork tunnels, including ones in the Core and the Unknown Passage.
+Noted initially in [relation to Whitespace Clockwork Tunnels](#divine-clockwork-tunnels-and-whitespace), all tunnels possess a specific layout of the entrance elevator platform, while the exit platform has mounted projectors -- those elements are characteristic of most Clockwork Tunnels, including ones in the Core and the Unknown Passage.
 
 ##### Elevator Lookout Deck: Core Terminal, Arcade
 
@@ -9931,7 +9931,7 @@ During the event of [The Path is Revealed](https://wiki.spiralknights.com/Dreams
 
 Then there are location with presence of the Swarm but their icons both on the gate Map and elevators depict a standard icon according to Clockworks' pattern:
 
-- Cooling chamber depth labeled [Into the Maw](https://wiki.spiralknights.com/It_Came_From_Below/Into_the_Maw) during [It Came From Below mission](https://wiki.spiralknights.com/It_Came_From_Below). The depth possesses an elevator to Unknown Passage. The elevator is surrounded with black clouds and depicts Shadow lairs' elevator icon.
+- Cooling chamber depth labeled [Into the Maw](https://wiki.spiralknights.com/It_Came_From_Below/Into_the_Maw) during [It Came From Below mission](https://wiki.spiralknights.com/It_Came_From_Below). The depth possesses an elevator to Unknown Passage. The elevator is surrounded with black clouds and depicts Shadow Lairs' elevator icon.
 - Core Terminal at [Dreams and Nightmares](https://wiki.spiralknights.com/Dreams_and_Nightmares) bears its Clockwork Terminal elevator icon. Only the telescreens of the Core Terminal platform display the symbol of Shadow Lairs.
 - Clockwork Terminal at depth 23 leads to a northern location with locked elevators to Shadow Lairs. Those elevators have no black clouds but depict an eye.
 - Herex's Hidden Hideout has a regular Clockworks tunnel icon despite black clouds of the Swarm found surrounding the hideout.
@@ -9975,7 +9975,7 @@ The same logic was applied at the console of Royal Jelly Palace, as its activati
 
 By the time existence of Royal Jelly Palace was revealed (`I've been able to track down the source of that energy signature` -- [Another Trace, Kora](https://wiki.spiralknights.com/Another_Trace)), Herex in possession of a charged at Razwog's facility Artifact had reached the Royal Jelly Palace console and used the Artifact to temporarily open the Core [exactly when Alpha Squad had reached the Core Terminal](#consoles-part-3-artifact-console-and-a-hatch) pursued by the disturbed Swarm in proximity of opening Core.
 
-Generally, as stated in the beginning of [shadow lairs section](#causality-of-shadow-lairs), all Shadow Lairs follow, seemingly, a different continuity -- as if they were located in a different timeline or chronology, separate from the rank missions, where the key entities were not defeated by the knight. There, we have attempted to resolve it through **complete acknowledgement of Undercorp as an actor, paramount to current state of Cradle** _and responsible for existence of those depths within the Shadow Lairs_ [happening after the events of Dreams and Nightmares](https://wiki.spiralknights.com/Dreams_and_nightmares).
+Generally, as stated in the beginning of [Shadow Lairs section](#causality-of-shadow-lairs), all Shadow Lairs follow, seemingly, a different continuity -- as if they were located in a different timeline or chronology, separate from the rank missions, where the key entities were not defeated by the knight. There, we have attempted to resolve it through **complete acknowledgement of Undercorp as an actor, paramount to current state of Cradle** _and responsible for existence of those depths within the Shadow Lairs_ [happening after the events of Dreams and Nightmares](https://wiki.spiralknights.com/Dreams_and_nightmares).
 
 ##### Reignition of Shadow Firestorm Citadel
 
@@ -10103,7 +10103,7 @@ Lastly, entrances to Shadow Lairs have no black clouds, but only an icon with el
 
 Shadow Lairs themselves are composed of large variety of depths, with only Unknown Passage being their common element. Other depth apart from the Passage only possess an elevator surrounded by black clouds. Other than that, the depths remain as regular regions with their corresponding environments:
 
-- Gloaming Wildwood had remained as such, with no defined environment.
+- Gloaming Wildwoods had remained as such, with no defined environment.
 - Royal Jelly Palace one in the tunnels now is covered with blizzard, reminiscent of darkness of Owlite Academy.
 - Ironclaw Munitions Factory is in the tunnels lit by orange lights of the farther Clockwork pillars.
 - Firestorm Citadel as it was in the cavern, had remained there. Events of Shadowplay may suggest that the cavern was partially extinguished due to actions of nature sprites.
@@ -10148,7 +10148,7 @@ Somewhere across the timeline Compound 42 is constructed, as means of its constr
 
 Given the secrecy of the operation, its establishment seems to be located earlier in the timeline, but the event of burning the complex down had to happen after Isorans have crash-landed.
 
-As Isorans have settled in Haven, and as the knight retrieves the Artifact from Razwog, Herex invades the Laboratory by traversing Clockwork tunnels below Haven, `we're starting to get an alarming number of reports of gremlins mobilizing in the Clockworks below Haven` ([A New Threat, Kora](https://wiki.spiralknights.com/A_New_Threat/Lobby)). By that time Kora discovers the signal of the Royal Jelly Palace's activated console, Laboratory is invaded by Herex. After this Kora states to attempt to track the Artifact down, which leads back to the Royal Jelly Palace's console. Through the logic of consoles' activations during later events, we have proposed that the original signal, identified by Kora in A New Threat was of console's activation. Activated console requires and Artifact to be introduced in order to temporary open the Core. Prior to the time the knight reaches Royal Jelly Palace, Herex activates the console, allowing Alpha Squad to enter the Core, as well as alerting the Swarm to siege the entrance. As the Core had closed, the Swarm retrieves back to into the Shadow Lairs.
+As Isorans have settled in Haven, and as the knight retrieves the Artifact from Razwog, Herex invades the Laboratory by traversing Clockwork Tunnels below Haven, `we're starting to get an alarming number of reports of gremlins mobilizing in the Clockworks below Haven` ([A New Threat, Kora](https://wiki.spiralknights.com/A_New_Threat/Lobby)). By that time Kora discovers the signal of the Royal Jelly Palace's activated console, Laboratory is invaded by Herex. After this Kora states to attempt to track the Artifact down, which leads back to the Royal Jelly Palace's console. Through the logic of consoles' activations during later events, we have proposed that the original signal, identified by Kora in A New Threat was of console's activation. Activated console requires and Artifact to be introduced in order to temporary open the Core. Prior to the time the knight reaches Royal Jelly Palace, Herex activates the console, allowing Alpha Squad to enter the Core, as well as alerting the Swarm to siege the entrance. As the Core had closed, the Swarm retrieves back to into the Shadow Lairs.
 
 After the events of The Sovereign Slime as Alpha Squad by that time had reached the Core Terminal, an arc revolving around Roarmulus Twins was initiated. But now, given contents of the transmission in the Crimson Order Terminal at the bottom of Ironclaw Munitions Factory it is established that this range of mission was one when Herex was supposed to prevent the discovery of the Project R development under the directive of Crimson Order as one opposing the presence of Isorans on Cradle. As during this time Herex was seemingly preoccupied with activation of the console at the Royal Jelly Palace, his absence was mission-critical for Crimson Order, which had held Herex accountable for his mission's failure, marking him as the traitor:
 
@@ -10294,7 +10294,7 @@ At a current point Swarm's location can be interpreted in 2 ways:
 
    As the events of [Dreams and Nightmares](https://wiki.spiralknights.com/Dreams_and_Nightmares) suggest, Swarm's concentration within the Core is seen in lesser amount, yet [growing by the depth](https://wiki.spiralknights.com/Dreams_and_Nightmares/Descent_into_Darkness), at least by fact of currently absent [Swarm sources](https://wiki.spiralknights.com/The_Swarm#Swarm_Source).
 
-Those proposals have a common, partially thematic foundation, as both require the knight to enter Core's interior of Whitespace at some point in time, with the Sanctuary most likely being located within the Core, and the Unknown Passage in the Clockworks. Our [earlier analysis of Whitespace Clockwork tunnels](#divine-clockwork-tunnels-and-whitespace) may also be brought up here, as the only tunnels within the Core are of divine theme.
+Those proposals have a common, partially thematic foundation, as both require the knight to enter Core's interior of Whitespace at some point in time, with the Sanctuary most likely being located within the Core, and the Unknown Passage in the Clockworks. Our [earlier analysis of Whitespace Clockwork Tunnels](#divine-clockwork-tunnels-and-whitespace) may also be brought up here, as the only tunnels within the Core are of divine theme.
 
 #### Sleeper's Definition of a Dream: Part 2
 
@@ -10464,7 +10464,7 @@ Lastly, the act of opening the Void is one to be later looked at, as there are s
 
 [▄▌▞▌▗▚▚▌▛▚▌▙▖▖▘▌▞ ▄▜▚▛▞▌▜▞▌▟▞▌▚▌▜ ▌▚▛ ▄▌▟▙▚ ▄▌▛▘▀▌▟]{.conlang}
 
-It is implied that Gremlins had an assistance in building Clockworks. As in Whitespace it was seen to be possible to manifest matter, and, potentially, Divine Clockwork tunnels, based of its transition into Whitespace. Would this mean that the concept of Swarm mirroring itself is Sleeper's term for not specifically multiplication, but creation?
+It is implied that Gremlins had an assistance in building Clockworks. As in Whitespace it was seen to be possible to manifest matter, and, potentially, Divine Clockwork Tunnels, based of its transition into Whitespace. Would this mean that the concept of Swarm mirroring itself is Sleeper's term for not specifically multiplication, but creation?
 
 As it is the only instance of Swarm gaining power with the exactness of the method it gains it, we suggest it being the metaphor for creation:
 
@@ -10678,7 +10678,7 @@ We are not aware, whether an ability to "consume" belongs to nature of the Void,
 If we continue to draw parallels between nature fo Whitespace as extension of Nameless realm, and the void, from what we have covered in [divine and whitespace Clockworks](#divine-clockwork-tunnels-and-whitespace), Whitespace is capable of:
 
 - forcing matter to disappear, as suggested by the nature of ghost blocks and environment of Whitespace within the Core;
-- manufacturing Clockwork tunnels of a unique kind, unless those are depicted as consumed by Whitespace, as if being abstracted to maintain their function, while the nature of ghost blocks further alludes to a less material nature of Whitespace.
+- manufacturing Clockwork Tunnels of a unique kind, unless those are depicted as consumed by Whitespace, as if being abstracted to maintain their function, while the nature of ghost blocks further alludes to a less material nature of Whitespace.
 
 As we approach the Void through the Swarm we have to acknowledge widespread presence of opened eyes in association with the Swarm. The eye symbolism can not be discussed _without acknowledgement of the curse and Underworld as different, yet consistent carriers of this design_.
 
@@ -10748,7 +10748,7 @@ Could it be that this exact `primordial black` is the Void, to which we have loo
 
 In the [analysis of Apocrean realm](#analysis-of-apocrean-realm) and Apocrea we came to the idea of supernatural nature of [Apocrea's act of dreaming](#metaphysics-of-dreams-part-1-apocrea). Precisely, Apocrea's goal is identified to [bring currently known cosmology into its initial state](#apocreas-goal-of-negation-of-existence-part-2), referred to as the `primordial black.`
 
-The means Apocrea achieves this is through capture of souls through Shrouds within the material realm and, likely, from Underworld, since entities of Underworld are found within the Shroud across grasping Plateau. Then, those souls are used to fuel metaphysical engines created in the same principle as the obsidian cities within the Apocrean realm. _The supposed method the engines achieve this is through screaming which is heard across the material realm_. The act of [creation of those devices is one resulting from Apocrea's dreaming](#apocrean-engines).
+The means Apocrea achieves this is through capture of souls through Shrouds within the material realm and, likely, from Underworld, since entities of Underworld are found within the Shroud across Grasping Plateau. Then, those souls are used to fuel metaphysical engines created in the same principle as the obsidian cities within the Apocrean realm. _The supposed method the engines achieve this is through screaming which is heard across the material realm_. The act of [creation of those devices is one resulting from Apocrea's dreaming](#apocrean-engines).
 
 Apocrea being an eldritch entity, we compared motif of dreams to dreaming deities across H.P. Lovecraft's works. There, we found that the act of dreaming is indeed metaphysical, finalizing in Azathoth being the largest and most known example of that motif, as for its result of dreaming is the Universe of human narrators. We concluded that **slumber of deities results in creation of matter and existence** -- a concept applicable to Apocrea.
 
@@ -10776,13 +10776,13 @@ If we follow with this concept further, we arrive to the nature of the act of dr
 
 As Whitespace matter is manipulated to appear, it is seen _as direct act of creation of matter_ which, given abstract architecture of Whitespace, seemingly assembles it into larger, functional structures.
 
-There are evident transitions from abstract shapes of Whitespace to matter of material realm -- across [Step Beyond](https://wiki.spiralknights.com/Dreams_and_Nightmares/A_Step_Beyond), [Refuge](https://wiki.spiralknights.com/Dreams_and_Nightmares/Refuge) and [Sanctuary](https://wiki.spiralknights.com/The_Sanctuary). it can be thought of as a continuous act of matter being refined to a common form -- which is a direct change of energy to matter as a medium. There is also instance of the Unknown Passage as matter from Whitespace is integrated with the metal of regular Clockwork tunnels.
+There are evident transitions from abstract shapes of Whitespace to matter of material realm -- across [Step Beyond](https://wiki.spiralknights.com/Dreams_and_Nightmares/A_Step_Beyond), [Refuge](https://wiki.spiralknights.com/Dreams_and_Nightmares/Refuge) and [Sanctuary](https://wiki.spiralknights.com/The_Sanctuary). it can be thought of as a continuous act of matter being refined to a common form -- which is a direct change of energy to matter as a medium. There is also instance of the Unknown Passage as matter from Whitespace is integrated with the metal of regular Clockwork Tunnels.
 
-Yet, we have not observed creation of metal tunnels from Whitespace nor grass which found at the Refuge and Sanctuary. The fact that divine Clockwork tunnels are in the Guild Hall may be a case of those tunnels being built in the Core or with an intention to remain within the Core, similar to white skydomes containing Refuge and Sanctuary.
+Yet, we have not observed creation of metal tunnels from Whitespace nor grass which found at the Refuge and Sanctuary. The fact that divine Clockwork Tunnels are in the Guild Hall may be a case of those tunnels being built in the Core or with an intention to remain within the Core, similar to white skydomes containing Refuge and Sanctuary.
 
-The transition from regular matter to Whitespace can only be distinguished so far from the idea of Whitespace mimicking the tunnels, rather than transforming itself into matter of tunnels. Presence of blast furnaces across Clockworks would not then be required, as contents of the Core could have already provided resourced necessary.
+The transition from regular matter to Whitespace can only be distinguished so far from the idea of Whitespace mimicking the tunnels, rather than transforming itself into matter of tunnels. Presence of Blast Furnaces across Clockworks would not then be required, as contents of the Core could have already provided resourced necessary.
 
-Due to this we propose a working theory as following -- **Sleeper's act of dreaming manifests in reality matter of Whitespace and assembles it into larger structures**, **while the Divine Clockworks tunnels are built by Gremlins as service tunnels within the Core** under the same engineering principles as the rest of Clockwork tunnels outside of the Core.
+Due to this we propose a working theory as following -- **Sleeper's act of dreaming manifests in reality matter of Whitespace and assembles it into larger structures**, **while the Divine Clockworks tunnels are built by Gremlins as service tunnels within the Core** under the same engineering principles as the rest of Clockwork Tunnels outside of the Core.
 
 #### The Void: Part 5: Primordial Black, Massa Confusa, the Void
 
@@ -11001,7 +11001,7 @@ Whitespace, either through consumption of energy by the Swarm or by directly bei
 
 It is closely related to chaos, hunger, and beasts. It is dark, described as shadows, and literal blackness. It is incorporated by the Swarm, here it is observed as to be devoid of color, while the Swarm gains an accent pink color compared to gold of Whitespace.
 
-3. The third element, we propose, is hidden in the nature of pink, [symbolism of eys leading to the Swarm avatar](#eye-iconography-of-shadow-lairs-and-swarm-avatar-entity), symbol of Unknown passage, and hunger. To identity it is to look for meaning of pink and eyes.
+3. The third element, we propose, is hidden in the nature of pink, [symbolism of eys leading to the Swarm avatar](#eye-iconography-of-shadow-lairs-and-swarm-avatar-entity), symbol of Unknown Passage, and hunger. To identity it is to look for meaning of pink and eyes.
 
 #### Color of the Swarm
 
@@ -11229,7 +11229,7 @@ Unknown Passage, contrary to those examples, has a [black void with a single rec
 
 Swarm source serves as a point from which Swarm can influence the surrounding void monster, and, given design of its spanning, _pulsing outwards root-like network_, can propagate itself. It possesses and ability to slow down the knight and grants enhanced defense to monsters in its area of influence corresponding to the ground being covered with void and the roots.
 
-Being a source of Swarm's local presence, it, same as Swarm Portal, appears from the ground, herein being matter of Whitespace or ground of Clockwork tunnels.
+Being a source of Swarm's local presence, it, same as Swarm Portal, appears from the ground, herein being matter of Whitespace or ground of Clockwork Tunnels.
 
 Previously we have attributed [appearance of the eye to the Swarm Avatar](#eye-iconography-of-shadow-lairs-and-swarm-avatar-entity) at the end of The Path Is Revealed, as the most organic depiction of that eye and the single entity bearing a distinct eye.
 
@@ -11456,7 +11456,7 @@ Throughout the discussion we came to the conclusion of Gremlins attempting to se
 
 If we develop this narrative further, as we extrapolate the previous thematic occurrences, the Architect in his madness would be one to indirectly initiate creation of the Swarm. This required us to analyze only 2 essentials of Swarm: curse and Whitespace, where the latter is the initial physical body of this entity, while the curse, or the other element in place of it, is the driving force, which had allowed for a separation from the Core and attainment of its own will. Possibility of presence of curse in Swarm's nature would contribute to potentially curse-derived madness of Architect.
 
-Then, the means of this madness, as one according to the pattern, are to be induced through operations of Underworld. This requires a time, where Undercorp had to approach the Architect during a conflict or in preparation to it, currently identified by outsourced work to Devilites and their presence across Clockwork tunnels.
+Then, the means of this madness, as one according to the pattern, are to be induced through operations of Underworld. This requires a time, where Undercorp had to approach the Architect during a conflict or in preparation to it, currently identified by outsourced work to Devilites and their presence across Clockwork Tunnels.
 
 The only conflict we are aware for Gremlins is the darkness Sleeper had to be protected from.
 
@@ -11622,9 +11622,9 @@ We link concepts of Dark Matter back to the purposes of Apocrea, its goal to [re
 
 With context of Owlite and Almirian history, we can pinpoint the moment when Grasping Plateau was captured by the Shroud.
 
-For this we had to rely on the puzzles found across the location. The very fact of Plateau being randomized, rather than a set layout, compared to another, no less mysterious location, but one [we have already covered](), Unknown Passage, Plateau's layout changes, being reminiscent of deconstruction zones and [graveyards](), functionally similar to the prior given a series of puzzles spread across the location.
+For this we had to rely on the puzzles found across the location. The very fact of Plateau being randomized, rather than a set layout, compared to another, no less mysterious location, but one [we have already covered](), Unknown Passage, Plateau's layout changes, being reminiscent of Deconstruction Zones and [graveyards](), functionally similar to the prior given a series of puzzles spread across the location.
 
-This suggests, as with graveyards and deconstruction zones, that every time knight enters those depths, those are different location, rotating across CLockworks, rather than the same ones being reassembled. So, as we reapply this concept to the plateau we arrive to the ide of it either:
+This suggests, as with graveyards and Deconstruction Zones, that every time knight enters those depths, those are different location, rotating across CLockworks, rather than the same ones being reassembled. So, as we reapply this concept to the plateau we arrive to the ide of it either:
 
 - Through eldritch means of reality warping is the same location, to which above logic does not apply.
 - Or, there is a greater amount of graveyards being captured by the Shroud. We also keep in mind that the explanation behind the sheer multitude of graveyards across Clockworks is the result of the war that took place between Almire, Ironmight kingdom and Raiders, with the graveyards belonging to Almire because of the burning tombs scenario rooms.
@@ -11976,7 +11976,7 @@ According to it all supernatural phenomena observed across Cradle are energy tra
 
   The Clockworks then are built as a maze, designed to hinder approach to the most protected location, being the Core. The movement of the gates, depths, and skydomes is predictable and is regulated.
 
-  Most of planetary mass is either smelted in blast furnaces or is repurposed to hinder and secure access to the Core.
+  Most of planetary mass is either smelted in Blast Furnaces or is repurposed to hinder and secure access to the Core.
 
 - Core is built to secure the connection between the material realm and paradise, the gateway connecting the two, with introduced technology, became the Whitespace -- a volume where Sleeper has control over -- being the prior paradise before heavenly kingdom appeared in the material realm proper.
 
@@ -11984,7 +11984,7 @@ According to it all supernatural phenomena observed across Cradle are energy tra
 
   The energy produced manifests itself as mist energy, crystal energy forming cross matter, forming minerals and Fire Crystals, but, predominantly, it is distributed as electricity throughout power complexes.
 
-- In the practical infinity of Whitespace of the Core, Divine Clockwork tunnels are constructed to interface with the Core over Gremlin technology, while connecting directly to Whitespace of the Core. Specifically, a skydome, as ones used to house preserved locations across Cradle, is built within the Core to contain the Sanctuary -- a location of Sleeper's greatest presence, and a point of direct communication.
+- In the practical infinity of Whitespace of the Core, Divine Clockwork Tunnels are constructed to interface with the Core over Gremlin technology, while connecting directly to Whitespace of the Core. Specifically, a skydome, as ones used to house preserved locations across Cradle, is built within the Core to contain the Sanctuary -- a location of Sleeper's greatest presence, and a point of direct communication.
 
 <!--- In the Sanctuary, a first Alchemy Machine is build by the Sleeper, its design would be propagated across the Clockworks -- replicated by Gremlins.-->
 
@@ -12026,7 +12026,7 @@ According to it all supernatural phenomena observed across Cradle are energy tra
 - The Swarm enters volume of the Core harvesting its energy in order to expand.
 
 - King Tinkinzar disappears, while Crimson Order establishes a new rule in absence of the king. Under the reign of Crimson Order Iron Law is established as a crisis control measure of containing the failing state of Cradle, as well as of the Swarm at a cost of sealing the Core, which had Sleeper imprisoned within its confinements.
-- As the Core is sealed, access Clockwork terminal are destroyed, preventing access from the outside.
+- As the Core is sealed, access Clockwork Terminal are destroyed, preventing access from the outside.
 - Access to the location, where the Void was initially opened, is sealed from the outside, it would be later known as the Unknown Passage, located above the Core.
 
 <!--- Once the Core was sealed, the second metaphysical shift has happened, allowing spirits to return to the material realm, bringing with the Underworld's darkness, reminiscent of Kataclysm's effects onto the Owlite Academy.-->
@@ -12295,7 +12295,7 @@ Both this setting, and alchemy as a magic or crafting system, create a fusion of
 
 This is achieved, we suggest, through a separation between the megastructure and the contained landmasses, where the latter is an opposite of what megastructures may represent, yet both are present nearby.
 
-This separation is distinct and is seen through the existence of Gremlin machinery of Clockwork tunnels and compounds, where a bridging quality is found through compounds coexisting with nature of skydomes, extending into the contained landmasses devoid in varying degree of Clockworks' presence: sky islands, woods, and castles.
+This separation is distinct and is seen through the existence of Gremlin machinery of Clockwork Tunnels and compounds, where a bridging quality is found through compounds coexisting with nature of skydomes, extending into the contained landmasses devoid in varying degree of Clockworks' presence: sky islands, woods, and castles.
 
 Most importantly, existence of those landmasses is acknowledged by the megastructure, as skydomes offer stationary anchors for their containment or provide infrastructure, such as elevators, doorways, and lighting.
 
@@ -12343,7 +12343,7 @@ We suggest, Clockworks' scale and grime, its assumed hostile in-Universe nature 
 
 By being explicitly mechanical, clock-like design becomes clockpunk, which does not extend beyond general application of gears in designs but its in-Universe unwelcoming aesthetic offsets it to the cynical end of the spectrum, which we identified above.
 
-Other aspects, briefly mentioned in contrast to Clockworks proper, are the contents of skydomes. They offer a change from factory-like environments, while offsetting Clockworks to a background element. Those location, from deconstruction zones as our baseline of Clockworks aesthetics within the skydomes to deviations from this direction allow us to see the other side of the setting.
+Other aspects, briefly mentioned in contrast to Clockworks proper, are the contents of skydomes. They offer a change from factory-like environments, while offsetting Clockworks to a background element. Those location, from Deconstruction Zones as our baseline of Clockworks aesthetics within the skydomes to deviations from this direction allow us to see the other side of the setting.
 
 Those stories and regions exist within a setting and physical confinement of megastructure, allowing for specific themes to be recognized, each of which _correspond to narratives of their stories but also characterize a facet of the encompassing megastructure_.
 
@@ -12481,7 +12481,7 @@ In the same notion other regions can be explored further by identifying the way 
 
   With consideration of the timeline, Scarlet Fortress, as the remains of heavenly kingdom, presents the implicit power of the Clockworks' technology through the ability to loosely contain it in the Clockworks.
 
-- Royal Jelly Palace. As Scarlet Fortress, this castle of a precursor civilization -- Owlites, descendants of Valkyries -- is overtaken by an alien life form, which was spreading across the megastructure and by that time was utilized in the operation of the megastructure itself by its builders. The Palace comes from the same mass of a floating castle -- Scarlet fortress, and yet it is separated from it.
+- Royal Jelly Palace. As Scarlet Fortress, this castle of a precursor civilization -- Owlites, descendants of Valkyries -- is overtaken by an alien life form, which was spreading across the megastructure and by that time was utilized in the operation of the megastructure itself by its builders. The Palace comes from the same mass of a floating castle -- Scarlet Fortress, and yet it is separated from it.
 
   The alien life form, as the Royal Jelly, and the precursor civilizations both have a monarchy which had made the castle _not to be stripped of its symbolic role_, but preserving it under an occupation of alien life form -- as the palace for Royal Jelly.
 
@@ -12525,7 +12525,7 @@ In order to properly discuss the megastructure, we should start from Clockworks 
 
 - Isoran narrative is driven by a need for energy. The megastructure, on the contrary, contains limitless energy, affirming its unique cosmic and metaphysical position -- established early on through statements and samples of its influence, such as transformation of battle sprites.
 - The megastructure is maintained by a civilization of builders, whose archetype is reminiscent of fantasy [goblins](https://tvtropes.org/pmwiki/pmwiki.php/Main/OurGoblinsAreDifferent) with an accent on militarism, subterranean habitation within the megastructure, and semi-hazard nature of their habitations.
-- The megastructure presents [dieselpunk](https://tvtropes.org/pmwiki/pmwiki.php/Main/DieselPunk) of deconstruction zones, steampunk of the skydomes, and the sci-fi aesthetic of the pillars. Science fiction manifests fully through more advanced Gremlin designs, transitioning from if not occult, then magic-powered. In reality, Clockworks' facilities are powered by supernatural essences, it is a magic-powered technology, magitech.
+- The megastructure presents [dieselpunk](https://tvtropes.org/pmwiki/pmwiki.php/Main/DieselPunk) of Deconstruction Zones, steampunk of the skydomes, and the sci-fi aesthetic of the pillars. Science fiction manifests fully through more advanced Gremlin designs, transitioning from if not occult, then magic-powered. In reality, Clockworks' facilities are powered by supernatural essences, it is a magic-powered technology, magitech.
 - The eldritch or cosmic horror narrative is instrumental to the nature of the limitless energy. It manifests in megastructure's slow decline and a trope of [Leaking Can Of Evil](https://tvtropes.org/pmwiki/pmwiki.php/Main/LeakingCanOfEvil) due to Swarm's presence. Coincidentally, this megastructure contains civilizations either long gone or left in a state of crisis, including Gremlins themselves with a drawn-out end in the form of Iron Law and Swarm's eventual ascent from the Core-adjacent depths. This directly leads to the next point.
 - A [tone shift](https://tvtropes.org/pmwiki/pmwiki.php/Main/ToneShift) is not a part of the subjective Isoran narrative or the progression through the megastructure, but an essential part of the megastructure itself.
 
@@ -12585,7 +12585,7 @@ While we intend to separate eldritch horrors of the megastructure from the disti
 
 Part of Cradle's environment is infused with supernatural forces, specifically undeath, wherein it is more present than supernatural phenomena which would be considered "divine" in nature, prime examples of the prior reframed through an elaborate narrative of Underworld being the speculated source of corruption of prior kingdoms of Cradle.
 
-In the present, as we discussed regions, portions of megastructure are covered with presence of Underworld. Through non-hostile appearances of Moorcroft Manor and more expansive haunted passages of Clockwork tunnels being a case of a pattern of undeath-themed levels: tunnels, arenas, and so on being part of a standard roster of level rotation, this allowed us to propose a declining state of Cradle as a megastructure build by Gremlins. Addition of other antagonistic and _existential threats_ -- Apocrea and Swarm -- resulted in proposition of Cradle being compromised furthermore.
+In the present, as we discussed regions, portions of megastructure are covered with presence of Underworld. Through non-hostile appearances of Moorcroft Manor and more expansive Haunted Passages of Clockwork Tunnels being a case of a pattern of undeath-themed levels: tunnels, arenas, and so on being part of a standard roster of level rotation, this allowed us to propose a declining state of Cradle as a megastructure build by Gremlins. Addition of other antagonistic and _existential threats_ -- Apocrea and Swarm -- resulted in proposition of Cradle being compromised furthermore.
 
 This interpretation of the relation of the megastructure with the Underworld when consolidated resulted in the following sequence:
 
@@ -12779,7 +12779,7 @@ Through that approach, we can identify instances of dodging projectiles:
 - Snarbolax's ranged attacks of spikes can be considered as such.
 - Increasing across tiers of Clockworks firing patterns of gun puppies and howlitzers. The latter ends with a homing attack reminiscent of rocket puppies.
 - Bullet spread and rocket attacks of Roarmulus Twins. Both Ironclaw Munitions Factory, Roarmulus Twins, and Seerus' arena at Engines of War present a case of dodging projectiles.
-- Loose patterns of lasers on the arena of Big Iron of Ghost in The Machine. Ghost in The Machine already has a few arenas, where projectiles possess patterns as an environmental hazard.
+- Loose patterns of lasers on the arena of Big Iron of Ghosts in the Machine. Ghosts in the Machine already has a few arenas, where projectiles possess patterns as an environmental hazard.
 - Undead spookats present a need in dodging projectiles, finalizing in Margrel' fight. While there is no distinct, larger pattern, Margrel with summoned black kats presents a case of a need to be constantly aware of the battle arena and its layout, despite lack of distinct pattern.
 - Swarm possesses properties of bullet hell to a degree, mostly due to content and arena-wide presence of turrets. While those do not have a pattern to their attacks, the presence of bullets should be acknowledged. Relative development of this design, we suggest, can be found in the final arena of Dreams and Nightmares, as 4 turrets are being orbited by projectiles in a simple pattern, a well as presence of Void Souls requires managing and monitoring the arena, using similar to bullet hell strategies.
 - Cursed magic of Lord Vanaduke's mask at his intermediate stages. This is most direct, distinct, and undeluded by other mechanics, most direct instance of bullet hell to date.
@@ -12890,7 +12890,7 @@ We propose, this narrative serves an essential element to their character, while
 
 While we will not iterate on the prior points, which were relevant to the discussion of Swarm's conception, here the motif itself must be acknowledged as a part of a greater idea of this structure failing -- the stasis Cradle and Gremlins exists in -- which, due to internal to the megastructure eldritch in its perceived nature threat, slowly deteriorates the megastructure and effects Gremlins with a delay. This erosion provides means of nuance and moral ambiguity which can be escalated into appearance of agents of chaos, such example being Herex, while allowing for further characterization to be established through environments with minimal dialogue or exposition, such instances being Punch and Vise.
 
-As for the time before those events and the theoretical origin of imperial motif, we have previously proposed the concept of Early Gremlin Empire, characterized by an opened Core, complete alliance of Gremlins with the deity shielded within the Core, and presence of the Gremlin king. This period is characterized most distinctly design of consoles, unique to them technology, and [divine Clockwork tunnels](#divine-clockwork-tunnels-and-whitespace). Another unifying principle of those elements is the application of hues of _white, blue and yellow colors_, opposed to _red, white, and black of Crimson Order_ and its totality of inspirations. The Clockworks, bearing yellow and black exist between those factions and ideologies.
+As for the time before those events and the theoretical origin of imperial motif, we have previously proposed the concept of Early Gremlin Empire, characterized by an opened Core, complete alliance of Gremlins with the deity shielded within the Core, and presence of the Gremlin king. This period is characterized most distinctly design of consoles, unique to them technology, and [divine Clockwork Tunnels](#divine-clockwork-tunnels-and-whitespace). Another unifying principle of those elements is the application of hues of _white, blue and yellow colors_, opposed to _red, white, and black of Crimson Order_ and its totality of inspirations. The Clockworks, bearing yellow and black exist between those factions and ideologies.
 
 Lastly, there are 3 musical compositions associated with Gremlins:
 
@@ -13021,7 +13021,7 @@ We intend to focus of goggle in greater capacity due to how they will allow us t
 
 Presence of goggles is, by margin, we suggest, is the defining feature of Gremlin design, going beyond the alchemical aesthetics of minerals, existing separate from `Gremlins`' Gremlins. Both the slitted and circular designs of lenses possess a potential for application within a distinct set contexts and themes.
 
-In order to articulate this practice we will reiterate on the initial identification of goggles' design through Gremlin named Groat in the narrative of Total Caketastrophe as our entry point.
+In order to articulate this practice we will reiterate on the initial identification of goggles' design through Gremlin named Groat in the narrative of Total Caketastrophe! as our entry point.
 
 Groat, as tier 2 and 3 Gremlins, as friendly Gremlins, and Gremlins of Emberlight, as well as the default state of Gremlin Goggles accessory possess slitted design, which while may convey depending on the context the mischievous nature of Gremlins, here we place it against goggles' design of tier 3 Gremlins and possessed state of Groat at A Gremlin in Knead.
 
@@ -13105,7 +13105,7 @@ As we discussed the aesthetics of Spiral Knights we identified 3 essentials whic
 
 [▄▌▟▙▚ ▄▌▀▌▚▌▜▌▚▌▀▖▚▌▟▙]{.conlang}
 
-The prior idea of a change in pace of narration and feel of the story, the general tone shift towards a more serious can be observed both through the events of rescue camp -- introductory part of the game -- and the entire progression up to the endgame at the Shadow Lairs and the Core.
+The prior idea of a change in pace of narration and feel of the story, the general tone shift towards a more serious can be observed both through the events of Rescue Camp -- introductory part of the game -- and the entire progression up to the endgame at the Shadow Lairs and the Core.
 
 This element is part of the concept of the _monomyth_ as it is defined by _Joseph Campbell_ in his work `The Hero with a Thousand Faces`.
 

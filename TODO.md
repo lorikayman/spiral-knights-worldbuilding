@@ -46,7 +46,7 @@ https://www.thepunctuationguide.com/terminal-points.html
 
 #### Proper Nouns
 
-- [x] gear names - uppercase
+- [x] gear names - titled
   - [x] armor
   - [x] costume
   - [x] handguns
@@ -55,10 +55,10 @@ https://www.thepunctuationguide.com/terminal-points.html
   - [x] swords
   - [x] shields
   - [x] trinkets
-- [ ] depth names - uppercase
+- [ ] depth names - titled -- https://wiki.spiralknights.com/Category:Regions
   - [x] rank missions
-  - [ ] events
-  - [ ] prestige missions
+  - [x] events -- https://wiki.spiralknights.com/List_of_prestige_missions#Event
+  - [x] prestige missions -- https://wiki.spiralknights.com/List_of_prestige_missions
 - [x] enemy names - lowercase
 - [x] accessories, furniture - lower
 - [x] trinkets - lowercase
