@@ -716,7 +716,7 @@ Another Devilite city, `Sol' Fork,` also shows an already established naming pat
 
 It is as possible for the city to be of Underworld origin given their name, as much as the names of the cities were given by Devilites after they have occupied them.
 
-There was a successful operation of bringing both Maulos and Everfrost pillar into Underworld, suggesting that some connection, maybe even to a small degree, remains on Cradle, as [Morgral'm's communications](https://wiki.spiralknights.com/Morgral%27m) implies. How Grim Gates operate in this context we will analyze closer in [later chapter](#grim-gates-an-introduction).
+There was a successful operation of bringing both Maulos and Everfrost pillar from the Underworld to Cradle, suggesting that some connection, maybe even to a small degree, remains on Cradle, as [Morgral'm's communications](https://wiki.spiralknights.com/Morgral%27m) implies. How Grim Gates operate in this context we will analyze closer in [later chapter](#grim-gates-an-introduction).
 
 From the standpoint of corporate themes of Devilites, those cities seem to be Devilites' main habitat. For now, we will _assume the cities to belong to Devilites_, rather than any currently undiscovered civilization. _This will be our current assumption_.
 

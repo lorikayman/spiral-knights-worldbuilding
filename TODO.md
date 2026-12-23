@@ -124,24 +124,9859 @@ From in titles
 - [x] book citation filter move to plain css?
 - [ ] lock weasyprint and pandoc versions, remove them from path
 
-## CONSIDER
+# Typos in `src/lib/burning_stars.md`
 
-- tortomega were not hunted by valkyries
-- candlestick keep statues/busts are of deveilites, not tortomega
-- lumbers - effort of gremlin industry + devilte tech of placing seals onto essences
-- howlitzers are wyverns or dragons
-- nefarios imp is not a prominent figure. it is affiliated with Underworld but its not a primary antagonist
-- all gunslinger priests were isorans
-- griffins are descentands of wyverns and ancestors of valkyries and owlites
-- Kat are inherently divine, celestial beings, exist within heavenly kingdom. Kat Tribe are defecive group associated with Underworld
-- herex activates rjp console during a new threat, reaches in with charged artifact after taking it from the lab
-- alchemy stations are built by isroans from clockwork materials
-- grim totems rebind souls with no vitality
-- from void/round chaos/massa confusa emerges nameless realm present with energy and divinity, followed by rest of realm. the void itself remains and manifests as chaos
+This file lists typos. The source file is not changed.
 
+Each item has: line number, tag, source text → suggested text.
 
-<!--### Tropes
+| Tag | Meaning | Count |
+|---|---|---|
+| T | Typo: spelling, wrong or missing word, agreement, punctuation | 3056 |
+| G | Grammar: mostly articles and prepositions (first pass) | 760 |
+| A | Missing or wrong article or preposition (second and third pass) | 4721 |
+| D | Special pattern: a similar word, letters in the wrong order, a lost or doubled word, or words in the wrong order (third pass) | 735 |
+| Q | In a quote or game text. Compare with the source before you change it | 117 |
+| ? | Not sure. The author must decide | 221 |
 
-Grey Feather tower in in underworld, while owlite academy and surrounding owlite kingdom is partially submerged into underworld
+Total: 9610 items. The first and second passes give 7663. The third pass gives 1947. The third-pass items are at the end of this section, under "Third pass".
 
-shadow damaga and evil eye symbolism for elite gremlin technology-->
+The line numbers are correct for the file as it was during this check. If you edit from the bottom up, the numbers stay correct.
+The second-pass items do not show link addresses. For a link, they show only the link text.
+The right side is not always the exact replacement. Some items contain a note or `...`. Do not apply the list with a script.
+
+## Frequent patterns
+
+- Missing "a" or "the". Most cases are before a noun with "of" ("presence of", "nature of", "existence of").
+- Missing "a" after "such" ("such scenario" → "such a scenario").
+- Subject and verb do not agree ("there is" / "there are", singular / plural).
+- "descend" used as a noun → "descent". This includes three headings in the Final Chapter.
+- "prior" used for "former".
+- "A helm worm by heavenly guardians" → "worn" (quoted text).
+- "its" and "it's".
+- "Carcossa" → "Carcosa".
+- "Path Notes" → "Patch Notes".
+- "taking in account" → "taking into account".
+- "seems us" → "seems to us". "arrive to" → "arrive at". "evident by" → "evident from". "influence onto" → "influence on". "in regards to" → "in regard to". "allows to" → "allows us to". "derived of" → "derived from".
+- "more so" → "even more".
+- "tempered" → "tampered". "temporary" → "temporarily".
+
+## Not checked
+
+- The conlang lines were not checked.
+- HTML comments: the third pass read them for clear errors. It did not list their missing articles.
+- Links are not opened.
+- Quoted text is not compared with its source.
+- The lists can miss items, and some items can be wrong.
+
+## Names with and without "the"
+
+The text uses many names in two ways ("Swarm" and "the Swarm"). The second pass does not list these cases. The first pass lists some of them.
+The author must choose one style for each name. The counts are approximate.
+An item is in the list when a noun follows the name ("Swarm source" → "the Swarm source").
+
+| Name | Without "the" | With "the" |
+|---|---|---|
+| Swarm | 171 | 352 |
+| Underworld | 521 | 165 |
+| Clockworks | 363 | 116 |
+| Core | 89 | 448 |
+| curse | 285 | 57 |
+| Apocrea | 195 | 45 |
+| Sleeper | 134 | 43 |
+| Unknown Passage | 41 | 47 |
+| Void | 36 | 112 |
+| Firestorm Citadel | 144 | 34 |
+| Artifact | 27 | 102 |
+| Sanctuary | 27 | 48 |
+| Kataclysm | 27 | 37 |
+| Royal Jelly Palace | 49 | 26 |
+| Crimson Order | 132 | 25 |
+| Shadow Lairs | 86 | 25 |
+| Spiral Order | 271 | 23 |
+| Roarmulus Twins | 52 | 23 |
+| Architect | 26 | 21 |
+| Iron Law | 44 | 21 |
+| Spirit Mother | 56 | 20 |
+| Legion of Ur | 44 | 18 |
+| Kat Tribe | 66 | 17 |
+| Scarlet Fortress | 33 | 15 |
+| Alpha Squad | 30 | 14 |
+| Great Colony | 36 | 12 |
+| Skylark | 57 | 11 |
+| Shroud | 10 | 14 |
+| Core Terminal | 9 | 41 |
+| Chaos Cloak | 17 | 9 |
+| Refuge | 27 | 8 |
+| Sealed Sword | 11 | 8 |
+| Gloaming Wildwoods | 40 | 8 |
+| Grasping Plateau | 11 | 8 |
+| Obsidian Nexus | 7 | 8 |
+| Universe | 61 | 6 |
+| Snarbolax | 55 | 6 |
+| Fallen Valkyrian | 28 | 6 |
+| Owlite Academy | 23 | 5 |
+| Rescue Camp | 5 | 6 |
+| Grand Arsenal | 24 | 4 |
+| Iron Hulk | 15 | 4 |
+| Hidden Hideout | 16 | 4 |
+| Ice Queen | 21 | 4 |
+
+## Count by chapter
+
+| Part | Lines | First and second pass | Third pass |
+|---|---|---|---|
+| Front matter | 1–101 | 50 | 1 |
+| Chapter I | 102–657 | 278 | 12 |
+| Chapter II | 658–833 | 93 | 5 |
+| Chapter III | 834–1097 | 151 | 19 |
+| Chapter IV | 1098–1525 | 262 | 21 |
+| Chapter V | 1526–2424 | 497 | 55 |
+| Chapter VI | 2425–4333 | 1142 | 151 |
+| Chapter VII | 4334–5561 | 613 | 102 |
+| Chapter VII-S | 5562–6131 | 308 | 57 |
+| Chapter VIII | 6132–6984 | 514 | 58 |
+| Chapter VIII-S | 6985–7521 | 313 | 54 |
+| Chapter IX | 7522–10126 | 1432 | 338 |
+| Chapter IX-S | 10127–11801 | 867 | 415 |
+| Chapter X | 11802–12116 | 218 | 115 |
+| Final Chapter | 12117–13400 | 922 | 386 |
+| Sources and Credits | 13401–13451 | 3 | 2 |
+| HTML comments | all | in the chapters | 156 |
+
+## Front matter (lines 1–101)
+
+- 3 **G**: `Spiral Knights setting had proven` → `The Spiral Knights setting has proven`
+- 7 **G**: `of fictional universe` → `of a fictional universe`
+- 9 **G**: `allows for setting's ability` → `allows for the setting's ability`
+- 9 **A**: `can imitate depth of its world` → `can imitate the depth of its world`
+- 11 **A**: `expertise on topics of game-, narrative-,` → `expertise on the topics of game-, narrative-,`
+- 15 **T**: `presents in regards to its worldbuilding` → `presents in regard to its worldbuilding`
+- 17 **G**: `This approach contrasts one Spiral Knights presents` → `This approach contrasts with the one Spiral Knights presents`
+- 17 **G**: `rather than central element` → `rather than a central element`
+- 17 **G**: `space of _mid 2010s with advent` → `space of the _mid 2010s with the advent`
+- 17 **G**: `with symbolic reading while being an important asset, it can be overlooked` → `where symbolic reading, while an important asset, can be overlooked`
+- 19 **T**: `split this work onto two` → `split this work into two`
+- 19 **A**: `Due to both _interpretative and generative_` → `Due to the _interpretative and generative_`
+- 19 **A**: `of this step, proposal of any narrative` → `of this step, the proposal of any narrative`
+- 23 **A**: `and over-interpretative, thematically satisfying closure_ of` → `and over-interpretative, a thematically satisfying closure_ of`
+- 27 **A**: `ends with recognition of the subjects` → `ends with the recognition of the subjects`
+- 27 **A**: `rooted in **aesthetics-first approach**. Those aesthetics` → `rooted in **an aesthetics-first approach**. Those aesthetics`
+- 27 **A**: `devoid of prior relevance of lore.` → `devoid of the prior relevance of lore.`
+- 29 **T**: `item description and designs` → `item description and design`
+- 29 **T**: `in attempt to create` → `in an attempt to create`
+- 31 **T**: `at a face value` → `at face value`
+- 35 **G**: `achieve desired level` → `achieve the desired level`
+- 39 **A**: `include those into the analysis.` → `include those in the analysis.`
+- 41 **A**: `[Clockworks Confidential] into the scope of our` → `[Clockworks Confidential] in the scope of our`
+- 43 **G**: `for the most of descriptions` → `for most of the descriptions`
+- 45 **A**: `are included into the analysis. Some` → `are included in the analysis. Some`
+- 45 **A**: `snippets from pages' edit history.` → `snippets from the pages' edit history.`
+- 47 **A**: `materials [exclusive] for it _as a` → `materials [exclusive] to it _as a`
+- 49 **A**: `- Arcade and rank missions define setting's world. Arcade specifically is considered` → `- The Arcade and rank missions define the setting's world. The Arcade specifically is considered`
+- 49 **A**: `serving as thematic foundation for the` → `serving as a thematic foundation for the`
+- 49 **A**: `setting, including context of rank missions.` → `setting, including the context of rank missions.`
+- 51 **A**: `assume that crafting of the equipment, referred to as` → `assume that the crafting of equipment, referred to as`
+- 51 **A**: `inconsistency between description and recipe is found, we` → `inconsistency between the description and the recipe is found, we`
+- 53 **G**: `the stories and involved in them _characters while may not possess` → `while the stories and the characters involved in them may not possess (sentence is broken)`
+- 61 **G**: `of following works` → `of the following works`
+- 75 **T**: `Table of Content` → `Table of Contents`
+- 77 **G**: `outside of megastructure of Cradle` → `outside of the megastructure of Cradle`
+- 79 **?**: `to the state megastructure of Cradle` → `to the state of the megastructure of Cradle`
+- 79 **A**: `notion with greater focus on consistency of explored in-Universe principles and Universe's` → `notion with a greater focus on the consistency of the explored in-Universe principles and Universe's`
+- 81 **A**: `1] establishes basic outline of the` → `1] establishes the basic outline of the`
+- 81 **A**: `myth, and role of alchemy.` → `myth, and the role of alchemy.`
+- 82 **A**: `2] introduces major actors within Underworld.` → `2] introduces the major actors within Underworld.`
+- 83 **A**: `3] covers creators of tortodrones.` → `3] covers the creators of tortodrones.`
+- 84 **A**: `4] makes introduction of the heavenly` → `4] makes the introduction of the heavenly`
+- 86 **T**: `discussed effects` → `discusses effects`
+- 87 **G**: `when kingdom of Almire had existed` → `when the kingdom of Almire existed`
+- 88 **A**: `7.5] discusses existence of gunslinger priests` → `7.5] discusses the existence of gunslinger priests`
+- 91 **A**: `9] makes its point to discuss mechanics of Cradle and` → `9] makes it a point to discuss the mechanics of Cradle and`
+- 91 **A**: `chapters with introduction of Gremlins.` → `chapters with the introduction of Gremlins.`
+- 92 **G**: `discusses nature of the Swarm` → `discusses the nature of the Swarm`
+- 94 **T**: `the methods Spiral Knights achieves` → `the methods by which Spiral Knights achieves`
+
+## Chapter I (lines 102–657)
+
+- 106 **G**: `At first, we will establish rough outline` → `First, we will establish a rough outline`
+- 106 **A**: `concerned with exact in-Universe laws, under` → `concerned with the exact in-Universe laws, under`
+- 108 **?**: `with no knowledge of the prior` → `with no knowledge of the former`
+- 116 **A**: `Rank mission [Weight of Darkness] describes an encompassing realm Cradle` → `The rank mission [Weight of Darkness] describes the encompassing realm Cradle`
+- 118 **T**: `label and distinguish it's encompassing` → `label and distinguish its encompassing`
+- 130 **A**: `explicitly specify source of returning spirits,` → `explicitly specify the source of returning spirits,`
+- 130 **A**: `due to both undead and fiend families` → `due to both the undead and fiend families`
+- 130 **A**: `place of origin of those spirits` → `place of the origin of those spirits`
+- 130 **A**: `which shares presence of shadow damage.` → `which shares the presence of shadow damage.`
+- 134 **T**: `while is described to be` → `while it is described to be`
+- 136 **G**: `presence on material realm` → `presence on the material realm`
+- 136 **A**: `and [Gorgos]. Fiendish nature is native` → `and [Gorgos]. The fiendish nature is native`
+- 136 **A**: `Underworld and effects of its presence` → `Underworld and the effects of its presence`
+- 140 **G**: `Based on mission's name` → `Based on the mission's name`
+- 140 **A**: `name and description of [White Collar` → `name and the description of [White Collar`
+- 148 **A**: `the clues on the relation between` → `the clues to the relation between`
+- 153 **T**: `It could be also a case` → `It could also be a case`
+- 155 **A**: `Devilites contrasts a specificity of understanding of effects of shadow damage:` → `Devilites contrasts with the specificity of the understanding of the effects of shadow damage:`
+- 161 **A**: `degree of understanding of shadow damage` → `degree of the understanding of shadow damage`
+- 167 **T**: `And the the [Departure]` → `And the [Departure]`
+- 167 **A**: `Apocrean realm has a relat` → `The Apocrean realm has a relat`
+- 167 **A**: `Underworld through presence of shadow damage,` → `Underworld through the presence of shadow damage,`
+- 167 **A**: `depending on plateau's layout. And the` → `depending on the plateau's layout. And the`
+- 169 **G**: `understanding nature of both` → `understanding the nature of both`
+- 169 **T**: `the a goal of capturing souls` → `a goal of capturing souls`
+- 169 **A**: `damage and character of Apocrean Harvester in its` → `damage and the character of the Apocrean Harvester in its`
+- 179 **G**: `focus on tangible concept` → `focus on the tangible concept`
+- 179 **T**: `across many location of Cradle` → `across many locations of Cradle`
+- 179 **G**: `in Frozen Highway` → `in the Frozen Highway`
+- 179 **A**: `explicitly, to Apocrean realm. Souls, as` → `explicitly, to the Apocrean realm. Souls, as`
+- 179 **A**: `Cradle, including aforementioned Apocrean realm and` → `Cradle, including the aforementioned Apocrean realm and`
+- 181 **A**: `During [Heart of Ice] mission` → `During the [Heart of Ice] mission`
+- 186 **T**: `This leads to us identify` → `This leads us to identify`
+- 186 **A**: `or rather, [frost soul] variation encountered` → `or rather, the [frost soul] variation encountered`
+- 186 **A**: `location of origin of lost souls` → `location of the origin of lost souls`
+- 188 **T**: `a connection between the assumed Underworld to be bi-directional` → `a connection between the Underworld and the material realm is assumed to be bi-directional (words missing)`
+- 190 **T**: `in the [Obsidian Nexus](https://wiki.spiralknights.com/The_Obsidian_Nexus) suggests` → `...suggest`
+- 190 **A**: `well as presence of lost souls` → `well as the presence of lost souls`
+- 190 **A**: `_of acknowledging existence of souls_, although nature of that connection` → `_of acknowledging the existence of souls_, although the nature of that connection`
+- 198 **T**: `with its name is taken from` → `with its name taken from`
+- 198 **T**: `entities tied with it` → `entities tied to it`
+- 198 **T**: `Heart_of_Ice/Amu-Sol))).` → `Heart_of_Ice/Amu-Sol)). (extra parenthesis)`
+- 200 **G**: `suggesting it being the supposed` → `suggesting it is the supposed`
+- 200 **G**: `by the time Skylark has crash-landed` → `by the time Skylark had crash-landed`
+- 202 **G**: `Judging by same reference` → `Judging by the same reference`
+- 202 **T**: `as evident by his skull` → `as evidenced by his skull`
+- 210 **A**: `Nameless realm is mentioned` → `The Nameless realm is mentioned`
+- 214 **G**: `we propose such characteristic` → `we propose such a characteristic`
+- 214 **A**: `reminiscent of alchemical First Matter and` → `reminiscent of the alchemical First Matter and`
+- 218 **Q**: `life- giving` → `life-giving`
+- 224 **A**: `Nature of Nameless realm, at its` → `The nature of the Nameless realm, at its`
+- 224 **A**: `characterized by presence of all status` → `characterized by the presence of all status`
+- 224 **A**: `design of Chaos Cloak and greater alchemy tree, which` → `design of Chaos Cloak and the greater alchemy tree, which`
+- 230 **T**: `is the assumed to be` → `is assumed to be`
+- 238 **A**: `mind, despite lack of her presence` → `mind, despite the lack of her presence`
+- 250 **T**: `But as of currently` → `But currently`
+- 250 **A**: `the rest of cases -- mentions of` → `the rest of the cases -- mentions of`
+- 250 **A**: `depths by knight's auto-target HUD feature.` → `depths by the knight's auto-target HUD feature.`
+- 256 **G**: `canonicity of enemy naming convention` → `canonicity of the enemy naming convention`
+- 256 **G**: `a journal of driven to madness researcher` → `a journal of a researcher driven to madness`
+- 258 **A**: `case of HUD, we suggest, it` → `case of the HUD, we suggest, it`
+- 258 **A**: `elements of enemy identification system, being` → `elements of the enemy identification system, being`
+- 258 **A**: `lies in characters' acknowledgement of the rest of enemies' properties.` → `lies in the characters' acknowledgement of the rest of the enemies' properties.`
+- 260 **?**: `we come from an idea` → `we proceed from the idea`
+- 260 **A**: `Knight's auto target of` → `The knight's auto target of`
+- 260 **A**: `time of [Best of the Beast] rank mission` → `time of the [Best of the Beast] rank mission`
+- 262 **T**: `relation to the observed with the Swarm enemies` → `relation to the enemies observed with the Swarm`
+- 262 **T**: `Aforementioned identification allows to position the void` → `The aforementioned identification allows us to position the void`
+- 268 **A**: `the Swarm, presence of the void` → `the Swarm, the presence of the void`
+- 268 **A**: `apart from enemy naming convention, is` → `apart from the enemy naming convention, is`
+- 273 **A**: `nature_, through development of a conceptual` → `nature_, through the development of a conceptual`
+- 279 **G**: `once knight perishes` → `once a knight perishes`
+- 279 **G**: `by giving _temporary increase` → `by giving a _temporary increase`
+- 279 **T**: `specs of dust` → `specks of dust`
+- 279 **T**: `as the theme of energy suggest,` → `as the theme of energy suggests,`
+- 279 **A**: `increase to Knight's damage output_, accompanied` → `increase to the Knight's damage output_, accompanied`
+- 279 **A**: `strike_ of particular color and _rumble across Clockworks' depth_,` → `strike_ of a particular color and _a rumble across Clockworks' depth_,`
+- 281 **A**: `argued that emergency revive, at its` → `argued that the emergency revive, at its`
+- 288 **Q**: `in a knights reserve tank` → `in a knight's reserve tank`
+- 290 **A**: `mind that emergency revive mechanic and` → `mind that the emergency revive mechanic and`
+- 290 **A**: `later with unification of crystal and` → `later with the unification of crystal and`
+- 298 **T**: `of yet established physical laws` → `of not yet established physical laws`
+- 298 **A**: `we _acknowledge existence of both crystal` → `we _acknowledge the existence of both crystal`
+- 298 **A**: `paradigm of a current unified medium` → `paradigm of the current unified medium`
+- 300 **T**: `Spark of Life represent` → `Sparks of Life represent`
+- 306 **A**: `Apart from crystal and mist energy abstraction` → `Apart from the crystal and mist energy abstraction`
+- 309 **T**: `resemble the most Dark Matter mineral` → `most resemble the Dark Matter mineral`
+- 310 **A**: `- Existence of [the Artifact]` → `- The existence of [the Artifact]`
+- 310 **A**: `_located behind throne rooms of Royal Jelly Palace` → `_located behind the throne rooms of Royal Jelly Palace`
+- 313 **T**: `lead up the platform` → `lead up to the platform`
+- 313 **A**: `based on general motivation of Herex,` → `based on the general motivation of Herex,`
+- 313 **A**: `name, and lack of any other` → `name, and the lack of any other`
+- 314 **T**: `throne Room` → `Throne Room`
+- 316 **A**: `or likely, reactor, is measured in` → `or likely, a reactor, is measured in`
+- 318 **G**: `As Skylark secondary generator` → `As the Skylark secondary generator`
+- 318 **Q**: `Unfortunately its barely` → `Unfortunately it's barely`
+- 318 **G**: `outline technological level` → `outline the technological level`
+- 326 **T**: `within known by Spiral Order metaphysics` → `within the metaphysics known by Spiral Order`
+- 334 **G**: `Given the early stage the narrative` → `Given the early stage at which the narrative`
+- 334 **G**: `specifically gameplay aspect` → `specifically the gameplay aspect`
+- 336 **G**: `As at current point` → `As at the current point`
+- 336 **G**: `that nature of Cradle` → `that the nature of Cradle`
+- 338 **T**: `which is dependant on` → `which is dependent on`
+- 346 **G**: `takes form of` → `takes the form of`
+- 346 **G**: `across internal volume` → `across the internal volume`
+- 348 **?**: `The Core will be referencing` → `"The Core" will refer to`
+- 354 **Q**: `its very important` → `it's very important`
+- 354 **G**: `based on presence of energy symbol` → `based on the presence of the energy symbol`
+- 354 **A**: `prior to discovery of Cradle_, as` → `prior to the discovery of Cradle_, as`
+- 356 **G**: `Spiral Order considering it being a military organization, and, by extension, yet to be discussed civilization, exists` → `Spiral Order considering that, as a military organization and, by extension, a yet to be discussed civilization, it exists (sentence is broken)`
+- 356 **?**: `And then both have managed` → `And they have both managed`
+- 358 **G**: `concept of energy seems` → `the concept of energy seems`
+- 364 **A**: `a particular method new information on special` → `a particular method by which new information on special`
+- 370 **T**: `This allow us` → `This allows us`
+- 370 **A**: `found in [cobalt line of armors]` → `found in the [cobalt line of armors]`
+- 370 **A**: `emerges from currently unknown nature of` → `emerges from the currently unknown nature of`
+- 378 **A**: `constructs through transfer of energy.` → `constructs through the transfer of energy.`
+- 379 **G**: `has same teal glow` → `has the same teal glow`
+- 379 **T**: `taken game's scope` → `given the game's scope`
+- 379 **A**: `located in the Haven's Laboratory has same` → `located in Haven's Laboratory has same`
+- 379 **A**: `as energy. Construction and design of the reactor` → `as energy. The construction and design of the reactor`
+- 383 **A**: `- [Energy well] in Guild Hall has all` → `- The [Energy well] in the Guild Hall has all`
+- 383 **A**: `color to darker red.` → `color to a darker red.`
+- 387 **A**: `variation of energy symbol as _inverted_` → `variation of the energy symbol as _inverted_`
+- 393 **?**: `Here, we would assess` → `Here, we will assess`
+- 395 **T**: `it is worth noting on the text` → `it is worth noting the text`
+- 400 **G**: `built by civilization_` → `built by the civilization_`
+- 400 **A**: `for military use for members of Spiral` → `for military use by members of Spiral`
+- 402 **G**: `may be not completely understood or due to inherent nature` → `may not be completely understood, or, due to the inherent nature (sentence is incomplete)`
+- 404 **T**: `which is on itself` → `which is in itself`
+- 404 **T**: `In regards to unknown potential of alchemy,` → `In regard to the unknown potential of alchemy,`
+- 404 **A**: `idea of source of alchemy on` → `idea of the source of alchemy on`
+- 404 **A**: `for now current introduction will suffice.` → `for now the current introduction will suffice.`
+- 416 **T**: `as well suggests` → `as well as suggests`
+- 418 **T**: `by real-world many western and eastern` → `by many real-world western and eastern`
+- 418 **A**: `alchemy and nature of those is` → `alchemy and the nature of those is`
+- 436 **T**: `taken in consideration` → `taken into consideration`
+- 436 **T**: `is familiar to alchemy` → `is familiar with alchemy`
+- 444 **T**: `that it is the space within the Core either` → `that the space within the Core, either`
+- 444 **G**: `or unknown location hidden` → `or an unknown location hidden`
+- 448 **?**: `in lesser manner elevators` → `to a lesser degree elevators`
+- 448 **?**: `cooperate on the same` → `operate on the same`
+- 452 **T**: `both civilization can tap into though their` → `both civilizations can tap through their`
+- 454 **A**: `candidate for source of energy from` → `candidate for the source of energy from`
+- 454 **A**: `operate with nature of energy, or` → `operate with the nature of energy, or`
+- 454 **A**: `both instances, contents of the Core` → `both instances, the contents of the Core`
+- 456 **G**: `as Core's access` → `as the Core's access`
+- 456 **T**: `[energy Wells]` → `[Energy Wells]`
+- 456 **A**: `element of late-game narrative, as Core's` → `element of the late-game narrative, as Core's`
+- 456 **A**: `_even without involvement of the Sleeper` → `_even without the involvement of the Sleeper`
+- 456 **A**: `explore regarding containment of energy both` → `explore regarding the containment of energy both`
+- 458 **G**: `in excess amount_ through introduction` → `in excess amounts_ through the introduction`
+- 473 **T**: `related to element of storm` → `related to the elements of storm`
+- 473 **A**: `based on equipment name. Those creatures` → `based on the equipment name. Those creatures`
+- 475 **G**: `In passing of those beasts` → `In the passing of those beasts`
+- 475 **G**: `exception of rage element` → `exception of the rage element`
+- 475 **T**: `choice to words` → `choice of words`
+- 475 **A**: `compared to other 2 descriptions:` → `compared to the other 2 descriptions:`
+- 481 **G**: `shaping of greater world` → `shaping of the greater world`
+- 485 **T**: `but though the presence` → `but through the presence`
+- 485 **A**: `from, potentially, creature's scale.` → `from, potentially, the creature's scale.`
+- 487 **G**: `suggest existence of divine` → `suggest the existence of divine`
+- 487 **T**: `referred in the [Dragon Helms]` → `referred to in the [Dragon Helms]`
+- 487 **A**: `plausibly fit to descriptions of implied dragon beasts, referred` → `plausibly fit the descriptions of the implied dragon beasts, referred`
+- 489 **A**: `We match 3 sub-species of drakon battle sprites to 3 elements, established earlier.` → `We match the 3 sub-species of drakon battle sprites to the 3 elements, established earlier.`
+- 489 **A**: `They suggest existence of divine and` → `They suggest the existence of divine and`
+- 489 **A**: ``we extrapolate on Morlin's explanation: `Though`` → ``we extrapolate from Morlin's explanation: `Though``
+- 491 **T**: `any of those element_` → `any of those elements_`
+- 491 **A**: `While [divine drakon] can be attributed to an element of storms, and [shadow drakon] to frenzy,` → `While the [divine drakon] can be attributed to the element of storms, and the [shadow drakon] to frenzy,`
+- 493 **G**: `identify common red drakon` → `identify the common red drakon`
+- 497 **G**: `as other 2 variants` → `as the other 2 variants`
+- 497 **G**: `would be discovered` → `are discovered`
+- 497 **A**: `depiction of dragon, as other 2` → `depiction of a dragon, as other 2`
+- 497 **A**: `refers to drakon would be characteristic` → `refers to the drakon would be characteristic`
+- 499 **G**: `Color red, given presence` → `The color red, given the presence`
+- 499 **T**: `corresponding armors ties` → `corresponding armors, ties`
+- 501 **G**: `It is also here a term` → `It is also here that the term`
+- 501 **A**: `skillset of drakon allows for further connection with motifs of destruction, particularly` → `skillset of the drakon allows for a further connection with the motifs of destruction, particularly`
+- 503 **G**: `drakon sprites, the modern special damage types, we believe, are connected` → `drakon sprites, and the modern special damage types, we believe, is connected`
+- 507 **G**: `as manifestation of` → `as a manifestation of`
+- 507 **G**: `to all of above armors` → `to all of the above armors`
+- 508 **G**: `as aspect of storms` → `as an aspect of storms`
+- 508 **T**: `status effect as lightnings` → `status effect as lightning`
+- 508 **A**: `storms through inclusion of shock status` → `storms through the inclusion of shock status`
+- 508 **A**: `found in application of elements of` → `found in the application of elements of`
+- 508 **A**: `closest to presence of magic to` → `closest to the presence of magic to`
+- 509 **T**: `As piercing damage being used` → `As piercing damage is used`
+- 509 **G**: `monsters of fiend family` → `monsters of the fiend family`
+- 509 **A**: `close to one of storm-themed armors` → `close to that of storm-themed armors`
+- 511 **A**: `only to modern world and their` → `only to the modern world and their`
+- 513 **A**: `parities of storm element, we have` → `parities of the storm element, we have`
+- 513 **A**: `storms and inherent power of natural` → `storms and the inherent power of natural`
+- 519 **T**: `[harnesses] which allow to pair their composition` → `[harnesses] which allow us to pair their composition`
+- 521 **T**: `might exits a connection` → `might exist a connection`
+- 521 **A**: `identified by iron harness, there might` → `identified by the iron harness, there might`
+- 521 **A**: `as well as emerging meaning and application` → `as well as the emerging meaning and application`
+- 523 **T**: `Crystals as most minerals across Clockworks attain themes and motif` → `Crystals, like most minerals across Clockworks, attain themes and motifs`
+- 523 **T**: `both in darkness or frenzy` → `both in darkness and frenzy`
+- 525 **A**: `possibility of natural connection, **as if` → `possibility of a natural connection, **as if`
+- 533 **G**: `a few of items` → `a few of the items`
+- 533 **?**: `piercing defence` → `piercing defense (UK spelling; US "defense" is used elsewhere)`
+- 533 **A**: `question of belonging of those scales` → `question of the belonging of those scales`
+- 533 **A**: `either to shadow sub-species of dragons,` → `either to the shadow sub-species of dragons,`
+- 535 **G**: `usage of word` → `usage of the word`
+- 535 **G**: `as well as existence of` → `as well as the existence of (sentence is broken)`
+- 535 **A**: `or to general supernatural aspect by` → `or to the general supernatural aspect by`
+- 537 **T**: `of missions card` → `of the mission's card`
+- 537 **A**: `equipment and design of cosmetics, but the design of an` → `equipment and the design of cosmetics, but by the design of an`
+- 539 **G**: `colossi in depth's name` → `colossi in the depth's name`
+- 547 **G**: `that Spiral Order is aware of dragons` → `, to show that Spiral Order is aware of dragons (words missing)`
+- 553 **A**: `responsible for shaping of an abstract` → `responsible for the shaping of an abstract`
+- 553 **A**: `their anatomy into equipment:` → `their anatomy in equipment:`
+- 559 **T**: `instances of world being changed and manipulated with` → `instances of the world being changed and manipulated`
+- 559 **G**: `returning to material realm` → `returning to the material realm`
+- 559 **T**: `, and reaching its observed` → `, reaching its observed`
+- 559 **A**: `Kataclysm, and general theming of those,` → `Kataclysm, and the general theming of those,`
+- 559 **A**: `immense, as power to influence the` → `immense, as the power to influence the`
+- 559 **A**: `capacity during summoning of [Margrel].` → `capacity during the summoning of [Margrel].`
+- 561 **T**: `both anatomical and symbolic role` → `both anatomical and symbolic roles`
+- 561 **T**: `the prior are a common across many cultures depiction of death` → `the former are a common depiction of death across many cultures`
+- 561 **A**: `of withstanding effects of time, while` → `of withstanding the effects of time, while`
+- 563 **G**: `As if _entire nature` → `As if the _entire nature`
+- 563 **?**: `the most distinct creation myth as other real-world instances` → `the most distinct creation myth, like other real-world instances (meaning unclear)`
+- 563 **A**: `symbols and source for manifested concepts` → `symbols and the source for manifested concepts`
+- 569 **?**: `the destroyer and an embodiment` → `the Destroyer and an embodiment`
+- 571 **T**: `while not identically` → `while not identical`
+- 573 **A**: `Chinese mythology, creator Pangu had separated` → `Chinese mythology, the creator Pangu had separated`
+- 576 **G**: `only later she is described` → `only later is she described`
+- 576 **T**: `by Marduk in two halves` → `by Marduk into two halves`
+- 576 **A**: `Goddess Tiamat is associated` → `The goddess Tiamat is associated`
+- 576 **A**: `From them, heavens and earth were created_ --` → `From them, the heavens and the earth were created_ --`
+- 578 **T**: `it is not particularly important development` → `it is not a particularly important development`
+- 578 **T**: `later developed and build upon` → `later developed and built upon`
+- 578 **Q**: `similar to a Ald'ruhn` → `similar to an Ald'ruhn`
+- 578 **T**: ``of `Elder Scrolls`, dragons are considered`` → ``of `Elder Scrolls` that dragons are considered``
+- 578 **A**: `interpretation of Goddess Tiamat as a` → `interpretation of the Goddess Tiamat as a`
+- 580 **?**: `as if dragons are found on Cradle` → `meaning unclear; check the logic of this clause`
+- 580 **T**: `We do not have a visual evidence` → `We do not have visual evidence`
+- 582 **A**: `with consideration of plausibility of powers seen` → `with consideration of the plausibility of powers seen`
+- 584 **T**: `not one of as generally understood lifecycle` → `not one of a generally understood lifecycle`
+- 586 **T**: `their disappearance a creature` → `their disappearance: a creature`
+- 588 **?**: `alive to the present-day Cradle` → `alive up to present-day Cradle`
+- 588 **T**: `, implies that some external force` → `, it implies that some external force`
+- 588 **?**: `in the total of creation myths` → `in the totality of creation myths`
+- 588 **A**: `be wielding powers of storms, rage` → `be wielding the powers of storms, rage`
+- 590 **G**: ``capable `to carve`` → ``able `to carve``
+- 592 **G**: `led to death of dragons` → `led to the death of dragons`
+- 592 **A**: `bodies becoming foundations of the world.` → `bodies becoming the foundations of the world.`
+- 598 **G**: `led to disappearance of dragons had led us` → `led to the disappearance of dragons led us`
+- 604 **T**: `nor armors' description form` → `nor do the armors' descriptions form`
+- 604 **T**: `all of three god had utilized` → `all of the three gods had utilized`
+- 606 **A**: `created after dragons of respective elements, some entity, given fantastic nature of this` → `created after the dragons of the respective elements, some entity, given the fantastic nature of this`
+- 608 **T**: `the design of armors reflects if not the anatomy adapted for Spiral Order, but design` → `the design of armors reflects, if not the anatomy adapted for Spiral Order, then the design`
+- 608 **T**: `greek pantheon` → `Greek pantheon`
+- 608 **G**: `and Olympian pantheon's` → `and the Olympian pantheon's`
+- 608 **A**: `sets to gods of said elemental` → `sets to the gods of said elemental`
+- 610 **T**: `This motif of lightning apart from` → `This motif of lightning, apart from`
+- 612 **A**: `Frenzy!]) and presence of the Callers` → `Frenzy!]) and the presence of the Callers`
+- 616 **T**: `titans of greek mythology` → `titans of Greek mythology`
+- 616 **T**: `As for the titans there was` → `As for the titans, there was`
+- 616 **T**: `Whose deities would be ones to be` → `Those deities would be the ones to be`
+- 624 **A**: `one of particularly important aspects of culture of Spiral Order,` → `one of the particularly important aspects of the culture of Spiral Order,`
+- 624 **A**: `role of dragon in the creation` → `role of the dragon in the creation`
+- 626 **G**: `Both of above interpretations` → `Both of the above interpretations`
+- 626 **G**: `forces of Universe` → `forces of the Universe`
+- 626 **G**: `corresponding to alchemical dragon` → `corresponding to the alchemical dragon`
+- 626 **A**: `interpretations of specific role of dragons` → `interpretations of the specific role of dragons`
+- 630 **Q**: `ούρο βόρος` → `οὐροβόρος`
+- 630 **Q**: `νἓ τò πάν` → `ἓν τὸ πᾶν (letters in wrong order)`
+- 640 **Q**: `greatness of mindif you would` → `greatness of mind if you would`
+- 644 **Q**: `περì ἀρετῆς` → `περὶ ἀρετῆς (Latin "ì" in Greek word)`
+- 644 **Q**: `omnia solus el ter unus` → `omnia solus et ter unus`
+- 646 **T**: `which allow to establish` → `which allow us to establish`
+- 646 **A**: `idea of god Mercurius is not` → `idea of the god Mercurius is not`
+- 648 **T**: `as of currently` → `currently`
+- 648 **T**: `corresponding or embodying` → `corresponding to or embodying`
+- 648 **G**: ` -- allows for a potential` → ` -- which allows for a potential (sentence has no subject)`
+- 648 **A**: `reality** _with inclusion of multiple mythologies` → `reality** _with the inclusion of multiple mythologies`
+
+## Chapter II (lines 658–833)
+
+- 662 **G**: `as one of conscious species` → `as one of the conscious species`
+- 662 **G**: `related to material realm` → `related to the material realm`
+- 662 **A**: `Within Underworld fiendish ecosystem develops. Devilites` → `Within Underworld the fiendish ecosystem develops. Devilites`
+- 664 **A**: `devoid of elements of material realm, identified by` → `devoid of the elements of the material realm, identified by`
+- 667 **T**: `they are later be trying to establish its own organization at Cradle` → `they are later trying to establish their own organization on Cradle`
+- 667 **T**: `summoned for unknown means` → `summoned by unknown means`
+- 667 **A**: `- Freeze-themed [layoafer], they are` → `- The freeze-themed [layoafer], they are`
+- 668 **G**: `as form of punishment` → `as a form of punishment`
+- 668 **A**: `renditions of inhabitants of classical Underworld as form` → `renditions of the inhabitants of the classical Underworld as form`
+- 670 **G**: `Most of overtimers` → `Most of the overtimers`
+- 670 **A**: `made of **stone-like mineral with visible` → `made of **a stone-like mineral with visible`
+- 672 **G**: `color pink is particularly common` → `the color pink is particularly common`
+- 672 **A**: `effect have pink color and deal` → `effect have a pink color and deal`
+- 674 **T**: `as representative of the different aspects` → `as representatives of the different aspects`
+- 674 **A**: `rest of corporate hierarchy do not` → `rest of the corporate hierarchy do not`
+- 680 **T**: `even considered that` → `even considering that`
+- 688 **T**: `spacial and dimensional` → `spatial and dimensional`
+- 688 **G**: `arrived to Cradle` → `arrived on Cradle`
+- 692 **T**: `come from a different dimensions` → `come from a different dimension`
+- 693 **T**: `come from material realm, Cradle, through its defences disallows` → `come from the material realm, Cradle, through its defences, disallows`
+- 695 **A**: `now whether metaphysics of Cradle itself` → `now whether the metaphysics of Cradle itself`
+- 695 **A**: `returning into material realm and Devilites` → `returning into the material realm and Devilites`
+- 695 **A**: `transition between material realm and, likely,` → `transition between the material realm and, likely,`
+- 697 **T**: `bring back legion of Ur` → `bring back the Legion of Ur`
+- 699 **G**: `With a high certainty` → `With high certainty`
+- 699 **T**: `is referred in the [The Return of Ur]` → `is referred to in [The Return of Ur]`
+- 699 **G**: `established to be Underworld` → `established to be the Underworld`
+- 701 **T**: `integrated into Cradle Devilites by fact of crossing to material realm should` → `integrated into Cradle, Devilites, by the fact of crossing to the material realm, should`
+- 701 **G**: `by presence of Grim Gates` → `by the presence of Grim Gates`
+- 701 **T**: `within its active portal` → `within their active portals`
+- 703 **G**: `as in case of events` → `as in the case of the events`
+- 707 **G**: `returning to material realm` → `returning to the material realm`
+- 709 **G**: `that city Amu-Sol` → `that the city Amu-Sol`
+- 715 **Q**: `Their finding have become` → `Their findings have become`
+- 717 **G**: `given their name, as much as` → `given its name, as much as (sentence is unclear)`
+- 719 **T**: `communications](https://wiki.spiralknights.com/Morgral%27m) implies` → `communications ... imply`
+- 719 **T**: `in [later chapter]` → `in a [later chapter]`
+- 721 **A**: `standpoint of corporate themes of Devilites,` → `standpoint of the corporate themes of Devilites,`
+- 727 **T**: `The notion is of trojans` → `The notion of trojans`
+- 731 **Q**: `devilites are attempting` → `Devilites are attempting`
+- 731 **Q**: `the 'Legion or Ur'` → `the 'Legion of Ur'`
+- 733 **G**: `as far as Everfrost being` → `as far as Everfrost is`
+- 733 **A**: `component of trojan's nature, being impaled` → `component of a trojan's nature, being impaled`
+- 735 **T**: `cult of Devilites is not approved` → `cult of Devilites are not approved`
+- 735 **A**: `Actions of Maulos and` → `The actions of Maulos and`
+- 740 **G**: `As far as presence of Maulos` → `As far as the presence of Maulos`
+- 740 **T**: `related to Devilites' attempting to bring back Legion of Ur` → `related to the Devilites' attempt to bring back the Legion of Ur`
+- 742 **G**: `While this idea of Maulos being` → `While there is this idea of Maulos being (sentence has no verb)`
+- 744 **T**: `a lot more connection between` → `a lot more connections between`
+- 744 **A**: `we make semi-introductory coverage of most` → `we make a semi-introductory coverage of most`
+- 748 **A**: `  - Source of unnatural` → `- The source of unnatural`
+- 750 **T**: `more powerful than. [Alpha-frostifurs]` → `more powerful than [Alpha-frostifurs] (stray period)`
+- 756 **A**: `native to material realm.` → `native to the material realm.`
+- 757 **A**: `  - Identity of [Vog]` → `- The identity of [Vog]`
+- 758 **A**: `implied by fiery wolver coat] and` → `implied by the fiery wolver coat] and`
+- 760 **G**: `rather than making it the most present in the current narrative god, but in greater scheme` → `rather than making it the most present god in the current narrative, but in the greater scheme (sentence is broken)`
+- 760 **G**: `onto material realm` → `onto the material realm`
+- 760 **A**: `powers have relation to shadow damage.` → `powers have a relation to shadow damage.`
+- 762 **T**: `all encountered on Cradle Devilites` → `all Devilites encountered on Cradle`
+- 762 **G**: `crossing into material realm` → `crossing into the material realm`
+- 762 **G**: `to which Crimson Order` → `to which the Crimson Order`
+- 765 **Q**: `Their finding have` → `Their findings have`
+- 771 **T**: `one tangible deity exist in` → `one tangible deity exists in`
+- 771 **A**: `Through fiend costume sets it` → `Through the fiend costume sets it`
+- 775 **A**: `deity_, given overall significance of the` → `deity_, given the overall significance of the`
+- 779 **A**: `wording given context of Lord Vanaduke's` → `wording given the context of Lord Vanaduke's`
+- 781 **A**: `grouped with slippers of families of wolvers of` → `grouped with the slippers of the families of wolvers of`
+- 783 **G**: `rather than deity itself` → `rather than the deity itself`
+- 783 **Q**: `` `The great fire beast Vog. The great fire beast Vog isn't `` → `first sentence is duplicated; check source`
+- 785 **T**: `to momentary think` → `to momentarily think`
+- 785 **T**: `in greatest detail` → `in greater detail`
+- 785 **T**: `kingdom**. In regards to the connection` → `kingdom**. In regard to the connection`
+- 787 **T**: `latter explored` → `later explored`
+- 787 **T**: `that it the same powerful entity referred in` → `that it is the same powerful entity referred to in`
+- 787 **A**: `descriptions of Magmatic Fanatic Armor and` → `descriptions of the Magmatic Fanatic Armor and`
+- 787 **A**: `cosmetics and analysis of Almire's downfall.` → `cosmetics and the analysis of Almire's downfall.`
+- 794 **T**: `a fiend referred here` → `a fiend referred to here`
+- 796 **T**: `other being iron shackles` → `the others being iron shackles`
+- 796 **T**: `eldrich identity` → `eldritch identity`
+- 804 **A**: `influences and presence of Underworld are` → `influences and the presence of Underworld are`
+- 808 **G**: `in between material realm and Underworld` → `in between the material realm and the Underworld`
+- 808 **T**: `the state Cradle is found, connected` → `the state Cradle is found in, connected`
+- 808 **G**: `returning to material realm` → `returning to the material realm`
+- 813 **Q**: `Its an unpleasant shade` → `It's an unpleasant shade`
+- 815 **T**: `eyes also grow with green light` → `eyes also glow with green light`
+- 822 **T**: `All of those description` → `All of those descriptions`
+- 822 **T**: `its color and nature_` → `its color and nature_. (period missing)`
+- 824 **T**: `as its inventory icon being a flame` → `as its inventory icon is a flame`
+- 824 **A**: `themselves from natural existence of material realm, as being` → `themselves from the natural existence of the material realm, as being`
+- 824 **A**: `source of unnatural fires of Firestorm` → `source of the unnatural fires of Firestorm`
+- 824 **A**: `Everfrost being potential source of unnatural` → `Everfrost being a potential source of unnatural`
+- 826 **G**: `reference to unexplored topic` → `reference to the unexplored topic`
+- 826 **G**: `in nature of Underworld` → `in the nature of the Underworld`
+
+## Chapter III (lines 834–1097)
+
+- 838 **T**: `both european and eastern vision` → `both European and Eastern visions`
+- 840 **T**: `so are wyvern and drakes are tangible` → `so wyverns and drakes are tangible`
+- 847 **T**: `differences of a _continental european dragon_ and a _celtic dragon_` → `differences between a _continental European dragon_ and a _Celtic dragon_`
+- 847 **T**: `to a further discussed` → `to the further discussed`
+- 847 **A**: `[Valkyries of heavenly kingdom], but before` → `[Valkyries of the heavenly kingdom], but before`
+- 847 **A**: `-- for understanding of wyverns and` → `-- for the understanding of wyverns and`
+- 849 **G**: `consider Welsh Dragon` → `consider the Welsh Dragon`
+- 853 **T**: `of european design` → `of European design`
+- 853 **A**: `slimmer build. Presence of wings as` → `slimmer build. The presence of wings as`
+- 855 **T**: `as a name suggests` → `as the name suggests`
+- 855 **T**: `similar to wyrns` → `similar to wyrms`
+- 855 **T**: `_germanic dragons_` → `_Germanic dragons_`
+- 857 **T**: `considered same as dragons` → `considered the same as dragons`
+- 857 **A**: `to reintroduce presence of dragons in` → `to reintroduce the presence of dragons in`
+- 857 **A**: `notably within a concept of union of opposites, represented` → `notably within the concept of the union of opposites, represented`
+- 857 **A**: `caduceus and deep relation to god Mercurius.` → `caduceus and a deep relation to the god Mercurius.`
+- 863 **A**: `discussed in [introduction of dragons], [Dragon` → `discussed in [the introduction of dragons], [Dragon`
+- 863 **A**: ``used in transmutation of [Dragon Scale set] (`Mythical`` → ``used in the transmutation of the [Dragon Scale set] (`Mythical``
+- 869 **A**: `Those descriptions, alchemy path and prevalence of a naming` → `Those descriptions, the alchemy path and the prevalence of a naming`
+- 869 **A**: `convention and motif of tortoises, we` → `convention and the motif of tortoises, we`
+- 871 **T**: `by being a **terrestrial** _reptilian descendants` → `by being **terrestrial** _reptilian descendants`
+- 871 **A**: `rest of alchemy path, then _Tortomega` → `rest of the alchemy path, then _Tortomega`
+- 871 **A**: ``which introduces species of wyverns: `It`` → ``which introduces the species of wyverns: `It``
+- 873 **A**: `anatomy attains reason to be designed` → `anatomy attains a reason to be designed`
+- 875 **T**: `2 hypothesis` → `2 hypotheses`
+- 877 **T**: `its creator specie_` → `its creator species_`
+- 878 **T**: `designed by it creators` → `designed by their creators`
+- 878 **A**: `creature_, given destructive potential, not directly` → `creature_, given the destructive potential, not directly`
+- 880 **T**: `descendants of drakes**` → `descendants of drakes**. (period missing)`
+- 886 **A**: `species from items, transmuted from [Ancient` → `species from the items, transmuted from [Ancient`
+- 888 **A**: `builds upon properties of the Ancient` → `builds upon the properties of the Ancient`
+- 890 **G**: `ability of tortoise to hibernate` → `the ability of tortoises to hibernate`
+- 890 **T**: `similarities does not answer` → `similarities do not answer`
+- 890 **T**: `is one more distinct` → `is the more distinct`
+- 890 **A**: `also given tortoise motif coupled with` → `also given the tortoise motif coupled with`
+- 890 **A**: `even if theme of tortodrone's rage` → `even if the theme of tortodrone's rage`
+- 892 **T**: `different from Tortomega that distinction had` → `different from Tortomega, that distinction has`
+- 892 **T**: `excessive knowledge` → `extensive knowledge`
+- 892 **A**: `positioned through alchemy path as different` → `positioned through the alchemy path as different`
+- 892 **A**: `this context creators of tortodrones had` → `this context the creators of tortodrones had`
+- 894 **A**: `responsible for creation of tortodrones, descendants` → `responsible for the creation of tortodrones, descendants`
+- 900 **G**: ``warriors.`  It hints`` → `fragment before "It hints": "The name of Tortomega, found in ..." has no verb`
+- 900 **A**: `species through utilization of different renditions of a term "mega": Omega` → `species through the utilization of different renditions of the term "mega": Omega`
+- 902 **A**: `context of Tortomega species, aligns with` → `context of the Tortomega species, aligns with`
+- 910 **G**: `power of tortodrone by its design` → `power of the tortodrone by its design`
+- 910 **A**: `Exploration of tortodrones currently` → `The exploration of tortodrones currently`
+- 916 **T**: `terrestrial and other aerial` → `terrestrial and the other aerial`
+- 916 **A**: `at a transition of dragons to drakes,` → `at a transition from dragons to drakes,`
+- 920 **T**: `as ones to be close to drakes` → `as ones close to drakes`
+- 922 **G**: `or older than drakes` → `or were older than drakes`
+- 928 **T**: `presence of a tortoises` → `presence of tortoises`
+- 928 **A**: `Tortomega and lack of any non-mechanical` → `Tortomega and the lack of any non-mechanical`
+- 930 **G**: `built in image of a bipedal` → `built in the image of a bipedal`
+- 930 **T**: `from a bipedal specie_` → `from a bipedal species_`
+- 930 **G**: `creators are tortoise-like species` → `creators are a tortoise-like species`
+- 936 **T**: `to be Gremlin creation, as it will be later explored, the themes` → `to be a Gremlin creation. As will be later explored, the themes`
+- 938 **T**: `on both instances, it Gremlins do not` → `in both instances, Gremlins do not`
+- 940 **T**: `whom they outsource their work` → `to whom they outsource their work`
+- 940 **A**: `to Devilites, same as Gremlins. Gremlins` → `to Devilites, the same as Gremlins. Gremlins`
+- 942 **T**: `to be said species to build them` → `to be the species that built them`
+- 942 **T**: `compared to other mostly utilitarian_ gremlin designs` → `compared to other mostly utilitarian_ Gremlin designs`
+- 944 **T**: `for whom will will later analyze significate of an eye` → `for which we will later analyze the significance of an eye`
+- 944 **T**: `Tortodrone do possess` → `Tortodrones do possess`
+- 944 **T**: `as is engraved` → `as it is engraved`
+- 946 **T**: `connections will will be explored` → `connections will be explored`
+- 946 **A**: `linking of material realm with the Underworld, manipulation of gravity and capacity to inflict shadow` → `linking of the material realm with the Underworld, the manipulation of gravity and the capacity to inflict shadow`
+- 948 **T**: `as its' members` → `as its members`
+- 948 **T**: `seem as of greater danger` → `seem of greater danger`
+- 948 **T**: `only of corrupted tortodrone,` → `only of corrupted tortodrones,`
+- 948 **A**: `secrecy. In case of tortodrones, presence of shadow is` → `secrecy. In the case of tortodrones, the presence of shadow is`
+- 950 **T**: `seem as less plausible` → `seem less plausible`
+- 950 **A**: `candidates for a position of tortodrones'` → `candidates for the position of tortodrones'`
+- 956 **G**: `have same symbols` → `have the same symbols`
+- 956 **G**: `as of _pale white mineral_` → `as of a _pale white mineral_`
+- 956 **?**: `Heart_of_ice).` → `Heart_of_Ice). (link case; may break the link)`
+- 956 **A**: `but, in case of tortodrones, their` → `but, in the case of tortodrones, their`
+- 958 **G**: `utilizing same magic` → `utilizing the same magic`
+- 958 **A**: `Considering overall design of those` → `Considering the overall design of those`
+- 958 **A**: `yet considering presence of corrupted tortodrones,` → `yet considering the presence of corrupted tortodrones,`
+- 960 **T**: `could them be capable` → `could then be capable`
+- 960 **T**: `similar to one of Devilites a 2 scenarios` → `similar to that of Devilites in 2 scenarios`
+- 963 **A**: `while utilizing prior's knowledge of _minerals` → `while utilizing the prior's knowledge of _minerals`
+- 969 **A**: `Civilization of Spiral Order` → `The civilization of Spiral Order`
+- 969 **A**: `suggested by shape of [Ancient Plate` → `suggested by the shape of [Ancient Plate`
+- 971 **T**: `If we to consider civilization` → `If we are to consider the civilization`
+- 977 **G**: `Given above coverage` → `Given the above coverage`
+- 977 **A**: ``tortodrone and a serenity of a `veiled homeland` (`Contains`` → ``tortodrone and the serenity of the `veiled homeland` (`Contains``
+- 979 **A**: `have discussed motif of power, the` → `have discussed the motif of power, the`
+- 990 **T**: `instances of a term _titans_` → `instances of the term _titans_`
+- 994 **A**: `established between so far metaphorical titan and a quality of being` → `established between the so far metaphorical titan and the quality of being`
+- 998 **A**: `characterized as possessor of titanic strength` → `characterized as a possessor of titanic strength`
+- 1000 **A**: `- Mossy design of [Troika],` → `- The mossy design of [Troika],`
+- 1002 **T**: `having Spiral Order variant as well as wielded` → `having a Spiral Order variant as well as being wielded`
+- 1002 **A**: `knight progresses the campaign, compared to` → `knight progresses through the campaign, compared to`
+- 1002 **A**: `Armor], and a nature of modernised designs emerging from` → `Armor], and the nature of the modernised designs emerging from`
+- 1002 **A**: `relic from a past.` → `relic from the past.`
+- 1006 **T**: `suggesting that weapon might` → `suggesting that the weapon might`
+- 1006 **A**: `design of Troika alchemy tree retains` → `design of the Troika alchemy tree retains`
+- 1010 **G**: `has same design` → `has the same design`
+- 1010 **T**: `as tortoises-like species` → `as a tortoise-like species`
+- 1010 **A**: `  Design of [Omega Shell]` → `The design of [Omega Shell]`
+- 1010 **A**: `favour of identification of Tortomega as` → `favour of the identification of Tortomega as`
+- 1012 **A**: `titans within a framing of the` → `titans within the framing of the`
+- 1023 **A**: `directly link application of stone with` → `directly link the application of stone with`
+- 1027 **T**: `have a resemblance of the Ancient Plate Armor` → `have a resemblance to the Ancient Plate Armor`
+- 1027 **A**: ``not follow `ancient` [color scheme], yet`` → ``not follow the `ancient` [color scheme], yet``
+- 1027 **A**: `due to presence of metal.` → `due to the presence of metal.`
+- 1029 **A**: ``extension of themes tortodrones encapsulate: `Listen`` → ``extension of the themes tortodrones encapsulate: `Listen``
+- 1031 **A**: `established between _motif of stone as symbolic for ancient time and` → `established between _the motif of stone as symbolic of ancient time and`
+- 1033 **A**: `referenced in above instances:` → `referenced in the above instances:`
+- 1035 **T**: `into an establish design pattern` → `into an established design pattern`
+- 1035 **A**: `pattern by presence of spirals and distinct energy symbol, as` → `pattern by the presence of spirals and the distinct energy symbol, as`
+- 1036 **T**: `Ancient Plate equipment is attained` → `Ancient Plate equipment being attained`
+- 1038 **T**: `may serve the reason` → `may serve as the reason`
+- 1038 **A**: `reason for identification of the wearer` → `reason for the identification of the wearer`
+- 1038 **A**: `noted in corresponding plate armors, _rageous` → `noted in the corresponding plate armors, _rageous`
+- 1042 **G**: `due to common theme` → `due to the common theme`
+- 1042 **A**: `Based on previous counterarguments presented in` → `Based on the previous counterarguments presented in`
+- 1042 **A**: `relying on application of stone for:` → `relying on the application of stone for:`
+- 1044 **G**: `as built in image of` → `as built in the image of`
+- 1044 **A**: `constructs with stone exterior, as built` → `constructs with a stone exterior, as built`
+- 1045 **A**: `- Stone architecture of [Ancient` → `- The stone architecture of [Ancient`
+- 1047 **A**: `- Quality of rage so` → `- The quality of rage so`
+- 1047 **A**: `cascading effect onto the structure of` → `cascading effect on the structure of`
+- 1049 **A**: `As far as present descriptions allow, the` → `As far as the present descriptions allow, the`
+- 1049 **A**: `time of a creation myth.` → `time of the creation myth.`
+- 1051 **T**: `_titans of greek mythology_, _fomorians of irish mythology_` → `_titans of Greek mythology_, _fomorians of Irish mythology_`
+- 1051 **A**: `fit into corresponding time periods described` → `fit into the corresponding time periods described`
+- 1055 **T**: `at a role of titans` → `for a role of titans`
+- 1055 **G**: `to fulfill similar role` → `to fulfill a similar role`
+- 1057 **G**: `in less explored manner rage that` → `in a less explored manner, rage, that`
+- 1057 **A**: `term for Tortomega civilization** identified by` → `term for the Tortomega civilization** identified by`
+- 1063 **T**: `wiki.spiralknights.com/Ancient_Prize_Box), where their ruins` → `...Ancient_Prize_Box)), where their ruins (closing parenthesis missing)`
+- 1067 **T**: `evident by stone gun puppy` → `evidenced by stone gun puppy`
+- 1067 **T**: `_a unique glowing mushrooms` → `_unique glowing mushrooms`
+- 1067 **A**: `the ruins, _same architectural stratum_, evident` → `the ruins, _the same architectural stratum_, evident`
+- 1069 **T**: `carved in its' sides` → `carved in their sides`
+- 1069 **T**: `of encompassing the areas skydomes` → `of the skydomes encompassing the areas`
+- 1071 **T**: `a few interpretation we` → `a few interpretations we`
+- 1074 **T**: `only single Citadel` → `only a single Citadel`
+- 1074 **A**: `- Veiled homeland is a` → `- The veiled homeland is a`
+- 1074 **A**: `due to greater scope of Cradle` → `due to the greater scope of Cradle`
+- 1076 **T**: `while the prior would` → `while the former would`
+- 1076 **A**: `option, given context of megastructure's scale,` → `option, given the context of megastructure's scale,`
+- 1076 **A**: `such as [Apocrean realm], we propose veiled homeland to exist` → `such as [the Apocrean realm], we propose the veiled homeland to exist`
+- 1082 **T**: ``its breath a typhoon` [Raging Dragon Helm]`` → ``its breath a typhoon` -- [Raging Dragon Helm] (separator missing)``
+- 1086 **T**: `of greek and norse mythology, of norse giants` → `of Greek and Norse mythology, of Norse giants`
+- 1088 **G**: `as a scaffolding` → `as scaffolding`
+- 1088 **G**: `create suitable premise` → `create a suitable premise`
+- 1088 **A**: `developments in attempt to build a` → `developments in an attempt to build a`
+- 1090 **A**: `progress in identification of tortodrones, Tortomega,` → `progress in the identification of tortodrones, Tortomega,`
+
+## Chapter IV (lines 1098–1525)
+
+- 1102 **G**: `implies existence of` → `implies the existence of`
+- 1102 **A**: `responsible for creation of that gear.` → `responsible for the creation of that gear.`
+- 1104 **G**: `we have established initial relation` → `we have established an initial relation`
+- 1108 **T**: `top as dragons being considered extinct` → `top with dragons being considered extinct`
+- 1108 **A**: `noted that [draconic creation myth] resembles` → `noted that the [draconic creation myth] resembles`
+- 1110 **A**: `have linked _Rider gods_ to _Olympian pantheon_, imitating a` → `have linked _the Rider gods_ to _the Olympian pantheon_, imitating a`
+- 1118 **G**: `as plausibly significant symbol` → `as a plausibly significant symbol`
+- 1118 **T**: `, is similar to application of` → `, which is similar to the application of`
+- 1118 **A**: `helmets _possesses imagery of a spiral_` → `helmets _possesses the imagery of a spiral_`
+- 1120 **Q**: `A helm worm by` → `A helm worn by`
+- 1126 **G**: `possessing same power` → `possessing the same power`
+- 1126 **T**: `being at conflict with them` → `being in conflict with them`
+- 1126 **A**: `Helm]), suggests an existence of a` → `Helm]), suggests the existence of a`
+- 1130 **G**: `due to deific nature` → `due to the deific nature`
+- 1132 **A**: `stone with an armor of complex design,` → `stone with armor of complex design,`
+- 1136 **T**: `including [Volcanic Plate Helm](https://wiki.spiralknights.com/Volcanic_Plate_Helm) possess a unique for them face plate` → `including [Volcanic Plate Helm](...), possess a face plate unique to them`
+- 1136 **T**: `2 occulariums` → `2 oculariums`
+- 1136 **A**: `due to unknown origin and themes,` → `due to its unknown origin and themes,`
+- 1138 **A**: `convention of heavenly kingdom and Valkyries` → `convention of the heavenly kingdom and Valkyries`
+- 1142 **G**: `case of _rage element` → `case of the _rage element`
+- 1144 **A**: `civilization, given context of heavenly kingdom and application of an image` → `civilization, given the context of the heavenly kingdom and the application of an image`
+- 1146 **G**: `assuming this civilization being related` → `assuming this civilization is related`
+- 1146 **A**: `gods through common application of those` → `gods through the common application of those`
+- 1148 **?**: `seen on Cradle, fiendish sigils,` → `seen on Cradle, including fiendish sigils, (meaning unclear)`
+- 1151 **A**: `helm has Spiral Order energy symbol and design similar to [Azure` → `helm has the Spiral Order energy symbol and a design similar to [Azure`
+- 1155 **G**: `that past existence` → `that the past existence`
+- 1157 **G**: `into such description` → `into such a description`
+- 1157 **A**: `such description from the initial sight. While we` → `such description at first sight. While we`
+- 1161 **A**: `As an armor paired with the` → `As armor paired with the`
+- 1163 **T**: `as evident by [Archilus's dialogue]` → `as evidenced by [Archilus's dialogue]`
+- 1163 **A**: `nullified through application of [remedy capsule].` → `nullified through the application of the [remedy capsule].`
+- 1165 **A**: `related to heavenly kingdom, it must` → `related to the heavenly kingdom, it must`
+- 1165 **A**: `explanation and solid reason for the` → `explanation and a solid reason for the`
+- 1167 **G**: `fit species of Spiral Order` → `fit the species of Spiral Order`
+- 1167 **G**: `due to existence of` → `due to the existence of`
+- 1169 **T**: `until we will cover` → `until we cover`
+- 1171 **G**: `it is also here we are` → `it is also here that we are`
+- 1177 **G**: `to culture which had` → `to the culture which had`
+- 1179 **G**: `Based on a design of` → `Based on the design of`
+- 1179 **A**: `civilization of material realm aware of` → `civilization of the material realm aware of`
+- 1181 **T**: `other handgun decorated` → `other handguns decorated`
+- 1181 **A**: `Griffin, has depiction of anatomy similar` → `Griffin, has the depiction of anatomy similar`
+- 1185 **T**: `those disperse elements` → `those dispersed elements`
+- 1185 **T**: `possessing same as deific dragons elements of storms, rage and frenzy` → `possessing, same as the deific dragons, elements of storms, rage and frenzy`
+- 1185 **A**: `reminiscent of Olympian pantheon, possessing same` → `reminiscent of the Olympian pantheon, possessing same`
+- 1199 **T**: `It position Valkyries as on the other end` → `It positions Valkyries on the other end`
+- 1203 **T**: `further analysis if the castle-like` → `further analysis of the castle-like`
+- 1203 **G**: `It is there we find` → `It is there that we find`
+- 1205 **T**: `the same stratum of architecture is present` → `the same stratum of architecture are present`
+- 1207 **G**: `As in case of darkon` → `As in the case of darkon`
+- 1207 **T**: `is most likely is the appearance` → `is most likely the appearance`
+- 1207 **T**: `and so forth immortalize` → `and so forth, to immortalize`
+- 1209 **G**: `given nature of dragons` → `given the nature of dragons`
+- 1211 **T**: `rest of Clockwork,` → `rest of Clockworks,`
+- 1211 **T**: `might be of very Valkyries` → `might be of the very Valkyries`
+- 1211 **A**: `_connected by avian nature and theming_` → `_connected by an avian nature and theming_`
+- 1213 **A**: `be of **identification of Valkyries as` → `be of the **identification of Valkyries as`
+- 1221 **T**: `take in consideration` → `take into consideration`
+- 1221 **A**: `case of floating islands of [veiled tortodrone homeland proposal],` → `case of the floating islands of the [veiled tortodrone homeland proposal],`
+- 1221 **A**: `most of castle-like structures within Clockworks` → `most of the castle-like structures within Clockworks`
+- 1221 **A**: `floating across megastructure's internal volume suspended` → `floating across the megastructure's internal volume suspended`
+- 1221 **A**: `elaborates on metaphysical nature of energy` → `elaborates on the metaphysical nature of energy`
+- 1223 **Q**: `its too large` → `it's too large`
+- 1230 **G**: `takes up entire field of view` → `takes up the entire field of view`
+- 1232 **G**: `as representation of` → `as a representation of`
+- 1238 **T**: `connected grounds identical, to ones` → `connected grounds, identical to ones`
+- 1238 **A**: `` `Fortress` with large presence of torn `` → `` `Fortress` with a large presence of torn ``
+- 1238 **A**: `similar to libraries of Candlestick Keep,` → `similar to the libraries of Candlestick Keep,`
+- 1238 **A**: `found with accompanied presence of black` → `found with the accompanying presence of black`
+- 1239 **?**: `Moorcraft_manor` → `Moorcroft_Manor (link spelled "Moorcraft"; check it)`
+- 1239 **T**: `a separate most east area` → `a separate easternmost area`
+- 1239 **A**: `[Moorcroft Manor] in great capacity is reminiscent of` → `[Moorcroft Manor] to a great extent is reminiscent of`
+- 1240 **A**: `yet possessing architecture of Scarlet Fortress.` → `yet possessing the architecture of Scarlet Fortress.`
+- 1242 **T**: `Part of those locations has` → `Part of those locations have`
+- 1242 **A**: `responsible for construction of those castles_.` → `responsible for the construction of those castles_.`
+- 1242 **A**: `locations has presence of arrays of` → `locations has the presence of arrays of`
+- 1244 **T**: `notion tieing with present narrative` → `notion tying in with the present narrative`
+- 1244 **T**: `as presence of depictions` → `the presence of depictions`
+- 1244 **A**: `apart from Owlite scenario, we have` → `apart from the Owlite scenario, we have`
+- 1250 **A**: `architecture, with application of wood and hexahedral floor pattern.` → `architecture, with the application of wood and a hexahedral floor pattern.`
+- 1251 **T**: `an [almirian necropolis]` → `an [Almirian necropolis]`
+- 1251 **T**: `graveyards to one of Almire` → `graveyards to that of Almire`
+- 1251 **A**: `necropolis] connects architecture of graveyards to` → `necropolis] connects the architecture of graveyards to`
+- 1253 **T**: `depiction of a burial customs` → `depiction of the burial customs`
+- 1255 **T**: `exist between world:` → `exist between worlds:`
+- 1255 **T**: `of being presence between` → `of being present between`
+- 1255 **A**: `Underworld and material realm, necropolis offers a variation` → `Underworld and the material realm, the necropolis offers a variation`
+- 1257 **T**: `a similar to graveyards architecture` → `an architecture similar to graveyards`
+- 1257 **T**: `separate of Almire` → `separate from Almire`
+- 1257 **G**: `as creation of kingdom of Almire` → `as a creation of the kingdom of Almire`
+- 1257 **A**: `due to presence of the [codex],` → `due to the presence of the [codex],`
+- 1259 **A**: `reminiscent of [opened burning coffin of` → `reminiscent of the [opened burning coffin of`
+- 1261 **G**: `a possibility of graveyards to be built` → `a possibility of graveyards being built`
+- 1261 **A**: `presence of Almirian army's resting places` → `presence of the Almirian army's resting places`
+- 1261 **A**: `interpret as most significant symbolic connection` → `interpret as the most significant symbolic connection`
+- 1267 **T**: `contain crypt-like areas` → `contains crypt-like areas`
+- 1267 **A**: `Architecture attributed to Owlites` → `The architecture attributed to Owlites`
+- 1269 **G**: `return of spirits to material realm` → `return of spirits to the material realm`
+- 1269 **A**: `elaborates on cultures' traditions and customs regarding perception of death and` → `elaborates on the cultures' traditions and customs regarding the perception of death and`
+- 1269 **A**: `it poses a question whether return of spirits` → `it poses the question of whether the return of spirits`
+- 1271 **T**: `We are unaware, whether` → `We are unaware whether`
+- 1271 **T**: `or is it localized` → `or is localized`
+- 1271 **A**: `sites and return of spirits are` → `sites and the return of spirits are`
+- 1273 **T**: `within hall of heroes, behind [Sylvin](https://wiki.spiralknights.com/Sylvin).` → `within the Hall of Heroes, behind Sylvin, there is a coffin. (sentence has no verb)`
+- 1273 **T**: `almirian necropolis` → `Almirian necropolis`
+- 1275 **G**: `contain most preserved` → `contain the most preserved`
+- 1277 **T**: `burials are same as of Almire` → `burials are the same as those of Almire`
+- 1277 **T**: `suggests at their origin` → `hints at their origin`
+- 1281 **A**: `felt both upon Owlites and Almire.` → `felt both by Owlites and Almire.`
+- 1289 **A**: `connection between designs of Owlites' or` → `connection between the designs of Owlites' or`
+- 1289 **A**: `architecture through depiction of dragons. For` → `architecture through the depiction of dragons. For`
+- 1289 **A**: `too possess imagery of a dragon,` → `too possess the imagery of a dragon,`
+- 1291 **T**: `must be view with` → `must be viewed with`
+- 1293 **A**: `Tier 1. Gun puppy starts with` → `Tier 1. The gun puppy starts with`
+- 1293 **A**: `puppy fires, darker metal of its` → `puppy fires, the darker metal of its`
+- 1295 **G**: `imagery of puppy sitting` → `image of a puppy sitting`
+- 1295 **T**: `it is a constructs` → `it is a construct`
+- 1295 **A**: `shell has pale green color with` → `shell has a pale green color with`
+- 1297 **T**: `The sell has` → `The shell has`
+- 1297 **G**: `it has more cracked surface` → `it has a more cracked surface`
+- 1297 **T**: `The hole n the side` → `The hole in the side`
+- 1299 **G**: `depict different material` → `depict the different material`
+- 1299 **A**: `between metal and green, cracked texture of` → `between metal and the green, cracked texture of`
+- 1301 **A**: `Aforementioned metal plates are present on lower and upper jawbones` → `The aforementioned metal plates are present on the lower and upper jawbones`
+- 1303 **T**: `evident by their complexity` → `evidenced by their complexity`
+- 1303 **G**: `top of puppy's head` → `top of the puppy's head`
+- 1304 **A**: `damage display similar change of their armor, apart` → `damage display a similar change in their armor, apart`
+- 1305 **T**: `note onto its specifics` → `note its specifics`
+- 1305 **A**: `design with application of carved spirals and lack of distinctly metallic` → `design with the application of carved spirals and the lack of distinctly metallic`
+- 1307 **T**: `placed into of gun puppies' heads` → `placed into gun puppies' heads`
+- 1307 **T**: `Gun_Puppy#Sparky)).` → `Gun_Puppy#Sparky). (extra parenthesis)`
+- 1307 **T**: `lightning up the carvings` → `lighting up the carvings`
+- 1307 **A**: `designs and great accent on light` → `designs and a great accent on light`
+- 1307 **A**: `giving them more fantasy-esque, magical feel.` → `giving them a more fantasy-esque, magical feel.`
+- 1309 **T**: `composition, there in it is brittle` → `composition; therein it is brittle`
+- 1309 **A**: `difference in green material of tier` → `difference in the green material of tier`
+- 1311 **T**: `green-hued shell, is the green stone` → `green-hued shell is the green stone`
+- 1313 **T**: `either of sides` → `either side`
+- 1315 **G**: `possess design closely similar to appearance` → `possess a design closely similar to the appearance`
+- 1315 **G**: `introduction of stone exterior` → `the introduction of a stone exterior`
+- 1315 **T**: `their creator had ceased_` → `their creator had ceased to exist_`
+- 1321 **G**: `answer for presence of` → `answer for the presence of`
+- 1323 **G**: `makes presence of` → `makes the presence of`
+- 1325 **T**: `Owlites castles` → `Owlite castles`
+- 1325 **T**: `Tortomega a deeply linked` → `Tortomega are deeply linked`
+- 1329 **G**: `and specific type of` → `and a specific type of`
+- 1329 **G**: `within most of castles` → `within most of the castles`
+- 1329 **A**: `Tortomega had skills to construct defenses,` → `Tortomega had the skills to construct defenses,`
+- 1331 **A**: `argued that flying Scarlet Fortress has` → `argued that the flying Scarlet Fortress has`
+- 1333 **G**: `through specific visual hint` → `through a specific visual hint`
+- 1335 **A**: `Application of an eye` → `The application of an eye`
+- 1337 **A**: `Disappearance of Tortomega at some point` → `The disappearance of Tortomega at some point`
+- 1337 **A**: `had happened, same as dragons, remaining` → `had happened, the same as dragons, remaining`
+- 1337 **A**: `compared to relatively distinct sequence of` → `compared to the relatively distinct sequence of`
+- 1337 **A**: `had caused disappearance of Owlites, being` → `had caused the disappearance of Owlites, being`
+- 1337 **A**: ``explanation of Tortomega disappearance: `leading Spiral`` → ``explanation of the Tortomega disappearance: `leading Spiral``
+- 1345 **G**: `present in similar manner` → `present in a similar manner`
+- 1347 **T**: `within the own skydomes` → `within their own skydomes`
+- 1347 **A**: `have the least of many draconic features, as well` → `have the least draconic features, as well`
+- 1349 **T**: `despite [chromalisks](https://wiki.spiralknights.com/Chromalisk), a descendants of drakes, are beasts` → `despite [chromalisks](...), descendants of drakes, being beasts`
+- 1349 **A**: `dragons, under Spiral Order classification system,` → `dragons, under the Spiral Order classification system,`
+- 1351 **T**: `If we to take` → `If we are to take`
+- 1351 **G**: `opposing rest of families` → `opposing the rest of the families`
+- 1351 **T**: `seems to parallel to tortoise` → `seems to parallel tortoises`
+- 1355 **G**: `Given ancient nature` → `Given the ancient nature`
+- 1355 **T**: `into greek mythology narrative, therein they become Cyclops` → `into the Greek mythology narrative, wherein they become Cyclopes`
+- 1355 **T**: `imagery ot titans` → `imagery of titans`
+- 1357 **G**: `attacked by force with` → `attacked by a force with`
+- 1357 **A**: `in time heavenly kingdom was attacked` → `in time the heavenly kingdom was attacked`
+- 1359 **G**: `under control of Owlites` → `under the control of Owlites`
+- 1365 **G**: `goal was of retrieving` → `goal was that of retrieving`
+- 1365 **A**: `would be at the near end of the` → `would be near the end of the`
+- 1367 **A**: `left with the only lead of the` → `left with only the lead of the`
+- 1373 **T**: `Moorcroft Manor possess a few` → `Moorcroft Manor possesses a few`
+- 1373 **A**: `Fiendish design of busts` → `The fiendish design of busts`
+- 1375 **A**: `eyes resemble the most the [Devilite yesmen]` → `eyes resemble most the [Devilite yesmen]`
+- 1376 **T**: `on each side for the status` → `on each side for the statues`
+- 1376 **T**: `[yesmens']` → `[yesmen's]`
+- 1376 **G**: `and upper jaw has 3` → `and the upper jaw has 3`
+- 1376 **A**: `teeth -- central tooth and 2` → `teeth -- a central tooth and 2`
+- 1378 **A**: `allow for identification of those statues` → `allow for the identification of those statues`
+- 1380 **G**: `through idea of` → `through the idea of`
+- 1380 **G**: `In that case being [seraphynx]` → `In that case, the being, [seraphynx]`
+- 1380 **T**: `to seraphynx ability` → `to seraphynx's ability`
+- 1380 **A**: `stone on statue's forehead resembles the` → `stone on the statue's forehead resembles the`
+- 1380 **A**: ``usage of term `dazzling` may further`` → ``usage of the term `dazzling` may further``
+- 1382 **G**: `depict natural physiology` → `depict the natural physiology`
+- 1384 **A**: `had possessed divine aspect similar to` → `had possessed a divine aspect similar to`
+- 1388 **G**: `tall forehead with varying across cultures presence of jewelry` → `a tall forehead, with a presence of jewelry that varies across cultures,`
+- 1388 **G**: `in case of Devilites` → `in the case of Devilites`
+- 1400 **T**: `not contradictive but expansive` → `not contradictory but expansive`
+- 1402 **A**: `present on statues.` → `present on the statues.`
+- 1404 **T**: ``gets a hold of them` [Devilish Drudgery`` → ``gets a hold of them` -- [Devilish Drudgery (separator missing)``
+- 1404 **T**: `This interpretation giants depth` → `This interpretation grants depth`
+- 1406 **G**: `If statues are of Devilites` → `If the statues are of Devilites`
+- 1408 **A**: `this seems as a currently inexplicable` → `this seems like a currently inexplicable`
+- 1410 **T**: `reestablished though Kat Tribe` → `reestablished through Kat Tribe`
+- 1412 **T**: `may be a symbolic of` → `may be symbolic of`
+- 1412 **A**: `timeline as heavenly kingdom would've encountered` → `timeline as the heavenly kingdom would've encountered`
+- 1412 **A**: `order before Valkyrian onslaught into the` → `order before the Valkyrian onslaught into the`
+- 1414 **T**: `This seems as a valid suggestion, one, which` → `This seems a valid suggestion, one which`
+- 1414 **A**: `executors of souls' lifecycle_.` → `executors of the souls' lifecycle_.`
+- 1416 **T**: `is it incorporates` → `as it incorporates`
+- 1416 **A**: `culture and relation between Underworld and` → `culture and the relation between Underworld and`
+- 1422 **T**: `anatomy and physiology reflect in dragons` → `anatomy and physiology reflected in dragons`
+- 1422 **A**: `If statues are of dragons,` → `If the statues are of dragons,`
+- 1424 **A**: `variant of drakon, implying dragons of` → `variant of the drakon, implying dragons of`
+- 1424 **A**: `myth] by corresponding items.` → `myth] by the corresponding items.`
+- 1430 **T**: `what facial features that could've possessed` → `what facial features could they have possessed`
+- 1432 **T**: `in means of characterizing` → `as a means of characterizing`
+- 1432 **A**: `mean that dazzling gem as a` → `mean that the dazzling gem as a`
+- 1434 **A**: ``related to seraphynx: `The ray of`` → ``related to the seraphynx: `The ray of``
+- 1440 **T**: `was build --` → `was built --`
+- 1440 **A**: `Asgard of the Norse mythology was build` → `Asgard of Norse mythology was build`
+- 1440 **A**: `-- with an assistance of giants:` → `-- with the assistance of giants:`
+- 1454 **T**: `Blinding Abyss seem to match` → `Blinding Abyss seems to match`
+- 1454 **G**: `Asgard as home of` → `Asgard as the home of`
+- 1454 **G**: `and frozen over underworld` → `and a frozen-over underworld`
+- 1454 **A**: `cosmology of heavenly kingdom, material realm, and of` → `cosmology of the heavenly kingdom, the material realm, and of`
+- 1460 **T**: `as ones of the most ancient civilization` → `as two of the most ancient civilizations`
+- 1466 **G**: `they have curse-like or` → `they have a curse-like or`
+- 1468 **A**: `depiction of imagery of an eye` → `depiction of the imagery of an eye`
+- 1468 **A**: `designs and stone exterior with overflowing` → `designs and a stone exterior with overflowing`
+- 1468 **A**: `through, potentially, sealing of elemental essences.` → `through, potentially, the sealing of elemental essences.`
+- 1470 **G**: `unknown party's drawn` → `an unknown party's drawn`
+- 1470 **G**: `of hand of Fatima` → `of the hand of Fatima`
+- 1470 **A**: `tied with presence of shadow damage` → `tied with the presence of shadow damage`
+- 1472 **G**: `during creation of lumbers` → `during the creation of lumbers`
+- 1472 **A**: `responsible for engineering of lumbers, while` → `responsible for the engineering of lumbers, while`
+- 1474 **A**: `for such line of reasoning --` → `for such a line of reasoning --`
+- 1480 **T**: `Among the more ambiguous traces` → `One of the more ambiguous traces`
+- 1482 **T**: `similar to zombies, 2 horns` → `similar to zombies, and 2 horns`
+- 1482 **A**: `to be reanimated remains of drakes` → `to be the reanimated remains of drakes`
+- 1484 **G**: `in order for creation myth` → `in order for the creation myth`
+- 1484 **A**: `Due to [creation myth], we would` → `Due to the [creation myth], we would`
+- 1486 **T**: `The act of spirit returning` → `The act of spirits returning`
+- 1486 **T**: `elaborate in the reason, why their dormant up to that moment remnants` → `elaborate on the reason why their remnants, dormant up to that moment,`
+- 1488 **A**: `species and howlitzer's anatomy:` → `species and the howlitzer's anatomy:`
+- 1490 **G**: `along the back of drakon` → `along the back of a drakon`
+- 1494 **T**: `compared to one of dragons or wyverns` → `compared to that of dragons or wyverns`
+- 1494 **T**: `compared to one of dragon` → `compared to those of dragons`
+- 1494 **A**: `may consider general interpretation of drakes` → `may consider the general interpretation of drakes`
+- 1494 **A**: `relation as designs of drake gear` → `relation as the designs of drake gear`
+- 1496 **A**: `As statues and gun puppies` → `As the statues and gun puppies`
+- 1498 **?**: `_drakes to dragons had to be undead` → `_drakes or dragons had to be undead`
+- 1498 **T**: `depiction of dragon for Valkyries` → `depiction of dragons for Valkyries`
+- 1500 **T**: `similar as spookats` → `similar to spookats`
+- 1500 **G**: `at such scale` → `at such a scale`
+- 1500 **A**: `environment within current theory, but at` → `environment within the current theory, but at`
+- 1500 **A**: `related to afterlife, are Devilites of` → `related to the afterlife, are Devilites of`
+- 1500 **A**: `Undercorp and powers of curse. Those` → `Undercorp and the powers of curse. Those`
+- 1510 **G**: `presence of nose horn` → `and the presence of a nose horn`
+- 1510 **T**: `comparison of darkon to dragon and their physical` → `comparison of the drakon to the dragon and their physical`
+- 1512 **A**: `presents us a possibility of aerial` → `presents us with a possibility of aerial`
+- 1514 **G**: `There is death animation` → `There is a death animation`
+- 1514 **T**: `While being a hypothesis, but given short roster` → `While being a hypothesis, given the short roster`
+- 1514 **A**: `knight in the last attempt to` → `knight in a last attempt to`
+- 1516 **T**: `flying howlitzers would inherit` → `and flying howlitzers would inherit`
+- 1516 **A**: `If heavenly kingdom is physically` → `If the heavenly kingdom is physically`
+- 1518 **T**: `makes us to proposes` → `makes us propose`
+- 1518 **A**: `gear and mythical framing of dragons,` → `gear and the mythical framing of dragons,`
+- 1518 **A**: `without cosmic influence onto reality_, preserving that` → `without cosmic influence on reality_, preserving that`
+
+## Chapter V (lines 1526–2424)
+
+- 1530 **A**: `spread through main story and equipment descriptions. Through those` → `spread through the main story and the equipment descriptions. Through those`
+- 1532 **G**: `Isora, them referring` → `Isora, with them referring`
+- 1537 **T**: `ancient, capable of long-distance travel civilization` → `ancient civilization, capable of long-distance travel`
+- 1537 **G**: `presenting not physical appearance` → `presenting not the physical appearance`
+- 1539 **A**: ``There is application of a term `eons` as`` → ``There is the application of the term `eons` as``
+- 1539 **T**: `not referred explicitly by its name:` → `not referred to explicitly by its name:`
+- 1541 **G**: `given context of Spiral Order` → `given the context of Spiral Order`
+- 1542 **G**: `within context of a weapon suggests a presence of organization` → `within the context of a weapon suggests the presence of an organization`
+- 1542 **A**: `item, yet application of this term` → `item, yet the application of this term`
+- 1542 **A**: `of organization. Existence of a saber` → `of organization. The existence of a saber`
+- 1544 **T**: `for energy source due an ongoing` → `for an energy source due to an ongoing`
+- 1544 **T**: `_unburdened by external factors potential_` → `_potential unburdened by external factors_`
+- 1549 **Q**: `Isorian spacefarers` → `Isoran spacefarers`
+- 1551 **T**: `a thousand of years` → `a thousand years`
+- 1551 **A**: `Conventionally, eon is greater than` → `Conventionally, an eon is greater than`
+- 1553 **T**: `_poetically hyperbolizes_` → `_poetically hyperbolize_`
+- 1553 **A**: `in favour of implied expansive Isoran history` → `in favour of the implied expansive Isoran history`
+- 1555 **T**: `will make its major goal` → `will make it its major goal`
+- 1561 **T**: `spacefaring civilization, is unknown` → `spacefaring civilization is unknown (stray comma)`
+- 1561 **G**: `pointing in direction of` → `pointing in the direction of`
+- 1561 **A**: `Further establishment of a` → `The further establishment of a`
+- 1565 **T**: `within confinements of Isora` → `within the confines of Isora`
+- 1565 **A**: `Scales suggest physical presence of dragons,` → `Scales suggest the physical presence of dragons,`
+- 1567 **T**: `or noted upon by them` → `or remarked upon by them`
+- 1567 **T**: `And contrasting to Almire` → `And in contrast to Almire`
+- 1567 **A**: `apart from ever-present imagery of a` → `apart from the ever-present imagery of a`
+- 1569 **T**: `we are offered with a more` → `we are offered a more`
+- 1573 **G**: `This correlation between rarity` → `Due to this correlation between rarity (sentence is broken)`
+- 1577 **T**: `It suggesting a symbolic weight` → `It suggests a symbolic weight`
+- 1581 **A**: `Such naming convention is usually` → `Such a naming convention is usually`
+- 1587 **A**: `` Mail] calls dragon as a `creature of legend,` `` → `` Mail] calls the dragon a `creature of legend,` ``
+- 1588 **T**: `a distinct facing to each other dragon heads` → `distinct dragon heads facing each other,`
+- 1588 **A**: `- Interface of the battle sprite` → `- The interface of the battle sprite`
+- 1590 **T**: `not their architecture, but armor` → `not in their architecture, but in armor`
+- 1592 **T**: `legends of myths` → `legends or myths`
+- 1592 **T**: `through of dragon-like species` → `through dragon-like species`
+- 1592 **T**: `identical to ones of` → `identical to those of`
+- 1592 **G**: `old enough to witness` → `old enough to have witnessed`
+- 1598 **T**: `production of Isorans gear` → `production of Isoran gear`
+- 1598 **T**: `hunted as a reason of their rare presence` → `hunted as a reason for their rare presence`
+- 1598 **A**: `dragons during creation myth, framing the` → `dragons during the creation myth, framing the`
+- 1600 **A**: `Cradle or other planet preceding it.` → `Cradle or another planet preceding it.`
+- 1602 **G**: `perceive rare nature` → `perceive the rare nature`
+- 1602 **G**: `where population of dragons` → `where the population of dragons`
+- 1604 **G**: `appeal to a following idea` → `appeal to the following idea`
+- 1604 **A**: `that point presence of dragons across` → `that point the presence of dragons across`
+- 1604 **A**: `Valkyries being ones to wage war` → `Valkyries being the ones to wage war`
+- 1608 **T**: `similar to one of Gremlins` → `similar to that of Gremlins`
+- 1612 **T**: `forces of nature personalized` → `forces of nature personified`
+- 1612 **A**: `-- wherein presence of dragons on` → `-- wherein the presence of dragons on`
+- 1612 **A**: `spatially from events of Valkyries, while` → `spatially from the events of Valkyries, while`
+- 1614 **T**: `would require to analyze` → `would require us to analyze`
+- 1622 **T**: `from the fact dragons thought to be an extinct two interpretations` → `from the fact dragons are thought to be extinct two interpretations`
+- 1626 **T**: `implies dragon shedding` → `implies dragons shedding`
+- 1628 **T**: `would be at a cause` → `would be the cause`
+- 1630 **T**: `We must be kept in sight as` → `It must be kept in mind that, as`
+- 1632 **T**: `beliefs of that dragons being extinct` → `beliefs that dragons are extinct`
+- 1636 **T**: `for [Padded Armor](https://wiki.spiralknights.com/Padded_Armor) alchemy tree, as grizzly` → `for the Padded Armor alchemy tree, such as grizzly`
+- 1638 **T**: `used in military, of high ranking armors` → `used in military armors of high rank`
+- 1638 **G**: `source of such material` → `the source of such material`
+- 1642 **A**: `- Presence of Dragon Scales` → `- The presence of Dragon Scales`
+- 1642 **A**: `on Cradle, lack of physical presence` → `on Cradle, the lack of physical presence`
+- 1645 **G**: `Large accent on the legend of dragons, we propose,` → `Given the large accent on the legend of dragons, we propose that`
+- 1645 **A**: `from which civilizations of Valkyries and` → `from which the civilizations of Valkyries and`
+- 1651 **T**: `there is an animal-themed naming conventions` → `there are animal-themed naming conventions`
+- 1651 **A**: `conventions across internal structure of the` → `conventions across the internal structure of the`
+- 1653 **T**: `Among them, Viking are` → `Among them, Vikings are`
+- 1653 **G**: `bear same Spiral Order insignia` → `bear the same Spiral Order insignia`
+- 1653 **A**: `due to presence of Raiders. [Raiders]` → `due to the presence of Raiders. [Raiders]`
+- 1657 **T**: `_celtic origin of Spiral Order_` → `_Celtic origin of Spiral Order_`
+- 1657 **G**: `symbol of a spiral is also recognized` → `the symbol of a spiral is also recognized`
+- 1657 **G**: `` between term `firestorm` `` → `` between the term `firestorm` ``
+- 1657 **?**: `shoulder pads for riders` → `shoulder pads for raiders`
+- 1657 **A**: `suggests that _symbol of a spiral` → `suggests that _the symbol of a spiral`
+- 1659 **T**: `cultural image of central to _western european armor prior to 15th century_` → `cultural image central to _Western European armor prior to the 15th century_`
+- 1661 **T**: `allows for a room for` → `allows room for`
+- 1663 **A**: `fantasy context existence of dragons may` → `fantasy context the existence of dragons may`
+- 1663 **A**: `civilization, wherein danger of dragons was` → `civilization, wherein the danger of dragons was`
+- 1669 **T**: `not a lot information` → `not a lot of information`
+- 1669 **T**: `might have be considered` → `might have to be considered`
+- 1669 **T**: `paralleling in than notion` → `paralleling in that notion`
+- 1671 **G**: `to most valuable highest-ranking` → `to the most valuable, highest-ranking`
+- 1671 **T**: `we suggest it existing` → `we suggest it existed`
+- 1671 **T**: `through a vague, as vague as medieval alchemy, recipes` → `through vague, as vague as medieval alchemy, recipes`
+- 1671 **A**: `Despite this, armor's alchemy path remains` → `Despite this, the armor's alchemy path remains`
+- 1675 **G**: `without preestablished, highly technological base` → `without a preestablished, highly technological base`
+- 1675 **A**: `apart from Alchemy Station itself and` → `apart from the Alchemy Station itself and`
+- 1677 **A**: `allows for manufacture of highly advanced` → `allows for the manufacture of highly advanced`
+- 1679 **T**: `those factors seems` → `those factors seem`
+- 1679 **A**: `adapted by application of materials, found` → `adapted by the application of materials, found`
+- 1681 **T**: `Due to convenience of alchemy within this explanation would justify` → `The convenience of alchemy within this explanation would justify`
+- 1683 **T**: `who had introduces it` → `who had introduced it`
+- 1683 **T**: `would not it make` → `would it not make`
+- 1683 **A**: `there are [Mysterious Alchemy Machine] and [Sanctuary Alchemy Machine]. The` → `there are the [Mysterious Alchemy Machine] and the [Sanctuary Alchemy Machine]. The`
+- 1687 **T**: `Alchemy-based approach, while emerged` → `The alchemy-based approach, while it emerged`
+- 1687 **A**: `discussion of placement of some gear` → `discussion of the placement of some gear`
+- 1689 **T**: `are not places chronologically` → `are not placed chronologically`
+- 1689 **A**: `crafting. Such case was presented with [Drake Scale Shield] alchemy` → `crafting. Such a case was presented with the [Drake Scale Shield] alchemy`
+- 1695 **T**: `Shield are known to have energy source` → `Shields are known to have an energy source`
+- 1697 **G**: `Most of shields possess [energy](#energy) symbol` → `Most of the shields possess the [energy](#energy) symbol`
+- 1705 **T**: `For to be present on directly different` → `For those present on distinctly different`
+- 1705 **T**: `Ancient Plated Shield` → `Ancient Plate Shield`
+- 1707 **T**: `belong to Spiral order` → `belong to Spiral Order`
+- 1707 **G**: `as in case of` → `as in the case of`
+- 1707 **G**: `located below neck` → `located below the neck`
+- 1707 **A**: `their technology a _same underlying energy` → `their technology the _same underlying energy`
+- 1707 **A**: `discussed in [introduction of energy], to` → `discussed in [the introduction of energy], to`
+- 1709 **G**: `**notion of Isoran technology` → `the **notion of Isoran technology`
+- 1715 **G**: `while Spiral Order 5-star version` → `while the Spiral Order 5-star version`
+- 1715 **A**: `entities use [Blackened Crest] design and` → `entities use the [Blackened Crest] design and`
+- 1717 **A**: `This seems as a solid enough` → `This seems like a solid enough`
+- 1719 **T**: `unless we are to refer what` → `unless we are to refer to what`
+- 1719 **A**: `recognized in context of [the kingdom` → `recognized in the context of [the kingdom`
+- 1725 **G**: `as old as practice of alchemy` → `as old as the practice of alchemy`
+- 1725 **A**: `can link alchemy of Spiral Order,` → `can link the alchemy of Spiral Order,`
+- 1727 **G**: `inspiration to energy symbol` → `inspiration for the energy symbol`
+- 1727 **T**: `which seem to be fitting` → `which seems to be fitting`
+- 1727 **G**: `and to be one used to depict` → `and to be the one used to depict`
+- 1727 **A**: `key component to gunpowder, which seem` → `key component of gunpowder, which seem`
+- 1727 **A**: `color of energy counter once it` → `color of the energy counter once it`
+- 1727 **A**: `mentioned during [introduction of energy].` → `mentioned during [the introduction of energy].`
+- 1733 **T**: `in terms of adapted for Spiral Order redesigns` → `in terms of redesigns adapted for Spiral Order`
+- 1733 **A**: `shield, while tortodrone's fist becomes a` → `shield, while the tortodrone's fist becomes a`
+- 1735 **T**: `the prior of which` → `the former of which`
+- 1737 **G**: `at armor's belt` → `at the armor's belt`
+- 1737 **T**: `and present only on` → `and is present only on`
+- 1739 **T**: `existing and for 2-star variant` → `existing for the 2-star variant`
+- 1739 **A**: `description of 3-star [Boosted Plate Mail],` → `description of the 3-star [Boosted Plate Mail],`
+- 1739 **A**: `The fact the armor is called` → `The fact that the armor is called`
+- 1745 **G**: `have in possession vials` → `have in their possession vials`
+- 1747 **A**: `announcement of [Wizard Prize Box] information` → `announcement of the [Wizard Prize Box] information`
+- 1747 **A**: `is revealed on Owlite-sourced knowledge behind` → `is revealed about Owlite-sourced knowledge behind`
+- 1749 **T**: `If we take observe` → `If we observe`
+- 1751 **T**: `the result of other knight perishing` → `the result of other knights perishing`
+- 1753 **G**: `Following equipment further links Owlites to theme` → `The following equipment further links Owlites to the theme`
+- 1766 **G**: `as the time had passed of Isorans' presence` → `as the time of Isorans' presence passed`
+- 1766 **A**: `arsenal at _greater pace and skill_` → `arsenal at _a greater pace and skill_`
+- 1772 **T**: `are mentioned a dialogue` → `are mentioned in a dialogue`
+- 1774 **T**: `has property of allowing spirits return to material realm` → `has the property of allowing spirits to return to the material realm`
+- 1779 **T**: `Frozen Souls near Amu-Sol in` → `Frozen Souls are found near Amu-Sol in (sentence has no verb)`
+- 1779 **A**: `transported to material realm being demolished` → `transported to the material realm being demolished`
+- 1786 **T**: `we need understand` → `we need to understand`
+- 1786 **G**: `identify nature of the Void` → `identify the nature of the Void`
+- 1788 **G**: `Underworld and Apocrea, presence of` → `Underworld and Apocrea (by the presence of ...), (sentence is broken)`
+- 1790 **T**: `This relation dependant on` → `This relation, dependent on`
+- 1800 **T**: `change one consuming it, such being black kats` → `change one consuming it, such as black kats`
+- 1800 **T**: `[Lost souls within the Obsidian Nexus]` → `[lost souls within the Obsidian Nexus]`
+- 1800 **T**: `There is quote of` → `There is a quote of`
+- 1800 **A**: `entities of Apocrean realm, and a` → `entities of the Apocrean realm, and a`
+- 1806 **T**: `When discussing of auras` → `When discussing auras`
+- 1806 **A**: `identical to implied metaphysical auras.` → `identical to the implied metaphysical auras.`
+- 1818 **T**: `those archived indeed have the same _similar power` → `those archives indeed have a _similar power`
+- 1820 **A**: `While cursed tome is affected` → `While the cursed tome is affected`
+- 1820 **A**: `instances, and ancient tome remains the` → `instances, and the ancient tome remains the`
+- 1822 **A**: `due to similarity of those magic` → `due to the similarity of those magic`
+- 1828 **G**: ``the term `atman` as the`` → ``the term `atman`, as the (sentence is broken)``
+- 1830 **G**: `This _identified concept` → `This identifies the _concept (sentence has no verb)`
+- 1832 **T**: `it is also here, lost souls,` → `it is also here that lost souls,`
+- 1832 **T**: `are present as series of` → `are presented as a series of`
+- 1834 **G**: `a soul of Isoran` → `a soul of an Isoran`
+- 1834 **T**: `both interaction with realms` → `both interacting with realms`
+- 1834 **G**: `attached to object` → `attached to an object`
+- 1834 **A**: `but only _soul retains sentience_ after death of a physical` → `but only _the soul retains sentience_ after the death of a physical`
+- 1834 **A**: `with Underworld. Aura is attached to` → `with Underworld. The aura is attached to`
+- 1834 **A**: `object, while soul can potentially haunt` → `object, while the soul can potentially haunt`
+- 1838 **A**: `the [Kataclysm], [kingdom of Almire], and` → `the [Kataclysm], [the kingdom of Almire], and`
+- 1846 **A**: `assume that people of Almire possess anatomy and physiology of` → `assume that the people of Almire possess the anatomy and physiology of`
+- 1848 **T**: `We should note of the remaining` → `We should take note of the remaining`
+- 1850 **G**: `Same coffins are located` → `The same coffins are located`
+- 1850 **T**: `with both civilization,` → `with both civilizations,`
+- 1850 **A**: `belong to people of Almire, and` → `belong to the people of Almire, and`
+- 1854 **G**: `aware of concept of graveyards` → `aware of the concept of graveyards`
+- 1854 **T**: `being evident by` → `being evidenced by`
+- 1854 **T**: `seem to be not understand in-depth Underworld` → `seem not to understand the Underworld in depth`
+- 1856 **A**: `in [crypts], presence of zombies as` → `in [crypts], the presence of zombies as`
+- 1856 **A**: `forces comprising legions of Almire suggest` → `forces comprising the legions of Almire suggest`
+- 1862 **T**: `for Almire and Isorans similarity` → `for Almire and Isorans' similarity`
+- 1862 **T**: `this similarity to be as simply explained as a design choice` → `this similarity being simply explained as a design choice`
+- 1862 **A**: `restricted by game's scope, not requiring` → `restricted by the game's scope, not requiring`
+- 1864 **T**: `abstract translucent orbs. We wonder` → `abstract translucent orbs, we wonder`
+- 1864 **A**: `appearance, while souls of Almire possess` → `appearance, while the souls of Almire possess`
+- 1864 **A**: `shared with lost souls of Moorcroft` → `shared with the lost souls of Moorcroft`
+- 1872 **G**: `When phantom is defeated` → `When a phantom is defeated`
+- 1874 **T**: `we must note of Lord Vanaduke's mask` → `we must take note of Lord Vanaduke's mask`
+- 1874 **T**: `in the [according section` → `in the [corresponding section`
+- 1874 **A**: `being of the similar nature, both` → `being of a similar nature, both`
+- 1874 **A**: `Lord Vanaduke]). Nature of Lord Vanaduke's` → `Lord Vanaduke]). The nature of Lord Vanaduke's`
+- 1874 **A**: `due to positioning of themselves as` → `due to the positioning of themselves as`
+- 1876 **T**: `[Shadowplay, overgrown Court` → `[Shadowplay, Overgrown Court`
+- 1881 **A**: `there is existence of [regular lost` → `there is the existence of [regular lost`
+- 1883 **T**: `a one's sentient` → `one's sentient`
+- 1883 **G**: `or allowing of presence` → `or allowing a presence`
+- 1883 **A**: `souls in common understanding, a one's` → `souls in the common understanding, a one's`
+- 1885 **T**: `which satisfied for now` → `which satisfies for now`
+- 1885 **G**: `indistinguishable, but essential element` → `an indistinguishable but essential element`
+- 1885 **T**: `the closer is the soul is located` → `the closer the soul is located`
+- 1885 **T**: `the necessity in aura` → `the necessity of aura`
+- 1885 **T**: `anchors a souls in-place and present moment` → `anchors a soul in place and in the present moment`
+- 1889 **T**: `due to prior's relative nature, rather than an essential across` → `due to the former's relative nature, rather than an essential one across`
+- 1895 **A**: `space of material realm:` → `space of the material realm:`
+- 1901 **G**: `prior to establishment of` → `prior to the establishment of`
+- 1903 **T**: `at face value that being literal` → `at face value as being literal`
+- 1903 **A**: `items reveal more technological side of` → `items reveal a more technological side of`
+- 1905 **T**: `distinctly unique, the are common` → `distinctly unique, there are common`
+- 1905 **A**: `presence of Equinox Prize Box and shared energy symbol, although` → `presence of the Equinox Prize Box and the shared energy symbol, although`
+- 1907 **G**: `between order of old` → `between the Order of old`
+- 1907 **T**: `evolves from the prior` → `evolves from the former`
+- 1913 **A**: `Specifically, in case of the [Celestial` → `Specifically, in the case of the [Celestial`
+- 1923 **T**: `in separation for other gear` → `in separation from other gear`
+- 1923 **T**: `look forward for the motif` → `look for the motif`
+- 1929 **T**: `as no any concept` → `as no other concept`
+- 1929 **A**: `utilized in Isoran military. This must` → `utilized in the Isoran military. This must`
+- 1931 **T**: `as an ornamen` → `as an ornament`
+- 1939 **G**: `prior to time of Spiral Order formation` → `prior to the time of Spiral Order formation`
+- 1939 **A**: `helmet, reflects Spiral Order insignia --` → `helmet, reflects the Spiral Order insignia --`
+- 1948 **A**: `- Presence of [Baleful Aura].` → `- The presence of [Baleful Aura].`
+- 1950 **A**: `aura, yet implications of that are` → `aura, yet the implications of that are`
+- 1952 **A**: `- Drop of [Prismatic Ruinous` → `- The drop of [Prismatic Ruinous`
+- 1954 **G**: `to be a potential source of ruin` → `it to be a potential source of ruin (sentence is broken)`
+- 1954 **A**: `directly ties nature of minerals, its` → `directly ties the nature of minerals, its`
+- 1960 **T**: `yet to understand, whether` → `yet to understand whether`
+- 1962 **A**: `Ur or existence of Underworld in` → `Ur or the existence of Underworld in`
+- 1962 **A**: `Isorans, despite presence of piercing weapons.` → `Isorans, despite the presence of piercing weapons.`
+- 1974 **G**: `Iron Law, latter being` → `Iron Law, the latter being`
+- 1974 **G**: `without a deep at that point analysis` → `without a deep analysis at that point`
+- 1974 **T**: `at the end _prioritizing preservation` → `at the end to _prioritize preservation`
+- 1974 **A**: `back to resiliency of Wardens and` → `back to the resiliency of Wardens and`
+- 1980 **T**: `be twisted in at a such fundamentally` → `be twisted into at such a fundamentally`
+- 1986 **T**: `has an established specialities` → `has established specialities`
+- 1986 **T**: `and Strikes,` → `and Strikers,`
+- 1986 **T**: `as its most capability` → `at its most capable`
+- 1989 **A**: `invisible through technology of Cloaking and` → `invisible through the technology of Cloaking and`
+- 1990 **T**: `abiding to Guardian's Oath` → `abiding by the Guardian's Oath`
+- 1990 **A**: `reminiscent of seraphynx's, shield, named the` → `reminiscent of the seraphynx's, shield, named the`
+- 1996 **T**: `we should to consider` → `we should consider`
+- 1996 **A**: `to consider widespread presence of a` → `to consider the widespread presence of a`
+- 1998 **G**: `not as artistic choice` → `not as an artistic choice`
+- 1998 **A**: `we view imagery of a spiral` → `we view the imagery of a spiral`
+- 1998 **A**: `found in reality of that fictional` → `found in the reality of that fictional`
+- 2000 **G**: `incorporated concept of spiral` → `incorporated the concept of spiral`
+- 2006 **T**: `In latter case of natural emergence` → `In the latter case, natural emergence`
+- 2006 **A**: `spiral on Moon's surface is one` → `spiral on the Moon's surface is one`
+- 2008 **T**: `have spiral patten` → `have a spiral pattern`
+- 2010 **T**: `- Construct, [lumbers]` → `- Constructs, [lumbers]`
+- 2010 **G**: `with spiral pattern on its bark` → `with a spiral pattern on its bark`
+- 2010 **A**: `its bark. Same trees are seen` → `its bark. The same trees are seen`
+- 2012 **A**: `they keep presence of spiral imagery` → `they keep the presence of spiral imagery`
+- 2017 **A**: `- Square spiral pattern is` → `- The square spiral pattern is`
+- 2017 **A**: `observed within designs of [consoles and` → `observed within the designs of [consoles and`
+- 2021 **T**: `placement of brocks` → `placement of bricks`
+- 2023 **T**: `have a unique blocks` → `have unique blocks`
+- 2025 **A**: `used in transmutation of [Starlit Hunting` → `used in the transmutation of [Starlit Hunting`
+- 2027 **T**: `who build the Artifact` → `who built the Artifact`
+- 2027 **T**: `in the [according section](#divine` → `in the [corresponding section](#divine`
+- 2027 **T**: `Cradle an its history` → `Cradle and its history`
+- 2027 **T**: `Core, while is of separate nature, remains, and` → `Core, while it is of a separate nature, remains, and`
+- 2029 **A**: `base of reasoning behind Isoran military to be` → `base of the reasoning behind the Isoran military to be`
+- 2031 **T**: `a more so important aspect` → `an even more important aspect`
+- 2031 **T**: `alien nature of those civilization` → `the alien nature of those civilizations`
+- 2031 **A**: `them through shared acknowledgement of those` → `them through the shared acknowledgement of those`
+- 2033 **G**: `based on idea of` → `based on the idea of`
+- 2033 **T**: `as a celestial body, but a deity` → `as a celestial body, but as a deity`
+- 2033 **T**: `illusive concepts` → `elusive concepts`
+- 2033 **T**: `or a deities` → `or deities`
+- 2033 **A**: `civilizations**, _as sun cross was a` → `civilizations**, _as the sun cross was a`
+- 2033 **A**: `Sun before understanding of the Sun` → `Sun before the understanding of the Sun`
+- 2039 **A**: `narrative of energy search and eventual` → `narrative of the energy search and eventual`
+- 2043 **T**: `Desna and Reckon Rangers` → `Desna and Recon Rangers`
+- 2044 **Q**: `he lead a series` → `he led a series`
+- 2046 **A**: `at least _basic understanding of the` → `at least _a basic understanding of the`
+- 2046 **A**: `elements, without introduction to magic of` → `elements, without the introduction to magic of`
+- 2053 **A**: `comes from more recent Isoran pre-Cradle` → `comes from a more recent Isoran pre-Cradle`
+- 2053 **A**: `past, wherein danger of Morai is` → `past, wherein the danger of Morai is`
+- 2053 **A**: `associated with properties of Morai armor` → `associated with the properties of Morai armor`
+- 2059 **A**: `applied during pre-Cradle exploration, and specifically,` → `applied during the pre-Cradle exploration, and specifically,`
+- 2066 **T**: `is through of as one` → `is thought of as one`
+- 2068 **T**: `as then their hierarchy then would` → `as then their hierarchy would`
+- 2070 **G**: `Could presence of` → `Could the presence of`
+- 2072 **T**: `While the prior is practically true` → `While the former is practically true`
+- 2072 **T**: `response on existence of` → `response to the existence of`
+- 2072 **A**: `look into Isoran understanding of Underworld` → `look into the Isoran understanding of Underworld`
+- 2074 **Q**: `Their finding have become` → `Their findings have become`
+- 2074 **A**: `and specifically mission description of [Whipping` → `and specifically the mission description of [Whipping`
+- 2076 **G**: `Lastly, less complex scenario` → `Lastly, a less complex scenario`
+- 2078 **T**: `spacefaring civilization those sets` → `spacefaring civilization, those sets`
+- 2078 **A**: `proven by existence of Skylark, Morai` → `proven by the existence of Skylark, Morai`
+- 2082 **T**: `if we ever to place` → `if we are ever to place`
+- 2088 **G**: `in attempt to identify` → `in an attempt to identify`
+- 2094 **A**: `Raider equipment of [Raider Prize Box] has` → `The Raider equipment of the [Raider Prize Box] has`
+- 2098 **A**: `- Spiral imagery of [Raider` → `- The spiral imagery of [Raider`
+- 2100 **A**: `Caller] possessing symbol of energy.` → `Caller] possessing the symbol of energy.`
+- 2102 **T**: `resolved it 2 ways` → `resolved in 2 ways`
+- 2104 **T**: `scandinavian cultures` → `Scandinavian cultures`
+- 2104 **A**: `Valkyries] and heavenly kingdom will be` → `Valkyries] and the heavenly kingdom will be`
+- 2105 **T**: `that kingdom Almire corresponds` → `that the kingdom of Almire corresponds to`
+- 2111 **T**: `as the name itself suggest,` → `as the name itself suggests,`
+- 2111 **G**: `also including [firestorm skill]` → `also including the [firestorm skill]`
+- 2115 **G**: `to original three of dragons` → `to the original three of dragons`
+- 2115 **A**: `rare but [prevalent theme of death]` → `rare but [the prevalent theme of death]`
+- 2117 **G**: `weapons have spiral carved` → `weapons have a spiral carved`
+- 2117 **G**: `costumes have spiral on their belt` → `costumes have a spiral on their belt`
+- 2123 **T**: `as noted earlier, sets explicit ambiguity` → `as noted earlier, set explicit ambiguity`
+- 2125 **G**: `belonging to order before` → `belonging to the order before`
+- 2125 **G**: `it bears same emblem` → `it bears the same emblem`
+- 2125 **T**: `one of earlier iteration of` → `one of the earlier iterations of`
+- 2125 **A**: `Order through common symbolism of a` → `Order through the common symbolism of a`
+- 2127 **T**: `In such case Raider would be` → `In such a case, Raiders would be`
+- 2127 **A**: `establishment of firestorm motif. But, apart` → `establishment of the firestorm motif. But, apart`
+- 2129 **A**: `timeline for causal explanation, which also` → `timeline for a causal explanation, which also`
+- 2131 **T**: `a few hundred of years` → `a few hundred years`
+- 2131 **A**: `achieved through presence of Isoran-like equipment` → `achieved through the presence of Isoran-like equipment`
+- 2131 **T**: `that either Morai or Isoran vessel had arrived to Cradle a few` → `that either a Morai or Isoran vessel had arrived on Cradle a few`
+- 2133 **T**: `a few hundred of years` → `a few hundred years`
+- 2133 **A**: `If Isoran or Morai vessel` → `If an Isoran or Morai vessel`
+- 2135 **T**: `it is then might not be` → `it then might not be`
+- 2135 **T**: `their descendant became` → `their descendants became`
+- 2135 **T**: `Isorans did in fact arrive to Cradle and their` → `Isorans did in fact arrive on Cradle and their`
+- 2141 **T**: `When thought of interstellar travel` → `When one thinks of interstellar travel`
+- 2141 **A**: `but, in case of Skylark and` → `but, in the case of Skylark and`
+- 2145 **T**: `Based on [Feron dialogue]` → `Based on [Feron's dialogue]`
+- 2145 **A**: `pillars with distinct presence of Energy` → `pillars with a distinct presence of Energy`
+- 2147 **T**: `over which into cinematic narration` → `over which intro cinematic narration`
+- 2147 **T**: `derived of "to tear,"` → `derived from "to tear,"`
+- 2158 **A**: `([Valiance]) has similar framing of a` → `([Valiance]) has a similar framing of a`
+- 2159 **T**: `has much present spiral imagery` → `has much spiral imagery present`
+- 2159 **A**: `[relation to symbol of a spiral],` → `[relation to the symbol of a spiral],`
+- 2160 **A**: `- Designs of [4 and` → `- The designs of [4 and`
+- 2162 **T**: ``when it faced its end.` [Hazardous Diablo Helm]`` → ``when it faced its end.` -- [Hazardous Diablo Helm] (separator missing)``
+- 2164 **T**: `while associating with the thunder` → `while associating it with thunder`
+- 2166 **T**: `in construction similar materials used` → `in construction similar to materials used`
+- 2166 **A**: `held by clock-like mechanism, in construction` → `held by a clock-like mechanism, in construction`
+- 2168 **T**: `identical to one of [Celestial Shield]` → `identical to that of [Celestial Shield]`
+- 2172 **G**: `as myth-driven counterpart` → `as a myth-driven counterpart`
+- 2174 **A**: `to justify more fantasy-themed weapons, such` → `to justify the more fantasy-themed weapons, such`
+- 2174 **A**: `design of alchemy tree progression, as` → `design of the alchemy tree progression, as`
+- 2174 **A**: `later stage of alchemy tree.` → `later stage of the alchemy tree.`
+- 2176 **T**: `[Divine Avenger](https://wiki.spiralknights.com/Divine_Avenger) which might belong` → `Divine Avenger, might belong (stray "which")`
+- 2176 **T**: `at that same degree` → `to the same degree`
+- 2176 **T**: `curse through its color` → `curse through their color`
+- 2176 **G**: `given complex nature of the sword` → `given the complex nature of the sword`
+- 2176 **A**: `belong through design of glowing lines` → `belong through the design of glowing lines`
+- 2178 **G**: `possess stronger relation` → `possess a stronger relation`
+- 2178 **A**: `contrasts with heavenly kingdom's absent knowledge` → `contrasts with the heavenly kingdom's absent knowledge`
+- 2178 **A**: `Valkyries from earlier period of time` → `Valkyries from an earlier period of time`
+- 2180 **T**: `similar to one of Valkyries` → `similar to that of Valkyries`
+- 2180 **A**: `siege of heavenly kingdom_:` → `siege of the heavenly kingdom_:`
+- 2187 **G**: `to possess element of magic` → `to possess the element of magic`
+- 2187 **A**: `energy attains visible resemblance to the` → `energy attains a visible resemblance to the`
+- 2191 **A**: `well as presence of wings on` → `well as the presence of wings on`
+- 2192 **A**: `of Cradle in the end of rank missions campaign shapes` → `of Cradle at the end of the rank missions campaign shapes`
+- 2193 **A**: `boundary between themes of corresponding handguns,` → `boundary between the themes of corresponding handguns,`
+- 2193 **A**: `while introducing weird-west genre through them,` → `while introducing the weird-west genre through them,`
+- 2195 **T**: `Given those arguments, will adhere` → `Given those arguments, we will adhere`
+- 2197 **G**: `from perspective of a narrative` → `from the perspective of a narrative`
+- 2205 **T**: `as Tortomega. Were knights` → `as Tortomega? Were knights`
+- 2205 **T**: `involved into [the lesser creation Myth]` → `involved in [the lesser creation myth]`
+- 2207 **T**: `we will base of Sun Silver` → `we will base on Sun Silver`
+- 2209 **T**: `on planet preceding Cradle of being captured by Cradle` → `on a planet preceding its capture by Cradle`
+- 2209 **A**: `Armor is distinctly Isoran invention.` → `Armor is a distinctly Isoran invention.`
+- 2211 **A**: ``Knights of old order, an `Order`` → ``Knights of the old order, an `Order``
+- 2212 **G**: `universal to material realm, dragons were of different,` → `universal to the material realm; dragons were of a different,`
+- 2218 **T**: `between similarity of Valkyries and Isorans had to be addressed` → `of the similarity of Valkyries and Isorans has to be addressed`
+- 2218 **A**: `old as heavenly kingdom, they would` → `old as the heavenly kingdom, they would`
+- 2218 **A**: `happened, evident by:` → `happened, evident from:`
+- 2221 **T**: `elemental damage an it was adapted` → `elemental damage and it was adapted`
+- 2221 **A**: `used across entirety of the Order:` → `used across the entirety of the Order:`
+- 2222 **T**: ``a great deal of research` [Phantamos]`` → ``a great deal of research` -- [Phantamos] (separator missing)``
+- 2227 **T**: `being one of a few shields` → `is one of the few shields`
+- 2227 **A**: `- Earlier mentioned [Celestial Shield]` → `- The earlier mentioned [Celestial Shield]`
+- 2229 **?**: `is ever-present as Shadow Steel` → `is as ever-present as Shadow Steel`
+- 2231 **G**: `through its relation to heavens, we suggest it preceding` → `through its relation to heavens, precedes (sentence is broken)`
+- 2235 **T**: `they must have had to be` → `they must have been`
+- 2235 **A**: `least preserving qualities of celestial gear.` → `least preserving the qualities of celestial gear.`
+- 2237 **G**: `By presence of primordial dragons` → `By the presence of primordial dragons`
+- 2239 **T**: `being an extraterrestrial to Cradle species` → `being a species extraterrestrial to Cradle`
+- 2239 **T**: `more advanced than of Almire or of Gremlins` → `more advanced than that of Almire or of Gremlins`
+- 2239 **G**: `Cradle is not Isoran homeworld` → `Cradle is not the Isoran homeworld`
+- 2239 **A**: `we lean to an idea of Isorans` → `we lean towards the idea of Isorans`
+- 2249 **A**: `contrast to previous theme of [lack of damage types],` → `contrast to the previous theme of [the lack of damage types],`
+- 2253 **T**: `We arrive to this conclusion` → `We arrive at this conclusion`
+- 2253 **T**: `seem to be referring to the unknown as one of Clockworks` → `seems to be referring to the unknown of the Clockworks`
+- 2253 **T**: `medieval elements to alchemy tree` → `medieval elements in the alchemy tree`
+- 2253 **A**: `rather than generalized unknown, given aforementioned context. Given presence of medieval elements` → `rather than the generalized unknown, given the aforementioned context. Given the presence of medieval elements`
+- 2255 **G**: `grants it ability to` → `grants it the ability to`
+- 2255 **?**: `repel and resist is the same object` → `repel and resist is from the same object`
+- 2259 **A**: `Gremlins' specialization on elemental damage as` → `Gremlins' specialization in elemental damage as`
+- 2261 **T**: `seems as if both Dark Matter` → `it seems as if both Dark Matter`
+- 2261 **A**: ``there is 2-star [Shade Armor]: `A`` → ``there is the 2-star [Shade Armor]: `A``
+- 2265 **T**: `those description would be` → `those descriptions would be`
+- 2265 **A**: `referring to current application of those` → `referring to the current application of those`
+- 2271 **T**: `it was not only ongoing` → `they were not only ongoing`
+- 2271 **A**: `that during Skylark expedition it was` → `that during the Skylark expedition it was`
+- 2279 **T**: `containing planet or colony of Morai, is colonized` → `containing a planet or colony of Morai, colonized`
+- 2279 **T**: `too far for Isora to siege it` → `too far from Isora to siege it`
+- 2279 **T**: `spacial tunnels` → `spatial tunnels`
+- 2279 **A**: `Current proposal, one that` → `The current proposal, one that`
+- 2279 **A**: `by [Skylark's] identified **usage of tearium` → `by [Skylark's] the identified **usage of tearium`
+- 2281 **G**: `behind lack of energy` → `behind the lack of energy`
+- 2283 **A**: `reason behind Skylark expedition for another` → `reason behind the Skylark expedition for another`
+- 2289 **G**: `type part of setting` → `type part of the setting`
+- 2291 **G**: `witness death of a star` → `witness the death of a star`
+- 2293 **G**: `considering bomb's usage` → `considering the bomb's usage`
+- 2293 **G**: `In case of graviton` → `In the case of graviton`
+- 2293 **A**: `context of graviton nature of the` → `context of the graviton nature of the`
+- 2295 **T**: `tampering with star would` → `tampering with stars would`
+- 2295 **A**: `could render Isoran system potentially uninhabitable,` → `could render the Isoran system potentially uninhabitable,`
+- 2295 **A**: ``also give more literal context to [Stellar Sentinel Suit], `With`` → ``also give a more literal context to the [Stellar Sentinel Suit], `With``
+- 2305 **T**: `for Morai war to erupt, remain` → `for the Morai war to erupt remain`
+- 2305 **A**: `is left, a context of the` → `is left, the context of the`
+- 2305 **A**: `mission and technology of battlepods.` → `mission and the technology of battlepods.`
+- 2311 **T**: `are build in similar manner` → `are built in a similar manner`
+- 2311 **A**: `Depth of [Iron Hulk]` → `The depth of [Iron Hulk]`
+- 2313 **G**: `at the end of Iron Hulk` → `at the end of the Iron Hulk`
+- 2313 **A**: `Bay] and bridge-like room at the` → `Bay] and the bridge-like room at the`
+- 2315 **G**: `uniform of pilots on the bridge` → `the uniform of the pilots on the bridge`
+- 2315 **T**: `spacecraft belong to Isoran or` → `spacecraft belongs to Isorans or`
+- 2319 **T**: `Reckon Rangers` → `Recon Rangers`
+- 2327 **T**: `to search an energy source to assist at war` → `to search for an energy source to assist in the war`
+- 2327 **T**: `in a form of ship` → `in the form of a ship`
+- 2327 **T**: `Iron_Hulk). this latter vessel` → `Iron_Hulk). This latter vessel`
+- 2329 **G**: `moved with its own pace` → `moved at its own pace`
+- 2329 **A**: `lean into more grounded interpretation of such type of interstellar travel,` → `lean into a more grounded interpretation of such a type of interstellar travel,`
+- 2329 **A**: `are leaning to an interpretation, where` → `are leaning towards an interpretation, where`
+- 2333 **G**: `either has crash-landed or was captured` → `either crash-landed or was captured`
+- 2333 **T**: `Given hostile nature of Gremlins, we would suggests` → `Given the hostile nature of Gremlins, we would suggest`
+- 2333 **A**: `was transported at lower depths, or` → `was transported to lower depths, or`
+- 2335 **G**: `Considering sheer amount` → `Considering the sheer amount`
+- 2335 **T**: `as well presence of souls` → `as well as the presence of souls`
+- 2337 **T**: `similar to Deconstruction Zones, is likely` → `similar to Deconstruction Zones is likely`
+- 2343 **T**: `of spirit returning to material realm` → `of spirits returning to the material realm`
+- 2345 **T**: `further detain on` → `further detail on`
+- 2345 **A**: `Such interpretation of the fate of vessel's crew would fit with identification of _all zombies` → `Such an interpretation of the fate of the vessel's crew would fit with the identification of _all zombies`
+- 2347 **T**: `Crew' state would mean` → `The crew's state would mean`
+- 2347 **A**: `undead after initial death, as explored` → `undead after the initial death, as explored`
+- 2349 **G**: `the crew at vessel's bridge` → `the crew at the vessel's bridge`
+- 2349 **T**: `when the ship have arrived` → `when the ship had arrived`
+- 2349 **A**: `reason behind haunting, as the undeath` → `reason behind the haunting, as the undeath`
+- 2349 **A**: `If such scenario had taken place` → `If such a scenario had taken place`
+- 2349 **A**: `perishing in proximity of Cradle would` → `perishing in the proximity of Cradle would`
+- 2349 **A**: `returning to material realm or not` → `returning to the material realm or not`
+- 2351 **G**: `would not explain presence of` → `would not explain the presence of`
+- 2351 **T**: `souls on itself is` → `souls in itself is`
+- 2351 **A**: `tendency of undead and spirits returning,` → `tendency of the undead and spirits returning,`
+- 2351 **A**: `outskirts of Apocrean realm as there` → `outskirts of the Apocrean realm as there`
+- 2351 **A**: `which requires analysis of _Cradle itself` → `which requires the analysis of _Cradle itself`
+- 2353 **A**: `rank missions. Presence of a unique` → `rank missions. The presence of a unique`
+- 2353 **A**: `battlepod within Isoran vessel is unconventional.` → `battlepod within an Isoran vessel is unconventional.`
+- 2355 **G**: `does not explain battlepod itself` → `does not explain the battlepod itself`
+- 2355 **A**: `cables connecting entire location. While they` → `cables connecting the entire location. While they`
+- 2359 **?**: `behind the battlepod, as it was not intended` → `behind the battlepod, as if it was not intended`
+- 2359 **G**: `by vessel's design` → `by the vessel's design`
+- 2361 **T**: `differs from the most` → `differs from most`
+- 2365 **G**: `As mission's name` → `As the mission's name`
+- 2365 **G**: `Given mission's approach to supernatural` → `Given the mission's approach to the supernatural`
+- 2365 **A**: `explanation behind present state of the` → `explanation behind the present state of the`
+- 2369 **T**: `From many phenomenon related` → `From the many phenomena related`
+- 2369 **T**: `as life-animating, could serve as` → `as life-animating, and could serve as`
+- 2369 **G**: `under currently unknown condition` → `under a currently unknown condition`
+- 2371 **G**: `as soul's intent to live on` → `as the soul's intent to live on`
+- 2371 **T**: `or, the souls is forbidden` → `or, the soul is forbidden`
+- 2371 **A**: `spirits returning to material realm and animation of perished entities` → `spirits returning to the material realm and the animation of perished entities`
+- 2371 **A**: `act of returning to material realm as soul's` → `act of returning to the material realm as soul's`
+- 2371 **A**: `of such transition, or, the souls` → `of such a transition, or, the souls`
+- 2371 **A**: `consider such scenario at a planetary` → `consider such a scenario at a planetary`
+- 2373 **G**: `as fall of kingdom of Almire` → `as the fall of the kingdom of Almire`
+- 2373 **T**: `as the cases of Almirian Graveyards` → `as in the cases of Almirian Graveyards`
+- 2373 **A**: `prior to creation of the Core,` → `prior to the creation of the Core,`
+- 2373 **A**: `propose that _nature of undeath is` → `propose that _the nature of undeath is`
+- 2373 **A**: `universal_ while **energy of the Core` → `universal_ while **the energy of the Core`
+- 2373 **A**: `boundary between states of death and` → `boundary between the states of death and`
+- 2377 **T**: `which involved a deeper analysis` → `which involves a deeper analysis`
+- 2377 **A**: `Such interpretation grants depth to` → `Such an interpretation grants depth to`
+- 2377 **A**: `analysis of Kingdom of Almire in` → `analysis of the Kingdom of Almire in`
+- 2385 **A**: `due to lack of any candidates,` → `due to the lack of any candidates,`
+- 2387 **T**: `_other then themselves_` → `_other than themselves_`
+- 2387 **A**: `point to a _presence of a third` → `point to the _presence of a third`
+- 2387 **A**: ``propose that machine's **`THEY` refers to`` → ``propose that the machine's **`THEY` refers to``
+- 2394 **G**: `entity in attempt to mislead` → `entity in an attempt to mislead`
+- 2394 **G**: `behind containment of the vessel` → `behind the containment of the vessel`
+- 2394 **A**: `is plausible, presence of Gremlin technology` → `is plausible, the presence of Gremlin technology`
+- 2400 **A**: `there are lasers of Big Iron battlepod.` → `there are the lasers of the Big Iron battlepod.`
+- 2402 **G**: `indicates presence of the` → `indicates the presence of`
+- 2402 **T**: `which in the prior case` → `which in the former case`
+- 2402 **T**: `their place takes circular set of artilleries` → `their place is taken by a circular set of artillery`
+- 2402 **A**: `are installed into the Roarmulus Twins.` → `are installed in the Roarmulus Twins.`
+- 2402 **A**: `But in case of the battlepod,` → `But in the case of the battlepod,`
+- 2402 **A**: `hidden within battlepod's armor.` → `hidden within the battlepod's armor.`
+- 2404 **T**: `more that a hundred years old` → `more than a hundred years old`
+- 2406 **T**: `due to a sequence of event which` → `due to a sequence of events which`
+- 2406 **T**: `are taken in consideration` → `are taken into consideration`
+- 2406 **A**: `suggested both by internal design and naming` → `suggested both by the internal design and naming`
+- 2409 **A**: `Order and extreme and recent power shift` → `Order and the extreme and recent power shift`
+- 2413 **A**: `Isorans within an aforementioned thought framework` → `Isorans within the aforementioned thought framework`
+- 2415 **T**: `identifying it though prominence` → `identifying it through the prominence`
+- 2415 **A**: `vessel lacks. Spiral Order emblem is not present` → `vessel lacks. The Spiral Order emblem is not present`
+- 2415 **A**: `Raiders and kingdom of Almire _not` → `Raiders and the kingdom of Almire _not`
+- 2417 **G**: `_such scenario_` → `_such a scenario_`
+
+## Chapter VI (lines 2425–4333)
+
+- 2438 **G**: `composing now fractured veiled homeland` → `composing the now fractured veiled homeland`
+- 2438 **A**: `identified by Tortomega stratum of architecture,` → `identified by the Tortomega stratum of architecture,`
+- 2440 **G**: `given name of this chapter` → `given the name of this chapter,`
+- 2440 **A**: `transition into in-depth analysis of Underworld` → `transition into an in-depth analysis of Underworld`
+- 2442 **T**: `Spiral Order need to collect` → `Spiral Order needs to collect`
+- 2444 **A**: `motif and [motif of resiliency] of` → `motif and [the motif of resiliency] of`
+- 2452 **G**: `This circle has same` → `This circle has the same`
+- 2454 **G**: `Circle of the same color` → `A circle of the same color`
+- 2456 **G**: `fiends having in possession working` → `fiends having in their possession working`
+- 2456 **G**: `of different color, currently unknown mineral` → `of different color, of a currently unknown mineral`
+- 2456 **T**: `allow us for vague identification` → `allow us a vague identification`
+- 2462 **T**: `identical to one of encircled tortodrone parts` → `identical to that of the encircled tortodrone parts`
+- 2462 **A**: `pattern of placement of objects within` → `pattern of the placement of objects within`
+- 2474 **A**: `found marching in the end of` → `found marching at the end of`
+- 2474 **A**: `tortodrone depicted at mission's card**. The` → `tortodrone depicted on the mission's card**. The`
+- 2474 **A**: `mainly by presence of:` → `mainly by the presence of:`
+- 2477 **A**: `protruding from top of tortodrones' shells;` → `protruding from the top of the tortodrones' shells;`
+- 2478 **A**: `observed on red enraged tortodrone and` → `observed on the red enraged tortodrone and`
+- 2484 **G**: `identically to Dark Matter mineral, the circles` → `identically to the Dark Matter mineral; the circles`
+- 2484 **A**: `importance of Dark Matter mineral to` → `importance of the Dark Matter mineral to`
+- 2486 **G**: `using different color` → `using a different color`
+- 2490 **A**: `stand with Almirian Codex.` → `stand with the Almirian Codex.`
+- 2491 **T**: `File:SotA-Gameplay_End.png)` → `File:SotA-Gameplay_End.png). (period missing)`
+- 2493 **T**: `spirit wells are located, has a` → `spirit wells are located, which has a`
+- 2493 **T**: `quality of dispelling fire from knight and lifting the curse from nature sprites is identified` → `quality of dispelling fire from a knight and lifting the curse from nature sprites, is identified`
+- 2493 **A**: `- Antechamber of [Charred Court` → `- The antechamber of [Charred Court`
+- 2495 **A**: `Due to consistency of Dark Matter` → `Due to the consistency of Dark Matter`
+- 2497 **T**: `being charged which results` → `being charged, which results`
+- 2499 **G**: `potentially with exception of` → `potentially with the exception of`
+- 2505 **?**: `The ritual circles themselves, including ritual circles,` → `"including ritual circles" repeats the subject; check`
+- 2505 **T**: ``or the pentacles** of `The Key of Solomon the King,` and,`` → ``or the pentacles** of `The Key of Solomon the King,` and``
+- 2505 **Q**: `angels names` → `angels' names`
+- 2509 **Q**: `chaseth away` → `chaseth away (check source: "chaseth")`
+- 2519 **?**: ``King`'s reality become tools`` → `meaning unclear: "in King's reality become tools"`
+- 2521 **A**: `And, in case of Devilites' application` → `And, in the case of Devilites' application`
+- 2521 **A**: `significance of warding quality of those` → `significance of the warding quality of those`
+- 2523 **T**: `if it functionally identical` → `if it is functionally identical`
+- 2525 **T**: `Devilites or Gremlins those are` → `Devilites or Gremlins, those are`
+- 2525 **A**: `- In case of Devilites or` → `- In the case of Devilites or`
+- 2526 **A**: `- For Tortomega narrative, tortodrones themselves.` → `- For the Tortomega narrative, tortodrones themselves.`
+- 2530 **T**: `persists the other, including non-Dark Matter, instances` → `persists, the other, including non-Dark Matter, instances`
+- 2530 **G**: `consider a following narrative` → `consider the following narrative`
+- 2532 **T**: `time periods or epochs, even -- such as` → `time periods or even epochs -- such as`
+- 2532 **A**: `affiliated with Apocrean realm -- does` → `affiliated with the Apocrean realm -- does`
+- 2533 **G**: `Devilites are most consistent faction` → `Devilites are the most consistent faction`
+- 2533 **A**: `which uses powers of those pentacles,` → `which uses the powers of those pentacles,`
+- 2539 **T**: `the pantacles exist` → `the pentacles exist`
+- 2543 **Q**: `without shouldest wish to prepared` → `without ... (garbled quote; check source)`
+- 2551 **Q**: `purpose ot striking terror` → `purpose of striking terror`
+- 2555 **Q**: `(Book 2, sh. IX` → `(Book 2, ch. IX`
+- 2557 **G**: `attains scale of the circles of art` → `attains the scale of the circles of art`
+- 2563 **G**: `are derived from _Hebrew alphabet_` → `are derived from the _Hebrew alphabet_`
+- 2565 **T**: `carved one nowhere else seen sigil` → `carved one sigil seen nowhere else`
+- 2565 **T**: `on corrupted tortodrones' back of the shell` → `on the back of corrupted tortodrones' shells`
+- 2567 **G**: `pictograph of letter Teth` → `the pictograph of the letter Teth`
+- 2567 **T**: `and eventually evolving into` → `which eventually evolved into`
+- 2567 **G**: `In the Key, Early Hebrew` → `In the Key, the Early Hebrew`
+- 2567 **A**: `reminiscent of Hebrew alphabet, we can` → `reminiscent of the Hebrew alphabet, we can`
+- 2567 **A**: `"𐤈" of Phoenician alphabet_ or of` → `"𐤈" of the Phoenician alphabet_ or of`
+- 2567 **A**: `"ט" of early and modern Hebrew alphabet` → `"ט" of the early and modern Hebrew alphabet`
+- 2567 **A**: `Key_, with an addition of several` → `Key_, with the addition of several`
+- 2567 **A**: `systems, notably, _Malachim alphabet_.` → `systems, notably, _the Malachim alphabet_.`
+- 2569 **G**: `letter "teth" became letter` → `the letter "teth" became the letter`
+- 2569 **A**: `Then, from Hebrew alphabet, letter "teth"` → `Then, from the Hebrew alphabet, letter "teth"`
+- 2569 **A**: `"Θ"_ of _Greek alphabet_. Malachim alphabet will be` → `"Θ"_ of _the Greek alphabet_. The Malachim alphabet will be`
+- 2571 **T**: `has resemblance of the symbol` → `has a resemblance to the symbol`
+- 2571 **T**: `the greek alphabet` → `the Greek alphabet`
+- 2571 **A**: `Letter theta in particular` → `The letter theta in particular`
+- 2573 **T**: `letter theta of the symbol of energy might sign` → `the letter theta to the symbol of energy might signal`
+- 2575 **T**: `considering presented by Underworld cultural and occult motifs` → `considering the cultural and occult motifs presented by the Underworld`
+- 2575 **G**: `which possess symbol of energy` → `which possess the symbol of energy`
+- 2575 **A**: `civilizations of material realm, which possess` → `civilizations of the material realm, which possess`
+- 2577 **T**: `Those notions does not explain` → `Those notions do not explain`
+- 2577 **G**: `think of more direct interpretation` → `think of a more direct interpretation`
+- 2577 **G**: `representing theme of tortodrones` → `representing the theme of tortodrones`
+- 2579 **A**: `"teth" across Semitic script and Old Hebrew alphabet is` → `"teth" across the Semitic script and the Old Hebrew alphabet is`
+- 2581 **T**: `on tortodrones nor their relation` → `on tortodrones or their relation`
+- 2581 **?**: `had to be seen here as coincidental most likely` → `has to be seen here as most likely coincidental`
+- 2587 **T**: `we have noted on the capacity of ritual circles to summoning` → `we have noted the capacity of ritual circles for summoning`
+- 2589 **A**: `locations beyond material realm.` → `locations beyond the material realm.`
+- 2591 **T**: `application of ritual circles is seen` → `application of ritual circles seen`
+- 2593 **A**: `- Summoning of Margrel at` → `- The summoning of Margrel at`
+- 2594 **A**: `- Summoning of the Legion` → `- The summoning of the Legion`
+- 2600 **A**: `evidently involved into the process, while` → `evidently involved in the process, while`
+- 2602 **T**: `summon banished to the Underworld trojans` → `summon trojans banished to the Underworld`
+- 2606 **Q**: `devilites are attempting` → `Devilites are attempting`
+- 2606 **Q**: `'Legion or Ur'` → `'Legion of Ur'`
+- 2608 **G**: ``bringing them back,` Devilites had spoken of`` → ``bringing them back,` that Devilites had spoken of``
+- 2608 **A**: `used during mission's events_, potentially being` → `used during the mission's events_, potentially being`
+- 2610 **G**: `whatever original approach was` → `whatever the original approach was`
+- 2610 **T**: `for sealed in Underworld entities_` → `for entities sealed in the Underworld_`
+- 2616 **G**: `with relation to tortodrones` → `with its relation to tortodrones`
+- 2616 **T**: `itself to material realm in _magnitudes more organized scale_` → `itself to the material realm at a _magnitudes more organized scale_`
+- 2616 **?**: `(https://wiki.spiralknights.com/Heart_of_ice)` → `Heart_of_Ice (link case; may break the link)`
+- 2620 **T**: `this act is most likely as implied by` → `this act is most likely, as implied by`
+- 2620 **A**: `compared to summoning of Margrel, but,` → `compared to the summoning of Margrel, but,`
+- 2622 **T**: `is referred in the [mission]` → `is referred to in the [mission]`
+- 2623 **T**: `Underworld and Material realm in the similar manner` → `Underworld and material realm in a similar manner`
+- 2624 **T**: `creating and vague outline` → `creating a vague outline`
+- 2626 **G**: `about internal corporate structure` → `about the internal corporate structure`
+- 2626 **?**: `of **unfamiliar utilized as mundane**` → `sentence break missing before "of **unfamiliar utilized as mundane**"`
+- 2632 **A**: `Moorcroft Manor, black kat Margrel of` → `Moorcroft Manor, the black kat Margrel of`
+- 2632 **A**: `of applying incantation from the [Book` → `of applying the incantation from the [Book`
+- 2634 **T**: `Margrel summoning is characterized` → `Margrel's summoning is characterized`
+- 2640 **T**: `as of currently` → `currently`
+- 2642 **T**: `to be used in means of _summoning from Underworld_ and in means of` → `to be used as a means of _summoning from the Underworld_ and as a means of`
+- 2643 **T**: `such being trojans` → `such as trojans`
+- 2644 **T**: `summon considered sealed entities and requires` → `summon entities considered sealed, and require`
+- 2645 **G**: `not only material realm and Underworld` → `not only the material realm and the Underworld`
+- 2645 **A**: `points of material realm_, as seen` → `points of the material realm_, as seen`
+- 2647 **A**: `Underworld reaching material realm through means` → `Underworld reaching the material realm through means`
+- 2647 **A**: `which utilize metaphysics of that Universe.` → `which utilize the metaphysics of that Universe.`
+- 2647 **A**: `due to existence of this notion` → `due to the existence of this notion`
+- 2647 **A**: `to reach material realm, and, potentially,` → `to reach the material realm, and, potentially,`
+- 2649 **T**: `Whether the case may be` → `Whatever the case may be`
+- 2649 **?**: `used for those means, then` → `used for those ends, then`
+- 2649 **A**: `Underworld reached material realm for the` → `Underworld reached the material realm for the`
+- 2651 **G**: `Given established roster` → `Given the established roster`
+- 2651 **T**: `with exclusion of Valkyries, but, as Valkyries conflict` → `with the exclusion of Valkyries, but, as the Valkyries' conflict`
+- 2653 **A**: `can study in attempt to understand the` → `can study in an attempt to understand the`
+- 2659 **T**: `by other means, other than contact` → `(remove the first "by other means") other than contact`
+- 2659 **A**: `Underworld's influence onto material realm and Tortomega` → `Underworld's influence on the material realm and Tortomega`
+- 2661 **A**: `undeath and nature of shadow damage.` → `undeath and the nature of shadow damage.`
+- 2663 **T**: `important at explaining` → `important in explaining`
+- 2665 **?**: `in a few different ways` → `fine only if intended; "a few technologies ... few different ways"`
+- 2667 **G**: `around existence of Tortomega` → `around the existence of Tortomega`
+- 2667 **G**: `introduced to material realm` → `introduced to the material realm`
+- 2669 **?**: `Whether Tortomega were potentially aware` → `Whether or not Tortomega were aware`
+- 2669 **T**: `an **ornament evil eye**` → `an **ornamental evil eye**`
+- 2669 **T**: `uncharacteristic of _more simple design` → `uncharacteristic of the _simpler design`
+- 2669 **T**: `evil eye_ present of _greavers' helm_` → `evil eye_ present on the _greavers' helm_`
+- 2669 **A**: `aware of power of frenzy or` → `aware of the power of frenzy or`
+- 2669 **A**: `_greavers' helm_. Bomb's design of the` → `_greavers' helm_. The bomb's design of the`
+- 2670 **T**: `to Graviton Bomb it its design` → `to the Graviton Bomb in its design`
+- 2671 **T**: `Material, [Vile Seal](https://wiki.spiralknights.com/Vile_Seal) is utilized` → `A material, [Vile Seal](...), is utilized`
+- 2671 **T**: `many shadow-related equipment` → `much shadow-related equipment`
+- 2671 **T**: `by drop rate and description, to` → `by drop rate and description to`
+- 2671 **A**: `utilized in alchemy of bombs and` → `utilized in the alchemy of bombs and`
+- 2671 **A**: `description, to occult themes of Underworld:` → `description, to the occult themes of Underworld:`
+- 2673 **T**: `in some ways though the naming convention` → `in some ways through the naming convention`
+- 2673 **A**: `rest of technology. As for the` → `rest of the technology. As for the`
+- 2676 **A**: `which have relation to undeath and` → `which have a relation to undeath and`
+- 2687 **A**: `in place, as means of large-scale transportation` → `in place, as a means of large-scale transportation`
+- 2687 **A**: `Underworld and material realm with the` → `Underworld and the material realm with the`
+- 2689 **A**: `operations in material realm.` → `operations in the material realm.`
+- 2693 **A**: `and has large amount of gates,` → `and has a large amount of gates,`
+- 2695 **A**: `principles of portals' physics.` → `principles of the portals' physics.`
+- 2701 **G**: `Naming convention of glyphs` → `The naming convention of glyphs`
+- 2701 **T**: `a common motifs and themes` → `common motifs and themes`
+- 2701 **A**: `general through recognition of a common` → `general through the recognition of a common`
+- 2703 **T**: `March of Tortodrones, Ancient Grove` → `March of the Tortodrones, Ancient Grove`
+- 2703 **A**: `functions as power source for the` → `functions as a power source for the`
+- 2709 **T**: `for the missions' description` → `for the missions' descriptions`
+- 2711 **A**: `the inventory fiendish glyphs _are depicted` → `the inventory the fiendish glyphs _are depicted`
+- 2713 **Q**: `essence that left behind` → `essence that is left behind`
+- 2714 **T**: `as it allow to trace` → `as it allows us to trace`
+- 2719 **T**: `not the representation of a burning fire, rather than one including it into` → `not the representation of a burning fire, but rather one including it into`
+- 2719 **A**: `extends into properties of materials, not` → `extends into the properties of materials, not`
+- 2719 **A**: `found in material realm -- **becoming` → `found in the material realm -- **becoming`
+- 2725 **G**: `due to relevancy of minerals` → `due to the relevancy of minerals`
+- 2729 **T**: `relation Luminite` → `relation to Luminite`
+- 2739 **Q**: `Venus over Copper Mercury` → `Venus over Copper; Mercury`
+- 2743 **Q**: `Black is appropriated Jupiter Mars over Red the Sun over Gold` → `punctuation lost in quote; check source`
+- 2743 **Q**: `Blue of Yellow or Citron` → `Blue; the Sun over Yellow or Citron (garbled quote; check source)`
+- 2765 **T**: `The importance of planet` → `The importance of planets`
+- 2769 **Q**: `call Saturnites there are` → `call Saturnites; there are`
+- 2769 **Q**: `Lunar Spirits there are also` → `Lunar Spirits; there are also`
+- 2771 **A**: `guide_ given vague and often contradictory nature` → `guide_ given the vague and often contradictory nature`
+- 2773 **G**: `and fiendish legion of Ur` → `and the fiendish Legion of Ur`
+- 2773 **A**: `which reflect glyphs' specific purpose, given` → `which reflect the glyphs' specific purpose, given`
+- 2779 **G**: `Then there is legion of Ur` → `Then there is the Legion of Ur`
+- 2779 **G**: `presence of Ur name in legion's name` → `presence of the Ur name in the legion's name`
+- 2779 **T**: `Other clue stems` → `Another clue stems`
+- 2779 **T**: `names may mean concepts of qualities` → `names may mean concepts or qualities`
+- 2779 **A**: `Ur being legion's commander, a single` → `Ur being the legion's commander, a single`
+- 2779 **A**: `legion within language of Underworld is` → `legion within the language of Underworld is`
+- 2781 **G**: `we suggest a following interpretation` → `we suggest the following interpretation`
+- 2781 **A**: `account, with addition of popular culture-derived` → `account, with the addition of popular culture-derived`
+- 2781 **A**: `characters, have power to spell entities'` → `characters, have the power to spell entities'`
+- 2781 **A**: `deities, as colloquial understanding of those` → `deities, as the colloquial understanding of those`
+- 2783 **?**: `Both the person with this name may reflect` → `The person with this name may both reflect`
+- 2783 **A**: `qualities within occult system of themes` → `qualities within the occult system of themes`
+- 2783 **A**: `the name, name of the legion,` → `the name, the name of the legion,`
+- 2789 **G**: `Then there is application` → `Then there is the application`
+- 2797 **G**: `which suggest existence of` → `which suggest the existence of`
+- 2799 **T**: `but established **their application` → `but establishes **their application`
+- 2803 **T**: `may or may not be the same glyphs may potentially reveal a following` → `may or may not be the same glyphs, we may potentially reveal the following`
+- 2805 **T**: `and the prior are made of` → `and the former are made of`
+- 2805 **G**: `explain the logic behind **power source` → `explain the logic behind the **power source`
+- 2807 **T**: `as an external conduits` → `as external conduits`
+- 2807 **A**: `glyphs' application, close relation to souls` → `glyphs' application, the close relation to souls`
+- 2807 **A**: `may reveal an existence of a` → `may reveal the existence of a`
+- 2809 **T**: `more complex to ritual circles` → `more complex than ritual circles`
+- 2815 **T**: `could it be that glyphs could also refer` → `could it be that glyphs also refer`
+- 2819 **T**: `also propose of those deities being located` → `also propose that those deities are located`
+- 2821 **G**: `Considering naming convention` → `Considering the naming convention`
+- 2821 **T**: `referred by Morgral'm` → `referred to by Morgral'm`
+- 2821 **A**: `but without deeper linguistic analysis, Vog` → `but without a deeper linguistic analysis, Vog`
+- 2821 **A**: `related to physiology of Devilites --` → `related to the physiology of Devilites --`
+- 2829 **T**: `This requires for _2 gates` → `This requires _2 gates`
+- 2829 **T**: `deduced form the gates' behavior when interacted in` → `deduced from the gates' behavior when interacted with in`
+- 2829 **A**: `connection_ across material realm or the` → `connection_ across the material realm or the`
+- 2831 **T**: `The lager Grim Gates` → `The larger Grim Gates`
+- 2831 **T**: `a much larger gates` → `much larger gates`
+- 2831 **T**: `taken presented variation` → `given the presented variation`
+- 2833 **T**: `When the knight have arrived` → `When the knight has arrived`
+- 2833 **G**: `constructed in similar manner` → `constructed in a similar manner`
+- 2833 **T**: `as it offer a non-conflicting` → `as it offers a non-conflicting`
+- 2833 **A**: `all of earlier instances and similarities,` → `all of the earlier instances and similarities,`
+- 2841 **G**: `when vortex of vortex block` → `when the vortex of a vortex block`
+- 2845 **T**: `on Devilite's side` → `on the Devilites' side`
+- 2845 **A**: `observed_ in [vortex block], which over` → `observed_ in the [vortex block], which over`
+- 2845 **A**: `transforms into much larger, more powerful` → `transforms into a much larger, more powerful`
+- 2847 **G**: `as no established portal, a lack of required technology of stable Grim Gates would allow` → `meaning unclear; sentence is broken`
+- 2849 **A**: `-- during summoning of [Margrel] through` → `-- during the summoning of [Margrel] through`
+- 2851 **G**: `appeared from ritual circle` → `appeared from a ritual circle`
+- 2851 **A**: `followed by scalable solution of Grim` → `followed by the scalable solution of Grim`
+- 2853 **A**: `them in case of malfunction or` → `them in the case of malfunction or`
+- 2855 **A**: `an explanation to vortex block and` → `an explanation for the vortex block and`
+- 2855 **A**: `-- as **vortex block and Graviton Bomb` → `-- as **the vortex block and Graviton Bomb`
+- 2855 **A**: `resulting from improper closure of a` → `resulting from the improper closure of a`
+- 2857 **G**: `note presence of curse` → `note the presence of curse`
+- 2857 **G**: `given more violent nature` → `given the more violent nature`
+- 2857 **T**: `wherein this even took place` → `wherein this event took place`
+- 2857 **A**: `associated with dark-pink color scheme and connection to Underworld. And,` → `associated with the dark-pink color scheme and the connection to Underworld. And,`
+- 2857 **A**: `we propose existence of a distinct` → `we propose the existence of a distinct`
+- 2857 **A**: `areas of material realm, wherein this` → `areas of the material realm, wherein this`
+- 2857 **A**: `curse in material realm through the` → `curse in the material realm through the`
+- 2863 **G**: `pink hue is manifestation of curse` → `pink hue is a manifestation of curse`
+- 2863 **A**: `collapse] releases pink hue into the` → `collapse] releases a pink hue into the`
+- 2863 **A**: `linked to material realm. Now we` → `linked to the material realm. Now we`
+- 2865 **T**: `its own effects onto the region` → `its own effects on the region`
+- 2865 **A**: `wildlife, most evident by the presence of` → `wildlife, most evident from the presence of`
+- 2865 **A**: `Wildwoods and later introduction of the` → `Wildwoods and the later introduction of the`
+- 2867 **T**: `will serve here the first most distinct` → `will serve here as the first, most distinct`
+- 2867 **A**: `creatures of material realm not by` → `creatures of the material realm not by`
+- 2867 **A**: `to analyze nature of Snarbolax in` → `to analyze the nature of Snarbolax in`
+- 2869 **A**: `focus on _dangers of sighting or` → `focus on _the dangers of sighting or`
+- 2869 **A**: `death_ during knights' passthrough of the` → `death_ during the knights' passthrough of the`
+- 2873 **T**: `3-color pattern one of which` → `3-color pattern, one of which`
+- 2873 **A**: `Dispelled invincibility or stunned state` → `The dispelled invincibility or stunned state`
+- 2875 **G**: `is of color belonging to beast's` → `is of the color belonging to the beast's`
+- 2877 **T**: ``closely is dangerous,` although`` → ``closely is dangerous.` Although``
+- 2877 **G**: `context of next few items` → `context of the next few items`
+- 2877 **A**: `will gain larger connotation in the` → `will gain a larger connotation in the`
+- 2878 **T**: `The prior specifies` → `The former specifies`
+- 2878 **T**: `its pervious upgrades` → `its previous upgrades`
+- 2878 **A**: `relevancy and blade's darkened appearance compared` → `relevancy and the blade's darkened appearance compared`
+- 2881 **G**: `apparitions of wolver in case of` → `apparitions of a wolver in the case of`
+- 2883 **G**: `has color scheme of` → `has the color scheme of`
+- 2885 **T**: `Snarbolax's dispelled of its shadowy nature appearances` → `Snarbolax's appearance when dispelled of its shadowy nature`
+- 2886 **T**: ``in a stunned state` [Replica Natural`` → ``in a stunned state` -- [Replica Natural (separator missing)``
+- 2887 **T**: ``claws that catch` [Replica Shadowy`` → ``claws that catch` -- [Replica Shadowy (separator missing)``
+- 2891 **A**: `detonation summons ghostly apparition of Snarbolax,` → `detonation summons a ghostly apparition of Snarbolax,`
+- 2892 **Q**: `its said the beast` → `it's said the beast`
+- 2893 **T**: `Dark [Thorn Shield](https://wiki.spiralknights.com/Dark_Thorn_Shield) plain specifies` → `[Dark Thorn Shield](...) plainly specifies`
+- 2903 **T**: `given [fiendish Memo]` → `given the [Fiendish Memo]`
+- 2905 **T**: `[Underworlds' influence]` → `[Underworld's influence]`
+- 2905 **T**: `by a Magma deity and so are` → `by a Magma deity, so are`
+- 2907 **A**: `Placement of the Blinding` → `The placement of the Blinding`
+- 2907 **A**: `paired with frost themes of Blinding` → `paired with the frost themes of Blinding`
+- 2909 **G**: `metaphysics of not the single realm` → `metaphysics of not a single realm`
+- 2911 **G**: `was reaching bottom of the World` → `was reaching the bottom of the World`
+- 2917 **A**: ``howl,` and mention of souls, `a`` → ``howl,` and the mention of souls, `a``
+- 2917 **A**: `characteristics imply relation to Underworld, as` → `characteristics imply a relation to Underworld, as`
+- 2919 **A**: `argument towards intrinsic connection between Snarbolax` → `argument towards an intrinsic connection between Snarbolax`
+- 2922 **T**: `as does not decay` → `as it does not decay`
+- 2922 **Q**: `Its perfect for creating` → `It's perfect for creating`
+- 2924 **A**: `death_ by a presence of lingering life` → `death_ by the presence of lingering life`
+- 2926 **T**: `how it was achieved?` → `how was it achieved?`
+- 2928 **T**: `discussed earlier have a characteristic` → `discussed earlier, have a characteristic`
+- 2928 **G**: `when portal explodes` → `when a portal explodes`
+- 2928 **A**: `appearing in material realm, we offered` → `appearing in the material realm, we offered`
+- 2930 **G**: `as in case of Spiral Knights` → `as in the case of Spiral Knights`
+- 2930 **G**: `after owner's death` → `after the owner's death`
+- 2930 **T**: `potentially, _greatly extending owner's life_` → `potentially, _greatly extends the owner's life_`
+- 2930 **A**: `additions, as in case of [Lord Vanaduke].` → `additions, as in the case of [Lord Vanaduke].`
+- 2932 **G**: `by tortodrone mission description` → `by the tortodrone mission description`
+- 2932 **A**: `influence on material realm wildlife would` → `influence on the material realm wildlife would`
+- 2936 **G**: `shift of alchemy tree` → `shift of the alchemy tree`
+- 2936 **T**: `what we suggest to be` → `which we suggest to be`
+- 2936 **A**: `also explain general thematic shift of` → `also explain the general thematic shift of`
+- 2936 **A**: `Snarbolax gear. Last 2 tiers of equipment` → `Snarbolax gear. The last 2 tiers of equipment`
+- 2936 **A**: `themed around shadowy Snarbolax, while 2` → `themed around the shadowy Snarbolax, while 2`
+- 2936 **A**: `attributed to natural Snarbolax, what we` → `attributed to the natural Snarbolax, what we`
+- 2938 **T**: `if not exact themes reflected in` → `if not exact, themes are reflected in`
+- 2943 **G**: `as different state of being` → `as a different state of being`
+- 2951 **T**: `they related to tortodrones` → `they relate to tortodrones`
+- 2951 **A**: `Gates possess strictly Undercorp-themed design, they` → `Gates possess a strictly Undercorp-themed design, they`
+- 2953 **T**: `had remained and found in` → `had remained and are found in`
+- 2955 **G**: `such items as combination of` → `such items as a combination of`
+- 2957 **T**: `Unless, we consider` → `Unless we consider`
+- 2957 **A**: `same manner as Sanctuary Alchemy Machine offers` → `same manner as the Sanctuary Alchemy Machine offers`
+- 2959 **T**: `are seem to be constructed` → `seem to be constructed`
+- 2959 **A**: `same time, elemental shield and its` → `same time, the elemental shield and its`
+- 2961 **T**: `the materials there used are` → `the materials used there are`
+- 2961 **T**: `they seem be ones` → `they seem to be the ones`
+- 2961 **A**: `relation to beast enemy class. Unless` → `relation to the beast enemy class. Unless`
+- 2963 **G**: `and presence of wolvers in the description might suggest` → `the presence of wolvers in the description might suggest (sentence is broken)`
+- 2963 **A**: `suggest that piercing-resistant variant of the` → `suggest that the piercing-resistant variant of the`
+- 2965 **G**: `in overall context` → `in the overall context`
+- 2965 **T**: `similar to the prior is used` → `similar to the former is used`
+- 2965 **A**: `to extract symbolic value of the` → `to extract the symbolic value of the`
+- 2967 **T**: `further established the role` → `further establish the role`
+- 2967 **A**: `causal within current alchemy-based system.` → `causal within the current alchemy-based system.`
+- 2969 **T**: `characterise Mysterious Alchemy Station furthermore complex` → `characterise the Mysterious Alchemy Machine as even more complex`
+- 2969 **T**: `deepen Spiral Order understanding` → `deepen the Spiral Order's understanding`
+- 2969 **A**: `- In case of special damage` → `- In the case of special damage`
+- 2969 **A**: `established] with progressing application of magic` → `established] with the progressing application of magic`
+- 2971 **A**: ``external to tortodrone, while `hardened tortodrone`` → ``external to the tortodrone, while `hardened tortodrone``
+- 2971 **A**: `Cradle, as ownership of modified states` → `Cradle, as the ownership of modified states`
+- 2973 **A**: `- In case of special damage` → `- In the case of special damage`
+- 2973 **A**: `would imply existence of those tortodrones` → `would imply the existence of those tortodrones`
+- 2973 **A**: `complexities and complex relation between Undercorp` → `complexities and the complex relation between Undercorp`
+- 2973 **A**: `and Tortomega. Rediscovery of those variants` → `and Tortomega. The rediscovery of those variants`
+- 2973 **A**: `explored with kingdom of Almire].` → `explored with the kingdom of Almire].`
+- 2975 **T**: `would allow to attribute both` → `would allow us to attribute both`
+- 2975 **T**: `hardened tortodrones shells` → `hardened tortodrone shells`
+- 2975 **G**: `in game's scope` → `in the game's scope`
+- 2975 **T**: `multiple citadel across` → `multiple citadels across`
+- 2975 **A**: `force during Tortomega extinction. Such interpretation` → `force during the Tortomega extinction. Such interpretation`
+- 2975 **A**: `manner as existence of [multiple citadel across kingdom of Almire] was` → `manner as the existence of [multiple citadel across the kingdom of Almire] was`
+- 2977 **T**: `as one belonging explicitly` → `as ones belonging explicitly`
+- 2977 **A**: `far as current depiction of modified` → `far as the current depiction of modified`
+- 2983 **T**: `equipment has existed` → `equipment existed`
+- 2983 **A**: `even considering transportation of [Everfrost Pillar during events of Heart of` → `even considering the transportation of [Everfrost Pillar during the events of Heart of`
+- 2987 **T**: `makes point on presence of` → `makes a point of the presence of`
+- 2989 **T**: `Clockworks and Wildwood have` → `Clockworks and Wildwoods have`
+- 2989 **T**: `Statue#Heavy_Statue), they will` → `Statue#Heavy_Statue); they will`
+- 2989 **A**: `gather that invention of tortodrones was` → `gather that the invention of tortodrones was`
+- 2989 **A**: `characterized by symbol of an opened` → `characterized by the symbol of an opened`
+- 2989 **A**: `present on tortodrone shell and, more` → `present on the tortodrone shell and, more`
+- 2991 **G**: `built in similar manner` → `built in a similar manner`
+- 2991 **T**: `[Tortomega' stone constructs]` → `[Tortomega's stone constructs]`
+- 2993 **T**: `_When tortodrone is defeated, it turns to,` → `_When a tortodrone is defeated, it turns to stone,`
+- 2993 **A**: `also containing Dark Matter crystal embedded` → `also containing a Dark Matter crystal embedded`
+- 2995 **A**: `Matter and general relation to minerals` → `Matter and the general relation to minerals`
+- 2995 **A**: `one through destruction of the supposed` → `one through the destruction of the supposed`
+- 2997 **T**: `Why tortodrones were manufactured?` → `Why were tortodrones manufactured?`
+- 2997 **A**: `Grove and depth below -- Call` → `Grove and the depth below -- Call`
+- 3003 **G**: `The very fact that dark cities` → `Given the very fact that dark cities (sentence is broken)`
+- 3003 **T**: `unless they they were not` → `unless they were not`
+- 3003 **T**: `either preexisting Undercorp colony, or there are transported` → `either a preexisting Undercorp colony, or they were transported`
+- 3003 **A**: `Clockworks. In case of the cities` → `Clockworks. In the case of the cities`
+- 3009 **T**: `making it expandable` → `making it expendable`
+- 3009 **T**: `and made of stone lacking` → `and are made of stone lacking`
+- 3011 **T**: `Why Undercorp would transport tortodrones?` → `Why would Undercorp transport tortodrones?`
+- 3011 **G**: `to enter material realm` → `to enter the material realm`
+- 3013 **A**: `tempering and arguments in favour of` → `tempering and the arguments in favour of`
+- 3013 **A**: `delve into construction and the anatomy of tortodrones.` → `delve into the construction and anatomy of tortodrones.`
+- 3019 **G**: `At first, the relation` → `First, the relation`
+- 3027 **G**: `on mission card]` → `on the mission card]`
+- 3029 **G**: `top of tortodrone's shell` → `top of the tortodrone's shell`
+- 3031 **A**: `Crimsonite_, evident by innate [aggro aura] of` → `Crimsonite_, evident from the innate [aggro aura] of`
+- 3031 **A**: `concealed by tortodrone's shell. This means` → `concealed by the tortodrone's shell. This means`
+- 3033 **T**: `being latter powered` → `being later powered`
+- 3033 **A**: `serve as tortodrone's engine, as they` → `serve as the tortodrone's engine, as they`
+- 3033 **A**: `device providing aggro aura of red` → `device providing the aggro aura of red`
+- 3033 **A**: `_other than more magical_ [Crest of` → `_other than the more magical_ [Crest of`
+- 3033 **A**: `missiles are weaponized unloading mechanism of` → `missiles are a weaponized unloading mechanism of`
+- 3035 **T**: `Crimsonite is one mineral fed to` → `Crimsonite is one of the minerals fed to`
+- 3035 **A**: `Core into an image of [dragons` → `Core into the image of [dragons`
+- 3035 **A**: `And, as tortodrone's arm cannon, the` → `And, as the tortodrone's arm cannon, the`
+- 3035 **A**: `Crimsonite crystals, same as how Dark` → `Crimsonite crystals, the same as how Dark`
+- 3037 **T**: `Both linking to a concept of heaven` → `Both link to a concept of heaven`
+- 3037 **A**: `connection to heavens and a possible` → `connection to the heavens and a possible`
+- 3037 **A**: `Valkyries of heavenly kingdom. It is` → `Valkyries of the heavenly kingdom. It is`
+- 3043 **A**: `- Imagery of opened portals` → `- The imagery of opened portals`
+- 3043 **A**: `vials and Dark Matter ritual circle.` → `vials and a Dark Matter ritual circle.`
+- 3044 **T**: `Several location of` → `Several locations of`
+- 3046 **T**: `to power tortodrone same as` → `to power tortodrones the same as`
+- 3046 **A**: `characteristic of aggro aura.` → `characteristic of the aggro aura.`
+- 3048 **T**: `Across fiend sigils covering the shell all sigils,` → `Across all fiend sigils covering the shell,`
+- 3050 **T**: `as Dark Matter as reminisced of real world` → `as Dark Matter is reminiscent of the real-world`
+- 3050 **T**: `than Isorans were very likely` → `then Isorans were very likely`
+- 3052 **T**: `present in across Clockworks` → `present across Clockworks`
+- 3052 **A**: `and through modification of tortodrones, remade` → `and through the modification of tortodrones, remade`
+- 3052 **A**: `process required capture of a tortodrone` → `process required the capture of a tortodrone`
+- 3054 **A**: `located in proximity of it geographically` → `located in the proximity of it geographically`
+- 3054 **A**: `landmass comprising Tortomega region of habitation,` → `landmass comprising the Tortomega region of habitation,`
+- 3060 **T**: `on the Clockwork gates and descriptions` → `on the Clockwork gates and in descriptions`
+- 3060 **T**: `depicting those titans serve _the titan gates_` → `depicting those titans is served by _the titan gates_`
+- 3062 **G**: `of familiar shape` → `of the familiar shape`
+- 3064 **A**: `seems to us as the most detailed` → `seems to us like the most detailed`
+- 3064 **A**: `beings affiliated to Underworld, as there` → `beings affiliated with Underworld, as there`
+- 3068 **T**: `_ornament evil eye_` → `an _ornamental evil eye_`
+- 3068 **A**: `presence of evil eye in its` → `presence of the evil eye in its`
+- 3074 **A**: `Fomorians -- malevolent civilization from the` → `Fomorians -- a malevolent civilization from the`
+- 3074 **A**: `Fomorians embody forces of chaos and` → `Fomorians embody the forces of chaos and`
+- 3074 **A**: `war with pantheon of deities named` → `war with the pantheon of deities named`
+- 3076 **G**: `Fomorians were ones ruling` → `Fomorians were the ones ruling`
+- 3078 **T**: `depicted as cyclops**` → `depicted as cyclopes**`
+- 3084 **T**: `allows minerals be used` → `allows minerals to be used`
+- 3090 **G**: `Luminite has relation to` → `Luminite has a relation to`
+- 3090 **A**: `name as derivative of _lumen_, a` → `name as a derivative of _lumen_, a`
+- 3094 **A**: `resolved through later described tendency of` → `resolved through the later described tendency of`
+- 3096 **A**: `used in recipe of the [Omega` → `used in the recipe of the [Omega`
+- 3097 **A**: `corrupted tortodrone. Tortodrone uses Crimsonite projectiles` → `corrupted tortodrone. The tortodrone uses Crimsonite projectiles`
+- 3098 **T**: `the proposed here nature of minerals` → `the nature of minerals proposed here`
+- 3098 **A**: `covered in [case of Arkus] and` → `covered in [the case of Arkus] and`
+- 3102 **T**: `through items' description` → `through items' descriptions`
+- 3102 **T**: `posses an internal charge` → `possess an internal charge`
+- 3110 **A**: `narrative of danger mission [Heart of Ice]` → `narrative of the danger mission [Heart of Ice]`
+- 3115 **A**: `within Amu-Sol, appearance of Everfrost is` → `within Amu-Sol, the appearance of Everfrost is`
+- 3115 **A**: `study of effects of Everfrost.` → `study of the effects of Everfrost.`
+- 3120 **T**: `More similarities to minerals and Everfrost` → `More similarities between minerals and Everfrost`
+- 3121 **T**: `shatters identical to` → `shatters identically to`
+- 3123 **G**: `Everfrost had become essential` → `Everfrost have become essential (fix question word order)`
+- 3123 **A**: `found through identification of Maulos as` → `found through the identification of Maulos as`
+- 3125 **T**: `Everfrost and Dark Matter identical in` → `Everfrost and Dark Matter are identical in`
+- 3125 **A**: `effect on species of trojans, or` → `effect on the species of trojans, or`
+- 3125 **A**: `physiology creates means of identifying Everfrost` → `physiology creates a means of identifying Everfrost`
+- 3131 **T**: `establishment as an important for Underworld mineral` → `establishment as an important mineral for Underworld`
+- 3137 **T**: `souls imprisoned in Everfrost does not` → `souls imprisoned in Everfrost do not`
+- 3137 **T**: `life-cycle of a souls` → `life-cycle of a soul`
+- 3137 **A**: `eternal in most colloquial understanding, but` → `eternal in the most colloquial understanding, but`
+- 3139 **T**: `inherent to their state, is unknown` → `inherent to their state is unknown`
+- 3139 **A**: `related to Apocrean narrative.` → `related to the Apocrean narrative.`
+- 3141 **G**: `it is more vague mineral` → `it is a more vague mineral`
+- 3141 **T**: `in its name as a _Dark Matter_` → `in its name as _Dark Matter_`
+- 3141 **T**: `In regards to Dark Matter,` → `In regard to Dark Matter,`
+- 3141 **A**: `contrary to more established naming convention` → `contrary to the more established naming convention`
+- 3141 **A**: `relation to fuel of Grim Gates` → `relation to the fuel of Grim Gates`
+- 3143 **A**: `Yet, despite framing of Dark Matter` → `Yet, despite the framing of Dark Matter`
+- 3143 **A**: `same time Dark Matter mineral is` → `same time the Dark Matter mineral is`
+- 3143 **A**: `source for [maskeraith] battle sprite, making` → `source for the [maskeraith] battle sprite, making`
+- 3145 **T**: `each of those sprite has` → `each of those sprites has`
+- 3147 **T**: `as the [Apocrean harvester's ability` → `as in the [Apocrean Harvester's ability`
+- 3147 **A**: `Apocrean realm is the othe` → `The Apocrean realm is the othe`
+- 3149 **T**: `other mineral are used as power source` → `other minerals are used as a power source`
+- 3149 **A**: `source_, as _Apocrean narrative positions souls` → `source_, as _the Apocrean narrative positions souls`
+- 3149 **A**: `be extrapolated into the rest of` → `be extrapolated to the rest of`
+- 3151 **A**: `while providing means of explaining multiple` → `while providing a means of explaining multiple`
+- 3153 **A**: `presented by Apocrean narrative -- **that` → `presented by the Apocrean narrative -- **that`
+- 3165 **T**: `a value derived of their` → `a value derived from their`
+- 3167 **G**: `planets in occult` → `planets in the occult`
+- 3169 **G**: `similar to idea of` → `similar to the idea of`
+- 3171 **T**: `black kats' narrative, is another` → `black kats' narrative, which is another`
+- 3177 **G**: `in order for ritual circle` → `in order for a ritual circle`
+- 3179 **T**: `_Where ritual circle draws its power from?_` → `_Where does a ritual circle draw its power from?_`
+- 3181 **T**: `We have a few evidence` → `We have a few pieces of evidence`
+- 3183 **A**: `- Aforementioned internal charge of` → `- The aforementioned internal charge of`
+- 3184 **G**: `fiendish sigils are ones that` → `fiendish sigils are the ones that`
+- 3184 **G**: `transmutation of Fiendish ID card` → `transmutation of the Fiendish ID card`
+- 3186 **T**: `source of energy, therefore we suggest` → `source of energy, we suggest`
+- 3186 **G**: `tap into power of minerals` → `tap into the power of minerals`
+- 3188 **A**: `will apply aforementioned concept as our` → `will apply the aforementioned concept as our`
+- 3188 **A**: `to interpret observed phenomena across Clockworks.` → `to interpret the observed phenomena across Clockworks.`
+- 3192 **T**: `as Devilite are not required` → `as Devilites are not required`
+- 3192 **A**: `energy in different form is present` → `energy in a different form is present`
+- 3192 **A**: `_glyphs_ -- more [compact, efficient and` → `_glyphs_ -- a more [compact, efficient and`
+- 3198 **G**: `from unknown source` → `from an unknown source`
+- 3198 **T**: `we have arrived to a symbolic` → `we have arrived at a symbolic`
+- 3198 **A**: `addition of Devilite evolution of technology,` → `addition of the Devilite evolution of technology,`
+- 3202 **A**: `utilizes for operation of their weapons,` → `utilizes for the operation of their weapons,`
+- 3234 **T**: `would be not of Rock Salt` → `would not be of Rock Salt`
+- 3236 **G**: `being same as ones in` → `being the same as the ones in`
+- 3236 **A**: `context of the Amu-Sol's setting and ideas` → `context of Amu-Sol's setting and ideas`
+- 3238 **A**: `writings across [Heart of Ice] depths` → `writings across the [Heart of Ice] depths`
+- 3238 **A**: `to inspire electric motif disregarding their` → `to inspire an electric motif disregarding their`
+- 3241 **T**: `those patters are seen` → `those patterns are seen`
+- 3245 **G**: `Due to absence of` → `Due to the absence of`
+- 3247 **A**: `due to ongoing motif of minerals` → `due to the ongoing motif of minerals`
+- 3247 **A**: `we lean to an idea of Everfrost` → `we lean towards the idea of Everfrost`
+- 3249 **A**: `which cause low temperature as they` → `which cause the low temperature as they`
+- 3251 **G**: `is one most reminiscent` → `is the one most reminiscent`
+- 3251 **A**: `lack of electrical motif, its [charge]` → `lack of an electrical motif, its [charge]`
+- 3255 **?**: `([Splinter Bomb](https://wiki.spiralknights.com/Deadly_Splinter_Bomb))` → `label says "Splinter Bomb", link is Deadly Splinter Bomb; check`
+- 3255 **A**: `design of [Rock Salt Bomb], as` → `design of the [Rock Salt Bomb], as`
+- 3255 **A**: `similar to [Deadly Splinter Bomb], which` → `similar to the [Deadly Splinter Bomb], which`
+- 3259 **A**: `hue or [deep blue of Neutralizer],` → `hue or the [deep blue of Neutralizer],`
+- 3261 **A**: `candidate for nature of glow at` → `candidate for the nature of glow at`
+- 3263 **A**: `we consider writings of Amu-Sol to` → `we consider the writings of Amu-Sol to`
+- 3273 **T**: `concept of a souls and energy` → `concept of souls and energy`
+- 3273 **A**: `have proposed a nature of the` → `have proposed the nature of the`
+- 3273 **A**: `relation between properties of minerals and` → `relation between the properties of minerals and`
+- 3281 **T**: `through adjacent to it location` → `through a location adjacent to it`
+- 3285 **A**: `to reduce amount of unidentified minerals,` → `to reduce the amount of unidentified minerals,`
+- 3287 **T**: `given this themes` → `given these themes`
+- 3289 **T**: `If we to take this` → `If we are to take this`
+- 3289 **T**: `and apply to the setting` → `and apply it to the setting`
+- 3289 **G**: `but at significantly lesser scope` → `but at a significantly lesser scope`
+- 3289 **A**: `Underworld and introduction of this technology` → `Underworld and the introduction of this technology`
+- 3289 **A**: `civilizations of material realm.` → `civilizations of the material realm.`
+- 3291 **T**: `includes Apocrean realm ritual circles could` → `includes Apocrean realm, ritual circles could`
+- 3291 **T**: `_The Key of Solomon the King.` → `_The Key of Solomon the King_. (closing underscore missing)`
+- 3291 **A**: `originate from Apocrean realm and only` → `originate from the Apocrean realm and only`
+- 3293 **T**: `one of colloquia means` → `one of colloquial means`
+- 3293 **T**: `reflected in character of` → `reflected in the characters of`
+- 3293 **A**: `spiritual, with inclusion and base of` → `spiritual, with the inclusion and base of`
+- 3295 **A**: `their narratives an **exploration of effects of eldritch reality` → `their narratives that an **exploration of the effects of eldritch reality`
+- 3297 **T**: `In case of Spiral Knights Underworld and primarily Undercorp becomes` → `In the case of Spiral Knights, Underworld and primarily Undercorp become`
+- 3297 **G**: `to smaller degree` → `to a smaller degree`
+- 3297 **G**: `due to nature of the _soul` → `due to the nature of the _soul`
+- 3297 **T**: `mechanics_, will be covered` → `mechanics_, they will be covered`
+- 3299 **A**: `Matter_ throughout aforementioned and yet unexplored` → `Matter_ throughout the aforementioned and yet unexplored`
+- 3305 **G**: `given context of [Departure]` → `given the context of [Departure]`
+- 3307 **A**: `souls and application of Luminite together.` → `souls and the application of Luminite together.`
+- 3309 **T**: `Through Danford Apocrea` → `Through Danford, Apocrea`
+- 3311 **T**: `While the Swarm if not the focus` → `While the Swarm is not the focus`
+- 3311 **T**: `existential threats_ are a shared trait` → `existential threats_ is a shared trait`
+- 3313 **A**: `other than mineral of Core's gold` → `other than the mineral of Core's gold`
+- 3315 **T**: `become an extensions of` → `become an extension of`
+- 3315 **A**: `associated with thematically sun-based mineral, the` → `associated with a thematically sun-based mineral, the`
+- 3317 **T**: `a classic in terms of themes scenario` → `a classic scenario in terms of themes`
+- 3317 **A**: `reframed through a culture of 21st century.` → `reframed through the culture of the 21st century.`
+- 3319 **T**: `` `return this cosmic to its primordial black` `` → `` `return this cosmic play to its primordial black` (word missing in quote) ``
+- 3319 **G**: `from perspective of the living` → `from the perspective of the living`
+- 3319 **A**: `perceived from a perspective of the living or` → `perceived from the perspective of the living or`
+- 3321 **T**: `` `primordial black` while will be analyzed `` → `` `primordial black`, while it will be analyzed ``
+- 3321 **A**: `analyzed from a perspective of an` → `analyzed from the perspective of an`
+- 3327 **T**: `Through the portion consistently` → `Through the portal consistently`
+- 3327 **T**: `Apocrean realm ro be` → `Apocrean realm to be`
+- 3327 **A**: `realms, including material realm, as well` → `realms, including the material realm, as well`
+- 3327 **A**: `depths of Apocrean realm_.` → `depths of the Apocrean realm_.`
+- 3329 **A**: `interpreted both as means of _transportation_ and` → `interpreted both as a means of _transportation_ and`
+- 3333 **A**: `related to _act of protection_ or` → `related to _the act of protection_ or`
+- 3333 **A**: `suggested by the several types of puzzles` → `suggested by several types of puzzles`
+- 3335 **T**: `would allow to hold in-place` → `would allow holding in place`
+- 3335 **A**: `instance of ritual circle being suspended,` → `instance of a ritual circle being suspended,`
+- 3335 **A**: `obelisk, [indicating placement of souls and` → `obelisk, [indicating the placement of souls and`
+- 3335 **A**: `Everfrost and warding nature of ritual` → `Everfrost and the warding nature of ritual`
+- 3335 **A**: `utilized in the manner, which would` → `utilized in a manner, which would`
+- 3337 **T**: `due to other appearance of` → `due to other appearances of`
+- 3337 **T**: `(https://wiki.spiralknights.com/Tome_of_Rage), which contains` → `tomes of rage, which contain`
+- 3337 **A**: `depiction of _Orb of Alchemy with` → `depiction of _the Orb of Alchemy with`
+- 3337 **A**: `tome and general design in mind,` → `tome and the general design in mind,`
+- 3339 **G**: `more importantly, elaborating on` → `more importantly, would elaborate on`
+- 3341 **T**: `magical restrains` → `magical restraints`
+- 3347 **G**: `aware of supernatural aspect of nature of shadow nor elemental` → `aware of the supernatural aspect of the nature of shadow or elemental`
+- 3347 **A**: `Valkyries, and Kingdom of Almire are` → `Valkyries, and the Kingdom of Almire are`
+- 3347 **A**: `don't leave material realm on Cradle,` → `don't leave the material realm on Cradle,`
+- 3349 **T**: `explored through other than Skylark Isoran vessel` → `explored through an Isoran vessel other than the Skylark`
+- 3349 **A**: `candidate for altered metaphysics of Cradle,` → `candidate for the altered metaphysics of Cradle,`
+- 3349 **A**: `return to material realm, but when` → `return to the material realm, but when`
+- 3349 **A**: `on into afterlife being Underworld or` → `on into the afterlife being Underworld or`
+- 3351 **T**: `between states of the living and death` → `between the states of life and death`
+- 3351 **G**: `without Core's presence` → `without the Core's presence`
+- 3351 **A**: `undeath of kingdom of Almire.` → `undeath of the kingdom of Almire.`
+- 3353 **A**: `the living,_ **presence of the Core` → `the living,_ the **presence of the Core`
+- 3353 **A**: `Clockworks and existence of mist energy` → `Clockworks and the existence of mist energy`
+- 3355 **T**: `which, if not unifies, at least` → `which, if it does not unify, at least`
+- 3355 **A**: `similar to a concept of a World Tree --` → `similar to the concept of the World Tree --`
+- 3355 **A**: `-- through presence of Energy, which,` → `-- through the presence of Energy, which,`
+- 3355 **A**: `topology, including presence of Underworld within` → `topology, including the presence of Underworld within`
+- 3357 **A**: `activity and similarity of Everfrost to` → `activity and the similarity of Everfrost to`
+- 3357 **A**: `power from charged state of minerals.` → `power from the charged state of minerals.`
+- 3359 **G**: `charge of mineral is derived` → `charge of a mineral is derived`
+- 3359 **G**: `being form of universal Energy` → `being a form of universal Energy`
+- 3361 **T**: `[nature of an aura and a soul are distinctly separate]` → `[natures of an aura and a soul as distinctly separate]`
+- 3361 **G**: `in material realm being a physical` → `in the material realm being a physical`
+- 3361 **A**: `material realm aura is physical, while` → `material realm the aura is physical, while`
+- 3361 **A**: `stay within material realm or to` → `stay within the material realm or to`
+- 3363 **A**: `Through nature of black kats` → `Through the nature of black kats`
+- 3363 **A**: `proposed that aura, as much as` → `proposed that an aura, as much as`
+- 3363 **A**: `provides it power to exist, and` → `provides it with power to exist, and`
+- 3369 **T**: `all of so far covered kingdoms` → `all of the kingdoms covered so far`
+- 3369 **A**: `framed in a genre of fantasy,` → `framed in the genre of fantasy,`
+- 3369 **A**: `Valkyries of heavenly kingdom, Tortomega as` → `Valkyries of the heavenly kingdom, Tortomega as`
+- 3371 **A**: `and contain aforementioned individual regions. With` → `and contain the aforementioned individual regions. With`
+- 3371 **A**: `rest of megastructure -- Clockworks --` → `rest of the megastructure -- Clockworks --`
+- 3371 **A**: `together under current assumption of being man-made creation -- Gremlins'.` → `together under the current assumption of being a man-made creation -- Gremlins'.`
+- 3373 **T**: `how it would be possible` → `how would it be possible`
+- 3373 **A**: `we consider a possibility of the` → `we consider the possibility of the`
+- 3373 **A**: `Whitespace in unknown physical appearance to` → `Whitespace in an unknown physical appearance to`
+- 3373 **A**: `prior to construction of the Core` → `prior to the construction of the Core`
+- 3373 **A**: `given its effects onto reality, a preexisting` → `given its effects on reality, a preexisting`
+- 3375 **G**: `Could existence of Whitespace` → `Could the existence of Whitespace`
+- 3375 **A**: `Core, given motif of Heavens for` → `Core, given the motif of Heavens for`
+- 3375 **A**: `Valkyries and by magnitudes greater presence` → `Valkyries and the by magnitudes greater presence`
+- 3377 **G**: `As there are only a few signs` → `sentence has no main clause`
+- 3377 **T**: `assuming latter's operation being` → `assuming the latter's operation is`
+- 3377 **A**: `located in proximity of the Core.` → `located in the proximity of the Core.`
+- 3379 **T**: `if those civilization originate` → `if those civilizations originate`
+- 3379 **A**: `plausibly include preemptive existence of this` → `plausibly include the preemptive existence of this`
+- 3379 **A**: `connection with supernatural on modern Cradle,` → `connection with the supernatural on modern Cradle,`
+- 3379 **A**: `precursor to mechanical Cradle.` → `precursor to the mechanical Cradle.`
+- 3383 **T**: `make us to commit to interpretation` → `makes us commit to an interpretation`
+- 3383 **T**: `rather than a unique to Cradle phenomena` → `rather than phenomena unique to Cradle`
+- 3383 **A**: `acknowledged through aforementioned effect of the` → `acknowledged through the aforementioned effect of the`
+- 3385 **A**: `coinciding with console's activation. Through this` → `coinciding with the console's activation. Through this`
+- 3391 **A**: ``Fire` and characteristic presence of Gremlins.`` → ``Fire` and the characteristic presence of Gremlins.``
+- 3391 **A**: `It has architecture of the Scarlet` → `It has the architecture of the Scarlet`
+- 3397 **T**: `molten cavern the citadel resides,` → `molten cavern the citadel resides in,`
+- 3397 **G**: `Citadel became a significant` → `The Citadel became a significant`
+- 3399 **G**: `Same logic can be applied` → `The same logic can be applied`
+- 3399 **G**: `behind throne room` → `behind the throne room`
+- 3399 **T**: `as pipes and search lights` → `such as pipes and search lights`
+- 3399 **A**: `present before [kingdom of Almire had` → `present before [the kingdom of Almire had`
+- 3401 **A**: `by extension, heavenly kingdom, based on` → `by extension, the heavenly kingdom, based on`
+- 3403 **T**: `mechanism edges in radial manner` → `mechanism's edges in a radial manner`
+- 3405 **T**: `consoles were build` → `consoles were built`
+- 3405 **T**: `symbolically significant location were chosen` → `symbolically significant locations were chosen`
+- 3407 **T**: `were to be the reason` → `was to be the reason`
+- 3407 **A**: `overtaken by alien slime family of` → `overtaken by the alien slime family of`
+- 3407 **A**: `for such specific placement?` → `for such a specific placement?`
+- 3409 **A**: `keystone locations to accessing the Core` → `keystone locations for accessing the Core`
+- 3411 **T**: `a concept monarchy` → `a concept of monarchy`
+- 3411 **A**: `myth of Gremlin king Tinkinzar as` → `myth of the Gremlin king Tinkinzar as`
+- 3411 **A**: `allows for identification of an outline` → `allows for the identification of an outline`
+- 3415 **T**: `one of the most ancient civilization to exist during reign` → `one of the most ancient civilizations to exist during the reign`
+- 3415 **T**: `surpassing the prior` → `surpassing the former`
+- 3415 **A**: `is placed into citadel of Almire,` → `is placed in the citadel of Almire,`
+- 3415 **A**: `other within Valkyrian halls of the` → `other within the Valkyrian halls of the`
+- 3417 **T**: `_at some extent_` → `_to some extent_`
+- 3417 **T**: `a shared, consistent with the Artifact design` → `a shared design, consistent with the Artifact`
+- 3417 **T**: `capable to interface with` → `capable of interfacing with`
+- 3417 **A**: `Such scenario would lead the` → `Such a scenario would lead the`
+- 3417 **A**: `measures, evident by consoles' _sophisticated function` → `measures, evident from consoles' _sophisticated function`
+- 3419 **T**: `apart of a surface-level` → `apart from a surface-level`
+- 3419 **T**: `there is no any meaningful` → `there is no meaningful`
+- 3419 **A**: `evidence of such scenario existing at least` → `evidence of such a scenario existing at least`
+- 3419 **A**: `conjunction with creation of the Core` → `conjunction with the creation of the Core`
+- 3421 **T**: `devoid of Owlites Royal Jelly Palace` → `devoid of Owlites, Royal Jelly Palace`
+- 3421 **T**: `narrative states those civilizations,` → `narrative states in which those civilizations,`
+- 3421 **A**: `would have ability to traverse those` → `would have the ability to traverse those`
+- 3423 **T**: `taken our later analysis` → `given our later analysis`
+- 3423 **T**: `That is taking in account` → `That is taking into account`
+- 3423 **A**: `Shadowplay and current proposal, we will` → `Shadowplay and the current proposal, we will`
+- 3423 **A**: `citadel after knights have defeated Lord` → `citadel after the knights have defeated Lord`
+- 3423 **A**: `due to cessation of the primary` → `due to the cessation of the primary`
+- 3423 **A**: `perpetuated by lingering presence of Lord` → `perpetuated by the lingering presence of Lord`
+- 3427 **G**: `had ability to handle` → `had the ability to handle`
+- 3427 **A**: `locations? Within current framework they are,` → `locations? Within the current framework they are,`
+- 3429 **T**: `If the console being installed later` → `If the console was installed later`
+- 3431 **T**: `may seem contradictive` → `may seem contradictory`
+- 3431 **G**: `for presence of such` → `for the presence of such`
+- 3431 **G**: `during reign of both` → `during the reign of both`
+- 3461 **T**: `stems from Underworld, and meant` → `stems from Underworld, and is meant`
+- 3461 **A**: `As far as eye's presence allows, the` → `As far as the eye's presence allows, the`
+- 3461 **A**: `presence across material realm.` → `presence across the material realm.`
+- 3463 **T**: `representative of Underworld, of course and adjacent` → `representative of Underworld, of curse and adjacent`
+- 3465 **G**: `reminiscent of _symbol of a spiral_` → `reminiscent of the _symbol of a spiral_`
+- 3465 **G**: `But, as symbol of a spiral` → `But, as the symbol of a spiral`
+- 3471 **G**: `possess antique eye appearance` → `possesses the antique eye appearance`
+- 3471 **A**: `cultures -- introduction of Underworld and` → `cultures -- the introduction of Underworld and`
+- 3471 **A**: `resulted in integration of fiendish evil` → `resulted in the integration of fiendish evil`
+- 3475 **T**: `Why heavy statues have` → `Why do heavy statues have`
+- 3475 **T**: `essential to it elements, as Devilite ears` → `elements essential to it, such as Devilite ears`
+- 3477 **A**: `to draw _gates' icon with their` → `to draw _the gates' icon with their`
+- 3479 **T**: `[Gorgo](https://wiki.spiralknights.com/Gorgo) are already referred in` → `Gorgos are already referred to in`
+- 3481 **T**: `idea even further the single eye` → `idea even further, the single eye`
+- 3481 **T**: `has the similar feature-rich` → `has a similar feature-rich`
+- 3481 **A**: `one of constructs which directly tap` → `one of the constructs which directly tap`
+- 3483 **A**: `entities with cyclopean motif: [Gremlin elite` → `entities with a cyclopean motif: [Gremlin elite`
+- 3491 **A**: `return into material realm].` → `return into the material realm].`
+- 3493 **T**: `of a souls' need` → `of a soul's need`
+- 3493 **A**: `control over material realm_, as [the` → `control over the material realm_, as [the`
+- 3493 **A**: `realm being manifestation of the aura],` → `realm being a manifestation of the aura],`
+- 3495 **T**: `connection of a souls to` → `connection of a soul to`
+- 3497 **T**: `yet to be understood, the role of souls` → `yet to be understood; the role of souls`
+- 3505 **T**: `with a familiar lightning arcs` → `with familiar lightning arcs`
+- 3507 **G**: `with an exception of the Core` → `with the exception of the Core`
+- 3507 **A**: `design across entirety of Clockworks with` → `design across the entirety of Clockworks with`
+- 3509 **T**: `reacting on presence of` → `reacting to the presence of`
+- 3509 **A**: `Existence of souls, their` → `The existence of souls, their`
+- 3511 **A**: `possibility of direct integration and consideration` → `possibility of the direct integration and consideration`
+- 3513 **A**: `control over megastructure's operation, **reminiscent of` → `control over the megastructure's operation, **reminiscent of`
+- 3515 **A**: `development of megastructure without analyzing Gremlins` → `development of the megastructure without analyzing Gremlins`
+- 3515 **A**: `within such narrative, **the megastructure is` → `within such a narrative, **the megastructure is`
+- 3521 **G**: `proposed existence of` → `proposed the existence of`
+- 3524 **A**: `- Unnamed deity associated with` → `- An unnamed deity associated with`
+- 3525 **A**: `deity of frost, Hail deity, proposed to` → `deity of frost, the Hail deity, proposed to`
+- 3529 **T**: `we have shortly` → `we have briefly`
+- 3529 **A**: `meaning] of trojan legion's name, Legion` → `meaning] of the trojan legion's name, Legion`
+- 3529 **A**: `title within speculative fiendish language.` → `title within a speculative fiendish language.`
+- 3531 **T**: `followed by a Undercorp due to latter's` → `followed by Undercorp due to the latter's`
+- 3531 **A**: `possess knowledge on the goals of` → `possess knowledge of the goals of`
+- 3531 **A**: `expansion into material realm, unless we` → `expansion into the material realm, unless we`
+- 3531 **A**: `contributes to energy-based operation of Underworld,` → `contributes to the energy-based operation of Underworld,`
+- 3533 **A**: `conflict with currently established structure of` → `conflict with the currently established structure of`
+- 3546 **G**: `possess symbol of the eye` → `possess the symbol of the eye`
+- 3546 **G**: `identical to symbol of curse` → `identical to the symbol of curse`
+- 3546 **A**: `gear connects motif of evil eye and armor` → `gear connects the motif of the evil eye and armor`
+- 3548 **G**: `in armor's design` → `in the armor's design`
+- 3550 **T**: `[Gran faust]` → `[Gran Faust]`
+- 3550 **A**: ``Underworld` given context of [graveyards] and`` → ``Underworld` given the context of [graveyards] and``
+- 3552 **T**: `a similar to contoured design` → `a design similar to the contoured one`
+- 3552 **A**: `lines across figure's surface_.` → `lines across the figure's surface_.`
+- 3556 **G**: `characterize nature of curse` → `characterize the nature of curse`
+- 3556 **G**: `variation of symbol of curse` → `variation of the symbol of curse`
+- 3556 **A**: `implied by presence of [Crest of` → `implied by the presence of [Crest of`
+- 3556 **A**: `Curse] within box's item pool, which` → `Curse] within the box's item pool, which`
+- 3556 **A**: `curse of minimalist design with purple circle, reminiscent of` → `curse of a minimalist design with a purple circle, reminiscent of`
+- 3558 **T**: `this rendition fiendish armor` → `this rendition of fiendish armor`
+- 3558 **A**: `reimagining of culture of Ancient Egypt` → `reimagining of the culture of Ancient Egypt`
+- 3560 **T**: `and modern franchises, it is` → `and modern franchises; it is`
+- 3562 **T**: `emphasizes on this act` → `emphasizes this act`
+- 3567 **G**: `figure of imp` → `figure of an imp`
+- 3567 **A**: `responsible for creation of that armor` → `responsible for the creation of that armor`
+- 3567 **A**: `Shadow Steel. Individuality of Nefarious Imp` → `Shadow Steel. The individuality of Nefarious Imp`
+- 3567 **A**: `similarity to description of Arctic Rogue` → `similarity to the description of Arctic Rogue`
+- 3570 **T**: `[Arctic Rogue mail]` → `[Arctic Rogue Mail]`
+- 3572 **T**: `within the narrative Glacial Prize Box` → `within the narrative of the Glacial Prize Box`
+- 3574 **T**: `As Arctic Rogue gear, equipment` → `Like Arctic Rogue gear, equipment`
+- 3574 **A**: `concealing of presence of the wearer` → `concealing of the presence of the wearer`
+- 3579 **G**: `incorporate symbol of specifically curse` → `incorporate the symbol of curse specifically`
+- 3579 **A**: `Through above connection to curse` → `Through the above connection to curse`
+- 3579 **A**: `antagonists behind propagation of Underworld, potentially` → `antagonists behind the propagation of Underworld, potentially`
+- 3579 **A**: `separate from intentions and plot of` → `separate from the intentions and plot of`
+- 3585 **G**: `suggests that Imp is` → `suggests that the Imp is`
+- 3585 **G**: `between occult of Underworld` → `between the occult of Underworld`
+- 3585 **G**: ``specifically as `At the Mountains of Madness`-inspired premise`` → ``specifically as an `At the Mountains of Madness`-inspired premise``
+- 3585 **A**: `around items of [Glacial Prize Box]. The` → `around items of the [Glacial Prize Box]. The`
+- 3585 **A**: `narrative of Glacial Prize Box coupled` → `narrative of the Glacial Prize Box coupled`
+- 3585 **A**: `symbol on armor's belt, allows for` → `symbol on the armor's belt, allows for`
+- 3592 **A**: `As Arctic Rogue design possesses` → `As the Arctic Rogue design possesses`
+- 3592 **A**: `Isoran. Through grouping of Arctic Rogue` → `Isoran. Through the grouping of Arctic Rogue`
+- 3594 **G**: `Given mysterious nature` → `Given the mysterious nature`
+- 3594 **T**: `_At the Mountains Of Madness_` → `_At the Mountains of Madness_`
+- 3594 **A**: `is here lovecraftian narrative starts to` → `is here that the lovecraftian narrative starts to`
+- 3594 **A**: `unfold without direct presentation of Apocrean realm. Given mysterious` → `unfold without the direct presentation of the Apocrean realm. Given mysterious`
+- 3600 **A**: `But, given preexisting narratives, eldritch presence,` → `But, given the preexisting narratives, eldritch presence,`
+- 3600 **A**: `speculate in attempt to link those` → `speculate in an attempt to link those`
+- 3602 **G**: `Event of summoning Maulos` → `The event of summoning Maulos`
+- 3602 **A**: ``traverse into `frozen continent,` while Devilites`` → ``traverse into the `frozen continent,` while Devilites``
+- 3604 **A**: `trojan, yet motivation of a cult surrounding Maulos` → `trojan, yet the motivation of the cult surrounding Maulos`
+- 3604 **A**: `misaligns with goals of Undercorp:` → `misaligns with the goals of Undercorp:`
+- 3610 **T**: `Underworld' presence` → `Underworld's presence`
+- 3610 **A**: `existence with current knowledge of Underworld'` → `existence with the current knowledge of Underworld'`
+- 3614 **A**: `inspired by appearances of **Frozen Throne** from _World of Warcraft_ universe.` → `inspired by the appearances of **the Frozen Throne** from the _World of Warcraft_ universe.`
+- 3616 **A**: `stand-in for Lich King Arthas while` → `stand-in for the Lich King Arthas while`
+- 3616 **A**: `Tower becomes reimagined Frozen Throne. Notably,` → `Tower becomes a reimagined Frozen Throne. Notably,`
+- 3616 **A**: `Throne, while inner glow of Maulos's` → `Throne, while the inner glow of Maulos's`
+- 3618 **T**: `at the bottom or below of colloquial Underworld` → `at the bottom of, or below, the colloquial Underworld`
+- 3618 **T**: `into material realm as trojans` → `into material realm as a trojan`
+- 3620 **T**: `behind Maulos unique physiology` → `behind Maulos's unique physiology`
+- 3620 **A**: `state of ambiguity as [prior discussion on existence of elemental tortodrones], nor immortal nature of perma-frostifurs,` → `state of ambiguity as the [prior discussion on the existence of elemental tortodrones], nor the immortal nature of perma-frostifurs,`
+- 3620 **A**: `top of thematic identification of Blinding` → `top of the thematic identification of Blinding`
+- 3622 **T**: `does not reveal, whether` → `does not reveal whether`
+- 3624 **G**: `into Everfrost-bearing trojan` → `into an Everfrost-bearing trojan`
+- 3624 **T**: `degree of inspiration with the narrative` → `degree of inspiration from the narrative`
+- 3624 **A**: `prior to imprisonment of Legion of` → `prior to the imprisonment of Legion of`
+- 3626 **G**: `supernatural frost and prison for Maulos` → `supernatural frost and a prison for Maulos`
+- 3626 **A**: `as such scenario will:` → `as such a scenario will:`
+- 3628 **A**: `transfigured by introduction, replacement or transformation` → `transfigured by the introduction, replacement or transformation`
+- 3629 **T**: `Explaining Maulos's sudden` → `Explain Maulos's sudden`
+- 3635 **T**: `involved though the design similarities` → `involved through the design similarities`
+- 3635 **A**: `same time, presence of Spiral Knights` → `same time, the presence of Spiral Knights`
+- 3642 **T**: `operation Gelid while is set` → `Operation Gelid, while it is set`
+- 3642 **T**: `from defected knight and acolytes` → `from defected knights and acolytes`
+- 3644 **T**: `makes us to consider him` → `makes us consider him`
+- 3650 **T**: `one of more illusive civilizations` → `one of the more elusive civilizations`
+- 3654 **T**: `with an access to` → `with access to`
+- 3654 **T**: `which pathways eventually` → `whose pathways eventually`
+- 3662 **T**: `vulnerable from the Arcade so it` → `vulnerable from the Arcade, so it`
+- 3662 **A**: `mean that entirety of Haven is` → `mean that the entirety of Haven is`
+- 3664 **T**: `While this a different topic` → `While this is a different topic`
+- 3664 **T**: `the fact of all rotating through the Arcade gates pass through` → `the fact that all gates rotating through the Arcade pass through`
+- 3664 **T**: `sets of depth-fixed Clockwork Terminal.` → `sets of depth-fixed Clockwork Terminals.`
+- 3664 **T**: `later into the analysis` → `later in the analysis`
+- 3666 **T**: `by a _sliding mechanical gates_` → `by _sliding mechanical gates_`
+- 3668 **T**: `Below main entrance to Haven a large chasm` → `Below the main entrance to Haven there is a large chasm`
+- 3674 **A**: `there are Laboratory and Guild Hall.` → `there are the Laboratory and the Guild Hall.`
+- 3676 **G**: `considering size of Haven` → `considering the size of Haven`
+- 3676 **A**: `suggested by complete layout of Guild Hall.` → `suggested by the complete layout of the Guild Hall.`
+- 3678 **G**: `same as one found` → `the same as the one found`
+- 3678 **T**: `as evident by presence of` → `as evidenced by the presence of`
+- 3678 **A**: `briefing room of Spiral Order Headquarters_. The` → `briefing room of the Spiral Order Headquarters_. The`
+- 3678 **A**: `machine], considering Laboratory's location, most possibly` → `machine], considering the Laboratory's location, most possibly`
+- 3684 **A**: `make such guess based on 2` → `make such a guess based on 2`
+- 3687 **A**: `similar to _breached floors of Rescue` → `similar to _the breached floors of Rescue`
+- 3688 **T**: `the place being the forge` → `the place is the forge`
+- 3688 **A**: `pattern, such proposal seems to us as particularly plausible.` → `pattern, such a proposal seems to us to be particularly plausible.`
+- 3694 **T**: `On the west side of Haven bazaar is located` → `On the west side of Haven a bazaar is located`
+- 3694 **T**: `there are likely another, similar to Haven, trade-oriented towns` → `there are likely other, similar to Haven, trade-oriented towns`
+- 3698 **T**: `with canopy of designed with patterns` → `with a canopy designed with patterns`
+- 3698 **T**: `between near buildings' walls` → `between nearby buildings' walls`
+- 3700 **T**: `are built are more ofter white` → `are built is more often white`
+- 3700 **T**: `in a more subtle instances` → `in more subtle instances`
+- 3700 **T**: `metal pipes though its grounds` → `metal pipes through its grounds`
+- 3700 **A**: `Laboratory or auction house on the` → `Laboratory or the auction house on the`
+- 3702 **T**: `_long-sleeved decorated with patterns cloaks_` → `_long-sleeved cloaks decorated with patterns_`
+- 3702 **T**: `have an a backpack` → `have a backpack`
+- 3704 **T**: `Gremlins [Punch](https://wiki.spiralknights.com/Punch) and [Vise](https://wiki.spiralknights.com/Vise), also` → `Gremlins Punch and Vise also (stray comma)`
+- 3704 **A**: `To make accent on masks, Gremlins [Punch] and` → `To make an accent on the masks, Gremlins [Punch] and`
+- 3708 **T**: `instance of revealed to the surface Clockwork depths being` → `instance of Clockwork depths, revealed to the surface, being`
+- 3710 **T**: `lifestyle of Stranger can` → `lifestyle of Strangers can`
+- 3710 **G**: `through arcade and underlying` → `through the Arcade and underlying`
+- 3710 **Q**: `similar to a Ald'ruhn` → `similar to an Ald'ruhn`
+- 3710 **A**: `more matter to its surface, so` → `more matter into its surface, so`
+- 3712 **T**: `a field fo revered arms` → `a field of reversed arms`
+- 3712 **T**: `the fact lost souls to persist there` → `the fact that lost souls persist there`
+- 3712 **A**: `rest of graveyards, as it is` → `rest of the graveyards, as it is`
+- 3714 **T**: `suggesting this being town's center` → `suggesting this is the town's center`
+- 3714 **T**: `as auction house and a community center as central to city's plan` → `with the auction house and a community center central to the city's plan`
+- 3714 **A**: `similar to Haven town square. Collector's` → `similar to the Haven town square. Collector's`
+- 3720 **?**: `wiki.spiralknights.com/Greave)` → `wiki.spiralknights.com/Greaver) (link may be broken)`
+- 3720 **A**: `operations in proximity of Haven, evident by [greaver's outfit] and roster of items, particularly:` → `operations in the proximity of Haven, evident from [greaver's outfit] and the roster of items, particularly:`
+- 3723 **?**: `[Cyclop's Cap]` → `[Cyclops Cap]`
+- 3727 **T**: `a few storages of minerals` → `a few stores of minerals`
+- 3727 **T**: `are carrier across Haven` → `are carried across Haven`
+- 3727 **A**: `Given mine railing in the` → `Given the mine railing in the`
+- 3727 **A**: `by, now, knights of Spiral Order.` → `by, now, the knights of Spiral Order.`
+- 3729 **A**: `manner to Guild Hall and Laboratory` → `manner to the Guild Hall and Laboratory`
+- 3731 **A**: `which incorporate stoney surface landscape above` → `which incorporate a stoney surface landscape above`
+- 3731 **A**: `walls in similar design to the` → `walls in a similar design to the`
+- 3732 **T**: `given its name, and position` → `given their names and positions`
+- 3733 **T**: `identical to one of Firestorm Citadel` → `identical to that of Firestorm Citadel`
+- 3733 **T**: `we a leaning to the idea of this place related to` → `we are leaning to the idea of this place being related to`
+- 3736 **T**: `the mining material themselves` → `the mining materials themselves`
+- 3736 **G**: `reasons for a presence of` → `reasons for the presence of`
+- 3736 **T**: `including _king Krogmo` → `including _King Krogmo`
+- 3744 **T**: `despite them containing energy, to be equal` → `despite them containing energy, are equal`
+- 3744 **T**: `hence arriving to the initial idea` → `hence arriving at the initial idea`
+- 3744 **A**: `the technician left of Vaelyn at` → `the technician to the left of Vaelyn at`
+- 3744 **A**: `As at a current point only` → `As at the current point only`
+- 3746 **A**: `similar to one of [Static Clinger]:` → `similar to the one of [Static Clinger]:`
+- 3748 **T**: `it is through the bribe several` → `it is through the bribe that several`
+- 3748 **T**: `even if their are not seemingly` → `even if they are not seemingly`
+- 3748 **T**: `it reminds of [undead bombies]. Could` → `it reminds us of [undead bombies]. Could`
+- 3754 **A**: `facilities and architecture of Haven:` → `facilities and the architecture of Haven:`
+- 3759 **A**: `civilization_ as most distinct and present avian` → `civilization_ as the most distinct and present avian`
+- 3769 **A**: `[phantoms] of [graveyard], [scarabs], and [Pumpkin` → `[phantoms] of the [graveyard], [scarabs], and [Pumpkin`
+- 3777 **T**: `Through those item and` → `Through those items and`
+- 3777 **G**: `characterized as celebration` → `characterized as a celebration`
+- 3779 **T**: `through it acknowledgement` → `through its acknowledgement`
+- 3779 **T**: `to far greater extent that Isorans` → `to a far greater extent than Isorans`
+- 3779 **A**: `Strangers and festive redecoration of Haven,` → `Strangers and the festive redecoration of Haven,`
+- 3782 **T**: `Not particularly and event` → `Not particularly an event`
+- 3784 **G**: `discussed meaning of` → `discussed the meaning of`
+- 3784 **T**: `they are from Isoran past, and how alchemical meaning is weaved` → `they are from the Isoran past, and alchemical meaning is woven`
+- 3792 **G**: `analyze metaphysical nature` → `analyze the metaphysical nature`
+- 3792 **A**: `nature of Apocrean realm from 2` → `nature of the Apocrean realm from 2`
+- 3794 **A**: `a desire of reversion of existence` → `a desire for the reversion of existence`
+- 3795 **G**: `having significant part` → `having a significant part`
+- 3795 **A**: `understanding of Apocrean realm having significant` → `understanding of the Apocrean realm having significant`
+- 3801 **T**: `arrive to an idea of` → `arrive at the idea of`
+- 3801 **T**: `Those gods do may be seen` → `Those gods may be seen`
+- 3801 **A**: `will discuss Apocrean realm from both` → `will discuss the Apocrean realm from both`
+- 3803 **T**: `both in rituals and physical laws coexist` → `both rituals and physical laws coexist`
+- 3803 **A**: `earlier noted on that in relation to` → `earlier noted that in relation to`
+- 3803 **A**: `emergent from Apocrean realm].` → `emergent from the Apocrean realm].`
+- 3805 **G**: `But, as established this system is, as in Yog-Sothothery, as in Apocrean realm` → `meaning unclear; sentence is garbled`
+- 3807 **A**: `laws of Spiral Knights universe.` → `laws of the Spiral Knights universe.`
+- 3811 **A**: `latter entered material realm, explored in [Arrival of Undercorp],` → `latter entered the material realm, explored in [the Arrival of Undercorp],`
+- 3812 **A**: `to outsource development of projects against` → `to outsource the development of projects against`
+- 3814 **A**: `Apocrean realm, on the oth` → `The Apocrean realm, on the oth`
+- 3816 **A**: `of information of the entities which inhabit Apocrean realm, Apocrea, its` → `of information about the entities which inhabit the Apocrean realm, Apocrea, its`
+- 3828 **T**: `which are kept seal by` → `which are kept sealed by`
+- 3830 **A**: `inspired by _Plateau of Leng_. During` → `inspired by _the Plateau of Leng_. During`
+- 3830 **A**: `exploration of Plateau of Leng, there` → `exploration of the Plateau of Leng, there`
+- 3840 **T**: `across the plateau present not with structures` → `across the plateau presented not with structures`
+- 3840 **A**: `Apocrean harvester, given its` → `The Apocrean harvester, given its`
+- 3842 **T**: `` `In The Mountains of Madness` `` → `` `At the Mountains of Madness` ``
+- 3842 **G**: `alluding to power of the harvester` → `alluding to the power of the harvester`
+- 3842 **A**: `More so, Plateau of Leng is` → `More so, the Plateau of Leng is`
+- 3842 **A**: `located in proximity of material realm by its` → `located in the proximity of the material realm by its`
+- 3842 **A**: `area of influence of the Apocrea through presence of the Shroud.` → `area of the influence of the Apocrea through the presence of the Shroud.`
+- 3844 **T**: `Danford's text are in this genre are, most confidently, _reveal truth` → `Danford's texts in this genre, most confidently, _reveal truth`
+- 3844 **A**: `which at a current point may` → `which at the current point may`
+- 3844 **A**: `own from a perspective of pop-cultural` → `own from the perspective of pop-cultural`
+- 3846 **G**: `one of central elements` → `one of the central elements`
+- 3846 **A**: `details on operational metaphysical principles of` → `details on the operational metaphysical principles of`
+- 3848 **T**: `_In the Mountains Of Madness_` → `_At the Mountains of Madness_`
+- 3848 **G**: `as eldritch entity` → `as an eldritch entity`
+- 3848 **A**: ``as stated per memorandum: `We at`` → ``as stated in the memorandum: `We at``
+- 3850 **T**: `Negation Of Existence` → `Negation of Existence`
+- 3854 **G**: `may be derivation of` → `may be a derivation of`
+- 3854 **A**: `outside of Roman biblical canon, and` → `outside of the Roman biblical canon, and`
+- 3856 **T**: `but, more modern interpretations` → `but more modern interpretations`
+- 3856 **A**: `it. Such interpretation may not coincide with a perspective defined in` → `it. Such an interpretation may not coincide with the perspective defined in`
+- 3857 **G**: `interpret existence of eldritch` → `interpret the existence of eldritch`
+- 3857 **A**: `relation to heavenly kingdom of Valkyries.` → `relation to the heavenly kingdom of Valkyries.`
+- 3862 **T**: `**onе of diversity` → `**one of diversity (the "е" is a Cyrillic letter)`
+- 3862 **A**: `As far as current analysis allows, we` → `As far as the current analysis allows, we`
+- 3864 **Q**: `BEGIN TO FADE. HOLD DEARLY THIS FIRE IN YOU` → `sentence is duplicated in the quote; check source`
+- 3864 **A**: `propose such character behind [Echo Stones],` → `propose such a character behind [Echo Stones],`
+- 3864 **A**: `power through characteristic of the Swarm` → `power through the characteristic of the Swarm`
+- 3866 **G**: `to greater extent instead` → `to a greater extent instead`
+- 3866 **A**: `now in context of Apocrea's analysis,` → `now in the context of Apocrea's analysis,`
+- 3866 **A**: `both through fog's shape and 2-dimensional` → `both through the fog's shape and 2-dimensional`
+- 3866 **A**: `compared to environment of the Core.` → `compared to the environment of the Core.`
+- 3868 **A**: `identified within character of the Swarm` → `identified within the character of the Swarm`
+- 3868 **A**: ``as per quote: `WHAT IT WAS`` → ``as per the quote: `WHAT IT WAS``
+- 3868 **A**: `which, given context of an entity` → `which, given the context of an entity`
+- 3868 **A**: `and both symbolic and physical environment` → `and both the symbolic and physical environment`
+- 3868 **A**: `according to Echo Stones author's expansive` → `according to the Echo Stones author's expansive`
+- 3870 **T**: `compare Swarm' and` → `compare Swarm's and`
+- 3872 **T**: `of this universe alow it` → `of this universe allow it`
+- 3872 **T**: `remains part of them and had to operate` → `remains part of them and has to operate`
+- 3872 **A**: `constant of lovecraftian narrative of inability for a human mind` → `constant of the lovecraftian narrative of the inability of a human mind`
+- 3873 **T**: `nor whether it breaks` → `or whether it breaks`
+- 3875 **A**: `perspective of current complexity of existence.` → `perspective of the current complexity of existence.`
+- 3877 **A**: `death within a framework of classical` → `death within the framework of classical`
+- 3879 **G**: `becomes god of death` → `becomes a god of death`
+- 3879 **A**: `rebirth of existence of classical mythology` → `rebirth of the existence of classical mythology`
+- 3881 **T**: `Yog-Sothothery nor works beyond it do not define` → `neither Yog-Sothothery deities nor works beyond it define (rephrase: "nor ... do not")`
+- 3881 **T**: `accounts of lot souls` → `accounts of lost souls`
+- 3881 **A**: `equal to negation of existence, but` → `equal to the negation of existence, but`
+- 3881 **A**: `lacking from human perspective. This ambiguity` → `lacking from a human perspective. This ambiguity`
+- 3881 **A**: `coinciding with focus on harvest of souls from` → `coinciding with the focus on the harvest of souls from`
+- 3889 **A**: `environments across Apocrean realm.` → `environments across the Apocrean realm.`
+- 3890 **A**: `Apocrea within material realm.` → `Apocrea within the material realm.`
+- 3905 **A**: `refer to Apocrean realm as one` → `refer to the Apocrean realm as one`
+- 3905 **A**: `exist in regular understanding of those` → `exist in the regular understanding of those`
+- 3907 **A**: `reflected in material's description. The cities` → `reflected in the material's description. The cities`
+- 3909 **G**: `creates impression of` → `creates an impression of`
+- 3909 **A**: `Presence of cities creates` → `The presence of cities creates`
+- 3915 **A**: `can suggest _Northern Dreamlands in proximity of Leng and` → `can suggest _the Northern Dreamlands in the proximity of Leng and`
+- 3917 **T**: `while is a coincidence` → `while it is a coincidence`
+- 3917 **A**: `tone to Apocrean realm with inclusion of descriptions of` → `tone to the Apocrean realm with the inclusion of descriptions of`
+- 3929 **Q**: `for legends tells of` → `for legends tell of`
+- 3935 **T**: ``reminds us _Robert Chamber's `Inhabitant Of Carcossa`.`` → ``reminds us of `An Inhabitant of Carcosa`. ("Carcosa" is misspelled; italic "_" is not closed; the story is by Ambrose Bierce, not Chambers)``
+- 3935 **A**: `than this, presence of tombstones across` → `than this, the presence of tombstones across`
+- 3971 **T**: `relevant for Carcossa or city of Sarkomand` → `relevant for Carcosa or the city of Sarkomand`
+- 3971 **A**: `devoid of city's own architecture, compared` → `devoid of the city's own architecture, compared`
+- 3971 **A**: `Sarkomand of Dreamlands and Cities of Apocrean realm, yet, as` → `Sarkomand of the Dreamlands and Cities of the Apocrean realm, yet, as`
+- 3971 **A**: `to understanding Apocrean realm as it` → `to understanding the Apocrean realm as it`
+- 3977 **T**: `it was recovered from a shattered mountain makes us think` → `the fact that it was recovered from a shattered mountain makes us think`
+- 3977 **T**: `on the north of Dreamlands` → `in the north of the Dreamlands`
+- 3979 **G**: `as primary building material` → `as the primary building material`
+- 3979 **T**: `at the top a mountain Kadath` → `at the top of the mountain Kadath`
+- 3979 **A**: `material for civilization of Inganok and` → `material for the civilization of Inganok and`
+- 3979 **A**: `castle for Elder Gods at the` → `castle for the Elder Gods at the`
+- 3981 **A**: `suggest that Apocrean Realm may have` → `suggest that the Apocrean Realm may have`
+- 3981 **A**: `and for Apocrean realm -- obsidian.` → `and for the Apocrean realm -- obsidian.`
+- 3991 **A**: `point, given description of [Obsidian Shard],` → `point, given the description of [Obsidian Shard],`
+- 3993 **A**: `opposite to alien nature of Obsidian` → `opposite to the alien nature of Obsidian`
+- 3995 **G**: `we stand on interpretation` → `we stand on the interpretation`
+- 3995 **A**: `Because of similar application and appearance` → `Because of the similar application and appearance`
+- 3995 **A**: `Amu-Sol, despite floating nature of the` → `Amu-Sol, despite the floating nature of the`
+- 3995 **A**: `both across puzzles of Grasping Plateau and pillars of the _ziggurat-like` → `both across the puzzles of Grasping Plateau and the pillars of the _ziggurat-like`
+- 3995 **A**: `used during transmutation of [Obsidian Equipment],` → `used during the transmutation of [Obsidian Equipment],`
+- 4001 **T**: `There are weapons are acquired` → `There are weapons acquired`
+- 4001 **?**: `Mysterious Alchemy Station` → `Mysterious Alchemy Machine`
+- 4005 **T**: `solved reminds the _Lament` → `solved reminds us of the _Lament`
+- 4005 **A**: `box from Hellraiser franchise. There, the` → `box from the Hellraiser franchise. There, the`
+- 4008 **G**: `identify following concepts` → `identify the following concepts`
+- 4010 **A**: `technology in prior case of Devilites.` → `technology in the prior case of Devilites.`
+- 4011 **A**: `- Given emergence of tendrils during weapons' charge attacks, entities of Apocrean realm are summoned through utilization of weapons and, potentially, power of obelisks, as` → `- Given the emergence of tendrils during the weapons' charge attacks, entities of the Apocrean realm are summoned through the utilization of weapons and, potentially, the power of obelisks, as`
+- 4013 **T**: `As all of weapons are repurposed` → `All of the weapons are repurposed`
+- 4013 **G**: `All of obelisks have` → `All of the obelisks have`
+- 4013 **T**: `are referred to be made of` → `are referred to as made of`
+- 4017 **A**: `nature related and found in Apocrean realm. The Apocrean` → `nature related to and found in the Apocrean realm. The Apocrean`
+- 4018 **A**: `obsidian of material realm, but a` → `obsidian of the material realm, but a`
+- 4024 **A**: `material in construction of Kadath castle,` → `material in the construction of Kadath castle,`
+- 4024 **A**: `would mean abundance of obsidian or other mineral across Apocrean realm.` → `would mean an abundance of obsidian or another mineral across the Apocrean realm.`
+- 4026 **A**: `native to material realm. This interpretation` → `native to the material realm. This interpretation`
+- 4028 **T**: `as wisps, as representations of abstract will and share aspect of` → `as wisps, as representations of abstract will, share an aspect of`
+- 4028 **A**: `seems to us as a reasonable argument` → `seems to us to be a reasonable argument`
+- 4030 **A**: `metals of Apocrean realm, **we suggest` → `metals of the Apocrean realm, **we suggest`
+- 4036 **T**: `and a weaponized by Underworld Grim Gates' portal` → `and a Grim Gates' portal weaponized by Underworld`
+- 4036 **A**: `requirement for Crusher's transmutation and a` → `requirement for the Crusher's transmutation and a`
+- 4038 **A**: `linked to Apocrean realm. The portal` → `linked to the Apocrean realm. The portal`
+- 4038 **A**: `emerged from Apocrean realm as they` → `emerged from the Apocrean realm as they`
+- 4040 **T**: `this principle ma allow` → `this principle may allow`
+- 4040 **G**: `as most skilled actor` → `as the most skilled actor`
+- 4040 **T**: `Apocrean portals allow to enter Apocrean realm from material realm, for Devilites transition between Underworld and material realm is possible,` → `Apocrean portals allow us to enter the Apocrean realm from the material realm, for Devilites the transition between Underworld and the material realm is possible,`
+- 4040 **T**: `principle ma allow to reach other realms. Furthermore, manifestation of portions of Apocrean realm, as at` → `principle ma allow us to reach other realms. Furthermore, the manifestation of portions of the Apocrean realm, as at`
+- 4042 **A**: `distinction between explosive emblem of evil eye symbol of Graviton Bomb and 3-dot pattern of Obsidian Crusher may hint` → `distinction between the explosive emblem of the evil eye symbol of the Graviton Bomb and the 3-dot pattern of the Obsidian Crusher may hint`
+- 4044 **T**: `context of Apocrean realm allows` → `context of Apocrean realm allow`
+- 4044 **A**: `to _represent harvester's or Apocrea's face` → `to _represent the harvester's or Apocrea's face`
+- 4046 **G**: `we observe presence of` → `we observe the presence of`
+- 4046 **A**: `Square, where _obsidian obelisk emerges from` → `Square, where _an obsidian obelisk emerges from`
+- 4052 **G**: `Due to lack of` → `Due to the lack of`
+- 4054 **G**: `revealing presence of` → `revealing the presence of`
+- 4056 **T**: `One of an obelisks` → `One of the obelisks`
+- 4059 **T**: `As light is most cases is emanating` → `As light in most cases is emanating`
+- 4061 **T**: `with Carcossa` → `with Carcosa`
+- 4061 **T**: `exist in other form` → `exist in another form`
+- 4061 **A**: `safeguards, given context of the Shroud,` → `safeguards, given the context of the Shroud,`
+- 4061 **A**: `depending on supernaturality of this depth's` → `depending on the supernaturality of this depth's`
+- 4063 **A**: `one of other _jewel crowns_. But` → `one of the other _jewel crowns_. But`
+- 4065 **A**: `constructed from suspended gemstone, we would` → `constructed from a suspended gemstone, we would`
+- 4065 **A**: `nature to base 5 minerals, relate to underlying principle of energy.` → `nature to the base 5 minerals, relate to the underlying principle of energy.`
+- 4067 **T**: `` a native to it `eternal energy` `` → ``an `eternal energy` native to it``
+- 4067 **A**: `this, to an established landscape of Apocrean realm we add` → `this, to the established landscape of the Apocrean realm we add`
+- 4067 **A**: `air of earlier proposed [Apocrean ritual` → `air of the earlier proposed [Apocrean ritual`
+- 4069 **G**: `presence of _color purple_` → `the presence of the _color purple_`
+- 4069 **A**: `both within finite structure of colored` → `both within the finite structure of colored`
+- 4069 **A**: `and as more abstract presence within` → `and as a more abstract presence within`
+- 4075 **T**: `metaphysics of harvester capable of` → `metaphysics of the harvester is capable of`
+- 4075 **A**: `Apocrea through metaphysics of ritual circles` → `Apocrea through the metaphysics of ritual circles`
+- 4077 **T**: `across depths' near` → `across depths near`
+- 4077 **A**: `Apocrean harvester extracts knight's soul by means` → `The Apocrean harvester extracts the knight's soul by means`
+- 4077 **A**: `similar to ones found across depths' near Apocrean realm within the` → `similar to the ones found across depths' near the Apocrean realm within the`
+- 4081 **T**: `either by knight to be assumed to collect` → `either by the knight being assumed to collect`
+- 4081 **T**: `to be true giver prior argument` → `to be true given the prior argument`
+- 4081 **A**: `Presence of multiple souls` → `The presence of multiple souls`
+- 4081 **A**: `ascension after knight frees them, or` → `ascension after the knight frees them, or`
+- 4083 **A**: `plausibly provide superior means of souls'` → `plausibly provide a superior means of souls'`
+- 4089 **A**: `strip away other context of Danford's` → `strip away the other context of Danford's`
+- 4095 **G**: `we recall idea of` → `we recall the idea of`
+- 4095 **T**: `in the dreamlands` → `in the Dreamlands`
+- 4095 **A**: `parallel to onyx castle on top` → `parallel to the onyx castle on top`
+- 4095 **A**: `dwelling of Great Ones, gods of Earth.` → `dwelling of the Great Ones, the gods of Earth.`
+- 4099 **T**: `as well as add up to them concept of` → `as well as add to them the concept of`
+- 4099 **T**: `have previously arrived to the idea of` → `have previously arrived at the idea of`
+- 4099 **T**: ` we arrive to the idea of` → `we arrive at the idea of`
+- 4105 **T**: `it is those engines are being heard` → `it is those engines that are being heard`
+- 4105 **A**: `then propose physicality of those machines.` → `then propose the physicality of those machines.`
+- 4107 **A**: `Role of a metaphorical` → `The role of a metaphorical`
+- 4107 **A**: `reference to engines' volume:` → `reference to the engines' volume:`
+- 4112 **T**: `Nor its name suggests it possessing` → `Nor does its name suggest it possessing`
+- 4112 **T**: `to the specifically Apocrean realm` → `specifically to the Apocrean realm`
+- 4112 **A**: `As Apocrean realm was manifested` → `As the Apocrean realm was manifested`
+- 4112 **A**: `the components to its nature.` → `the components of its nature.`
+- 4118 **T**: `engines is one of Apocrea` → `engines is that of Apocrea`
+- 4118 **A**: `idea of roaring death of the` → `idea of the roaring death of the`
+- 4122 **G**: `as now dream may create` → `as now the dream may create`
+- 4122 **G**: `In prior case the final` → `In the prior case the final`
+- 4122 **A**: `return to initial reasoning of this` → `return to the initial reasoning of this`
+- 4122 **A**: `-- suggesting a removal of aforementioned boundary between physicality` → `-- suggesting the removal of the aforementioned boundary between physicality`
+- 4122 **A**: `arranged by act of dreaming, as context of the passage` → `arranged by the act of dreaming, as the context of the passage`
+- 4134 **T**: `` `Through my eyes `` → `` `'Through my eyes (opening quote mark missing) ``
+- 4136 **T**: `both in application and design is meant` → `both in application and design, is meant`
+- 4136 **G**: `accent on sight as motif` → `accent on sight as a motif`
+- 4136 **A**: `hood, which disciples wear both in` → `hood, which the disciples wear both in`
+- 4136 **A**: `pattern, to harvester's face and accent` → `pattern, to the harvester's face and accent`
+- 4138 **T**: `and are undead, this might be` → `and are undead; this might be`
+- 4138 **G**: `using skeletal rib-cage` → `using a skeletal rib cage`
+- 4140 **T**: `assuming a similar to harvester eldritch physiology` → `assuming an eldritch physiology similar to the harvester's`
+- 4140 **A**: `native to Apocrean realm.` → `native to the Apocrean realm.`
+- 4142 **T**: `eyes or gaze allows to see through` → `eyes or gaze allow one to see through`
+- 4142 **A**: `terms of strictly lovecraftian narrative, it` → `terms of a strictly lovecraftian narrative, it`
+- 4142 **A**: `vision from cultists' perspective, even considering` → `vision from the cultists' perspective, even considering`
+- 4142 **A**: `goal of negation of existence.` → `goal of the negation of existence.`
+- 4150 **A**: ``mantle contains a word `ritual,` we`` → ``mantle contains the word `ritual,` we``
+- 4157 **T**: `Is the description of said ritual` → `is the description of said ritual`
+- 4159 **T**: ``in `Pure is my gaze`` → ``in `'Pure is my gaze (opening quote mark missing)``
+- 4159 **A**: `a prerequisite of one to perform` → `a prerequisite for one to perform`
+- 4161 **A**: `reminded of depths' names of [The` → `reminded of the depths' names of [The`
+- 4161 **A**: `of in case of familiar themes` → `of in the case of familiar themes`
+- 4175 **A**: `roar of engines Danford describes, which` → `roar of the engines Danford describes, which`
+- 4175 **A**: `engines are ones to be heard across material realm** and are` → `engines are the ones to be heard across the material realm** and are`
+- 4177 **T**: `there might be a metaphor` → `might be a metaphor`
+- 4177 **G**: `as in description of obelisks` → `as in the description of obelisks`
+- 4177 **A**: `relations to whisper yet, there might` → `relations to the whisper yet, there might`
+- 4177 **A**: `as providing a guidance or, potentially, innocence.` → `as providing guidance or, potentially, innocence.`
+- 4183 **T**: `ones the speaker becomes` → `once the speaker becomes`
+- 4183 **A**: `speak with true cosmic voice of` → `speak with the true cosmic voice of`
+- 4184 **T**: `The "they", the mantle refers to anyone` → `The "they" the mantle refers to is anyone`
+- 4184 **T**: `is may be seen` → `it may be seen`
+- 4184 **A**: `` cult. Given mantle's name, `of influence,` `` → `` cult. Given the mantle's name, `of influence,` ``
+- 4188 **T**: ``- `Through my eyes`` → ``- `'Through my eyes (opening quote mark missing)``
+- 4191 **T**: `the subject neither the listener nor Apocrea` → `the subject is neither the listener nor Apocrea`
+- 4191 **G**: `on individual basis` → `on an individual basis`
+- 4191 **T**: `worship to Apocrea` → `worship of Apocrea`
+- 4191 **A**: `that among aforementioned interpretations, the latter` → `that among the aforementioned interpretations, the latter`
+- 4191 **A**: `individual basis. Mantle's influence emerges from bearer's supernatural worship to` → `individual basis. The mantle's influence emerges from the bearer's supernatural worship to`
+- 4199 **T**: `the complete one's surrender` → `one's complete surrender`
+- 4199 **A**: ``present in mantle's name, given `Wrap`` → ``present in the mantle's name, given `Wrap``
+- 4201 **A**: `instances of first person, allows us` → `instances of the first person, allows us`
+- 4203 **A**: `idea of breath or soul leaving` → `idea of the breath or soul leaving`
+- 4203 **A**: `combination with smoke metaphor, we would` → `combination with the smoke metaphor, we would`
+- 4205 **T**: `goal as one of negation` → `goal is one of negation`
+- 4205 **A**: `combination with act of devotion we` → `combination with the act of devotion we`
+- 4205 **A**: `existence through collection of souls and` → `existence through the collection of souls and`
+- 4207 **A**: `conflicts with individuality of those followers,` → `conflicts with the individuality of those followers,`
+- 4207 **A**: `But, in case of devotion, and prior interpretation of influence,` → `But, in the case of devotion, and the prior interpretation of influence,`
+- 4207 **A**: `state of follower's being. When devotion` → `state of the follower's being. When devotion`
+- 4209 **T**: `a tarted by Apocrea state` → `a tainted by Apocrea state`
+- 4209 **A**: `to become engine's fuel. Whether those` → `to become the engine's fuel. Whether those`
+- 4209 **A**: `depends on metaphysical properties of the` → `depends on the metaphysical properties of the`
+- 4209 **A**: `whether it is alchemical void of potential,` → `whether it is an alchemical void of potential,`
+- 4215 **G**: `offers potentially terrible fate` → `offers a potentially terrible fate`
+- 4215 **A**: `of becoming engine's fuel as an` → `of becoming the engine's fuel as an`
+- 4215 **A**: `world of living:` → `world of the living:`
+- 4221 **T**: `it requires for perception` → `it requires perception`
+- 4233 **Q**: `pour over its intricate` → `pore over its intricate`
+- 4235 **A**: `come from Apocrean realm, rather than` → `come from the Apocrean realm, rather than`
+- 4235 **A**: `origin of prize box itself matches source of its contents,` → `origin of the prize box itself matches the source of its contents,`
+- 4237 **T**: `or a native to Apocrean realm being` → `or a being native to Apocrean realm`
+- 4237 **A**: ``Apocrea to material realm: `opening one`` → ``Apocrea to the material realm: `opening one``
+- 4237 **A**: `Apocrean harvester. Presence of such entity in the material` → `Apocrean harvester. The presence of such an entity in the material`
+- 4237 **A**: `narratives, wherein presence of alien or` → `narratives, wherein the presence of alien or`
+- 4239 **A**: `dreams and ability of Apocrea to` → `dreams and the ability of Apocrea to`
+- 4239 **A**: `due to unexplored nature of Sleeper,` → `due to the unexplored nature of Sleeper,`
+- 4241 **G**: `explain nature of the ritual` → `explain the nature of the ritual`
+- 4241 **A**: `far as disciples' gear suggests, it` → `far as the disciples' gear suggests, it`
+- 4241 **A**: `based on lovecraftian narrative may explain` → `based on the lovecraftian narrative may explain`
+- 4243 **A**: `discussion [on identification of obsidian as` → `discussion [on the identification of obsidian as`
+- 4245 **T**: `contains an obelisk, are shaped as` → `contains obelisks, shaped as`
+- 4245 **T**: `asset reuse to be omitted` → `asset reuse is to be omitted`
+- 4245 **A**: `asset reuse: graveyard of [Blades of` → `asset reuse: the graveyard of [Blades of`
+- 4247 **T**: `explicitly reinstated` → `explicitly restated`
+- 4247 **Q**: `treasures. .. ageless` → `treasures. ... ageless`
+- 4247 **A**: ``ownership,` and identification of the gear`` → ``ownership,` and the identification of the gear``
+- 4247 **A**: `prior to Skylark crash-landing on Cradle,` → `prior to the Skylark crash-landing on Cradle,`
+- 4249 **G**: `recap existing image` → `recap the existing image`
+- 4255 **A**: `to specify connection of Underworld and Apocrean realm in their` → `to specify the connection of Underworld and the Apocrean realm in their`
+- 4257 **A**: `Everfrost Tower brought from Underworld` → `The Everfrost Tower brought from Underworld`
+- 4257 **A**: `grounds of Apocrean harvester.` → `grounds of the Apocrean harvester.`
+- 4261 **A**: `ability among existing ecosystem of Cradle.` → `ability among the existing ecosystem of Cradle.`
+- 4263 **A**: `properties of Apocrean realm, even without` → `properties of the Apocrean realm, even without`
+- 4263 **A**: `**Apocrea presents far greater long-term danger` → `**Apocrea presents a far greater long-term danger`
+- 4263 **A**: `Cradle, but material realm as a` → `Cradle, but the material realm as a`
+- 4265 **T**: `actions suggest an essential` → `actions suggests an essential`
+- 4267 **T**: `least arrive to material realm from a` → `least arrive in the material realm from a`
+- 4267 **A**: `exist given prior instance of heavenly kingdom, and more` → `exist given the prior instance of the heavenly kingdom, and more`
+- 4267 **A**: `opposed to currently established pantheon of` → `opposed to the currently established pantheon of`
+- 4267 **A**: `to follow general pattern of a` → `to follow the general pattern of a`
+- 4267 **A**: `Underworld or Abyss as a frozen` → `Underworld or the Abyss as a frozen`
+- 4273 **A**: `topology of presented realms, based on` → `topology of the presented realms, based on`
+- 4273 **A**: `flow from top to the bottom` → `flow from the top to the bottom`
+- 4275 **T**: `as it framed to exist` → `as it is framed to exist`
+- 4277 **G**: `we came to conclusion` → `we came to the conclusion`
+- 4279 **T**: `requires for us to analyze 3 more time periods, where in laws` → `requires us to analyze 3 more time periods, wherein laws`
+- 4281 **G**: `to lesser extent` → `to a lesser extent`
+- 4281 **A**: `Material realm is connected` → `The material realm is connected`
+- 4281 **A**: `leave from material realm to Underworld.` → `leave from the material realm to Underworld.`
+- 4281 **A**: `and haunt material realm to lesser` → `and haunt the material realm to lesser`
+- 4281 **A**: `return to material realm, breaking through` → `return to the material realm, breaking through`
+- 4281 **A**: `boundary separating material realm and Underworld,` → `boundary separating the material realm and Underworld,`
+- 4283 **T**: `made of charged with energy minerals` → `made of minerals charged with energy`
+- 4283 **A**: `Underworld and material realm through a` → `Underworld and the material realm through a`
+- 4283 **A**: `revolving around universal medium of energy` → `revolving around the universal medium of energy`
+- 4283 **A**: `case taking form of charged data` → `case taking the form of charged data`
+- 4285 **G**: `Some of other energy` → `Some of the other energy`
+- 4285 **A**: `mediums _allow existence of consciousness, creating` → `mediums _allow the existence of consciousness, creating`
+- 4285 **A**: `precipice of Apocrean realm, the Shroud,` → `precipice of the Apocrean realm, the Shroud,`
+- 4285 **A**: `both enter Apocrean realm and return` → `both enter the Apocrean realm and return`
+- 4285 **A**: `back into material realm with external` → `back into the material realm with external`
+- 4287 **T**: `is located at the Underworld. Below the Underworld, it is` → `is located in the Underworld. Below the Underworld is`
+- 4287 **A**: `it is Apocrean realm, an even` → `it is the Apocrean realm, an even`
+- 4287 **A**: `Apocrea disrupts transfer of souls to` → `Apocrea disrupts the transfer of souls to`
+- 4289 **?**: `wiki.spiralknights.com/Chaos_cloak)` → `wiki.spiralknights.com/Chaos_Cloak) (link case; may break the link)`
+- 4289 **G**: `cover rest of past history` → `cover the rest of past history`
+- 4289 **T**: `[Owlites, and Kat Tribe]` → `[Owlites and Kat Tribe]`
+- 4289 **A**: ``remains -- Nameless realm: `A forbidden`` → ``remains -- the Nameless realm: `A forbidden``
+- 4289 **A**: `history, specifically [Kingdom of Almire] and` → `history, specifically [the Kingdom of Almire] and`
+- 4295 **G**: `with theme of dreams` → `with a theme of dreams`
+- 4295 **A**: `Apocrean realm is an eldri` → `The Apocrean realm is an eldri`
+- 4295 **A**: `relation to Outer Gods of Yog-Sothothery` → `relation to the Outer Gods of Yog-Sothothery`
+- 4295 **A**: `reflection of act of dreaming onto` → `reflection of the act of dreaming onto`
+- 4297 **T**: `that as if souls were` → `as if souls were`
+- 4299 **A**: `As Dreamlands were already mentioned` → `As the Dreamlands were already mentioned`
+- 4301 **T**: `the city was stollen` → `the city was stolen`
+- 4301 **G**: `cross interdimensional void` → `cross the interdimensional void`
+- 4301 **A**: `to reach Sunset city.` → `to reach the Sunset city.`
+- 4302 **A**: `- Nature of dreams under` → `- The nature of dreams under`
+- 4304 **A**: `_Azathoth dreaming the existence itself_ -- the` → `_Azathoth dreaming existence itself_ -- the`
+- 4306 **A**: `` `Hydra` of _Lovecraft Circle of works_, `` → `` `Hydra` of _the Lovecraft Circle of works_, ``
+- 4306 **A**: `as in case of Azathoth its` → `as in the case of Azathoth its`
+- 4316 **T**: `reveal of deity' power:` → `reveal of the deity's power:`
+- 4322 **T**: `reinterpret and reimagined` → `reinterpreted and reimagined`
+- 4322 **A**: `fiction within Lovecraftian setting written and` → `fiction within the Lovecraftian setting written and`
+- 4322 **A**: `developed under colleague writers' vision, other` → `developed under the colleague writers' vision, other`
+- 4324 **T**: `later context role of Azathoth colloquially perceived as of a` → `later context the role of Azathoth is colloquially perceived as that of a`
+- 4324 **A**: `fundamental as creation of existence, with` → `fundamental as the creation of existence, with`
+- 4326 **G**: `investigation of nature of` → `investigation of the nature of`
+
+## Chapter VII (lines 4334–5561)
+
+- 4338 **G**: `when kingdom of Almire was invaded` → `when the kingdom of Almire was invaded`
+- 4350 **G**: `left of Kingdom of Almire` → `left of the Kingdom of Almire`
+- 4356 **?**: ``Recon Rangers: `Recon Knights`` → `Recon Knights (check: "Rangers" or "Knights")`
+- 4356 **T**: `spookats were referring is one` → `spookats were referring to is the one`
+- 4358 **A**: `Grounds] of [Legion of Almire] danger mission` → `Grounds] of the [Legion of Almire] danger mission`
+- 4366 **G**: `short story of [Almire's Fall]` → `short story [Almire's Fall]`
+- 4380 **Q**: `the ashen shadow of what is was` → `the ashen shadow of what it was (also check for a missing part of the sentence)`
+- 4382 **A**: `origin of entry itself.` → `origin of the entry itself.`
+- 4390 **G**: `member of developers' team` → `member of the developers' team`
+- 4390 **A**: `work from an assumption that the` → `work from the assumption that the`
+- 4392 **G**: `it may render wiki itself` → `it may render the wiki itself`
+- 4392 **T**: `organization structure of Spiral Order` → `organizational structure of Spiral Order`
+- 4394 **G**: `at chapter's introduction` → `in the chapter's introduction`
+- 4404 **G**: `regarding kingdom of Almire` → `regarding the kingdom of Almire`
+- 4404 **A**: `researchers of Haven Laboratory did discover` → `researchers of the Haven Laboratory did discover`
+- 4404 **A**: `Almire, given present artifacts of past` → `Almire, given the present artifacts of past`
+- 4404 **A**: `one of biotechs studying [Almirian Seal]:` → `one of the biotechs studying [Almirian Seal]:`
+- 4406 **G**: `There is [Almire Furniture Box reveal]` → `There is an [Almire Furniture Box reveal]`
+- 4412 **?**: `as much as Spiral Order was` → `inasmuch as Spiral Order was (check meaning)`
+- 4412 **A**: `coupled with _script's style_ as more` → `coupled with _the script's style_ as more`
+- 4414 **T**: `Both Owlite and Isoran civilization had` → `Both Owlite and Isoran civilizations had`
+- 4414 **T**: `arrive to an image` → `Isorans arrive at an image`
+- 4421 **A**: `Almire and divine nature of Spirit` → `Almire and the divine nature of Spirit`
+- 4429 **G**: `to invade kingdom of Almire` → `to invade the kingdom of Almire`
+- 4429 **A**: `located in proximity of Almire, likely` → `located in the proximity of Almire, likely`
+- 4431 **T**: `Their reasoning of Almire having` → `Their reasoning that Almire had`
+- 4432 **A**: `while emphasizing army's danger. Despite it,` → `while emphasizing the army's danger. Despite it,`
+- 4434 **?**: `Almire as Isorans [through` → `Almire's people as Isorans [through`
+- 4436 **T**: `[in the context of Isorans general]` → `[in the context of Isorans in general]`
+- 4436 **A**: `related to northern Raiders, first introduced` → `related to the northern Raiders, first introduced`
+- 4438 **A**: `have discussed plausibility of this concept` → `have discussed the plausibility of this concept`
+- 4440 **G**: `at least hundred years old` → `at least a hundred years old`
+- 4440 **T**: `of Isoran vessel to be on` → `of an Isoran vessel being on`
+- 4440 **T**: `within a certain circumstances` → `within certain circumstances`
+- 4440 **A**: `old, while greater Isoran spacefaring civilization` → `old, while the greater Isoran spacefaring civilization`
+- 4442 **T**: `found prior is such framing, time span of several hundred of years` → `found prior in such framing, a time span of several hundred years`
+- 4442 **A**: `limit for Isoran connection to Cradle` → `limit for the Isoran connection to Cradle`
+- 4448 **G**: `a Kingdom of Ironmight, makes` → `the Kingdom of Ironmight, makes`
+- 4450 **A**: `property of geographical location.` → `property of a geographical location.`
+- 4452 **G**: `with a city of Rome` → `with the city of Rome`
+- 4456 **T**: `military power if might of iron` → `military power, if "might of iron"`
+- 4456 **A**: `iron. But kingdom of Almire already` → `iron. But the kingdom of Almire already`
+- 4457 **A**: `- Accent on smelting and forge.` → `- An accent on smelting and the forge.`
+- 4458 **T**: `It is economic might` → `Its economic might`
+- 4462 **T**: `Spiral Knight subreddit` → `Spiral Knights subreddit`
+- 4468 **G**: `is identical to emblem of` → `is identical to the emblem of`
+- 4470 **T**: `at the cardinal direction on` → `at the cardinal directions on`
+- 4470 **?**: `_of all nominal values_` → `_of all nominal values_ (word "denominations" may be meant)`
+- 4470 **A**: `currency and shield's emblem are identical.` → `currency and the shield's emblem are identical.`
+- 4472 **T**: `seems us intentional` → `seems to us intentional`
+- 4472 **A**: `due to application of that symbol` → `due to the application of that symbol`
+- 4476 **G**: `Could presence of stars mean` → `Could the presence of stars mean`
+- 4476 **G**: `we also have similar theme` → `we also have a similar theme`
+- 4476 **A**: `center of known medievalistic Universe? We` → `center of the known medievalistic Universe? We`
+- 4476 **A**: `assumed for Ironmight kingdom, we also` → `assumed for the Ironmight kingdom, we also`
+- 4478 **T**: `One thing is particular may point` → `One thing in particular may point`
+- 4480 **T**: `for crowns be made of` → `for crowns to be made of`
+- 4480 **T**: `also that same notion can be attributed coins. In case of Spiral Knight, crowns, which are also metallic as seen from their designs.` → `that same notion can be attributed to coins. In the case of Spiral Knights, crowns are also metallic, as seen from their designs.`
+- 4482 **A**: `this interpretation, _kingdom's currency had persisted` → `this interpretation, _the kingdom's currency had persisted`
+- 4484 **G**: `There is also presence of` → `There is also the presence of`
+- 4486 **T**: `heavenly kingdom referred by Valkyries` → `heavenly kingdom referred to by Valkyries`
+- 4486 **T**: `an idea at its concept resembling` → `an idea in its concept resembling`
+- 4486 **G**: `as motif of stars` → `as the motif of stars`
+- 4486 **A**: `place, given [origins of castles], but` → `place, given [the origins of castles], but`
+- 4486 **A**: `mythology through existence of Valkyries within heavenly kingdom, as motif` → `mythology through the existence of Valkyries within the heavenly kingdom, as motif`
+- 4486 **A**: `result in discovery of such divine or heavenly realm,` → `result in the discovery of such a divine or heavenly realm,`
+- 4488 **T**: `design of Darkfire Lord Vanaduke armor` → `design of Darkfire Lord Vanaduke's armor`
+- 4488 **T**: `in greatest details` → `in greatest detail`
+- 4488 **A**: `separately from Ironmight kingdom, we should` → `separately from the Ironmight kingdom, we should`
+- 4499 **T**: `mentioned rare metals` → `mentions rare metals`
+- 4499 **Q**: `Its restrictive, but` → `It's restrictive, but`
+- 4501 **A**: `metals in an established cosmology we possess a following roster:` → `metals in the established cosmology we possess the following roster:`
+- 4503 **A**: `relation to heavens and the sun,` → `relation to the heavens and the sun,`
+- 4504 **A**: `outside of Almirian narrative.` → `outside of the Almirian narrative.`
+- 4515 **G**: `suggesting presence of` → `suggesting the presence of`
+- 4517 **G**: `names are present in real world` → `names are present in the real world`
+- 4517 **G**: `for fantasy-adjacent setting` → `for a fantasy-adjacent setting`
+- 4517 **A**: `setting_, most evident by the description of` → `setting_, most evident from the description of`
+- 4519 **A**: `similarities between two plate sets, we` → `similarities between the two plate sets, we`
+- 4521 **Q**: `that its a mystery` → `that it's a mystery`
+- 4521 **A**: `suggest that creation of such armor set would require` → `suggest that the creation of such an armor set would require`
+- 4523 **Q**: `A powerful essence that left behind` → `A powerful essence that is left behind`
+- 4523 **A**: ``alchemy of volcanic set, `A powerful`` → ``alchemy of the volcanic set, `A powerful``
+- 4529 **?**: `uses Flame Soul in alchemy, but` → `uses Flame Soul in alchemy and`
+- 4531 **A**: `And, _given fiery themes of fallen` → `And, _given the fiery themes of fallen`
+- 4531 **A**: `rather than Kingdom of Ironmight_?` → `rather than the Kingdom of Ironmight_?`
+- 4535 **A**: `relation to Spiral Order main line` → `relation to the Spiral Order main line`
+- 4535 **A**: `due to absence of encounters with` → `due to the absence of encounters with`
+- 4535 **A**: `period of civilization's development.` → `period of the civilization's development.`
+- 4539 **A**: ``volcano, given shield's description: `It is`` → ``volcano, given the shield's description: `It is``
+- 4541 **A**: `found in an idea of **Flame` → `found in the idea of **Flame`
+- 4543 **T**: `leading to Volcanic Iron containing and is being imbued` → `leading to Volcanic Iron containing and being imbued`
+- 4543 **A**: `be applied onto the [Volcanic Plate` → `be applied to the [Volcanic Plate`
+- 4543 **A**: `as well as onto the rest of` → `as well as to the rest of`
+- 4543 **A**: `imbued with essence of flame or` → `imbued with the essence of flame or`
+- 4545 **T**: `had bound Almirian Souls to` → `had bound Almirian souls to`
+- 4545 **G**: `in the similar manner` → `in a similar manner`
+- 4545 **A**: `energy and essence of fire being` → `energy and the essence of fire being`
+- 4545 **A**: `curse and fire deity within the` → `curse and the fire deity within the`
+- 4545 **A**: `Souls to material realm and [corporeal` → `Souls to the material realm and [corporeal`
+- 4547 **G**: `In case of Iron Hulk` → `In the case of the Iron Hulk`
+- 4547 **A**: `vessel without external will of supernatural force, while Flame` → `vessel without the external will of a supernatural force, while Flame`
+- 4547 **A**: `bodies by malign presence of curse.` → `bodies by the malign presence of curse.`
+- 4547 **A**: `initially [explored in means of establishing` → `initially [explored as a means of establishing`
+- 4547 **A**: `foundation for present metaphysical framework], wherein` → `foundation for the present metaphysical framework], wherein`
+- 4547 **A**: `have noted on the presence of lost` → `have noted the presence of lost`
+- 4549 **A**: `can identify _elemental alignment of lost` → `can identify _the elemental alignment of lost`
+- 4549 **A**: `hinting at specifics of their death` → `hinting at the specifics of their death`
+- 4551 **A**: `Yet, whether Volcanic Plate set of` → `Yet, whether the Volcanic Plate set of`
+- 4551 **A**: `mountains, or Ironmight kingdom, due to latter's potential possession of` → `mountains, or the Ironmight kingdom, due to the latter's potential possession of`
+- 4559 **A**: `as both Blackened Crest and regular` → `as both the Blackened Crest and regular`
+- 4561 **T**: `branches rather that black symmetrical ironwork,` → `branches rather than black symmetrical ironwork,`
+- 4561 **A**: `design of [Crest of Almire], where presence of red leaves` → `design of the [Crest of Almire], where the presence of red leaves`
+- 4563 **T**: `There are nature-themed designs are seen` → `Nature-themed designs are seen`
+- 4563 **A**: `reminiscent of water fountains of the` → `reminiscent of the water fountains of the`
+- 4563 **A**: `figure with _kingdom's lineage_.` → `figure with _the kingdom's lineage_.`
+- 4565 **G**: `Theme of nature and root is also present` → `The theme of nature and root is also present`
+- 4565 **T**: `back small wings` → `small back wings`
+- 4565 **A**: `sprites] have colored fur coat and` → `sprites] have a colored fur coat and`
+- 4565 **T**: `possess a similar to Devilites body shape, elongated ears and` → `possess a body shape similar to Devilites, elongated ears and`
+- 4565 **A**: `small wings. At a closer inspection, wings` → `small wings. On closer inspection, wings`
+- 4565 **A**: `detached from sprites' back, while being` → `detached from the sprites' back, while being`
+- 4565 **A**: `comprised of stone material with an` → `comprised of a stone material with an`
+- 4567 **T**: `which restricts there power` → `which restricts their power`
+- 4575 **G**: `from seemingly less technologically advanced civilization` → `from a seemingly less technologically advanced civilization`
+- 4575 **T**: `2 symmetrical stokes` → `2 symmetrical strokes`
+- 4581 **A**: ``or, as `celestial` civilization.`` → ``or, as a `celestial` civilization.``
+- 4587 **G**: `both metaphorical and metaphysical relation` → `both a metaphorical and a metaphysical relation`
+- 4589 **T**: `suggesting them being drawn` → `suggesting they are drawn`
+- 4589 **?**: `circles of art being made of minerals` → `circles of art being made of minerals ("circles of art" looks wrong)`
+- 4589 **A**: `court possess green hue suggesting them` → `court possess a green hue suggesting them`
+- 4591 **T**: `common metaphysical principal` → `common metaphysical principle`
+- 4593 **A**: `than through common motif of nature,` → `than through the common motif of nature,`
+- 4597 **A**: `there is power of water from` → `there is the power of water from`
+- 4603 **T**: `shadow fires_, latter's nature we will` → `shadow fires_, whose nature we will`
+- 4605 **T**: `We do not know, why` → `We do not know why`
+- 4607 **T**: `Vanaduke's possess Underworldly nature` → `Vanaduke possess an Underworldly nature`
+- 4607 **T**: `Thematically spirit realm remain` → `Thematically, the spirit realm remains`
+- 4609 **A**: `different from one of Spirit Mother.` → `different from the one of Spirit Mother.`
+- 4609 **A**: `of opposing malign presence of Underworld.` → `of opposing the malign presence of Underworld.`
+- 4611 **A**: `damnation and annihilation of nearby kingdoms_,` → `damnation and the annihilation of nearby kingdoms_,`
+- 4611 **A**: `interest for presence, which resides in` → `interest for the presence, which resides in`
+- 4611 **A**: `Underworld and higher realm over the` → `Underworld and the higher realm over the`
+- 4613 **A**: `be extinguished in divine, supernatural means,` → `be extinguished by divine, supernatural means,`
+- 4618 **T**: `seem us as an implication` → `seems to us an implication`
+- 4620 **T**: `would not to possess` → `would not possess`
+- 4626 **G**: `susceptible to curse which had made` → `susceptible to the curse which had made`
+- 4628 **T**: `Nature sprites we imprisoned` → `Nature sprites were imprisoned`
+- 4628 **T**: `had likely happened long time ago` → `had likely happened a long time ago`
+- 4628 **T**: `Lost_Soul_of_Almire_(nameless)>). This does not` → `closing ")" is missing after the link`
+- 4630 **T**: `The motif if vulnerability` → `The motif of vulnerability`
+- 4630 **?**: `wiki.spiralknights.com/Chaos_cloak)` → `wiki.spiralknights.com/Chaos_Cloak) (link case)`
+- 4630 **A**: `due to a special nature of` → `due to the special nature of`
+- 4632 **T**: `consider a following idea` → `consider the following idea`
+- 4632 **T**: `a potential reason to be the latter being named` → `a potential reason for the latter being named`
+- 4632 **A**: `fact that nature sprite does not` → `fact that the nature sprite does not`
+- 4634 **G**: `as a deity -- source of all souls` → `as a deity -- the source of all souls`
+- 4636 **A**: `narrative** of _divine, supernatural mother of` → `narrative** of _a divine, supernatural mother of`
+- 4638 **T**: `analysis of Owlite and their advancements` → `analysis of Owlites and their advancements`
+- 4640 **A**: `connection between Nameless realm, the heavenly` → `connection between the Nameless realm, the heavenly`
+- 4648 **A**: `relation of Raiders with that period of` → `relation of Raiders to that period of`
+- 4648 **A**: `identified as pop-cultural depiction of vikings.` → `identified as the pop-cultural depiction of vikings.`
+- 4648 **A**: `invasions from 8 to 11 century_, given name of the [Raider Prize Box]` → `invasions from the 8th to the 11th century_, given the name of the [Raider Prize Box]`
+- 4650 **T**: `We will attempted to analyze` → `We will attempt to analyze`
+- 4650 **T**: `according the [prior analysis` → `according to the [prior analysis`
+- 4650 **A**: `exist in confinements of the setting` → `exist in the confinements of the setting`
+- 4650 **A**: `relative to established Greek and Norse` → `relative to the established Greek and Norse`
+- 4652 **G**: `Then there is case of` → `Then there is the case of`
+- 4652 **T**: `a period involving guns in a western theming` → `a period involving guns in a western theme`
+- 4654 **G**: `but also a distinct` → `but also to a distinct`
+- 4654 **A**: `positions itself into a distinct category` → `positions itself in a distinct category`
+- 4654 **A**: `tied to capacity of Isorans to` → `tied to the capacity of Isorans to`
+- 4656 **T**: `[of lack of advanced damage types]` → `[the lack of advanced damage types]`
+- 4656 **A**: `relative to awareness of _semi-fantastic_, **medievalistic setting**. Keeping` → `relative to the awareness of _a semi-fantastic_, **medievalistic setting**. Keeping`
+- 4656 **A**: `one of main guiding elements of` → `one of the main guiding elements of`
+- 4660 **T**: `apart fom being Isoran` → `apart from being Isoran`
+- 4662 **T**: `cultural roots as Isoran` → `cultural root as Isorans`
+- 4662 **A**: `found in Mediterranean Sea, albeit after` → `found in the Mediterranean Sea, albeit after`
+- 4662 **A**: `to Christianity. Items of Raider Prize Box bear emblem of a Spiral` → `to Christianity. The items of the Raider Prize Box bear the emblem of a Spiral`
+- 4664 **T**: `raider's equipment` → `raiders' equipment`
+- 4664 **A**: `prize box and equipment itself.` → `prize box and the equipment itself.`
+- 4666 **G**: `argue that there is heavenly kingdom` → `argue that there is a heavenly kingdom`
+- 4666 **Q**: `A helm worm by heavenly guardians` → `A helm worn by heavenly guardians`
+- 4666 **G**: `after fall of Almire` → `after the fall of Almire`
+- 4666 **A**: `they seem as a preferable candidate` → `they seem to be a preferable candidate`
+- 4668 **T**: `Undead zombies` → `undead zombies`
+- 4668 **T**: `a period of time, happening after` → `a period of time happening after`
+- 4668 **G**: `fall of other 2 invading` → `the fall of the other 2 invading`
+- 4668 **A**: `castles of heavenly kingdom, in a` → `castles of the heavenly kingdom, in a`
+- 4668 **A**: `linked to war with dragons]. But,` → `linked to the war with dragons]. But,`
+- 4674 **T**: `norse pagans prior to their christianization` → `Norse pagans prior to their Christianization`
+- 4674 **A**: `establishment on European mainland.` → `establishment on the European mainland.`
+- 4676 **G**: `as the weapon such as Squall Caller` → `as a weapon such as Squall Caller`
+- 4676 **?**: `element of storms being modern elemental` → `element of storms being a modern elemental`
+- 4676 **A**: `tool for thunder god Thor of` → `tool for the thunder god Thor of`
+- 4678 **T**: `pre- and post- christianization vikings` → `pre- and post-Christianization vikings`
+- 4678 **A**: `them, considering possible mainland location of` → `them, considering the possible mainland location of`
+- 4678 **A**: `which in case of vikings had` → `which in the case of vikings had`
+- 4680 **T** (in comment): `norse myth` → `Norse myth`
+- 4682 **T**: `that Raider, as their real world counterparts` → `that Raiders, like their real-world counterparts`
+- 4682 **G**: `to now ashen land of kingdom of Almire` → `to the now ashen land of the kingdom of Almire`
+- 4684 **A**: `relation between kingdoms follows a pattern:` → `relation between the kingdoms follows a pattern:`
+- 4686 **T**: `celtic background` → `Celtic background`
+- 4686 **A**: `- Kingdom of Almire with` → `- The Kingdom of Almire with`
+- 4686 **A**: `alliance with goddess of nature, spirits,` → `alliance with the goddess of nature, spirits,`
+- 4687 **?**: `pre-Christianized vikings` → `pre-Christianized Vikings (capital; the document mixes "viking" and "Vikings")`
+- 4688 **A**: `- Kingdom of Ironmight, being` → `- The Kingdom of Ironmight, being`
+- 4699 **A**: `such after fall of Almire as` → `such after the fall of Almire as`
+- 4699 **A**: `both through implication of that gear's` → `both through the implication of that gear's`
+- 4699 **A**: `initial reaction on knight's presence at` → `initial reaction to the knight's presence at`
+- 4701 **T**: `Raiders did came from` → `Raiders did come from`
+- 4701 **A**: `as seen by overall design. And` → `as seen from the overall design. And`
+- 4703 **T**: `character of being frenzy` → `character of being frenzied`
+- 4703 **T**: `adjective itself at Citadel's name` → `adjective itself in the Citadel's name`
+- 4703 **A**: `Moreover, given [frenzied firestorm] drakon ability` → `Moreover, given the [frenzied firestorm] drakon ability`
+- 4705 **G**: `that concept of firestorm` → `that the concept of firestorm`
+- 4707 **T**: `seems us another link` → `seems to us another link`
+- 4707 **A**: `Citadel such name, paralleling Raiders' naming convention, if` → `Citadel such a name, paralleling the Raiders' naming convention, if`
+- 4715 **T**: `narrative with tap into Irish Mythology` → `narrative which taps into Irish Mythology`
+- 4717 **G**: `Major element of Almire's culture` → `A major element of Almire's culture`
+- 4717 **A**: `relation to real-world history of Ireland.` → `relation to the real-world history of Ireland.`
+- 4719 **A**: `the alignment to ancient concepts of` → `the alignment with ancient concepts of`
+- 4721 **T**: `As on the contrary` → `On the contrary`
+- 4721 **A**: `the contrary, kingdom of Almire is` → `the contrary, the kingdom of Almire is`
+- 4721 **A**: `seen in natural motif and designs` → `seen in the natural motif and designs`
+- 4723 **T**: `Caladbolg belongs to a king of Ulster` → `belongs to a king of Ulster (the sentence starts "The latter item, the sword," and needs "Caladbolg, belongs")`
+- 4723 **A**: `items of Lucky Prize Box, specifically` → `items of the Lucky Prize Box, specifically`
+- 4729 **A**: `Given medieval origin of that` → `Given the medieval origin of that`
+- 4729 **A**: `similar to Ancient Plate set, we` → `similar to the Ancient Plate set, we`
+- 4729 **A**: `that at present moment items of Lucky Prize Box relate` → `that at the present moment the items of the Lucky Prize Box relate`
+- 4729 **A**: `time when kingdom of Almire had` → `time when the kingdom of Almire had`
+- 4739 **A**: `elements to sword's design:` → `elements to the sword's design:`
+- 4744 **T**: `The Sword of Freyr comes us to mind` → `The Sword of Freyr comes to mind`
+- 4744 **T**: `in marriage of Freyr with a giantess` → `for the marriage of Freyr to a giantess`
+- 4744 **A**: `it, given sword's size and connection` → `it, given the sword's size and connection`
+- 4746 **A**: `myth or merging of 2 myths,` → `myth or the merging of 2 myths,`
+- 4748 **A**: `located in [fractured region we have` → `located in the [fractured region we have`
+- 4748 **A**: `identified as Wolver Den, given similar architecture. The sword` → `identified as the Wolver Den, given the similar architecture. The sword`
+- 4752 **A**: `Valkyries nor heavenly kingdom, we may` → `Valkyries nor the heavenly kingdom, we may`
+- 4752 **A**: `an explanation to the meaning of` → `an explanation of the meaning of`
+- 4752 **A**: `nature of heavenly kingdom, higher realm` → `nature of the heavenly kingdom, higher realm`
+- 4754 **T**: `due to the fact that presence of Clockworks should then be recorder by` → `due to the fact that the presence of Clockworks should then be recorded by`
+- 4754 **A**: `into Cradle. Such case seems to us` → `into Cradle. Such a case seems to us`
+- 4754 **A**: `at least, people of Almire --` → `at least, the people of Almire --`
+- 4756 **T**: `Valkyries remain as the only species` → `Valkyries remain the only species`
+- 4766 **T** (in comment): `western european legends` → `Western European legends`
+- 4784 **T**: `in a time of kingdom's most need` → `in a time of the kingdom's greatest need`
+- 4786 **G**: `In the case of kingdom of Almire` → `In the case of the kingdom of Almire`
+- 4786 **T**: `as Lord Vanaduke when he had returned became` → `as Lord Vanaduke, when he had returned, became`
+- 4786 **G**: `and fall of nearby invading kingdoms` → `and the fall of nearby invading kingdoms`
+- 4788 **G**: `rather than statement of fact` → `rather than a statement of fact`
+- 4799 **G**: `had fallen under control of` → `had fallen under the control of`
+- 4801 **G**: `notes on people of Almire` → `notes on the people of Almire`
+- 4801 **T**: `which make it ambiguous` → `which makes it ambiguous`
+- 4803 **T**: `alliance of invading of kingdoms` → `alliance of invading kingdoms`
+- 4803 **A**: `- Shrinking population, lack of law and` → `- The shrinking population, the lack of law and`
+- 4803 **A**: `order, and ongoing battle are consequences` → `order, and the ongoing battle are consequences`
+- 4803 **A**: `or struggling at war years after` → `or struggling in the war years after`
+- 4804 **T**: `Those are being direct result of` → `Those are a direct result of`
+- 4804 **G**: `degraded by presence of curse` → `degraded by the presence of the curse`
+- 4806 **A**: `fight at Grand Citadel's Throne Room` → `fight at the Grand Citadel's Throne Room`
+- 4808 **A**: `can identify properties of shadow fire:` → `can identify the properties of shadow fire:`
+- 4810 **T**: `the state Firestorm Citadel is found` → `the state Firestorm Citadel is found in`
+- 4810 **A**: `- Supernatural nature of fire allows it to` → `- The supernatural nature of the fire allows it to`
+- 4810 **A**: `Codex]), as evident by the state Firestorm` → `Codex]), as evident from the state Firestorm`
+- 4811 **G**: `Due to supernatural nature of fire it` → `Due to the supernatural nature of fire, it`
+- 4812 **G**: `Supernatural nature of fire transforms` → `The supernatural nature of fire transforms`
+- 4812 **A**: `to be soul's aura.` → `to be the soul's aura.`
+- 4813 **A**: `- Fire does not burn` → `- The fire does not burn`
+- 4819 **T**: `delegated to only this chamber` → `limited to only this chamber`
+- 4819 **A**: `property of shrine's chamber design, with` → `property of the shrine's chamber design, with`
+- 4819 **A**: `recounted by citizens of Almire that` → `recounted by the citizens of Almire that`
+- 4823 **T**: `of the fire itself if the same shadow fire` → `or the fire itself, the same shadow fire`
+- 4823 **T**: `that seems to be the case of a burning undead` → `that seems to be the case of burning undead`
+- 4823 **A**: `a sentience to the fires as` → `a sentience of the fires as`
+- 4830 **T**: `which posses an armor` → `which possess armor`
+- 4832 **T**: `army of so called fiends` → `army of so-called fiends`
+- 4840 **T**: `referred by the magma fanatics` → `referred to by the magma fanatics`
+- 4840 **?**: ``who are worthy to pass` ([Oni Helm](https://wiki.spiralknights.com/Oni_Helm)) as the motif of worth`` → `...through the motif of worth`
+- 4840 **A**: `both with fiery and curse themes` → `both with the fiery and curse themes`
+- 4842 **Q**: `A helm worm by heavenly guardians` → `A helm worn by heavenly guardians`
+- 4845 **A**: `refers in _ominous manner to worth` → `refers in _an ominous manner to worth`
+- 4847 **T**: `they were granted cursed immortality_ and, eventually, resulting in` → `they were granted cursed immortality, eventually resulting in`
+- 4849 **?**: ``as `Even more fun`` → `check: sentence is broken before the quote`
+- 4849 **T**: `[Fire GOOD!](https://forums.spiralknights.com/en/node/111013).` → `-- [Fire GOOD!] (separator missing)`
+- 4851 **T**: `It is unknown, how Spiral Order` → `It is unknown how Spiral Order`
+- 4851 **T**: `of Spiral HQ being compromised` → `to Spiral HQ being compromised`
+- 4851 **A**: `be of similar nature, tracing back to expanding understanding of Underworld` → `be of a similar nature, tracing back to the expanding understanding of Underworld`
+- 4856 **A**: `similar to _actual face of the` → `similar to _the actual face of the`
+- 4860 **A**: `reminiscent of celestial gear of ancient` → `reminiscent of the celestial gear of ancient`
+- 4862 **G**: `bears similar motif` → `bears a similar motif`
+- 4862 **T**: `it bears similar to shadow fire of Almire motifs, we propose that` → `it bears motifs similar to the shadow fire of Almire, we propose that`
+- 4868 **A**: `acknowledgement of existence of Vog and` → `acknowledgement of the existence of Vog and`
+- 4870 **T**: `western european legends` → `Western European legends`
+- 4870 **G**: `with not explicitly malevolent, but cruel motivations` → `with cruel, though not explicitly malevolent, motivations`
+- 4872 **A**: `reflected in sword's debuff of a` → `reflected in the sword's debuff of a`
+- 4872 **A**: `inflict fire onto the wielder, **mirroring` → `inflict fire on the wielder, **mirroring`
+- 4874 **G**: `Presence of Vog is not restricted` → `The presence of Vog is not restricted`
+- 4874 **T**: `kingdom of Almire was invaded. we propose` → `kingdom of Almire was invaded. We propose`
+- 4876 **G**: `in the similar manner` → `in a similar manner`
+- 4887 **G**: `On smaller note` → `On a smaller note`
+- 4887 **A**: `wolvers with glowing muzzle and burning tail, preserving this` → `wolvers with a glowing muzzle and a burning tail, preserving this`
+- 4893 **G**: `to also possess same volcanic theme` → `to also possess the same volcanic theme`
+- 4893 **T**: `as discuss in the` → `as discussed in the`
+- 4897 **T**: `had not intervened with Undercorp` → `had not intervened against Undercorp`
+- 4897 **A**: `committed to an idea of Valkyries of heavenly kingdom existing prior` → `committed to the idea of Valkyries of the heavenly kingdom existing prior`
+- 4897 **A**: `exist during medieval age of kingdoms.` → `exist during the medieval age of kingdoms.`
+- 4899 **T**: `given lack of any their presence` → `given the lack of any presence of theirs`
+- 4899 **T**: `did not intervene with the war` → `did not intervene in the war`
+- 4899 **A**: `Valkyries of heavenly kingdom had remained` → `Valkyries of the heavenly kingdom had remained`
+- 4909 **T**: `that both concept are not of material realm, by concept of souls` → `that both concepts are not of the material realm, by the concept of souls`
+- 4909 **A**: `- Presence of volcanic armor,` → `- The presence of volcanic armor,`
+- 4909 **A**: `manufactured by kingdom of Ironmight, utilizes` → `manufactured by the kingdom of Ironmight, utilizes`
+- 4912 **A**: `- Inner Sanctum of Legion` → `- The Inner Sanctum of Legion`
+- 4912 **A**: `reminiscent of excavated remains of the` → `reminiscent of the excavated remains of the`
+- 4914 **G**: `may be seen as natural extension` → `may be seen as a natural extension`
+- 4914 **A**: `those narratives presence of Blackened Shrine may be` → `those narratives the presence of the Blackened Shrine may be`
+- 4914 **A**: `location bearing image of a deity.` → `location bearing the image of a deity.`
+- 4916 **T**: `roman god Vulcan` → `Roman god Vulcan`
+- 4916 **A**: `Aforementioned relation to Fire deity and ashen remains of legions` → `The aforementioned relation to the Fire deity and the ashen remains of legions`
+- 4916 **A**: `concept of volcanic deity, specifically, roman` → `concept of a volcanic deity, specifically, roman`
+- 4916 **A**: `knowledge of spiritual, supernatural nature of` → `knowledge of the spiritual, supernatural nature of`
+- 4918 **T**: `Not only it is located` → `Not only is it located`
+- 4918 **A**: `coupled with motif of nature for` → `coupled with the motif of nature for`
+- 4918 **A**: `Almire and shrine in the mountains,` → `Almire and the shrine in the mountains,`
+- 4918 **A**: `seen in Fujisan Sengen Shrine located` → `seen in the Fujisan Sengen Shrine located`
+- 4918 **A**: `_Kamuatatsu-hime -- goddess of water keeping volcano from erupting_, and` → `_Kamuatatsu-hime -- the goddess of water keeping the volcano from erupting_, and`
+- 4922 **A**: `would mean an existence of cultural` → `would mean the existence of cultural`
+- 4924 **G**: `with Underworld through` → `with the Underworld through`
+- 4924 **A**: `Underworld through symbolism of faces within` → `Underworld through the symbolism of faces within`
+- 4926 **G**: `existence of a builder civilization which itself is` → `the existence of a builder civilization which itself is`
+- 4926 **G**: `prior even to existence of kingdom` → `prior even to the existence of the kingdom`
+- 4926 **A**: `Almire with greater focus on the occult and more explicit presence of` → `Almire with a greater focus on the occult and a more explicit presence of`
+- 4940 **T**: `so are poison themed zombies` → `so do poison-themed zombies`
+- 4940 **A**: `sprites possess crude application of color,` → `sprites possess a crude application of color,`
+- 4946 **A**: `Grounds] where Almirian army was buried` → `Grounds] where the Almirian army was buried`
+- 4948 **A**: `Both the necropolis and tombs we can find` → `In both the necropolis and the tombs we can find`
+- 4952 **G**: `point at presence or influence` → `point at the presence or influence`
+- 4952 **T**: `prior to establishment of those kingdom` → `prior to the establishment of those kingdoms`
+- 4952 **A**: `of Underworld onto Almire and material realm in that` → `of Underworld on Almire and the material realm in that`
+- 4952 **A**: `had invaded material realm through Tortomega,` → `had invaded the material realm through Tortomega,`
+- 4966 **T**: `There are connection to Almire` → `There are connections to Almire`
+- 4966 **A**: `they fit to the established timeline?` → `they fit into the established timeline?`
+- 4968 **T**: `Did Spiral Order took Legion of Ur` → `Did Spiral Order take Legion of Ur`
+- 4970 **T**: `This was state [we left off` → `This was the state [we left off`
+- 4970 **A**: ``trojans through acknowledgement of corruption, `get`` → ``trojans through the acknowledgement of corruption, `get``
+- 4970 **A**: `the Horse!]), existence of [baleful aura]` → `the Horse!]), the existence of [baleful aura]`
+- 4972 **G**: `In previous section` → `In the previous section`
+- 4972 **G**: `connected to volcanic nature` → `connected to the volcanic nature`
+- 4972 **T**: `the arrival and a departure of` → `the arrival and departure of`
+- 4972 **A**: `concluded] that fire beast-deity Vog is` → `concluded] that the fire beast-deity Vog is`
+- 4974 **Q**: `known as the 'Legion or Ur'` → `known as the 'Legion of Ur' (check source)`
+- 4976 **Q**: `band of fiendish warrior said` → `band of fiendish warriors said`
+- 4976 **Q**: `Whomever holds it` → `Whoever holds it`
+- 4982 **T**: `How the similarity of their roles` → `How does the similarity of their roles`
+- 4986 **A**: `most visible at their skull, _a` → `most visible on their skull, _a`
+- 4988 **A**: `while covering exposed ribcage burning with` → `while covering an exposed ribcage burning with`
+- 4988 **A**: `depiction of horse head had shattered,` → `depiction of a horse head had shattered,`
+- 4996 **T**: `with later's architecture` → `with the latter's architecture`
+- 4996 **A**: `yet bearing Scarlet Fortress tapestry.` → `yet bearing a Scarlet Fortress tapestry.`
+- 4998 **T**: `so its presence being more intense` → `so its presence is more intense`
+- 4998 **A**: `trojans have Dark Matter mineral embedded` → `trojans have a Dark Matter mineral embedded`
+- 5000 **T**: `idea that a tower depicted on all Scarlet Fortress tapestries is emblem` → `idea that the tower depicted on all Scarlet Fortress tapestries is the emblem`
+- 5000 **A**: `refer to Ironmight crest, mainly based` → `refer to the Ironmight crest, mainly based`
+- 5000 **A**: `emblem of heavenly kingdom.` → `emblem of the heavenly kingdom.`
+- 5002 **T**: `Tier 2 trojan shield seem to possess` → `Tier 2 trojan shields seem to possess`
+- 5002 **A**: `emblem with shape reminiscent of fiendish` → `emblem with a shape reminiscent of fiendish`
+- 5010 **G**: `reminiscent of Spiral Wardens, other most powerful units` → `reminiscent of Spiral Wardens, the other most powerful units`
+- 5012 **A**: `- Presence of embedded mineral and undead appearance grants them occult nature.` → `- The presence of an embedded mineral and an undead appearance grants them an occult nature.`
+- 5017 **T**: `They possess petrified external and` → `They possess a petrified exterior and`
+- 5018 **T**: `for tortodrones its their eyes` → `for tortodrones it's their eyes`
+- 5019 **A**: `- Animalistic anatomy, unknown or artificial nature` → `- An animalistic anatomy, an unknown or artificial nature`
+- 5022 **T**: `may be seen an iteration` → `may be seen as an iteration`
+- 5028 **A**: `context and perception of trojans, we` → `context and the perception of trojans, we`
+- 5030 **T**: `the only one surviving member` → `the only surviving member`
+- 5040 **T**: `meant to be found seen at` → `meant to be seen on`
+- 5042 **T**: `This establishes as _connection` → `This establishes a _connection`
+- 5042 **T**: `while The Silent Legion of trojans are present` → `while The Silent Legion of trojans is present`
+- 5044 **T**: `but few potential hints may be found, some statues` → `but a few potential hints may be found: some statues`
+- 5052 **A**: `First and second depths` → `The first and second depths`
+- 5054 **G**: `as most prominent symbolism` → `as the most prominent symbolism`
+- 5054 **T**: `symbolism in regards to the Silent` → `symbolism in regard to the Silent`
+- 5054 **A**: `Legion within established cosmology. If we` → `Legion within the established cosmology. If we`
+- 5054 **A**: `focusing on attribution to multiple entities` → `focusing on the attribution to multiple entities`
+- 5054 **A**: `hearts, with a high certainty we would` → `hearts, with high certainty we would`
+- 5058 **T**: `are more nuanced, it is not` → `are more nuanced; it is not`
+- 5058 **A**: `we propose, **multiplicity refers to the` → `we propose, **the multiplicity refers to the`
+- 5058 **A**: `someone by third party's means_.` → `someone by a third party's means_.`
+- 5064 **A**: `With an introduction of this` → `With the introduction of this`
+- 5064 **A**: `responsible for trojans' becoming, which involves` → `responsible for the trojans' becoming, which involves`
+- 5068 **T**: `a common metaphysical principal of their creation` → `a common metaphysical principle of their creation`
+- 5068 **A**: `**Devilites are primary candidates responsible for` → `**Devilites are the primary candidates responsible for`
+- 5068 **A**: `trojans and Spiral Warden may indeed` → `trojans and the Spiral Warden may indeed`
+- 5070 **Q**: `band of fiendish warrior said` → `band of fiendish warriors said`
+- 5070 **A**: `Crest of Ur suggests` → `The Crest of Ur suggests`
+- 5080 **A**: `can establish basic premise of what` → `can establish the basic premise of what`
+- 5082 **G**: `haunted by memory of` → `haunted by the memory of`
+- 5086 **T**: `the voices were longer haunting him` → `the voices were no longer haunting him`
+- 5088 **T**: `These haunting may be interpreted` → `These hauntings may be interpreted`
+- 5088 **A**: `ways. Given more somber themes of` → `ways. Given the more somber themes of`
+- 5090 **T**: `as if the haunting was supernaturals` → `as if the haunting was supernatural`
+- 5096 **?**: `Dark matter itself is stated` → `Dark Matter itself is stated`
+- 5098 **T**: `is important which we suspect` → `is important, which we suspect`
+- 5100 **A**: `madness from presence of Dark Matter` → `madness from the presence of Dark Matter`
+- 5102 **A**: `the cause for madness.` → `the cause of madness.`
+- 5104 **G**: `presence of death` → `the presence of death`
+- 5104 **A**: `In continuation of the theme` → `In the continuation of the theme`
+- 5118 **A**: `itself with the direct mention of` → `itself with a direct mention of`
+- 5128 **T**: `souls ask his to leave` → `souls ask him to leave`
+- 5128 **?**: `voices themselves said to leave Arkus` → `voices themselves seem to leave Arkus`
+- 5130 **A**: `haunt with intent of benevolence, yet` → `haunt with the intent of benevolence, yet`
+- 5142 **T**: `behind Arkus metamorphosis` → `behind Arkus's metamorphosis`
+- 5144 **A**: `particular focus of eyes, which are` → `particular focus on the eyes, which are`
+- 5146 **A**: `As Silent Legion depths focus` → `As the Silent Legion depths focus`
+- 5152 **A**: `they are ones responsible for Underworld-related` → `they are the ones responsible for Underworld-related`
+- 5156 **A**: `present during _summoning of trojans from` → `present during _the summoning of trojans from`
+- 5159 **A**: `Cryptic Statuary. From native fiends there` → `Cryptic Statuary. Of the native fiends there`
+- 5163 **A**: `and in case of elemental greavers,` → `and in the case of elemental greavers,`
+- 5165 **A**: `from which imagery of the evil` → `from which the imagery of the evil`
+- 5165 **A**: `spread across planet of material realm, which was` → `spread across the planet of the material realm, which was`
+- 5167 **T**: `What their name means? Could it potentially` → `What does their name mean? Could it potentially`
+- 5167 **A**: `understood in a same manner as` → `understood in the same manner as`
+- 5169 **A**: `units in Underworld army, which was evident by their Shadow Steel-forged` → `units in the Underworld army, which was evident from their Shadow Steel-forged`
+- 5173 **T**: `few instance of a text or knight` → `few instances of a text or knight`
+- 5173 **Q**: `His eys fade` → `His eyes fade`
+- 5175 **A**: `native to Underworld ecosystem and they` → `native to the Underworld ecosystem and they`
+- 5175 **A**: `seen as most natural non-violent presence` → `seen as the most natural non-violent presence`
+- 5177 **T**: `moth, any explanation` → `moth; any explanation`
+- 5177 **A**: `related to harvest of souls in` → `related to the harvest of souls in`
+- 5177 **A**: `realm through mythological image of a` → `realm through the mythological image of a`
+- 5177 **A**: `due to lack of solid evidence.` → `due to the lack of solid evidence.`
+- 5187 **T**: `there are less connections` → `there are fewer connections`
+- 5187 **A**: `connections to specifics of Devilite or` → `connections to the specifics of Devilite or`
+- 5187 **A**: `apart from [proposed involvement of Underworld` → `apart from [the proposed involvement of Underworld`
+- 5187 **A**: `for trojans], fiendish physiology of trojans` → `for trojans], the fiendish physiology of trojans`
+- 5189 **Q**: `band of fiendish warrior said` → `band of fiendish warriors said`
+- 5189 **Q**: `Whomever holds it` → `Whoever holds it`
+- 5193 **T**: `links the two separated by time events over` → `links the two events, separated by time, over`
+- 5193 **A**: `have noted on the similarities of those events, **presence of drums**, we` → `have noted the similarities of those events, the **presence of drums**, we`
+- 5195 **G**: `turn themselves in to Underworld` → `turn themselves in to the Underworld`
+- 5195 **A**: `evoked by a proximity to Underworld deity, does the` → `evoked by proximity to the Underworld deity, does the`
+- 5195 **A**: `specifically, against material realm?` → `specifically, against the material realm?`
+- 5197 **A**: `corruption**, wherein Ruinous Crystal, as mentioned` → `corruption**, wherein the Ruinous Crystal, as mentioned`
+- 5197 **A**: `catalyst for Warden's corruption, establishing a` → `catalyst for the Warden's corruption, establishing a`
+- 5199 **T**: `effects of Dark Matter onto beings` → `effects of Dark Matter on beings`
+- 5199 **A**: `beings of material realm.` → `beings of the material realm.`
+- 5201 **G**: `In order to power tortodrone` → `In order to power a tortodrone`
+- 5201 **T**: `concluding to them being` → `concluding that they are`
+- 5207 **A**: `Tortodrones' case suggests that` → `The tortodrones' case suggests that`
+- 5209 **A**: `revive, _supercharges Dark Matter shard in` → `revive, _supercharges the Dark Matter shard in`
+- 5213 **A**: `found before initial revive**.` → `found before the initial revive**.`
+- 5215 **A**: `revive in mineral, we propose, is` → `revive in the mineral, we propose, is`
+- 5215 **A**: `depiction of **mineral's now charged state` → `depiction of **the mineral's now charged state`
+- 5215 **A**: `effect of Spark of Life, therefore` → `effect of the Spark of Life, therefore`
+- 5217 **T**: `we had we offered` → `we had offered`
+- 5217 **A**: `Throughout analysis of [minerals and` → `Throughout the analysis of [minerals and`
+- 5217 **A**: `which explains nature of [minerals' charge` → `which explains the nature of [minerals' charge`
+- 5217 **A**: `power] as manifestation of [universal Energy].` → `power] as a manifestation of [universal Energy].`
+- 5225 **A**: `shells with purple glow, purple lightning` → `shells with a purple glow, purple lightning`
+- 5228 **A**: `similar to mist of tier 2` → `similar to the mist of tier 2`
+- 5229 **G**: `once tortodrone is defeated` → `once the tortodrone is defeated`
+- 5229 **A**: `- Tortodrone petrifies. Its shell` → `- The tortodrone petrifies. Its shell`
+- 5230 **A**: `shell of tortodrone stop glowing.` → `shell of the tortodrone stop glowing.`
+- 5232 **T**: `as made of stone` → `as if made of stone`
+- 5236 **G**: `When trojan is defeated` → `When a trojan is defeated`
+- 5236 **T**: `purple smoke or mist exists its shell` → `purple smoke or mist exits its shell`
+- 5236 **A**: `happen, and trojan petrifies. Tortodrone petrifies, too, after` → `happen, and the trojan petrifies. The tortodrone petrifies, too, after`
+- 5240 **T**: `_purple lightnings arcs traverse_ entirety` → `_purple lightning arcs traverse_ the entirety`
+- 5244 **A**: `ribcage, and revealed horse skull.` → `ribcage, and a revealed horse skull.`
+- 5246 **T**: `nature of Everfrost and other mineral` → `nature of Everfrost and other minerals`
+- 5248 **T**: `presence of Everfrost onto his skull` → `presence of Everfrost on his skull`
+- 5250 **T**: `With those notion` → `With those notions`
+- 5250 **A**: `to include last 2 instances revolving` → `to include the last 2 instances revolving`
+- 5250 **A**: `And in case of Lord Vanaduke,` → `And in the case of Lord Vanaduke,`
+- 5258 **A**: `to explain metamorphosis of Arkus as` → `to explain the metamorphosis of Arkus as`
+- 5262 **T**: `here it had served us` → `here it served us`
+- 5264 **A**: `involving the influence onto Spiral Wardens specifically,` → `involving the influence on Spiral Wardens specifically,`
+- 5266 **T**: `serve an _spiritually essential_ component` → `serve as a _spiritually essential_ component`
+- 5266 **A**: `transformation into trojan, similar to the` → `transformation into a trojan, similar to the`
+- 5268 **T**: `might have to perished` → `might have perished`
+- 5268 **A**: `the time knight arrives, as Arkus` → `the time the knight arrives, as Arkus`
+- 5270 **T**: `to each individuals' powers` → `to each individual's powers`
+- 5276 **T**: `We offer 2 conclusion` → `We offer 2 conclusions`
+- 5281 **T**: `_body horror of transformation serve here the thematic foundation_` → `_body horror of transformation serves here as the thematic foundation_`
+- 5283 **T**: `would characterise the source of metamorphosis in fact being` → `would characterise the source of metamorphosis as in fact being`
+- 5283 **A**: `it _being a supernatural grief_. Unless a` → `it _being supernatural grief_. Unless a`
+- 5283 **A**: `commit to prior interpretation.` → `commit to the prior interpretation.`
+- 5287 **T**: `after the it would be sealed` → `after it would be sealed`
+- 5287 **T**: `as he already identified as` → `as he already identifies as`
+- 5287 **A**: `similar to one Arkus has to` → `similar to the one Arkus has to`
+- 5293 **T**: `made by inhabitant of material realm` → `made by an inhabitant of the material realm`
+- 5295 **T**: `The idea of [poisoned minds](#poisoned-minds-and-cold-hearts), tied this idea of a contract had led` → `The idea of poisoned minds, tied to this idea of a contract, had led`
+- 5297 **?**: `and them betraying the Oath` → `and their betraying the Oath`
+- 5297 **A**: `as under current logic we know` → `as under the current logic we know`
+- 5297 **A**: `do abide to Guardian's Oath, and` → `do abide by the Guardian's Oath, and`
+- 5305 **T**: `and invulnerable though those means --` → `and invulnerable through those means --`
+- 5307 **T**: `Then whom, under those extreme conditions, they would sworn to protect` → `Then whom, under those extreme conditions, would they swear to protect`
+- 5307 **T**: `made to hold disdain of` → `made to hold disdain for`
+- 5307 **A**: `Devilites as a Legion of Ur,` → `Devilites as the Legion of Ur,`
+- 5317 **T**: `characteristic for fiery imprint` → `a characteristic fiery imprint`
+- 5317 **T**: `a smoldering steps` → `smoldering steps`
+- 5317 **A**: `imprint in form of a smoldering` → `imprint in the form of a smoldering`
+- 5319 **A**: `applied to aforementioned Warden Armor, as` → `applied to the aforementioned Warden Armor, as`
+- 5319 **T**: `encountered, we would arrive to a concept of` → `encountered, we would arrive at a concept of`
+- 5321 **A**: `Application of highly magical` → `The application of highly magical`
+- 5321 **A**: `notion as discovery of souls and creation of Blackened Shrine had preceded` → `notion as the discovery of souls and the creation of the Blackened Shrine had preceded`
+- 5321 **A**: `fall of kingdom of Almire.` → `fall of the kingdom of Almire.`
+- 5327 **T** (in comment): `in order fo them` → `in order for them (HTML comment)`
+- 5329 **T**: `as much the soul and will` → `as much as the soul and will`
+- 5335 **T**: `it is seems that` → `it seems that`
+- 5335 **T**: `which may bound it` → `which may bind it`
+- 5335 **A**: `suggest that presence of fiery souls` → `suggest that the presence of fiery souls`
+- 5335 **A**: `Vanaduke in initial [analysis of souls],` → `Vanaduke in the initial [analysis of souls],`
+- 5337 **G**: `It is not metaphysics of Cradle` → `It is not the metaphysics of Cradle`
+- 5337 **G**: `is manifestation of an aura` → `is a manifestation of an aura`
+- 5337 **A**: `one targeting soul's aura_.` → `one targeting the soul's aura_.`
+- 5342 **A**: `and by presence of word "some" which in` → `and by the presence of the word "some" which in`
+- 5344 **A**: ``citadel in a full passage, `Lord`` → ``citadel in the full passage, `Lord``
+- 5346 **T**: `As the most of citadel is cleansed` → `As most of the citadel is cleansed`
+- 5348 **T**: `once this will allow us` → `once this allows us`
+- 5354 **T**: `stems from the fact souls` → `stems from the fact that souls`
+- 5354 **T**: `by the Vog's or Vanaduke's fiery curse, raises a question` → `by Vog's or Vanaduke's fiery curse; this raises a question`
+- 5354 **A**: `hand, contradict presence of souls in` → `hand, contradict the presence of souls in`
+- 5354 **A**: `souls contain element of fire may` → `souls contain the element of fire may`
+- 5368 **T**: `Those souls _they are not bound` → `Those souls _are not bound`
+- 5368 **A**: `manifested through properties of Cradle which` → `manifested through the properties of Cradle which`
+- 5370 **A**: `explored during analysis of the Swarm.` → `explored during the analysis of the Swarm.`
+- 5376 **T**: `by thousand of years` → `by thousands of years`
+- 5376 **A**: `Vanaduke, and nature of Dark Matter` → `Vanaduke, and the nature of Dark Matter`
+- 5376 **A**: `part of heavenly kingdom.` → `part of the heavenly kingdom.`
+- 5378 **A**: `conflict with heavenly kingdom, wherein Owlites` → `conflict with the heavenly kingdom, wherein Owlites`
+- 5382 **A**: `Similar characteristic is given` → `A similar characteristic is given`
+- 5404 **T**: `what important now is` → `what is important now is`
+- 5404 **G**: `analyze nature of Darkfire` → `analyze the nature of Darkfire`
+- 5404 **T**: `as it is associated to` → `as it is associated with`
+- 5404 **A**: `curses in material realm_.` → `curses in the material realm_.`
+- 5408 **Q**: `transforming its hordes and lead by` → `check source: "lead" may be "led"`
+- 5410 **A**: `Lord Vanaduke, pink glow of volcanic chamber, and presence of carnavons, and` → `Lord Vanaduke, the pink glow of the volcanic chamber, and the presence of carnavons, and`
+- 5412 **A**: `be applied onto specifically Firestorm Citadel, a` → `be applied specifically to Firestorm Citadel, a`
+- 5414 **T**: `same dark-red of cure on` → `same dark red of curse on`
+- 5414 **A**: `image of _evil eye, which links` → `image of _the evil eye, which links`
+- 5418 **A**: `Crests have same purple cracks instead` → `Crests have the same purple cracks instead`
+- 5418 **A**: `carnavons have inscribed symbol on their` → `carnavons have an inscribed symbol on their`
+- 5420 **T**: `at least thousand of years` → `at least thousands of years`
+- 5420 **T**: `And he possess a mask` → `And he possesses a mask`
+- 5420 **T**: `as it behaves as a standalone entity and stated to be` → `as it behaves as a standalone entity and is stated to be`
+- 5420 **?**: `with the wielder themselves` → `with the wearer themselves`
+- 5420 **T**: `We point out those element` → `We point out those elements`
+- 5420 **A**: `power over long-ceased bodies of Almirians.` → `power over the long-ceased bodies of Almirians.`
+- 5422 **A**: `depicts it as purple mote, _we identify` → `depicts it as a purple mote, _we identify`
+- 5422 **A**: `throne room of regular citadel, as the` → `throne room of the regular citadel, as the`
+- 5422 **A**: `Citadel is of regular, red fire,` → `Citadel is that of regular, red fire,`
+- 5422 **A**: `albeit referred by nature sprites as` → `albeit referred to by nature sprites as`
+- 5424 **T**: `but it would plausible` → `but it would be plausible`
+- 5426 **T**: `over multiple iteration` → `over multiple iterations`
+- 5426 **A**: `as well as currently unknown placement of` → `as well as the currently unknown placement of`
+- 5428 **T**: `only seen experienced directly through` → `only experienced directly through`
+- 5428 **T**: `may it fact be` → `may in fact be`
+- 5428 **A**: `Vog], while curse status effect represents` → `Vog], while the curse status effect represents`
+- 5428 **A**: `overlapping with one of Vog.` → `overlapping with the one of Vog.`
+- 5432 **T**: `rather than an emergent property of the prior` → `rather than an emergent property of the former`
+- 5432 **T**: `as _they have a crudely drawn curse symbol drawn on` → `as _they have a crude curse symbol drawn on`
+- 5432 **A**: `description of Citadel being cursed, as` → `description of the Citadel being cursed, as`
+- 5434 **A**: `fact of Citadel being cursed, we` → `fact of the Citadel being cursed, we`
+- 5436 **A**: `guards as ones transformed through Lord` → `guards as the ones transformed through Lord`
+- 5438 **T**: `residue chaotic residue of mineral` → `chaotic residue of a mineral`
+- 5442 **T**: `including a burning Dark Embers` → `including burning Dark Embers`
+- 5446 **A**: `eyes and fire bowls of Moorcroft` → `eyes and the fire bowls of Moorcroft`
+- 5448 **A**: `it corrodes inherent order of life,` → `it corrodes the inherent order of life,`
+- 5452 **T**: `giving to Vog's fires curse-bearing and curse-inflicting property` → `giving Vog's fires curse-bearing and curse-inflicting properties`
+- 5454 **A**: `aura and purple core, combining both` → `aura and a purple core, combining both`
+- 5456 **A**: `fitting to reddish color of curse` → `fitting to the reddish color of curse`
+- 5460 **A**: `such as Nameless realm, we propose` → `such as the Nameless realm, we propose`
+- 5462 **G**: `In that regard the fires of other than Lord Vanaduke and carnavon entities we identify` → `In that regard, we identify the fires of entities other than Lord Vanaduke and carnavons`
+- 5462 **T**: `sourced solely from nature Dark Matter` → `sourced solely from the nature of Dark Matter`
+- 5464 **T**: `take toll on them` → `take a toll on them`
+- 5464 **T**: `with instances of such much rare outcome` → `with instances of such a much rarer outcome`
+- 5464 **A**: `yet, despite seeming difference between the` → `yet, despite the seeming difference between the`
+- 5464 **A**: `beings of material realm and take` → `beings of the material realm and take`
+- 5464 **A**: `devoid of damaged physical appearance.` → `devoid of a damaged physical appearance.`
+- 5494 **A**: `nature of Blackened Shrine is unknown,` → `nature of the Blackened Shrine is unknown,`
+- 5494 **A**: `fashioned in pagan or occult manner` → `fashioned in a pagan or occult manner`
+- 5496 **T**: `skulls are haunting by lost souls` → `skulls haunting by lost souls (rephrase: "skulls haunted by lost souls")`
+- 5500 **T**: `The second case is, as [described earlier](#nature-of-darkfire), makes it` → `The second case, as [described earlier](#nature-of-darkfire), makes it`
+- 5500 **A**: `identical to fiery souls observed orbiting` → `identical to the fiery souls observed orbiting`
+- 5500 **A**: `Vanaduke after initial damage to the` → `Vanaduke after the initial damage to the`
+- 5502 **G**: `When mask is damaged` → `When the mask is damaged`
+- 5504 **T**: `if taking in consideration` → `if taking into consideration`
+- 5504 **A**: `devoid of mask, an act, if` → `devoid of the mask, an act, if`
+- 5508 **G**: `by later alchemized` → `by the later alchemized`
+- 5510 **Q**: `its far too big` → `it's far too big`
+- 5513 **T**: `As for the resourced required` → `As for the resources required`
+- 5513 **A**: `Mask's description suggests that` → `The mask's description suggests that`
+- 5513 **A**: `that in canon timeline **Lord Vanaduke's` → `that in the canon timeline **Lord Vanaduke's`
+- 5515 **T**: `country to the role` → `contrary to the role`
+- 5524 **A**: `presence of remains of Vanaduke's soul` → `presence of the remains of Vanaduke's soul`
+- 5524 **A**: `case of [Skelly Shield] alchemy line.` → `case of the [Skelly Shield] alchemy line.`
+- 5524 **A**: `we [analyzed truthfulness of Arkus's haunting],` → `we [analyzed the truthfulness of Arkus's haunting],`
+- 5528 **A**: `delve into alchemical materials for those` → `delve into the alchemical materials for those`
+- 5528 **A**: ``to specify presence of ghost, `A kite shield`` → ``to specify the presence of a ghost, `A kite shield``
+- 5528 **A**: `is presented into its alchemy.` → `is presented in its alchemy.`
+- 5532 **T**: `the bones, or an object which allow for it` → `the bones, or an object which allows it`
+- 5532 **T**: `state, coincides with` → `state, coinciding with`
+- 5532 **A**: `it is soul's corporeal body, its` → `it is the soul's corporeal body, its`
+- 5534 **A**: `Finery is the one` → `The finery is the one`
+- 5536 **A**: `manifested through burning eyes of the` → `manifested through the burning eyes of the`
+- 5542 **T**: `one element we are interested is` → `one element we are interested in is`
+- 5544 **T**: `It may be is the face` → `It may be the face`
+- 5544 **A**: `powers_. In case of Lord Vanaduke,` → `powers_. In the case of Lord Vanaduke,`
+- 5546 **T**: `The only close case of similar design of _spike-like jaw_ are` → `The only close cases of a similar _spike-like jaw_ design are`
+- 5552 **G**: `meant to reflect image of Vog` → `meant to reflect the image of Vog`
+- 5554 **A**: `unsolved despite proposed explanation of them` → `unsolved despite the proposed explanation of them`
+- 5554 **A**: `being before kingdom of Almire, as` → `being before the kingdom of Almire, as`
+
+## Chapter VII-S (lines 5562–6131)
+
+- 5568 **T**: `not affected nor involved with` → `not affected by nor involved with`
+- 5568 **A**: `Under current theory, heavenly kingdom up to` → `Under the current theory, the heavenly kingdom up to`
+- 5574 **T**: `the trojans being a more ancient examples` → `the trojans being the more ancient example`
+- 5574 **A**: `those landing onto Cradle before existence of Almire because` → `those landing on Cradle before the existence of Almire because`
+- 5576 **A**: `similar to knight's battle sprite interface.` → `similar to the knight's battle sprite interface.`
+- 5576 **A**: `design of handgun's barrel_, it is` → `design of the handgun's barrel_, it is`
+- 5578 **A**: `griffin during handgun's charge, which notably` → `griffin during the handgun's charge, which notably`
+- 5578 **A**: `similar to apparition of a frenzied` → `similar to the apparition of a frenzied`
+- 5582 **T**: `is possesses implications` → `possesses implications`
+- 5586 **G**: `Avenger bears similar design` → `Avenger bears a similar design`
+- 5586 **A**: `due to distinct presence of _pale,` → `due to the distinct presence of _pale,`
+- 5588 **T**: `or even Valkyries were Isorans` → `or even that Valkyries were Isorans`
+- 5590 **A**: `addition to present concepts of **Valhalla-like` → `addition to the present concepts of **Valhalla-like`
+- 5590 **A**: `location of heavenly kingdom, a heavenly` → `location of the heavenly kingdom, a heavenly`
+- 5598 **A**: `Valkyries were heavenly kingdom's army and` → `Valkyries were the heavenly kingdom's army and`
+- 5600 **Q**: `A helm worm by heavenly guardians` → `A helm worn by heavenly guardians`
+- 5604 **?**: `identification issue of them as Owlites` → `issue of identifying them as Owlites`
+- 5604 **T**: `an altered by popular culture perception` → `a perception altered by popular culture`
+- 5606 **A**: `duties within Valkyrian army, with the` → `duties within the Valkyrian army, with the`
+- 5606 **A**: `focused on research of magics and` → `focused on the research of magics and`
+- 5608 **T**: `Valkyries too distinct` → `Valkyries are too distinct`
+- 5610 **A**: `species through analysis of items and themes those` → `species through the analysis of the items and themes those`
+- 5610 **A**: `allow for deeper understanding of both` → `allow for a deeper understanding of both`
+- 5618 **T**: `Valkyries could had wings` → `Valkyries could have had wings`
+- 5620 **T**: `present of the [enchanted aura]` → `present in the [enchanted aura]`
+- 5620 **A**: `ring of astrolabe are similar_ to` → `ring of the astrolabe are similar_ to`
+- 5622 **?**: `our suggestion of Owlites as they are seen` → `meaning unclear; sentence seems to miss words`
+- 5622 **A**: `of magic, prime example being Avenger blades, incorporating those` → `of magic, a prime example being the Avenger blades, incorporating those`
+- 5624 **T**: `approach only allows to establish general and` → `approach only allows us to establish general and`
+- 5626 **T**: `Valkyries and Owlite from` → `Valkyries and Owlites from`
+- 5628 **A**: `up to 5-star [Valkyrie Mail] line` → `up to the 5-star [Valkyrie Mail] line`
+- 5628 **A**: `also associated to shadow damage and Vile deity, from which` → `also associated with shadow damage and the Vile deity, from which`
+- 5629 **A**: `Compared to above upgrade line, it` → `Compared to the above upgrade line, it`
+- 5631 **T**: `upgrade to and _already 5-star_` → `upgrade to an _already 5-star_`
+- 5631 **A**: `as such method of acquisition allows` → `as such a method of acquisition allows`
+- 5633 **A**: `` fire**. Through identification of `celestial beings` `` → `` fire**. Through the identification of `celestial beings` ``
+- 5633 **A**: `also note on a potential weakness of` → `also note a potential weakness of`
+- 5635 **A**: `it has _same resistance to fire` → `it has _the same resistance to fire`
+- 5635 **A**: `being, suggesting weakness to curse, reminiscent` → `being, suggesting a weakness to curse, reminiscent`
+- 5637 **A**: `evident given armor and helm designs` → `evident given the armor and helm designs`
+- 5637 **A**: `due to damage penalty.` → `due to a damage penalty.`
+- 5639 **T**: `resistance to fire grater than` → `resistance to fire greater than`
+- 5639 **A**: `it has design of [Valkyrie Mail],` → `it has the design of [Valkyrie Mail],`
+- 5639 **A**: `explanations for nature of transformation which` → `explanations for the nature of transformation which`
+- 5640 **A**: `similar to fiery nature of Lord` → `similar to the fiery nature of Lord`
+- 5643 **T**: `linked to an element fire` → `linked to the element of fire`
+- 5643 **A**: `Given context of [Crown of` → `Given the context of [Crown of`
+- 5650 **A**: `cloak in alchemy tree that is` → `cloak in the alchemy tree that is`
+- 5654 **T**: `one of 2 shield with` → `one of 2 shields with`
+- 5656 **T**: `reason for Owlite to hold` → `reason for Owlites to hold`
+- 5664 **A**: ``upgrade of 4-star [Silvermail]: `Strong, yet`` → ``upgrade of the 4-star [Silvermail]: `Strong, yet``
+- 5666 **A**: `while acknowledging darkness of Underworld as` → `while acknowledging the darkness of Underworld as`
+- 5666 **A**: `supernatural for material realm.` → `supernatural for the material realm.`
+- 5668 **A**: `-- as supernatural darkness of Underworld` → `-- as the supernatural darkness of Underworld`
+- 5670 **T**: `alluding to, potentially different period of time` → `alluding to, potentially, a different period of time`
+- 5672 **A**: ``Mention of `knights` and`` → ``The mention of `knights` and``
+- 5676 **A**: `rest of themes regarding existing threat and presence of undead and` → `rest of the themes regarding the existing threat and the presence of undead and`
+- 5683 **T**: `but _equipment from different faction at` → `but _equipment from different factions at`
+- 5683 **A**: `to pair above items together not` → `to pair the above items together not`
+- 5685 **A**: `handguns, under above logic of parity` → `handguns, under the above logic of parity`
+- 5685 **A**: `who opposed Undead_ as the supposed` → `who opposed the Undead_ as the supposed`
+- 5690 **A**: `undead with lesser presence of divinity` → `undead with a lesser presence of divinity`
+- 5696 **T**: `reason behind of Valkyries` → `reason behind Valkyries`
+- 5696 **A**: `Aforementioned connection of Owlites` → `The aforementioned connection of Owlites`
+- 5696 **A**: `Valkyries through common theme of magic` → `Valkyries through the common theme of magic`
+- 5698 **T**: `_to identify to celestial entities_` → `_to identify celestial entities_`
+- 5698 **A**: `location, as in case of [Armor of` → `location, as in the case of [Armor of`
+- 5698 **A**: `**Seraphs**, as in case of [Seraphic Mail]:` → `**Seraphs**, as in the case of [Seraphic Mail]:`
+- 5700 **T**: `Divine_Mantle)) as _it links` → `Divine_Mantle) as _it links (extra ")")`
+- 5700 **A**: `similar to one noted in [Divine Mantle]) as _it` → `similar to the one noted in the [Divine Mantle]) as _it`
+- 5702 **A**: `Mantle]. In case of the mantle,` → `Mantle]. In the case of the mantle,`
+- 5702 **A**: `from curse_. Acknowledgement of celestial beings` → `from curse_. The acknowledgement of celestial beings`
+- 5704 **T**: `Sun Silver itself if used` → `Sun Silver itself is used`
+- 5706 **G**: `as result of its supernatural nature` → `as a result of its supernatural nature`
+- 5706 **A**: `back to radiant, supernatural light of` → `back to the radiant, supernatural light of`
+- 5706 **A**: `to identify properties of light captured,` → `to identify the properties of light captured,`
+- 5708 **T**: `In no lesser extent we note on` → `To no lesser extent, we note`
+- 5708 **A**: `note on universal presence of [Light` → `note on the universal presence of [Light`
+- 5708 **A**: `Shards] across alchemy of aforementioned gear, it is` → `Shards] across the alchemy of the aforementioned gear, it is`
+- 5710 **A**: `as in case of relating to` → `as in the case of relating to`
+- 5712 **A**: `and suppressing darkness of Underworld, but` → `and suppressing the darkness of Underworld, but`
+- 5718 **A**: `connection to divine and celestial manifests` → `connection to the divine and celestial manifests`
+- 5720 **A**: `have connected divinity of _divine drakon and hypothesized divine dragon to` → `have connected the divinity of _the divine drakon and the hypothesized divine dragon to`
+- 5720 **A**: `damage through concept of storms_, where` → `damage through the concept of storms_, where`
+- 5728 **T**: `As of currently Owlite Academy` → `Currently, Owlite Academy`
+- 5730 **T**: `characterized both divine and magical` → `characterized as both divine and magical`
+- 5730 **A**: `Given context of Chaos Cloak,` → `Given the context of Chaos Cloak,`
+- 5732 **G**: `Due to presence of curse and presence of` → `Due to the presence of curse and`
+- 5732 **A**: `During Academy's continuous operation Owlites` → `During the Academy's continuous operation Owlites`
+- 5732 **A**: `used in transmutation of the Chaos` → `used in the transmutation of the Chaos`
+- 5732 **A**: `suggest that discovery of Nameless realm had happened` → `suggest that the discovery of the Nameless realm had happened`
+- 5734 **T**: `all of Owlite equipment` → `all Owlite equipment`
+- 5734 **G**: `milestone in development of` → `milestone in the development of`
+- 5734 **A**: `elemental defense, **discovery of Nameless realm seems as` → `elemental defense, the **discovery of the Nameless realm seems as`
+- 5743 **?**: `between narratives of fighting Undead` → `between narratives of fighting undead`
+- 5744 **T**: `started from fighting undead moved to combatting` → `started from fighting undead and moved to combating`
+- 5746 **A**: `Above scenarios requires an` → `The above scenarios requires an`
+- 5748 **A**: `have left relation of Owlites and` → `have left the relation of Owlites and`
+- 5750 **A**: `Due to aforementioned discrepancy of [Raiment],` → `Due to the aforementioned discrepancy of [Raiment],`
+- 5752 **G**: `characterize griffon as` → `characterize a griffon as`
+- 5754 **A**: `allow for less one-sided resolution within handguns' designs.` → `allow for a less one-sided resolution within the handguns' designs.`
+- 5756 **T**: `as showed above` → `as shown above`
+- 5756 **T**: `trajectory would allow to not only make` → `trajectory would allow us to not only make`
+- 5756 **A**: `discrepancies within heavenly kingdom itself as` → `discrepancies within the heavenly kingdom itself as`
+- 5756 **T**: `dragons_ we would arrive to a [creation myth]` → `dragons_ we would arrive at a [creation myth]`
+- 5762 **A**: `have researched ancient power of wind` → `have researched the ancient power of wind`
+- 5762 **A**: `suggested by presence of the [Owlite` → `suggested by the presence of the [Owlite`
+- 5764 **T**: `Owlite more magic-directed armor` → `Owlite's more magic-directed armor`
+- 5764 **T**: `such suggesting alchemy tree of the` → `such as the alchemy tree of the`
+- 5764 **A**: `Alchemy tree of [Owlite Shield], as` → `The alchemy tree of [Owlite Shield], as`
+- 5766 **A**: `or rather, symbol of Orbs of Alchemy [is` → `or rather, the symbol of the Orbs of Alchemy [is`
+- 5768 **T**: `Taking in consideration Owlites' exiting` → `Taking into consideration Owlites' existing`
+- 5768 **T**: `attempt re-establish` → `attempt to re-establish`
+- 5768 **A**: `**change from myth-driven character of Valkyries and direct connection with the` → `**change from the myth-driven character of Valkyries and the direct connection with the`
+- 5774 **A**: `wyverns with power to suppress darkness of Underworld.` → `wyverns with the power to suppress the darkness of Underworld.`
+- 5776 **A**: `end of gun's barrel.` → `end of the gun's barrel.`
+- 5780 **A**: `branch of Antigua alchemy tree are` → `branch of the Antigua alchemy tree are`
+- 5780 **A**: `Underworld_ as evident by their description, linking` → `Underworld_ as evident from their description, linking`
+- 5782 **T**: `We must reinstate a similarity` → `We must restate a similarity`
+- 5782 **A**: `similarity of designs of the Spiral` → `similarity of the designs of the Spiral`
+- 5782 **A**: `belonging to heavenly kingdom. This ties` → `belonging to the heavenly kingdom. This ties`
+- 5782 **A**: `in with seemingly mythological position of` → `in with the seemingly mythological position of`
+- 5782 **A**: `time far into the past, as` → `time far in the past, as`
+- 5784 **G**: `due to currently unidentified reason` → `due to a currently unidentified reason`
+- 5791 **?**: `or is the assumption of an existing` → `or is an assumption of an existing`
+- 5791 **A**: `Valkyries and role of Owlites as` → `Valkyries and the role of Owlites as`
+- 5793 **A**: `wielded by Gunslinger Priest, we can` → `wielded by a Gunslinger Priest, we can`
+- 5795 **Q**: `its said to contain` → `it's said to contain`
+- 5796 **T**: `we keep in mind knight which were` → `we keep in mind the knights who were`
+- 5797 **A**: `exists with involvement of souls bound` → `exists with the involvement of souls bound`
+- 5797 **A**: `objects. In similar manner, souls are` → `objects. In a similar manner, souls are`
+- 5798 **Q**: `the Spiral Knight's arsenal` → `the Spiral Knights' arsenal`
+- 5799 **A**: `identified as griffin.` → `identified as a griffin.`
+- 5801 **T**: `so it had to be accounted for` → `so it has to be accounted for`
+- 5801 **A**: `yet opposing to them_. But, as the` → `yet opposing them_. But, as the`
+- 5802 **A**: `rest of Antigua alchemy tree, with` → `rest of the Antigua alchemy tree, with`
+- 5802 **A**: `period of time of Isoran history.` → `period of time in Isoran history.`
+- 5806 **?**: `Sleeper spoken of, we can` → `Sleeper spoken of (check: broken phrase)`
+- 5806 **A**: `Given later motif of Isorans` → `Given the later motif of Isorans`
+- 5806 **A**: `guardians against danger of darkness, Sleeper` → `guardians against the danger of darkness, Sleeper`
+- 5808 **A**: `element to gunslinger sets and Antigua alchemy tree, as` → `element to the gunslinger sets and the Antigua alchemy tree, as`
+- 5810 **T**: `had forgotten of it` → `had forgotten it`
+- 5810 **T**: `forget of elemental damage` → `forget about elemental damage`
+- 5811 **T**: `seem to belong it` → `seem to belong to it`
+- 5811 **A**: `exchanged for Slime Token, same as` → `exchanged for a Slime Token, same as`
+- 5813 **A**: `Presence of western-themed equipment` → `The presence of western-themed equipment`
+- 5821 **A**: `knights and general thematic attribution of` → `knights and the general thematic attribution of`
+- 5823 **A**: `Isora before establishment of Spiral Order**.` → `Isora before the establishment of Spiral Order**.`
+- 5827 **T**: `Why modern Isorans would forget` → `Why would modern Isorans forget`
+- 5827 **A**: `characterized by advanced understanding of Underworld` → `characterized by an advanced understanding of Underworld`
+- 5828 **A**: `- Relation between Underworld and` → `- The relation between Underworld and`
+- 5830 **A**: `Angelic motif in Sentenza's` → `The angelic motif in Sentenza's`
+- 5830 **A**: `central to handgun's identity rather than` → `central to the handgun's identity rather than`
+- 5832 **A**: `narrative through integration of those references` → `narrative through the integration of those references`
+- 5832 **A**: `grouped equipment to 2 different civilizations.` → `grouped equipment into 2 different civilizations.`
+- 5834 **A**: `with Underworld. Presented designs for the` → `with Underworld. The presented designs for the`
+- 5834 **A**: `not fit to the divine themes of` → `not fit the divine themes of`
+- 5834 **A**: `seen by mastery of guns amongst` → `seen by the mastery of guns amongst`
+- 5834 **A**: `as well as mention of forgotten time` → `as well as the mention of forgotten time`
+- 5836 **A**: `attributed to a sheer timescale Isorans` → `attributed to the sheer timescale Isorans`
+- 5838 **A**: `compared to presence of alchemy from` → `compared to the presence of alchemy from`
+- 5840 **A**: `compared to _definitive state of elemental` → `compared to _the definitive state of elemental`
+- 5844 **A**: `Wardens are ones to be the foundation` → `Wardens are the ones to be the foundation`
+- 5846 **A**: `between all of 3 parties:` → `between all 3 parties:`
+- 5850 **A**: `unknown to Skylark crew and Isorans` → `unknown to the Skylark crew and Isorans`
+- 5851 **T**: `all of chances to be` → `every chance to be`
+- 5853 **G**: `leaving a room for` → `leaving room for`
+- 5853 **A**: `change in design of their military` → `change in the design of their military`
+- 5855 **G**: `presence of Isorans on planet` → `presence of Isorans on a planet`
+- 5857 **A**: `Furthermore, such narrative of low technology,` → `Furthermore, such a narrative of low technology,`
+- 5863 **A**: `but also presence of undead and` → `but also the presence of undead and`
+- 5865 **G**: `as civilization, emerging from` → `as a civilization emerging from`
+- 5865 **A**: `their transformation to trojans.` → `their transformation into trojans.`
+- 5867 **T**: `such case being [Oni Helm]` → `such as the case of [Oni Helm]`
+- 5867 **A**: `Presence of fiendish technology` → `The presence of fiendish technology`
+- 5869 **A**: `[Sentenza], as presence of Shadow Steel` → `[Sentenza], as the presence of Shadow Steel`
+- 5869 **A**: `connection of material realm and Underworld` → `connection of the material realm and Underworld`
+- 5871 **?**: `wiki.spiralknights.com/Shadowsun_slicker)` → `wiki.spiralknights.com/Shadowsun_Slicker) (link case)`
+- 5871 **T**: `Shadow Steel is paired with` → `Shadow Steel paired with`
+- 5871 **T**: `would not be though of as` → `would not be thought of as`
+- 5873 **T**: `we have attribute` → `we have to attribute`
+- 5873 **Q**: `its said to contain` → `it's said to contain`
+- 5875 **T**: `making it the set, plausible for` → `making it a set plausible for`
+- 5875 **A**: `entity, having divine color scheme. _It` → `entity, having a divine color scheme. _It`
+- 5875 **A**: `discussion on presence of both motifs to this handgun, this` → `discussion on the presence of both motifs in this handgun, this`
+- 5882 **A**: `propose that **key design element to` → `propose that **the key design element to`
+- 5884 **A**: `Isoran culture_. Divine aspect here is` → `Isoran culture_. The divine aspect here is`
+- 5885 **T**: `are a _influenced by` → `are _influenced by`
+- 5893 **T**: `same can be told of` → `the same can be said of`
+- 5895 **T**: `assuming, they had` → `assuming they had`
+- 5897 **T**: `that that point in the timeline` → `that point in the timeline`
+- 5899 **T**: `[Gran Faust](https://wiki.spiralknights.com/Gran_Faust) also transmuted` → `Gran Faust is also transmuted`
+- 5899 **A**: ``idea of [Sealed Sword], `A mysterious`` → ``idea of the [Sealed Sword], `A mysterious``
+- 5901 **A**: `time after introduction of Isorans, near` → `time after the introduction of Isorans, near`
+- 5901 **A**: `Spiral Wardens to trojans, and before` → `Spiral Wardens into trojans, and before`
+- 5903 **T**: `Those factor allow to us to propose` → `Those factors allow us to propose`
+- 5909 **A**: `candles and fall of Owlites, we` → `candles and the fall of Owlites, we`
+- 5909 **A**: `by _coupling majority of the inconsistencies_,` → `by _coupling the majority of the inconsistencies_,`
+- 5913 **T**: `gunslingers, which were specializing` → `gunslingers, who specialized`
+- 5917 **T**: `Given handgun western motif` → `Given the western handgun motif`
+- 5917 **T**: `we considering Isorans` → `we consider Isorans`
+- 5917 **T**: `in 3 kingdom emerging` → `in 3 kingdoms emerging`
+- 5917 **A**: `nor possessing a specialized equipment to hunt` → `nor possessing specialized equipment to hunt`
+- 5917 **A**: `apart from inherited skill of wielding` → `apart from the inherited skill of wielding`
+- 5919 **T**: `was near that time uncovered` → `was uncovered near that time`
+- 5919 **A**: `perpetuated by existence of undeath on` → `perpetuated by the existence of undeath on`
+- 5921 **A**: `Presence of Underworld was` → `The presence of Underworld was`
+- 5921 **A**: `would be ones in proximity of the Great` → `would be the ones in the proximity of the Great`
+- 5921 **A**: `would be ones to construct and` → `would be the ones to construct and`
+- 5923 **A**: `[territory of cursed Almirian Empire].` → `[territory of the cursed Almirian Empire].`
+- 5925 **A**: `Such interpretation allows us to` → `Such an interpretation allows us to`
+- 5927 **G**: `after kingdom of Almire had fallen` → `after the kingdom of Almire had fallen`
+- 5927 **A**: `past, before medieval themes of Isorans` → `past, before the medieval themes of Isorans`
+- 5931 **T** (in comment): `a the argument` → `an argument`
+- 5940 **A**: `unknown means, ones we attributed to` → `unknown means, the ones we attributed to`
+- 5942 **A**: `a conquest into the Underworld, remaining` → `a conquest of the Underworld, remaining`
+- 5948 **?**: `shadow-damage` → `shadow damage`
+- 5950 **A**: `leading to creation of Legion of` → `leading to the creation of Legion of`
+- 5950 **A**: `damage and direct connection to Underworld,` → `damage and a direct connection to Underworld,`
+- 5950 **A**: `Blackhawk corresponds -- the forgotten time.` → `Blackhawk corresponds to -- the forgotten time.`
+- 5952 **T**: `into different period of time` → `into different periods of time`
+- 5952 **A**: `one of speculated discovery of griffins` → `one of the speculated discovery of griffins`
+- 5952 **A**: `rather than distinctly Valkyrian invention, although` → `rather than a distinctly Valkyrian invention, although`
+- 5960 **A**: `compared to initial handguns, such as Antigua, presence of evil eye and undeath` → `compared to the initial handguns, such as Antigua, the presence of the evil eye and undeath`
+- 5962 **A**: `regard are ones with a particular` → `regard are the ones with a particular`
+- 5964 **T**: `allows for those element` → `allows for those elements`
+- 5964 **A**: `arriving from far older period of` → `arriving from a far older period of`
+- 5968 **T**: `weapons only could've been invented` → `weapons could've only been invented`
+- 5968 **G**: `the awareness of previous civilization` → `the awareness of the previous civilization`
+- 5968 **A**: `such as presence of Everfrost, as` → `such as the presence of Everfrost, as`
+- 5968 **A**: `order for [Troika] alchemy tree to` → `order for the [Troika] alchemy tree to`
+- 5979 **T** (in comment): `of ths period of time` → `of this period of time`
+- 5979 **T** (in comment): `Owlite Academy Of Macgics` → `Owlite Academy of Magicks`
+- 5987 **T**: `reminiscent of to the celestial kingdom` → `reminiscent of the celestial kingdom`
+- 5989 **A**: `idea of Greek pantheon, noted on` → `idea of the Greek pantheon, noted on`
+- 5989 **A**: `ideas of biblical canon found through` → `ideas of the biblical canon found through`
+- 5989 **A**: `Chinese mythology onto the idea of` → `Chinese mythology on the idea of`
+- 5991 **T**: `Why would be suggest so` → `Why would we suggest so`
+- 5991 **A**: `primarily western influences onto the setting_?` → `primarily western influences on the setting_?`
+- 5993 **A**: `to link heavenly kingdom to its` → `to link the heavenly kingdom to its`
+- 5993 **A**: `have noted on the Oni multiple times` → `have noted the Oni multiple times`
+- 5995 **Q**: `A helm worm by heavenly guardians` → `A helm worn by heavenly guardians`
+- 5996 **Q**: `A helm worm by heavenly guardians` → `A helm worn by heavenly guardians`
+- 5997 **Q**: `A helm worm by heavenly guardians` → `A helm worn by heavenly guardians`
+- 5999 **A**: `which connects human and the divine.` → `which connects the human and the divine.`
+- 6001 **T**: `the spiritual realm, is representative fo the` → `the spiritual realm, is representative of the`
+- 6001 **A**: `In those palaces Jade Emperor rules over` → `In those palaces the Jade Emperor rules over`
+- 6001 **A**: `kingdom and Queen Mother of the` → `kingdom and the Queen Mother of the`
+- 6003 **T**: `Lord Vanaduke had ventured in to encounter` → `Lord Vanaduke had ventured into to encounter`
+- 6003 **A**: `atop of aforementioned mountains described through` → `atop of the aforementioned mountains described through`
+- 6003 **A**: `to encounter fire-beast Vog of Underworld,` → `to encounter the fire-beast Vog of Underworld,`
+- 6003 **A**: `beings come, material realm, and the` → `beings come, the material realm, and the`
+- 6009 **A**: ``previously covered divine themes of Valkyries through relation to wording of `seraphic` or`` → ``previously covered the divine themes of Valkyries through the relation to the wording of `seraphic` or``
+- 6009 **A**: `divine to material.` → `divine to the material.`
+- 6013 **T**: `would lead Legion of Ur being sealed` → `would lead to the Legion of Ur being sealed`
+- 6013 **A**: `as making greater accent on magic and power of sealing the` → `as making a greater accent on magic and the power of sealing the`
+- 6023 **T**: `Knight of the Rose are described` → `Knights of the Rose are described`
+- 6025 **A**: `potentially fit to them is the [Flourish]` → `potentially fit them is the [Flourish]`
+- 6027 **A**: `Cloak] of [Rooster Prize Box] is` → `Cloak] of the [Rooster Prize Box] is`
+- 6031 **A**: `well as nature motif of knights` → `well as the nature motif of knights`
+- 6035 **A**: `rest of first generation of Isorans,` → `rest of the first generation of Isorans,`
+- 6035 **A**: `reminiscent of kingdom of Almire_.` → `reminiscent of the kingdom of Almire_.`
+- 6037 **T**: `The fact that Stranger have` → `The fact that Strangers have`
+- 6037 **T**: `as it suggest that` → `as it suggests that`
+- 6037 **A**: `prior to arrival of Spiral Order` → `prior to the arrival of Spiral Order`
+- 6045 **A**: `gear in certain manner which, we` → `gear in a certain manner which, we`
+- 6045 **A**: `to evoke biblical canon:` → `to evoke the biblical canon:`
+- 6050 **G**: `the position Fallen Valkyrian takes` → `the position the Fallen Valkyrian takes`
+- 6050 **T**: `while also provide a defined enough` → `while also providing a defined enough`
+- 6050 **A**: `grief] and presence of Underworld's metaphysical` → `grief] and the presence of Underworld's metaphysical`
+- 6050 **A**: `relation solidifies figure's biblical motif -- banishment of Lucifer from` → `relation solidifies the figure's biblical motif -- the banishment of Lucifer from`
+- 6058 **T**: `nor it is separate from` → `nor is it separate from`
+- 6058 **T**: `Fortress being what remains` → `Fortress is what remains`
+- 6058 **A**: `exists above material realm, the heavenly` → `exists above the material realm, the heavenly`
+- 6060 **T**: `heavenly kingdom while exists` → `heavenly kingdom, while it exists`
+- 6060 **A**: `realm above material realm_, while allowing` → `realm above the material realm_, while allowing`
+- 6060 **A**: `remain corporeal. **Heavenly kingdom occupies both material realm and realm above**, while the` → `remain corporeal. **The heavenly kingdom occupies both the material realm and the realm above**, while the`
+- 6060 **A**: `location above material realm**. Heavenly kingdom as much` → `location above the material realm**. The heavenly kingdom as much`
+- 6060 **A**: `Abyss, and Apocrean realm.` → `Abyss, and the Apocrean realm.`
+- 6064 **A**: `curse, therefore _presence of darkness of Underworld may` → `curse, therefore _the presence of the darkness of Underworld may`
+- 6064 **A**: `seen as most threatening for the` → `seen as the most threatening for the`
+- 6072 **A**: `now reiterate on the history of Fallen` → `now reiterate the history of Fallen`
+- 6072 **A**: `their involvement into present timeline.` → `their involvement in the present timeline.`
+- 6074 **A**: `paradise of heavenly kingdom. The reason` → `paradise of the heavenly kingdom. The reason`
+- 6074 **A**: `Underworld given armor's properties and affinities:` → `Underworld given the armor's properties and affinities:`
+- 6079 **G**: `which involved betrayal` → `which involved the betrayal`
+- 6079 **A**: `Oath and introduction of transformative influence of Underworld at a large scale.` → `Oath and the introduction of the transformative influence of Underworld on a large scale.`
+- 6083 **A**: `one opposing heavens**.` → `one opposing the heavens**.`
+- 6085 **A**: `back to interpretation of the Fallen` → `back to the interpretation of the Fallen`
+- 6085 **A**: `due to Underworldly alignment of the` → `due to the Underworldly alignment of the`
+- 6093 **A**: `events seem us to coincide with` → `events seem to us to coincide with`
+- 6093 **A**: `siege of heavenly kingdom on Fallen's side:` → `siege of the heavenly kingdom on the Fallen's side:`
+- 6101 **T**: `those would ancient Isorans` → `those would be ancient Isorans`
+- 6101 **A**: `divinity within material realm, at some` → `divinity within the material realm, at some`
+- 6105 **T**: `but one no near as powerful` → `but one nowhere near as powerful`
+- 6105 **A**: `rely on preestablished eldritch nature of` → `rely on the preestablished eldritch nature of`
+- 6107 **A**: `not by Valkyrian, but by deities of Underworld as` → `not by the Valkyrian, but by the deities of Underworld as`
+- 6109 **T**: `Valkyries had lead an incursion` → `Valkyries had led an incursion`
+- 6111 **Q**: `band of fiendish warrior said` → `band of fiendish warriors said`
+- 6111 **Q**: `Whomever holds it` → `Whoever holds it`
+- 6111 **T**: `sound of drum during` → `sound of drums during`
+- 6111 **A**: `we linked sound of drums to` → `we linked the sound of drums to`
+- 6111 **A**: `presence and influence onto living beings**:` → `presence and influence on living beings**:`
+- 6117 **T**: `the fact Legion of Ur` → `the fact that the Legion of Ur`
+- 6117 **T**: `equipment curse properties` → `equipment's curse properties`
+- 6120 **Q**: `Its said the beast` → `It's said the beast`
+- 6120 **T**: ``weak-hearted wielders`([Barbarous`` → ``weak-hearted wielders` ([Barbarous (space missing)``
+- 6122 **A**: `position of material realm, properties of souls.` → `position of the material realm, properties of souls.`
+
+## Chapter VIII (lines 6132–6984)
+
+- 6136 **A**: `Almire and sealing of Legion of` → `Almire and the sealing of Legion of`
+- 6138 **T**: `with inhabiting it Owlites` → `with Owlites inhabiting it`
+- 6138 **A**: `point _only heavenly kingdom remains_ with` → `point _only the heavenly kingdom remains_ with`
+- 6140 **A**: `Library], wherein first written texts about kingdom of Almire were` → `Library], wherein the first written texts about the kingdom of Almire were`
+- 6140 **A**: `aspect of heavenly kingdom proper, implied by existence of the [Eternal` → `aspect of the heavenly kingdom proper, implied by the existence of the [Eternal`
+- 6142 **G**: `which implies highest importance of` → `which implies the highest importance of`
+- 6148 **T**: `identified by material's unconventional for current naming scheme name` → `identified by the material's name, unconventional for the current naming scheme`
+- 6150 **A**: `research on application of elemental damage` → `research on the application of elemental damage`
+- 6155 **T**: `in order fot the undead` → `in order for the undead`
+- 6155 **A**: `related to griffin designs of gunslinger` → `related to the griffin designs of gunslinger`
+- 6155 **A**: `other hand presence of his feathers` → `other hand the presence of his feathers`
+- 6155 **A**: `up by presence of feathers, can` → `up by the presence of feathers, can`
+- 6159 **G**: `inherently related to existence of` → `inherently related to the existence of`
+- 6165 **A**: `we noted on the advancements which were` → `we noted the advancements which were`
+- 6167 **T**: `incorporation knowledge of curse` → `incorporation of knowledge of curse`
+- 6167 **A**: `utilization of offensive traits of divinity` → `utilization of the offensive traits of divinity`
+- 6167 **A**: `wearer from supernatural darkness of Underworld,` → `wearer from the supernatural darkness of Underworld,`
+- 6168 **A**: `- Upgraded [Divine Avenger] will` → `- The upgraded [Divine Avenger] will`
+- 6168 **A**: `Faust through application of _seals --` → `Faust through the application of _seals --`
+- 6170 **A**: `then attribute creation of [Omegaward] to` → `then attribute the creation of [Omegaward] to`
+- 6173 **T**: `We propose that exactly Owlites' research` → `We propose that it was exactly Owlites' research`
+- 6173 **?**: `[heavy Statues` → `[heavy statues`
+- 6173 **A**: `Ur in alchemy of the [Chaos` → `Ur in the alchemy of the [Chaos`
+- 6175 **T**: `seem to suggest its danger` → `seems to suggest its danger`
+- 6177 **A**: `Presence of evil eye ties back` → `The presence of the evil eye ties back`
+- 6177 **A**: `which marks introduction of this symbol` → `which marks the introduction of this symbol`
+- 6177 **A**: `form of [dread seal] as one` → `form of a [dread seal] as one`
+- 6177 **A**: `iterations, but one we are interested` → `iterations, but the one we are interested`
+- 6177 **A**: `found in creation of [Avenger], as` → `found in the creation of [Avenger], as`
+- 6179 **T**: `who, [as we discussed]` → `which, [as we discussed]`
+- 6179 **A**: `due to presence of such seals` → `due to the presence of such seals`
+- 6181 **A**: `one of more notable elements to the nature of` → `one of the more notable elements of the nature of`
+- 6181 **A**: `one of more direct depictions of capacity and limits to` → `one of the more direct depictions of the capacity and limits to`
+- 6181 **A**: `in such manner -- such as` → `in such a manner -- such as`
+- 6183 **A**: `Application, nature and potential` → `The application, nature and potential`
+- 6189 **?**: `not much is known to happen there` → `not much is known to happen then`
+- 6189 **A**: `banished, after kingdom of Almire had` → `banished, after the kingdom of Almire had`
+- 6195 **A**: `much of present day Kats are` → `much of the present day Kats are`
+- 6200 **G**: `General perception of black kats makes impression` → `The general perception of black kats makes an impression`
+- 6200 **A**: `mental capacities to raw curse-derived powers**` → `mental capacities for raw curse-derived powers**`
+- 6200 **A**: ``particular` with addition of the [Restless`` → ``particular` with the addition of the [Restless``
+- 6202 **A**: `there is an establishment of structure of their army` → `there is the establishment of the structure of their army`
+- 6210 **T**: `presence of Kats, as own species` → `the presence of Kats, as their own species`
+- 6215 **A**: ``- _Preowa_, grenadier commander: `A reclaimed`` → ``- _Preowa_, a grenadier commander: `A reclaimed``
+- 6216 **A**: `member of initial assault forces, given` → `member of the initial assault forces, given`
+- 6218 **G**: `infiltrated over castle walls` → `infiltrated over the castle walls`
+- 6220 **T**: `Margrel has entered` → `Margrel entered`
+- 6220 **A**: `location where Book of Grey Feathers` → `location where the Book of Grey Feathers`
+- 6232 **A**: `- Coat pattern of [Kat` → `- The coat pattern of [Kat`
+- 6232 **A**: `Cowl] appears same as the _siamese_` → `Cowl] appears the same as the _siamese_`
+- 6233 **A**: `- Inverted color scheme of` → `- The inverted color scheme of`
+- 6236 **A**: `or was innate property of armors as part of` → `or was an innate property of the armors as part of`
+- 6242 **A**: `had invaded Owlite High Academy of` → `had invaded the Owlite High Academy of`
+- 6250 **A**: `to locate Grey Feather Tower with` → `to locate the Grey Feather Tower with`
+- 6250 **A**: `castles of heavenly kingdom and Owlites.` → `castles of the heavenly kingdom and Owlites.`
+- 6252 **A**: `which parallels more widespread application of` → `which parallels the more widespread application of`
+- 6252 **A**: `even if magical one, in sieges` → `even if a magical one, in sieges`
+- 6254 **?**: `one to the castle's dungeon, usually the highest tower` → `one of the castle's donjon (main tower); "dungeon" means an underground prison, check word choice`
+- 6254 **T**: `for the castles army` → `for the castle's army`
+- 6254 **A**: `most of castle's army, or the` → `most of the castle's army, or the`
+- 6254 **A**: `castle, wherein castle's living quarters and` → `castle, wherein the castle's living quarters and`
+- 6256 **A**: `potentially even Grey Feather tower itself,` → `potentially even the Grey Feather tower itself,`
+- 6260 **A**: `same appearance of the Keep, which` → `same appearance as the Keep, which`
+- 6262 **T**: `as being placed behind` → `of being placed behind`
+- 6262 **A**: `speculation, if prior motif of consoles,` → `speculation, if the prior motif of consoles,`
+- 6262 **A**: `fit? Given most distinct presence of` → `fit? Given the most distinct presence of`
+- 6262 **A**: `actor of material realm, such as Jelly King or Lord` → `actor of the material realm, such as the Jelly King or Lord`
+- 6262 **A**: `exposed to darkness of Underworld which` → `exposed to the darkness of Underworld which`
+- 6262 **A**: `as well as greater Underworld.` → `as well as the greater Underworld.`
+- 6264 **A**: `Nonetheless, since events revolving around the` → `Nonetheless, since the events revolving around the`
+- 6264 **D**: `Kataclysm possess most concentration of curse,` → `Kataclysm possess the highest concentration of curse,`
+- 6264 **T**: `had remained explored_, or at least` → `had remained unexplored_, or at least`
+- 6270 **T**: `exiting in its multiple iterations` → `existing in its multiple iterations`
+- 6274 **T**: `restriction must be understood` → `restrictions must be understood`
+- 6277 **T**: `Path Notes: 2013.01.30` → `Patch Notes: 2013.01.30`
+- 6279 **A**: `nature of ancient pages of those` → `nature of the ancient pages of those`
+- 6279 **A**: `to be [corporeal bodies of Isorans` → `to be [the corporeal bodies of Isorans`
+- 6285 **T**: `Path Notes: 2013.01.30` → `Patch Notes: 2013.01.30`
+- 6287 **A**: `two, as [cursed tome stand] states:` → `two, as the [cursed tome stand] states:`
+- 6289 **T**: `nature of tome, as it is states` → `nature of the tome, as it states`
+- 6289 **T**: `tome there [other 3 fiendish glyphs]` → `tome there are [other 3 fiendish glyphs]`
+- 6289 **A**: `symbol of philosopher's stone, evoking the` → `symbol of the philosopher's stone, evoking the`
+- 6291 **A**: `propose that **power of tomes, seen` → `propose that **the power of tomes, seen`
+- 6293 **?**: `closely similar to ones of` → `closely similar to those of`
+- 6293 **A**: `were applying Underworld fiendish nature of sigils in their own means,` → `were applying the Underworld fiendish nature of sigils by their own means,`
+- 6293 **A**: `undeath and present darkness of Underworld**.` → `undeath and the present darkness of Underworld**.`
+- 6295 **T**: `we can look closed at` → `we can look closer at`
+- 6295 **A**: `there are Moorcroft Archives to which,` → `there are the Moorcroft Archives to which,`
+- 6295 **T**: `information in regards to the nature` → `information in regard to the nature`
+- 6299 **T**: `interest of Owlites with the kingdom` → `interest of Owlites in the kingdom`
+- 6305 **A**: `[behavior] of [cursed tome stand], as` → `[behavior] of the [cursed tome stand], as`
+- 6305 **A**: `it against summoning of Margrel through` → `it against the summoning of Margrel through`
+- 6311 **T**: `the Kataclysm has happened` → `the Kataclysm happened`
+- 6313 **?**: `by the action of Margrel` → `by the actions of Margrel`
+- 6315 **G**: `Academy is being suspended` → `The Academy is being suspended`
+- 6316 **T**: `whose function we we explore` → `whose function we will explore`
+- 6316 **A**: `we note on an unprecedented and hostile` → `we note an unprecedented and hostile`
+- 6316 **A**: `apart from presence of warding candles` → `apart from the presence of warding candles`
+- 6318 **T**: `gunslinger priests descend into Underworld` → `gunslinger priests' descent into Underworld`
+- 6328 **T**: `Dark Rituals and it properties` → `Dark Rituals and its properties`
+- 6328 **A**: `longevity and tome's essential role, meaning` → `longevity and the tome's essential role, meaning`
+- 6328 **D**: `is of most importance to the` → `is of the utmost importance to the`
+- 6333 **T**: `has _element of uncertainty` → `has an _element of uncertainty`
+- 6337 **A**: `Manifestation of curse can` → `The manifestation of curse can`
+- 6341 **A**: `- Knight's interaction with the` → `- The knight's interaction with the`
+- 6341 **A**: `tome with spookat being summoned.` → `tome with a spookat being summoned.`
+- 6343 **A**: `maelstrom of dark ritual as well` → `maelstrom of the dark ritual as well`
+- 6351 **A**: `With an assumption that curse` → `With the assumption that curse`
+- 6357 **A**: `react with presence of curse. The` → `react with the presence of curse. The`
+- 6359 **T**: `Book of Grey Feather was already` → `Book of Grey Feathers was already`
+- 6359 **A**: `can cause emergence of curse.` → `can cause the emergence of curse.`
+- 6361 **A**: `defined under terms of curse or` → `defined under the terms of curse or`
+- 6361 **A**: `duality of whole.` → `duality of a whole.`
+- 6363 **?**: `chaos associated with the work itself` → `chaos associated with the world itself (check word)`
+- 6363 **A**: `itself within established metaphysics. We assume` → `itself within the established metaphysics. We assume`
+- 6363 **A**: `[chaotic haze of maskeraith] which _identically to` → `[chaotic haze of the maskeraith] which _identically to`
+- 6363 **A**: `effects with inclusion of curse_.` → `effects with the inclusion of curse_.`
+- 6373 **T**: `argue, whether presence of` → `argue whether the presence of`
+- 6373 **A**: `any of thematic equipment_. While Margrel` → `any of the thematic equipment_. While Margrel`
+- 6373 **A**: `considered banished, acknowledgement of Lord Vanaduke's` → `considered banished, the acknowledgement of Lord Vanaduke's`
+- 6373 **A**: ``Spirit` implies in-Universe singular traversal of`` → ``Spirit` implies an in-Universe singular traversal of``
+- 6373 **A**: `events of King of Ashes mission.` → `events of the King of Ashes mission.`
+- 6381 **T**: `which had Margrel read through` → `which Margrel had read through`
+- 6381 **T**: `Book of Grey Feather is located` → `Book of Grey Feathers is located`
+- 6381 **T**: `black kat which congregate at` → `black kats, which congregate at`
+- 6381 **A**: `be in possession of a nameless` → `be in the possession of the nameless`
+- 6383 **T**: `as much as Margrel, which suggest that` → `as much as Margrel, which suggests that`
+- 6383 **A**: `even without acknowledgement of dread seals` → `even without the acknowledgement of dread seals`
+- 6387 **T**: `of Book of Dark Ritual being the Book of Grey Feather as a unique` → `of the Book of Dark Rituals being the Book of Grey Feathers, unique`
+- 6387 **?**: `suggests its particularly rare drop rate` → `we consider its particularly rare drop rate`
+- 6387 **T**: `which we frame into a following narrative` → `which we frame into the following narrative`
+- 6387 **T**: `At the aftermath of` → `In the aftermath of`
+- 6387 **A**: `transformed by improper application of the` → `transformed by the improper application of the`
+- 6389 **T**: `an Owlite tome be defiled to` → `an Owlite tome being defiled into`
+- 6391 **T**: `retrieved and tempered by Kats` → `retrieved and tampered with by Kats`
+- 6395 **G**: `If knight had no skill` → `If the knight had no skill`
+- 6395 **A**: `to recreate ill-usage of the tome,` → `to recreate the ill-usage of the tome,`
+- 6395 **A**: `not fit to the presence of the` → `not fit the presence of the`
+- 6397 **?**: `render them cursed, and after Kataclysm` → `render them cursed after the Kataclysm`
+- 6397 **A**: `being in possession of Kats before` → `being in the possession of Kats before`
+- 6397 **A**: `altered by cursed or undead nature` → `altered by the cursed or undead nature`
+- 6399 **T**: `tempered by spookats` → `tampered with by spookats`
+- 6399 **T**: `Most of spookats are civil` → `Most spookats are civil`
+- 6399 **T**: `retain Moorcroft Manor operational with its library and accompanied railroad` → `keep Moorcroft Manor operational with its library and accompanying railroad`
+- 6401 **A**: `and of spookat summoned by the` → `and of the spookat summoned by the`
+- 6403 **T**: `laws being applied in to cross-dimensional` → `laws being applied to cross-dimensional`
+- 6403 **A**: `summoning, given presence of glyphs and` → `summoning, given the presence of glyphs and`
+- 6403 **A**: `kats with dread seal to the` → `kats with the dread seal to the`
+- 6403 **A**: `summoning of sealed Legion of Ur.` → `summoning of the sealed Legion of Ur.`
+- 6405 **A**: `to know magical properties of Owlite` → `to know the magical properties of Owlite`
+- 6405 **A**: `judging by animalistic behavior of black` → `judging by the animalistic behavior of black`
+- 6405 **A**: `Kataclysm and transformation into the undead.` → `Kataclysm and the transformation into the undead.`
+- 6407 **A**: `found across reincarnation of Kats through` → `found across the reincarnation of Kats through`
+- 6409 **T**: `a select few member of` → `a select few members of`
+- 6409 **T**: `reflected on entirety of seraphynx` → `reflected in the entirety of the seraphynx`
+- 6411 **A**: `case of living Kat Tribe being` → `case of the living Kat Tribe being`
+- 6411 **A**: `responsible for capture of Owlite tomes` → `responsible for the capture of Owlite tomes`
+- 6411 **A**: `improper interaction to cursed tomes.` → `improper interaction into cursed tomes.`
+- 6417 **G**: `the state Scarlet Fortress is found in` → `the state the Scarlet Fortress is found in`
+- 6421 **A**: `across Clockworks, presence of spookats across` → `across Clockworks, the presence of spookats across`
+- 6429 **T**: `Given expansive un structured layout` → `Given the expansive unstructured layout`
+- 6429 **G**: `being at epicenter of` → `being at the epicenter of`
+- 6429 **T**: `moves it in to the Underworld` → `moves it into the Underworld`
+- 6429 **A**: `explored as a Candlestick Keep, becoming` → `explored as the Candlestick Keep, becoming`
+- 6431 **T**: `while may be more intact remains` → `while it may be more intact, remains`
+- 6431 **A**: `graveyards are found, and attain a` → `graveyards are found in, and attain a`
+- 6433 **T**: `as resulting of several curses` → `as a result of several curses`
+- 6433 **A**: `Such interpretation provides a finite` → `Such an interpretation provides a finite`
+- 6433 **A**: `such as manifestation of [darkfire as` → `such as the manifestation of [darkfire as`
+- 6433 **A**: `curses] or nature of [soul-fueled Apocrean` → `curses] or the nature of [soul-fueled Apocrean`
+- 6439 **G**: `As Margrel and other black kats are summoned through the dark ritual.` → `sentence is a fragment`
+- 6446 **?**: `Considering the lack of relation of Konjuring Kat to Devilites, a ritual required` → `meaning unclear; check sentence`
+- 6450 **T**: `which were be able to be summoned` → `which were able to be summoned`
+- 6450 **T**: `only though ritual circles` → `only through ritual circles`
+- 6451 **T**: `is used at least ones to` → `is used at least once to`
+- 6452 **?**: `floating across the depth` → `floating across the depths`
+- 6454 **A**: `responsible for summoning of black kats` → `responsible for the summoning of black kats`
+- 6456 **A**: `closer to material realm in such pattern -- Undercorp.` → `closer to the material realm in such a pattern -- Undercorp.`
+- 6458 **T**: `incorporate undercorp` → `incorporate Undercorp`
+- 6458 **A**: ``should note on the application of term `nefarious` for [Book`` → ``should note the application of the term `nefarious` for [Book``
+- 6471 **G** (in comment): `is the part of` → `is part of`
+- 6479 **T**: `as it own narrative` → `as its own narrative`
+- 6479 **T**: `candles' primary role observed by Spiral Order is of resisting presence of` → `candles' primary role, observed by Spiral Order, is resisting the presence of`
+- 6479 **A**: `case of post-Kataclysm Academy being developed` → `case of the post-Kataclysm Academy being developed`
+- 6488 **?**: `discovered as far as [first` → `discovered as far back as when the [first`
+- 6488 **A**: `resides in utilization of the divine` → `resides in the utilization of the divine`
+- 6492 **G**: `after fall of Almire` → `after the fall of Almire`
+- 6496 **?**: `suggesting Owlites had traversed` → `suggesting that Owlites had traversed`
+- 6497 **T**: `Presence of a single warding candle at the exit elevator at the Grasping Plateau being an altered by Apocrean realm graveyard` → `Presence of a single warding candle at the exit elevator of the Grasping Plateau, a graveyard altered by the Apocrean realm`
+- 6499 **T**: `powers are dependant on` → `powers are dependent on`
+- 6499 **A**: `Firestorm Citadel], [heavenly kingdom surrounds the` → `Firestorm Citadel], [the heavenly kingdom surrounds the`
+- 6501 **A**: `due to nature of the candles` → `due to the nature of the candles`
+- 6507 **T**: `There was [discovered equipment and attributed` → `Some [equipment was discovered and attributed`
+- 6509 **A**: `Presence of [cyclopean skull` → `The presence of [cyclopean skull`
+- 6511 **A**: `similar to one of [Divine Veil], we can` → `similar to the one of the [Divine Veil], we can`
+- 6513 **T** (in comment): `rather then to` → `rather than to`
+- 6521 **T**: `seem us to **represent` → `seem to us to **represent`
+- 6521 **A**: `Given nature of [Chaos Cloak] and Book of Grey Feathers,` → `Given the nature of [Chaos Cloak] and the Book of Grey Feathers,`
+- 6523 **A**: `remaining before creation of the kingdom` → `remaining before the creation of the kingdom`
+- 6523 **A**: `Valkyrian and creation of Legion of` → `Valkyrian and the creation of Legion of`
+- 6529 **T**: `attack onto the Academy](#siege-of-the-academy)` → `attack on the Academy`
+- 6531 **T**: `The definition of artillery seems is not` → `The definition of artillery seems not to be`
+- 6531 **T**: `as the prior carries a capacity` → `as the former carries a capacity`
+- 6533 **T**: `a german artillery` → `a German artillery`
+- 6533 **G**: `associated with shadow damage with potential of it` → `associated with shadow damage, with the potential of it`
+- 6533 **T**: `In regards to military terms,` → `In regard to military terms,`
+- 6533 **A**: `past as essential component of their` → `past as an essential component of their`
+- 6533 **A**: `utilized during Academy's siege as the` → `utilized during the Academy's siege as the`
+- 6537 **T**: `that howlitzer are wyverns` → `that howlitzers are wyverns`
+- 6537 **A**: `returning to material realm, meaning that` → `returning to the material realm, meaning that`
+- 6537 **A**: `grounds of heavenly kingdom.` → `grounds of the heavenly kingdom.`
+- 6545 **T**: `grimalkin which are referred in the candle` → `grimalkin which are referred to in the candle`
+- 6547 **T**: `that name attain a localized meaning` → `that name attains a localized meaning`
+- 6547 **A**: `meaning by addition of the prefix` → `meaning by the addition of the prefix`
+- 6551 **T**: `similar to one of Graveyard's` → `similar to that of Graveyards`
+- 6555 **T**: `most proximity to the epicenter` → `closest proximity to the epicenter`
+- 6555 **A**: `Considering presence of grimalkin only` → `Considering the presence of grimalkin only`
+- 6555 **A**: `differences between origins of black kats,` → `differences between the origins of black kats,`
+- 6563 **A**: `apparitions_ and morphology of their name` → `apparitions_ and the morphology of their name`
+- 6563 **A**: `**grimalkin are ones identified as wraiths**,` → `**grimalkin are the ones identified as wraiths**,`
+- 6565 **T**: `maskeraiths are referred by Rhedon` → `maskeraiths are referred to by Rhedon`
+- 6565 **A**: `Tribe, contrasting seemingly corporeal [seraphynx]. In` → `Tribe, contrasting the seemingly corporeal [seraphynx]. In`
+- 6567 **?**: `**seraphynxs represent` → `**seraphynxes represent`
+- 6569 **T**: `inspect at the contents` → `inspect the contents`
+- 6569 **T**: `all of the rest battle sprite reskins` → `all of the other battle sprite reskins`
+- 6571 **?**: `Margrel, who is transformed to grimalkin, has` → `Margrel, who is transformed into grimalkin and has`
+- 6573 **A**: `souls inhabiting skull to remain in` → `souls inhabiting a skull to remain in`
+- 6575 **T**: `its bones or item_` → `its bones or items_`
+- 6575 **A**: `haunting], here maskeraith's nature is related` → `haunting], here the maskeraith's nature is related`
+- 6575 **A**: `times_ including sprite's name itself, coupling` → `times_ including the sprite's name itself, coupling`
+- 6581 **T**: `even being referred in mission's name` → `even being referred to in the mission's name`
+- 6581 **A**: `Maskeraith's mask is focused` → `The maskeraith's mask is focused`
+- 6583 **A**: `speculated that mask's symbolism is related` → `speculated that the mask's symbolism is related`
+- 6583 **A**: `look into metaphysical aspects of the` → `look into the metaphysical aspects of the`
+- 6585 **A**: `visage and manifestation of Lord Vanaduke's` → `visage and a manifestation of Lord Vanaduke's`
+- 6587 **T**: `physiology o maskeraith` → `physiology of maskeraith`
+- 6593 **A**: `In case of maskeraith there` → `In the case of maskeraith there`
+- 6595 **A**: `reskins acquires properties of [hail] and` → `reskins acquires the properties of [hail] and`
+- 6595 **A**: `apart from presence of [Vile deity],` → `apart from the presence of [Vile deity],`
+- 6595 **A**: `much of equipment with those themes.` → `much of the equipment with those themes.`
+- 6597 **T**: `as derived of an influence` → `as derived from an influence`
+- 6597 **A**: `be extrapolated onto shadow-aligned battle sprite,` → `be extrapolated to the shadow-aligned battle sprite,`
+- 6597 **A**: `leading to acknowledgement of Underworld.` → `leading to the acknowledgement of Underworld.`
+- 6599 **T**: `ones of most powerful on Cradle` → `ones among the most powerful on Cradle`
+- 6599 **T**: `which appears in the [Chaos Cloak]` → `which appear in the [Chaos Cloak]`
+- 6605 **A**: `not have capacity _to deal elemental` → `not have the capacity _to deal elemental`
+- 6605 **A**: `can equip golden harness.` → `can equip the golden harness.`
+- 6607 **T**: `The dark harness possess unconventional` → `The dark harness possesses an unconventional`
+- 6609 **A**: `material realm, creation of that harness` → `material realm, the creation of that harness`
+- 6611 **A**: `used for dark harness, mainly due to presence of other metals,` → `used for the dark harness, mainly due to the presence of other metals,`
+- 6611 **A**: `iron, omitting elemental crystal harness.` → `iron, omitting the elemental crystal harness.`
+- 6617 **A**: `the entities maskeraith is meant to` → `the entities the maskeraith is meant to`
+- 6617 **A**: `peculiarities in sprite's evolution and skills:` → `peculiarities in the sprite's evolution and skills:`
+- 6619 **T**: `which remind of the` → `which reminds us of the`
+- 6619 **A**: `- Tier 2 maskeraith's mask` → `- The tier 2 maskeraith's mask`
+- 6620 **A**: `attained by [haunted haze] ultimate ability` → `attained by the [haunted haze] ultimate ability`
+- 6620 **A**: `similar to one of Strangers', it` → `similar to the one of Strangers', it`
+- 6620 **A**: `further information of the sprite itself,` → `further information on the sprite itself,`
+- 6620 **A**: `a different media.` → `a different medium.`
+- 6621 **G**: `as it is similar to one depicted` → `as it is similar to the one depicted`
+- 6622 **A**: `icon depicts sprite's mask, with one` → `icon depicts the sprite's mask, with one`
+- 6624 **A**: `context of mask relating to the` → `context of the mask relating to the`
+- 6624 **A**: `related to soul as souls are` → `related to the soul as souls are`
+- 6626 **A**: `Paired with potentially avian design, could` → `Paired with a potentially avian design, could`
+- 6626 **A**: `Owlites or greater heavenly kingdom?` → `Owlites or the greater heavenly kingdom?`
+- 6627 **A**: `Valestone with prevalent green hue similar` → `Valestone with a prevalent green hue similar`
+- 6627 **A**: `relating to significance of color green` → `relating to the significance of color green`
+- 6628 **A**: `ties with close relation of poison` → `ties with the close relation of poison`
+- 6629 **T**: `_weaponizes souls similar to manner as` → `_weaponizes souls in a manner similar to`
+- 6634 **T**: `The terms of miasma is` → `The term miasma is`
+- 6636 **T**: `manipulation wth souls` → `manipulation of souls`
+- 6636 **A**: `it reveals presence of spirit, souls, as being` → `it reveals the presence of the spirit, souls, as being`
+- 6636 **A**: `_hexed_ to sprite's power.` → `_hexed_ to the sprite's power.`
+- 6638 **T**: `on a scale on all battle sprite population` → `on the scale of the whole battle sprite population`
+- 6638 **A**: `and changes sprite's physiology to one` → `and changes the sprite's physiology to one`
+- 6640 **A**: `souls over hexing haze ultimate_, creation of such entity from an artificial` → `souls over the hexing haze ultimate_, the creation of such an entity from an artificial`
+- 6642 **?**: `has applied in the same pattern powers` → `has applied, in the same pattern, powers`
+- 6642 **A**: `responsible for manifestation of past civilizations` → `responsible for the manifestation of past civilizations`
+- 6643 **T**: `aforementioned transfomative power` → `aforementioned transformative power`
+- 6643 **T**: `onto artificial being of material realm` → `onto artificial beings of the material realm`
+- 6643 **G**: `it may be intervention of` → `it may be an intervention of`
+- 6643 **A**: `- Properties of Underworld coexist` → `- The properties of Underworld coexist`
+- 6643 **A**: `manifested through physiology of Underworld onto` → `manifested through the physiology of Underworld onto`
+- 6649 **A**: `context of battle sprite's ultimates, to` → `context of a battle sprite's ultimates, to`
+- 6651 **A**: `technology, nearing ones of rectangular plates of Core's shell and underlying Whitespace, including the` → `technology, nearing the ones of the rectangular plates of Core's shell and the underlying Whitespace, including the`
+- 6653 **T**: `we haven't discussed into the nature` → `we haven't delved into the nature`
+- 6655 **A**: `transformation through introduction to Cradle**, causing` → `transformation through the introduction to Cradle**, causing`
+- 6655 **A**: `on board of Skylark_.` → `on board the Skylark_.`
+- 6657 **A**: `Cradle, with presence of the Core` → `Cradle, with the presence of the Core`
+- 6657 **A**: `transformative through application of energy effect,` → `transformative through the application of energy effect,`
+- 6659 **A**: `they contain amount of energy to` → `they contain an amount of energy to`
+- 6659 **A**: `contained within distinct mechanism in design of the _plated` → `contained within a distinct mechanism in the design of the _plated`
+- 6659 **A**: `**identical to ones applied at the` → `**identical to the ones applied at the`
+- 6663 **T**: `influencing classified as [e-class]` → `influencing entities classified as [e-class]`
+- 6667 **A**: `species and states they were found in their ending points in` → `species and the states they were found in at their ending points in`
+- 6669 **T**: `by embodies species` → `by embodied species`
+- 6669 **A**: `abilities surpass original properties of battle` → `abilities surpass the original properties of battle`
+- 6677 **T**: `As for the Kat Tribe potential knowledge on curse, the fact` → `As for the Kat Tribe's potential knowledge of curse, given the fact`
+- 6680 **A**: `and in description of the perk.` → `and in the description of the perk.`
+- 6681 **T**: `despite Owlite being erased` → `despite Owlites being erased`
+- 6681 **T**: `existence, has antique evil eye design` → `existence, have an antique evil eye design`
+- 6685 **T**: `not performed much modifications to the` → `not performed many modifications to the`
+- 6693 **A**: `lightning_ striking ritual site prior to` → `lightning_ striking the ritual site prior to`
+- 6695 **T**: `dark crimsotine shards` → `dark Crimsonite shards`
+- 6697 **G**: `we do not know nature of lightning` → `we do not know the nature of the lightning`
+- 6697 **A**: `have discussed [nature of portals and` → `have discussed [the nature of portals and`
+- 6697 **A**: `relates to [lesser creation myth and` → `relates to the [lesser creation myth and`
+- 6697 **A**: `Underworld, given context of lightning's appearances` → `Underworld, given the context of lightning's appearances`
+- 6699 **T**: `across myth's lightning strike` → `across myths, lightning strikes`
+- 6699 **G**: `but of Underworld` → `but that of the Underworld`
+- 6699 **A**: `intervention. In case of the dark` → `intervention. In the case of the dark`
+- 6701 **A**: `consider in case of Arkus the` → `consider in the case of Arkus the`
+- 6701 **A**: `which, given nature of minerals as` → `which, given the nature of minerals as`
+- 6701 **A**: `result of near-instant transfer of energy` → `result of a near-instant transfer of energy`
+- 6701 **A**: `As in case of Arkus and` → `As in the case of Arkus and`
+- 6701 **A**: `evidently in case of Margrel, the` → `evidently in the case of Margrel, the`
+- 6703 **G**: `presence of lightning further characterizes` → `the presence of lightning further characterizes`
+- 6705 **A**: `revival through Spark of Life is` → `revival through a Spark of Life is`
+- 6705 **A**: `This seems as a different instance of signaling energy's presence through blue` → `This seems like a different instance of signaling the energy's presence through blue`
+- 6711 **A**: `Presence of dread seals` → `The presence of dread seals`
+- 6713 **A**: `[responsible for creation of darkfire from` → `[responsible for the creation of darkfire from`
+- 6715 **T**: `the seals appears in` → `the seals appear in`
+- 6717 **T**: `the Gran Faunt` → `Gran Faust`
+- 6717 **A**: `Grey Feathers. Possession of the purple` → `Grey Feathers. The possession of the purple`
+- 6717 **A**: `interpreted as technology of Underworld.` → `interpreted as a technology of Underworld.`
+- 6719 **T**: `on certain type of ghosts` → `on a certain type of ghost`
+- 6719 **A**: `**Dread seal's appearance is` → `**The dread seal's appearance is`
+- 6719 **A**: `pattern of talisman's placement for carnavons,` → `pattern of the talisman's placement for carnavons,`
+- 6719 **A**: `carnavons are most humanoid among entities` → `carnavons are the most humanoid among entities`
+- 6721 **A**: `interpretations of seal's owner, _whether it` → `interpretations of the seal's owner, _whether it`
+- 6723 **A**: `color within color-coded setting_, is created` → `color within the color-coded setting_, is created`
+- 6727 **A**: `possesses across entirety of alchemy tree the [evil` → `possesses across the entirety of the alchemy tree the [evil`
+- 6727 **A**: `seal, possesses marginally higher chance to` → `seal, possesses a marginally higher chance to`
+- 6727 **A**: `due to color correlation with divinity` → `due to the color correlation with divinity`
+- 6729 **A**: `relevant in case of the seal` → `relevant in the case of the seal`
+- 6735 **?**: `encounter Carnavons in order` → `encounter carnavons in order`
+- 6735 **A**: `but before emergence of Kat Tribe,` → `but before the emergence of Kat Tribe,`
+- 6735 **A**: `would be ones to encounter Carnavons` → `would be the ones to encounter Carnavons`
+- 6735 **A**: `also require existence of carnavons in` → `also require the existence of carnavons in`
+- 6741 **T**: `separation onto black kats` → `separation into black kats`
+- 6743 **A**: `narrative groups creation of warding candles` → `narrative groups the creation of warding candles`
+- 6743 **A**: `prior to collapse of Owlite civilization and _after` → `prior to the collapse of the Owlite civilization and _after`
+- 6747 **A**: `consider such scenario due to purple color among the rest of design properties, as it` → `consider such a scenario due to the purple color among the rest of the design properties, as it`
+- 6749 **A**: `  Presence of pale, curse-colored seal on` → `The presence of a pale, curse-colored seal on`
+- 6751 **A**: `**but marks presence of curse**.` → `**but marks the presence of curse**.`
+- 6753 **A**: `Prior 2 instances where` → `The prior 2 instances where`
+- 6755 **A**: `_Given presence of evil eye` → `_Given the presence of evil eye`
+- 6755 **A**: `advancement in understanding of curse and` → `advancement in the understanding of curse and`
+- 6755 **A**: `relations to established metaphysics as being` → `relations to the established metaphysics as being`
+- 6757 **A**: `brought up. Yellow dread seal is` → `brought up. The yellow dread seal is`
+- 6757 **A**: `belongs to heavenly kingdom due to design change and association of color with` → `belongs to the heavenly kingdom due to the design change and the association of color with`
+- 6757 **A**: `Faust and dread seal are created` → `Faust and the dread seal are created`
+- 6759 **A**: `symbol of evil eye being used` → `symbol of the evil eye being used`
+- 6761 **A**: `assume that function of the _golden` → `assume that the function of the _golden`
+- 6763 **A**: `purpose, through logic of Underworld, it` → `purpose, through the logic of Underworld, it`
+- 6763 **A**: `framed as sign of an unknown` → `framed as a sign of an unknown`
+- 6767 **A**: `form of corresponding 5-star variants devoid` → `form of the corresponding 5-star variants devoid`
+- 6769 **T**: `with all of elements including` → `with all of the elements, including`
+- 6769 **T**: `element we can arrive to a more precise` → `element we can arrive at a more precise`
+- 6769 **A**: `chaos of Nameless realm and its` → `chaos of the Nameless realm and its`
+- 6771 **T**: `forbids a contained within the object or entity power to be emitted` → `forbids power contained within the object or entity to be emitted`
+- 6771 **T**: `Chaos Clock negative resistances` → `Chaos Cloak negative resistances`
+- 6771 **A**: `to understanding seal's influence -- it` → `to understanding the seal's influence -- it`
+- 6771 **A**: `but bears random nature of status` → `but bears the random nature of status`
+- 6773 **T**: `When view in the context` → `When viewed in the context`
+- 6773 **T**: `amount of paper seals is reduced` → `the number of paper seals is reduced`
+- 6773 **G**: `absent for 5-star variant` → `absent for the 5-star variant`
+- 6773 **G**: `becomes intermediate means` → `becomes an intermediate means`
+- 6773 **A**: `divine by very means of using` → `divine by the very means of using`
+- 6775 **A**: `radiance of heavens as abstract forces_.` → `radiance of the heavens as abstract forces_.`
+- 6783 **T**: `which presents of a theme of` → `which presents a theme of`
+- 6789 **?**: `Through miracles motif of divinity and occult of Chaos Cloak connect` → `Through miracles, motifs of divinity and the occult of Chaos Cloak connect`
+- 6789 **A**: `Transmutation of Chaos Cloak` → `The transmutation of Chaos Cloak`
+- 6789 **A**: `it in proximity of that phenomenon.` → `it in the proximity of that phenomenon.`
+- 6795 **T** (in comment): `containing within itself all element with` → `containing within itself all elements with`
+- 6805 **T**: `in different instance` → `in different instances`
+- 6805 **G**: `to be invention of Spiral Order` → `to be an invention of Spiral Order`
+- 6807 **T**: `Those vials while do include curse` → `Those vials, while they do include curse`
+- 6807 **T**: `to be derived of Owlite` → `to be derived from Owlite`
+- 6807 **A**: `incorporated into Spiral Order skillset.` → `incorporated into the Spiral Order skillset.`
+- 6809 **A**: `As exploration of Cradle and` → `As the exploration of Cradle and`
+- 6809 **A**: `corresponded to knight's progression through the` → `corresponded to the knight's progression through the`
+- 6809 **A**: `may solidify exact series of discoveries` → `may solidify the exact series of discoveries`
+- 6809 **A**: `progress in research of magic.` → `progress in the research of magic.`
+- 6811 **A**: `conducted from exploration of Owlite ruins` → `conducted from the exploration of Owlite ruins`
+- 6813 **A**: `study, with presence of wizard-themed gear,` → `study, with the presence of wizard-themed gear,`
+- 6813 **A**: `change with introduction of those magic-related` → `change with the introduction of those magic-related`
+- 6815 **?**: `as much utilitarian at which point` → `as utilitarian, at which point`
+- 6817 **T**: `We do know that Chaos Clock` → `We do know that Chaos Cloak`
+- 6817 **G**: `albeit unconventional one` → `albeit an unconventional one`
+- 6817 **A**: `Clock incorporates properties of curse with` → `Clock incorporates the properties of curse with`
+- 6817 **A**: `nature to Nameless realm. In the` → `nature to the Nameless realm. In the`
+- 6817 **A**: `and _given double-edged nature of Owlite` → `and _given the double-edged nature of Owlite`
+- 6817 **A**: `back to warding candles across the` → `back to the warding candles across the`
+- 6819 **T**: `divinity bth symbolically` → `divinity both symbolically`
+- 6819 **A**: `this context prior noted miracles may` → `this context that the prior noted miracles may`
+- 6819 **A**: `chaos_ through alchemy path of [Chaos` → `chaos_ through the alchemy path of [Chaos`
+- 6819 **A**: `and through alchemy path of [Divine` → `and through the alchemy path of [Divine`
+- 6825 **T**: `Taking in consideration salamander species` → `Taking into consideration salamander species`
+- 6825 **T**: `to be relatives to be howlitzers` → `to be relatives of howlitzers`
+- 6825 **A**: `look at Arcane Salamander Suit and Arcane Halo as instances` → `look at the Arcane Salamander Suit and the Arcane Halo as instances`
+- 6833 **T**: `familiars are most salamanders` → `familiars are mostly salamanders`
+- 6833 **A**: `suggested by armor's design, recipe, and` → `suggested by the armor's design, recipe, and`
+- 6835 **?**: `Blighted bone was discussed` → `Blighted Bone was discussed`
+- 6835 **?**: ``while maiden's tear, `A sacred`` → ``while Maiden's Tear, `A sacred``
+- 6835 **T**: `hold more complex interpretations` → `holds more complex interpretations`
+- 6835 **A**: `which remake Salamander Suit into one` → `which remake the Salamander Suit into one`
+- 6837 **A**: `As arcane halo is retrieved` → `As the arcane halo is retrieved`
+- 6837 **A**: `people of heavenly kingdom -- they` → `people of the heavenly kingdom -- they`
+- 6845 **T**: `separate from yellow warding candle due` → `separate from yellow warding candles due`
+- 6847 **T**: `possess a supernatural nature. at the Grasping` → `possess a supernatural nature. At the Grasping`
+- 6847 **T**: `Shroud of Apocrea` → `Shroud of the Apocrea`
+- 6847 **A**: `embers past existence of Owlites had` → `embers past the existence of Owlites had`
+- 6847 **A**: `reminiscent of [dread seal being repurposed` → `reminiscent of the [dread seal being repurposed`
+- 6849 **A**: `this regard nature of blue flames` → `this regard the nature of blue flames`
+- 6849 **A**: `association with color blue or even purple of specifically [arcane` → `association with the color blue or even the purple of specifically [arcane`
+- 6855 **T**: `Remaining spookats, the undead Kat Tribe, has established` → `The remaining spookats, the undead Kat Tribe, have established`
+- 6855 **T**: `where they move rest of` → `where they moved the rest of`
+- 6855 **A**: `one of Owlite castles, where they` → `one of the Owlite castles, where they`
+- 6857 **T**: `distinctly conscious faction` → `distinctly conscious factions`
+- 6857 **T**: `unrelated to the Undercorp specifically` → `unrelated to Undercorp specifically`
+- 6859 **T**: `such is the [Retchwell Manor]` → `such as [Retchwell Manor]`
+- 6861 **T**: `as an Owlite castles in` → `as an Owlite castle in`
+- 6861 **T**: `as Kataclysm allows to look into Owlites'` → `as Kataclysm allows us to look into Owlites'`
+- 6861 **A**: `information, whether culture of manors was` → `information, whether the culture of manors was`
+- 6865 **Q**: `is finally snugged out` → `is finally snuffed out`
+- 6869 **T**: `the Kat Tribe seem to be` → `the Kat Tribe seems to be`
+- 6869 **A**: `_non-existent within greater society of undead across Clockworks_, most` → `_non-existent within the greater society of the undead across Clockworks_, most`
+- 6869 **A**: `distinctly evident by the inhabitants of` → `distinctly evident from the inhabitants of`
+- 6875 **T**: `most of tomes on the tome stands` → `most of the tomes on the tome stands`
+- 6875 **T**: `tome's front cover universal` → `tome's front cover is universal`
+- 6875 **A**: `by Owlites, Tome of Rage is` → `by Owlites, the Tome of Rage is`
+- 6875 **A**: `due to a symbol of alchemy in its cover. As` → `due to the symbol of alchemy on its cover. As`
+- 6875 **A**: `ask whether **symbol of alchemy depicted` → `ask whether the **symbol of alchemy depicted`
+- 6877 **T**: `as it is sen across` → `as it is seen across`
+- 6877 **A**: `Symbol of alchemy, as` → `The symbol of alchemy, as`
+- 6877 **A**: `other than Apocrean realm, is one` → `other than the Apocrean realm, is one`
+- 6877 **A**: `appearance of Orbs of Alchemy, the` → `appearance of the Orbs of Alchemy, the`
+- 6879 **T**: `instance of alchemy Station` → `instance of the Alchemy Station`
+- 6879 **A**: `Sanctuary and existence of tome of rage suggest` → `Sanctuary and the existence of the tome of rage suggest`
+- 6889 **T** (in comment): `does not seem not is depicted` → `does not seem to be depicted`
+- 6891 **A**: `titans or Graviton Bomb, under current theory it had` → `titans or the Graviton Bomb, under the current theory it had`
+- 6893 **T**: `there are sleeper cell within` → `there are sleeper cells within`
+- 6893 **A**: `preplanned attack onto the Academy and greater heavenly kingdom.` → `preplanned attack on the Academy and the greater heavenly kingdom.`
+- 6895 **A**: `meaning that **presence of Kats is` → `meaning that **the presence of Kats is`
+- 6895 **A**: `alien to heavenly kingdom**.` → `alien to the heavenly kingdom**.`
+- 6897 **T**: `seems us to be a part` → `seems to us to be a part`
+- 6897 **A**: `civilizations as means of accessing material realm while concealing` → `civilizations as a means of accessing the material realm while concealing`
+- 6905 **T**: `As other sprite rescue mission had their titles` → `As other sprite rescue missions had their titles`
+- 6905 **T**: `seraphynxs became reincarnation of a Kats` → `seraphynxes became reincarnations of Kats`
+- 6905 **A**: `drakons became reincarnation of dragons of rage, we` → `drakons became the reincarnation of the dragons of rage, we`
+- 6907 **A**: `[Angels from Antiquity] mission labels` → `The [Angels from Antiquity] mission labels`
+- 6909 **T**: `originally celestial being in nature` → `originally celestial beings in nature`
+- 6909 **A**: `Coupled with presence of sleeper cells` → `Coupled with the presence of sleeper cells`
+- 6911 **T**: `This interpretation allow to differentiate` → `This interpretation allows us to differentiate`
+- 6911 **?**: `as ner-different species` → `as near-different species`
+- 6911 **?**: `[Angels from Antiquity, Restless Railroad, Rhendon]` → `[..., Rhedon] (spelled "Rhedon" elsewhere)`
+- 6911 **A**: `Kats of heavenly kingdom as ner-different` → `Kats of the heavenly kingdom as ner-different`
+- 6911 **A**: `their undeath. First group inhabits halls` → `their undeath. The first group inhabits halls`
+- 6913 **A**: `native to inhabitants of heavenly kingdom, rather than` → `native to the inhabitants of the heavenly kingdom, rather than`
+- 6915 **A**: `Valkyries' and banished Kat Tribe accessories.` → `Valkyries' and the banished Kat Tribe accessories.`
+- 6922 **A**: `assume that appearance of Kats, as` → `assume that the appearance of Kats, as`
+- 6922 **A**: `would resemble appearance of a Kat_,` → `would resemble the appearance of a Kat_,`
+- 6924 **T**: `seraphynx allow to observe how kats have looked` → `seraphynx allow us to observe how Kats looked`
+- 6924 **A**: `prior to cessation of entirety of population of heavenly kingdom.` → `prior to the cessation of the entirety of the population of the heavenly kingdom.`
+- 6930 **A**: `far as current understanding of the` → `far as the current understanding of the`
+- 6930 **A**: `realms above material realm, one is Nameless realm, representative of chaotic nature of reality,` → `realms above the material realm, one is the Nameless realm, representative of the chaotic nature of reality,`
+- 6930 **A**: `nature, wherein heavenly kingdom of griffins` → `nature, wherein the heavenly kingdom of griffins`
+- 6932 **A**: `groups within select few civilizations of material realm, providing them knowledge or technology, which` → `groups within a select few civilizations of the material realm, providing them with knowledge or technology, which`
+- 6934 **T**: `civilization of Cradle, while Isoran were unaware` → `civilizations of Cradle, while Isorans were unaware`
+- 6934 **T**: `due presence of heavenly kingdom` → `due to the presence of the heavenly kingdom`
+- 6934 **A**: `-- before creation of Clockworks --` → `-- before the creation of Clockworks --`
+- 6936 **A**: `guardians of heavenly kingdom, as they were ones involved with sealing` → `guardians of the heavenly kingdom, as they were the ones involved with sealing`
+- 6936 **A**: `access from material realm to what` → `access from the material realm to what`
+- 6936 **A**: `Underworld and heavenly kingdom across the` → `Underworld and the heavenly kingdom across the`
+- 6938 **T**: `whose need in protection` → `whose need for protection`
+- 6938 **A**: `other than supposed paradise, while being` → `other than the supposed paradise, while being`
+- 6940 **T**: `identical to protected by Valkyries paradise` → `identical to the paradise protected by Valkyries`
+- 6940 **A**: `paradise above heavenly kingdom after there` → `paradise above the heavenly kingdom after there`
+- 6942 **T**: `How Nameless realm, the Void, and Spirit Mother's realm fit` → `How do the Nameless realm, the Void, and Spirit Mother's realm fit`
+- 6944 **T**: `when a certain cosmology established` → `when a certain cosmology is established`
+- 6944 **G**: `decrease amount of inexplicabilities` → `decrease the amount of inexplicabilities`
+- 6944 **T**: `a following set of direction to be explored` → `the following set of directions to be explored`
+- 6946 **A**: `- Nameless realm, given its ` → `- The Nameless realm, given its`
+- 6946 **A**: `explained by established cosmology but most` → `explained by the established cosmology but most`
+- 6947 **A**: `which within classical reading of deities` → `which within the classical reading of deities`
+- 6947 **A**: `realm -- heavenly kingdom and the` → `realm -- the heavenly kingdom and the`
+- 6955 **T**: `eventually arrive to an observation` → `eventually arrive at an observation`
+- 6955 **T**: `an everpresent element` → `an ever-present element`
+- 6955 **T**: `curse or depiction of evil eye become an` → `curse or the depiction of the evil eye becomes an`
+- 6957 **A**: `is foreign for material realm, yet, when` → `is foreign to the material realm, yet, when`
+- 6957 **A**: `by tethering soul to an aura` → `by tethering a soul to an aura`
+- 6957 **A**: `form within material realm. Through alterations` → `form within the material realm. Through alterations`
+- 6957 **A**: `by curse physical body is suspended` → `by curse the physical body is suspended`
+- 6959 **T**: `but in opposite to Underworld's influence` → `but opposite to Underworld's influence`
+- 6959 **?**: `further to nature of Underworld` → `further toward the nature of Underworld`
+- 6959 **?**: `how this divination would appear` → `how this divinization would appear (check word: "divination" means fortune-telling)`
+- 6959 **A**: `paradise above heavenly kingdom, cause the` → `paradise above the heavenly kingdom, cause the`
+- 6959 **A**: `As in case of grimalkin, the` → `As in the case of grimalkin, the`
+- 6959 **A**: `**which conduct shape of that very` → `**which conduct the shape of that very`
+- 6963 **A**: `as in case of glyphs, store` → `as in the case of glyphs, store`
+- 6963 **A**: `Underworld's operation, connection of realms both` → `Underworld's operation, the connection of realms both`
+- 6963 **A**: `potentially, given universal nature of the` → `potentially, given the universal nature of the`
+- 6967 **T**: `But, as far there is` → `But, as far as there is`
+- 6967 **T**: `if lower realm, such as Underworld, would have attempted` → `if a lower realm, such as Underworld, attempted`
+- 6967 **A**: `position of material realm on the` → `position of the material realm on the`
+- 6967 **A**: `to siege heavenly kingdom? _How would` → `to siege the heavenly kingdom? _How would`
+- 6967 **A**: `nature of Nameless realm and the` → `nature of the Nameless realm and the`
+- 6971 **A**: `paradise and heavenly kingdom.` → `paradise and the heavenly kingdom.`
+- 6975 **A**: `related to energy of the Core and universal energy, as the` → `related to the energy of the Core and the universal energy, as the`
+- 6975 **A**: `reignited during events of Shadowplay was` → `reignited during the events of Shadowplay was`
+- 6975 **A**: `due to activation of the console` → `due to the activation of the console`
+- 6977 **A**: `will reevaluate nature and definition of` → `will reevaluate the nature and definition of`
+- 6977 **A**: `of curse, [metaphysics of divinity and` → `of curse, [the metaphysics of divinity and`
+
+## Chapter VIII-S (lines 6985–7521)
+
+- 6989 **T**: `we are will reiterate on` → `we will reiterate on`
+- 6989 **A**: `Gremlins, specifically nature of the complex` → `Gremlins, specifically the nature of the complex`
+- 6989 **A**: `Swarm, with an addition of Sleeper,` → `Swarm, with the addition of Sleeper,`
+- 6989 **A**: `reiterate on nature of curse and` → `reiterate on the nature of curse and`
+- 6989 **A**: `context of corresponding periods of time.` → `context of the corresponding periods of time.`
+- 6993 **G**: `due to sheer size` → `due to the sheer size`
+- 6993 **A**: `concerned with nature or origin of` → `concerned with the nature or origin of`
+- 6995 **T**: `concern in regards to _what is` → `concern in regard to _what is`
+- 7003 **T**: `([Release Notes: 2011.10.19](https://wiki.spiralknights.com/Release_Notes_2011-10-19)) which suggest that` → `which suggests that`
+- 7003 **T**: `possess extended knowledge on them` → `possesses extended knowledge of them`
+- 7007 **Q**: `has begun creating in fiery weapons` → `check source: stray "in"`
+- 7008 **Q**: `transforming its hordes and lead by` → `check source: "lead" / "led"`
+- 7010 **?**: `an alternative sequence rank mission end` → `an alternative end to the rank mission sequence`
+- 7010 **T**: `the location they inhabit` → `the locations they inhabit`
+- 7012 **A**: `noted earlier presence of [curse across` → `noted earlier the presence of [curse across`
+- 7012 **A**: `Wildwoods through nature of Snarbolax].` → `Wildwoods through the nature of Snarbolax].`
+- 7020 **A**: `can consolidate effects of the miasma to the following properties:` → `can consolidate the effects of the miasma into the following properties:`
+- 7023 **A**: `may possess supernatural origin.` → `may possess a supernatural origin.`
+- 7024 **A**: `form resembling Graveyards' tombstones with green` → `form resembling the Graveyards' tombstones with green`
+- 7024 **A**: `albeit of different, [ectoplasm-derived] nature.` → `albeit of a different, [ectoplasm-derived] nature.`
+- 7027 **A**: `**stemming from leakage of curse through` → `**stemming from the leakage of curse through`
+- 7027 **A**: `portals** [after execution of Tortomega civilization by means` → `portals** [after the execution of the Tortomega civilization by means`
+- 7027 **A**: `[accumulated in creature's fur] which remains` → `[accumulated in the creature's fur] which remains`
+- 7029 **T**: `presence of multiple it instances` → `presence of multiple instances of it`
+- 7031 **A**: `There is a case of [The Vile Engine] mission` → `There is the case of the [The Vile Engine] mission`
+- 7031 **A**: `existence of Rotting Metropolis:` → `existence of the Rotting Metropolis:`
+- 7037 **T**: `all of Clockwork location can be moved` → `all Clockwork locations can be moved`
+- 7037 **T**: `at some point being affected` → `at some point to have been affected`
+- 7037 **A**: `precedent for existence of poisoned Gloaming` → `precedent for the existence of poisoned Gloaming`
+- 7037 **A**: `example being molten cavern of Firestorm` → `example being the molten cavern of Firestorm`
+- 7039 **A**: `are not ones to be involved` → `are not the ones to be involved`
+- 7039 **A**: `similar to one present across fiend-inhabited` → `similar to the one present across fiend-inhabited`
+- 7041 **G**: `we had proposed an existence of` → `we had proposed the existence of`
+- 7041 **A**: `embodiment of supernatural properties of poison. In case of miasma, the` → `embodiment of the supernatural properties of poison. In the case of miasma, the`
+- 7041 **A**: `color of mist itself.` → `color of the mist itself.`
+- 7043 **T**: `we can not deny` → `we cannot deny`
+- 7043 **A**: `question whether Vile deity actually exists` → `question whether the Vile deity actually exists`
+- 7043 **D**: `what is its influence onto material realm. As far` → `what its influence on the material realm is. As much`
+- 7047 **A**: `- Red mist is similar` → `- The red mist is similar`
+- 7047 **A**: `differs, as maskeraith cloak has yellow` → `differs, as the maskeraith cloak has yellow`
+- 7047 **T**: `density of maskeraith cloak does not allow to see through it,` → `density of the maskeraith cloak does not allow us to see through it,`
+- 7047 **A**: `reminiscent of _intense red glow and` → `reminiscent of _the intense red glow and`
+- 7049 **T** (in comment): `The stone lantern found across the woods are` → `The stone lanterns found across the woods are`
+- 7051 **T**: `earlier] in regards to Undercorp sabotaging Tortomega efforts. We have` → `earlier] in regard to Undercorp sabotaging the Tortomega efforts. We have`
+- 7051 **A**: `civilization through mechanical change of tortodrones.` → `civilization through the mechanical change of tortodrones.`
+- 7053 **A**: `consider such scenario, how an event` → `consider such a scenario, how an event`
+- 7057 **A**: `Cradle_, as perpetually burning state of kingdom of Almire had` → `Cradle_, as the perpetually burning state of the kingdom of Almire had`
+- 7059 **T**: `As far as our through framework is built` → `As far as our thorough framework is built`
+- 7059 **?**: `**Underworld to intervene in` → `**Underworld intervening in`
+- 7059 **A**: `secrecy behind eventual fall of Kat` → `secrecy behind the eventual fall of Kat`
+- 7065 **A**: `created by wizards of Spiral Order,` → `created by the wizards of Spiral Order,`
+- 7065 **A**: `can find following descriptions of their` → `can find the following descriptions of their`
+- 7072 **?**: `with glacial winds being more magical` → `with glacial wind being more magical`
+- 7079 **A**: ``there is curse vial: `A glass`` → ``there is the curse vial: `A glass``
+- 7081 **T**: `a \__distinct mass` → `a distinct mass (stray "\__")`
+- 7081 **A**: `nature to material realm. Yet, as` → `nature to the material realm. Yet, as`
+- 7081 **A**: `created by wizards of Spiral Order` → `created by the wizards of Spiral Order`
+- 7081 **A**: `familiar with fiendish _and_ metaphysical nature` → `familiar with the fiendish _and_ metaphysical nature`
+- 7091 **T**: `the fact of both had to [contain a console]` → `the fact that both had to [contain a console]`
+- 7091 **A**: `chronology of frozen over Shadow Royal` → `chronology of the frozen over Shadow Royal`
+- 7093 **G**: `To analyze nature of this variant` → `To analyze the nature of this variant`
+- 7093 **A**: `by isolating history and design of` → `by isolating the history and design of`
+- 7104 **A**: `Kingdom of Almire was` → `The Kingdom of Almire was`
+- 7104 **A**: `volcanic mountains, ones which held an` → `volcanic mountains, the ones which held an`
+- 7104 **A**: `resulted in capture of several nature` → `resulted in the capture of several nature`
+- 7106 **T**: `above to the Core` → `above the Core`
+- 7106 **A**: `resurfaced in proximity or even above` → `resurfaced in the proximity or even above`
+- 7111 **A**: `to us as a reason for` → `to us to be a reason for`
+- 7117 **T**: `Large number of followed up missions` → `A large number of follow-up missions`
+- 7117 **A**: `getting in proximity of the Citadel:` → `getting in the proximity of the Citadel:`
+- 7122 **T**: `or followed after it Owlite Academy` → `or the Owlite Academy that follows it`
+- 7122 **T**: `Either the case` → `Either way`
+- 7122 **A**: `located in proximity of Scarlet Fortress.` → `located in the proximity of Scarlet Fortress.`
+- 7126 **T**: `It contain both remains` → `It contains both the remains`
+- 7128 **A**: `depth in proximity of Scarlet Fortress.` → `depth in the proximity of Scarlet Fortress.`
+- 7130 **A**: `traps] of cooling chambers and the` → `traps] of the cooling chambers and the`
+- 7132 **T**: `given Owlites have already been studying` → `given Owlites had already been studying the`
+- 7132 **A**: `Given both presence and relevancy of` → `Given both the presence and relevancy of`
+- 7132 **A**: `plausible for heavenly kingdom above land to surround Grand Citadel prior to` → `plausible for the heavenly kingdom above the land to surround the Grand Citadel prior to`
+- 7138 **G**: `are only ones with explicit armor` → `are the only ones with explicit armor`
+- 7138 **?**: `would not their cursed affliction and dread seals also be made canon` → `would not their cursed affliction and dread seals also be canon`
+- 7140 **A**: `and throughout rank mission.` → `and throughout the rank missions.`
+- 7142 **G**: `given lack of their presence` → `given the lack of their presence`
+- 7142 **T**: `fall of all kingdom their` → `fall of all kingdoms their`
+- 7142 **G**: `would study kingdom of Almire` → `would study the kingdom of Almire`
+- 7142 **T**: `lands of all while burned kingdoms` → `lands of all the burned kingdoms`
+- 7146 **T**: `such proposal contradicts with multi-elemental theme` → `such a proposal contradicts the multi-elemental theme`
+- 7146 **T**: `In regards to the canon` → `In regard to the canon`
+- 7152 **A**: `seals and ones who bear it. In previous analysis we came` → `seals and the ones who bear it. In the previous analysis we came`
+- 7152 **A**: `restrictive] to one bearing it, allowing only few means of emitting` → `restrictive] to the one bearing it, allowing only a few means of emitting`
+- 7154 **T**: `Items, attributes to Margrel` → `Items attributed to Margrel`
+- 7154 **A**: ``all have `dread` adjective used to`` → ``all have the `dread` adjective used to``
+- 7160 **A**: `form, with pink curse glow from` → `form, with a pink curse glow from`
+- 7164 **G**: `As Undead family of monsters` → `As the Undead family of monsters`
+- 7164 **A**: `carnavons, are ones to be empowered` → `carnavons, are the ones to be empowered`
+- 7166 **G**: `left of dread aura` → `left of the dread aura`
+- 7166 **G**: `one of manifestations of curse` → `one of the manifestations of curse`
+- 7168 **A**: `Given application of Crest of` → `Given the application of Crest of`
+- 7173 **T**: `arrived to those conclusion though an` → `arrived at those conclusions through an`
+- 7175 **T**: `marked with similar, a proper eye symbol` → `marked with a similar, proper eye symbol`
+- 7175 **?**: `while Carnavons are not restricted` → `while carnavons are not restricted`
+- 7175 **T**: `and responsible for their cursed state` → `and are responsible for their cursed state`
+- 7175 **T**: `to _breath out the curse_` → `to _breathe out the curse_`
+- 7175 **A**: `albeit from a perspective of HUD, preventing usage of weapons. Presence of the dread` → `albeit from the perspective of the HUD, preventing usage of weapons. The presence of the dread`
+- 7175 **A**: `color of seals themselves is different,` → `color of the seals themselves is different,`
+- 7175 **A**: `rather than disorienting dust of dust` → `rather than the disorienting dust of dust`
+- 7177 **A**: `allows, as presence of the seal` → `allows, as the presence of the seal`
+- 7177 **A**: `**idea of dread seal being an` → `**idea of the dread seal being an`
+- 7183 **T**: `Dark Embers are acquired for Almirian Seal tokens, are said` → `Dark Embers, which are acquired for Almirian Seal tokens, are said`
+- 7183 **G**: `and period of time following after` → `and a period of time following after`
+- 7185 **T**: `unless it is means to be found` → `unless it is meant to be found`
+- 7185 **A**: `leading to characteristic purple color and [creation of darkfire, to` → `leading to the characteristic purple color and [the creation of darkfire, to`
+- 7187 **T**: `essential presence color purple` → `essential presence of the color purple`
+- 7193 **T**: `we have presented 2 proposal` → `we have presented 2 proposals`
+- 7193 **A**: `were discussing [nature of darkfire], we` → `were discussing [the nature of darkfire], we`
+- 7199 **A**: `reminiscent of battle sprites justification. This` → `reminiscent of the battle sprites justification. This`
+- 7199 **A**: `such as of nature sprites and` → `such as that of nature sprites and`
+- 7199 **A**: `coexist_ within volume of Clockworks as` → `coexist_ within the volume of Clockworks as`
+- 7199 **A**: `Firestorm Citadel within volume of Clockworks with an access to Unknown Passage.` → `Firestorm Citadel within the volume of Clockworks with access to Unknown Passage.`
+- 7203 **T**: `latest state Citadel is found` → `latest state the Citadel is found`
+- 7205 **G**: `paramount shift of status quo of Core opening` → `paramount shift of the status quo of the Core opening`
+- 7205 **A**: `Nightmares. Given open-ended nature of those` → `Nightmares. Given the open-ended nature of those`
+- 7205 **A**: `coupled with presence of Shadow Firestorm` → `coupled with the presence of Shadow Firestorm`
+- 7207 **T**: `As both of those explanation are` → `As both of those explanations are`
+- 7215 **A**: `Designs of "Greenstone" Citadel` → `The designs of "Greenstone" Citadel`
+- 7219 **A**: `- Much larger in quantity presence of _metal chains_.` → `- A much larger quantity of _metal chains_.`
+- 7219 **A**: `citadel and ones appearing in those depth are much larger.` → `citadel and the ones appearing in those depths are much larger.`
+- 7220 **A**: `area of depth, a less notable` → `area of the depth, a less notable`
+- 7222 **A**: `- Presence of wooden watchtowers` → `- The presence of wooden watchtowers`
+- 7222 **A**: `severed in case of Shadow Firestorm` → `severed in the case of Shadow Firestorm`
+- 7224 **A**: `Most of fire bowls have their` → `Most of the fire bowls have their`
+- 7224 **A**: `contributor to nature of darkfire as` → `contributor to the nature of darkfire as`
+- 7227 **A**: `as in case of Shadow Firestorm` → `as in the case of Shadow Firestorm`
+- 7235 **T**: `We start of from` → `We start off from`
+- 7235 **G**: `significance of his mask as container` → `significance of his mask as a container`
+- 7235 **A**: `artifact, and body horror aspect of` → `artifact, and the body horror aspect of`
+- 7241 **?**: `compared to the torn as the` → `compared to the torn, as in the`
+- 7243 **T**: `not crudely sawn rags, but finely weaved royal clothes` → `not crudely sewn rags, but finely woven royal clothes`
+- 7247 **T**: `has the similar thematic change` → `has a similar thematic change`
+- 7247 **T**: `The only to distinct armor pieces` → `The only two distinct armor pieces`
+- 7247 **T**: `the motif of chains appear` → `the motif of chains appears`
+- 7247 **?**: `sword invented in Cradle` → `sword invented on Cradle`
+- 7253 **T**: `has a distinct symbolic elements` → `has distinct symbolic elements`
+- 7253 **A**: `part of armor around the faceplate` → `part of the armor around the faceplate`
+- 7255 **T**: `a concept we have started this analysis` → `a concept we have started this analysis with`
+- 7255 **A**: `medieval device, iron maiden specifically, which` → `medieval device, the iron maiden specifically, which`
+- 7257 **A**: `is of implications of the coins` → `is of the implications of the coins`
+- 7257 **A**: `coincidence given speculative nature of the` → `coincidence given the speculative nature of the`
+- 7259 **T**: `Other suggestion, is, yet again, a relation to depiction of start` → `Another suggestion is, yet again, a relation to the depiction of a star`
+- 7259 **T**: `being depicted of the cover` → `being depicted on the cover`
+- 7259 **A**: `design of arms of the Orb` → `design of the arms of the Orb`
+- 7261 **G**: `has depiction of the Moon` → `has a depiction of the Moon`
+- 7261 **T**: `other then association with fire` → `other than association with fire`
+- 7261 **A**: `to interpret armor's pattern as one` → `to interpret the armor's pattern as one`
+- 7263 **T**: `role and means Lord Vanaduke's` → `role and means of Lord Vanaduke's`
+- 7263 **T**: `curse for afflicted by it` → `curse for those afflicted by it`
+- 7263 **A**: `stage of alchemical Great Work, the` → `stage of the alchemical Great Work, the`
+- 7265 **G**: `contextualizes it as not atomic element` → `contextualizes it as not an atomic element`
+- 7265 **A**: `representative of unceasing and most present` → `representative of the unceasing and most present`
+- 7265 **A**: `influence on planet's past through its` → `influence on the planet's past through its`
+- 7271 **T**: `resulted state the Citadel it is found in the Shadow Lairs` → `resulting state the Citadel is found in within the Shadow Lairs`
+- 7275 **T**: `the "true one," an yet` → `the "true one," and yet`
+- 7275 **A**: `Shadow Lairs**. Presence of Dark Embers following curse theme should be` → `Shadow Lairs**. The presence of Dark Embers following the curse theme should be`
+- 7277 **T**: `previous iteration of explanations` → `previous iterations of explanations`
+- 7281 **A**: `  Presence of still cursed Vanaduke's finery` → `The presence of the still cursed Vanaduke's finery`
+- 7283 **A**: `Citadel is one traversed by the` → `Citadel is the one traversed by the`
+- 7285 **A**: `while _negating entire story arc's impression_.` → `while _negating the entire story arc's impression_.`
+- 7285 **A**: `depths into proximity of the Core.` → `depths into the proximity of the Core.`
+- 7287 **A**: `  Lack of the console` → `The lack of the console`
+- 7295 **?**: `_after the event of Dreams and Nightmares_` → `_after the events of Dreams and Nightmares_`
+- 7295 **T**: `paralleling zombie's skulls` → `paralleling zombies' skulls`
+- 7295 **A**: `soul to a specifically crafted armor of` → `soul to specifically crafted armor of`
+- 7297 **A**: `time such scenario would be plausible` → `time such a scenario would be plausible`
+- 7302 **T**: `Those factors, despite the fact the Artifact` → `Those factors, despite the fact that the Artifact`
+- 7302 **T**: `after the knight arrives to the console, serve` → `after the knight arrives at the console, serve`
+- 7302 **A**: `energy and its influence onto metaphysics of curse, powering` → `energy and its influence on the metaphysics of curse, powering`
+- 7304 **G**: `status quo of Core opening` → `status quo of the Core opening`
+- 7304 **A**: `paired with opening of the Core, and later timely involvement of` → `paired with the opening of the Core, and the later timely involvement of`
+- 7308 **?**: `for their goals` → `for its goals`
+- 7308 **G**: `being container for the soul` → `being a container for the soul`
+- 7308 **T**: `attribute _creation of legion of Ur` → `attribute the _creation of the Legion of Ur`
+- 7308 **T**: `Owlite, and kat civilizations` → `Owlite, and Kat civilizations`
+- 7308 **A**: `Such scenario, while heavily speculative,` → `Such a scenario, while heavily speculative,`
+- 7310 **T**: `But those action remain` → `But those actions remain`
+- 7318 **A**: `will reiterate on all instances of evil eye and curse` → `will reiterate all instances of the evil eye and curse`
+- 7320 **T**: `as a _an opened eye` → `as _an opened eye`
+- 7320 **T**: `radial pattern._ Occasionally, one dot or stoke` → `one dot or stroke`
+- 7320 **A**: `Symbol of the eye,` → `The symbol of the eye,`
+- 7320 **A**: `seal] and symbol of curse within` → `seal] and the symbol of curse within`
+- 7322 **T**: `it seem to possess` → `it seems to possess`
+- 7322 **A**: `Fatima_ or _Eye of Miriam_, which` → `Fatima_ or _the Eye of Miriam_, which`
+- 7324 **A**: `inspiration for eye's design is prominent presence of the` → `inspiration for the eye's design is the prominent presence of the`
+- 7324 **A**: `symbol across _Legend of Zelda setting` → `symbol across _the Legend of Zelda setting`
+- 7326 **T**: `As most of instances of curse` → `As most instances of curse`
+- 7328 **A**: `first time, evil eye is seen` → `first time, the evil eye is seen`
+- 7329 **A**: `in accordance to their elemental theme` → `in accordance with their elemental theme`
+- 7331 **A**: `plates have evil eye initially carved` → `plates have an evil eye initially carved`
+- 7332 **A**: `gear] has mineral-colored glow of those` → `gear] has a mineral-colored glow of those`
+- 7333 **A**: `explosion with an imagery of an antique` → `explosion with imagery of an antique`
+- 7334 **T**: `Similar vortex resulting of the explosion` → `A similar vortex resulting from the explosion`
+- 7334 **A**: `instance has presence of curse-colored vortex, identical to maelstrom of dark ritual in Moorcroft` → `instance has a presence of a curse-colored vortex, identical to the maelstrom of the dark ritual in Moorcroft`
+- 7335 **A**: `  - Presence of Margrel` → `- The presence of Margrel`
+- 7336 **T**: `Antique evil eye in present on` → `An antique evil eye is present on`
+- 7336 **A**: `They have Troika-like weapon and helm in its shape` → `They have a Troika-like weapon and a helm in its shape`
+- 7337 **T**: `We concluded tat the statue` → `We concluded that the statue`
+- 7341 **A**: `seal contains image of the evil` → `seal contains an image of the evil`
+- 7342 **T**: `made of Dark Matter form the supposed merging or Underworld's curse` → `made of Dark Matter from the supposed merging of Underworld's curse`
+- 7342 **A**: `- Dread seal is present` → `- The dread seal is present`
+- 7342 **A**: `They bear similar concentrated degree of` → `They bear a similar concentrated degree of`
+- 7343 **G**: `has same Dark Matter claws` → `has the same Dark Matter claws`
+- 7343 **A**: `followed by application of Underworld's common` → `followed by the application of Underworld's common`
+- 7347 **A**: `Core has dread seal present under` → `Core has the dread seal present under`
+- 7347 **A**: `Kats of heavenly kingdom and curse-aligned` → `Kats of the heavenly kingdom and curse-aligned`
+- 7348 **T**: `including Arkus have Dark Matter` → `including Arkus, have Dark Matter`
+- 7348 **A**: `burning with pink flame.` → `burning with a pink flame.`
+- 7352 **T**: `being not a curse-ridden entities` → `being not curse-ridden entities`
+- 7352 **A**: `linked through power to resurrect to` → `linked through the power to resurrect to`
+- 7353 **A**: `close to ones of Nefarious Imp` → `close to the ones of Nefarious Imp`
+- 7353 **A**: `yet without sign of curse present` → `yet without a sign of curse present`
+- 7354 **G**: `forbid some of abilities` → `forbid some of the abilities`
+- 7355 **?**: `to Spirit Mother and its realm` → `to Spirit Mother and her realm`
+- 7356 **A**: `placed on Knight disallows it to` → `placed on a Knight disallows it to`
+- 7357 **A**: `- Seal and curse-afflicting attacks` → `- The seal and curse-afflicting attacks`
+- 7358 **T**: `Seals of [Sealed Sword](https://wiki.spiralknights.com/Sealed_Sword) restricts` → `Seals of Sealed Sword restrict`
+- 7359 **T**: `This essence if dropped` → `This essence is dropped`
+- 7359 **A**: `dropped on host's defeat.` → `dropped on the host's defeat.`
+- 7365 **T**: `a celestial beings, are weak` → `a celestial being, are weak`
+- 7369 **A**: `[Collector] has antique evil eye drawn` → `[Collector] has an antique evil eye drawn`
+- 7369 **A**: `eye, and backpack of bombs has` → `eye, and the backpack of bombs has`
+- 7370 **T**: `[Lumber](https://wiki.spiralknights.com/Lumber) created by Gremlins have` → `Lumbers created by Gremlins have`
+- 7370 **T**: `the same Sealed Sword is wrapped in` → `the same as the Sealed Sword is wrapped in`
+- 7371 **G**: `Although this could be thematic feature` → `Although this could be a thematic feature`
+- 7374 **T**: `evil eye present of same curse-themed color` → `evil eye of the same curse-themed color`
+- 7375 **A**: `similar to 3-dot eye of Apocrea` → `similar to the 3-dot eye of Apocrea`
+- 7385 **?**: `fire soul slicker on mask` → `fire soul flicker on mask (check word "slicker")`
+- 7427 **T**: `why trojans had remains unaffected` → `why have trojans remained unaffected`
+- 7427 **T**: `seems us as if trojans` → `seems to us as if trojans`
+- 7429 **T**: `curse is the identified of them transitioning` → `curse is the identifier of them transitioning`
+- 7429 **A**: `rest of species coming from the` → `rest of the species coming from the`
+- 7433 **T**: `make if seems as if` → `make it seem as if`
+- 7433 **A**: `should note on the sacred characteristic of` → `should note the sacred characteristic of`
+- 7440 **?**: `due to abundant presence of curse the eye represents curse` → `due to the abundant presence of curse; the eye represents curse`
+- 7440 **A**: `coincidental with presence of Underworld manifesting` → `coincidental with the presence of Underworld manifesting`
+- 7449 **T**: `takes form of a metaphysic restriction` → `takes the form of a metaphysical restriction`
+- 7453 **T**: `direct inwards part fo their power` → `direct inwards part of their power`
+- 7453 **A**: `power -- prime example being Sealed` → `power -- the prime example being Sealed`
+- 7454 **T**: `possess a seal, is attributed` → `possess a seal, which is attributed`
+- 7454 **A**: `condition, blocks so far unseen fraction of their influence onto material realm or focuses` → `condition, blocks a so far unseen fraction of their influence on the material realm or focuses`
+- 7455 **T**: `their power are restricted` → `their power is restricted`
+- 7455 **A**: `the curse, primary instance being nature` → `the curse, the primary instance being nature`
+- 7459 **A**: `manifests through application of a seal, in a most basic form,` → `manifests through the application of a seal, in the most basic form,`
+- 7459 **A**: `to change focus of the inherent` → `to change the focus of the inherent`
+- 7465 **G**: `drained as power source` → `drained as a power source`
+- 7465 **A**: `Matter. Given previous motifs we propose` → `Matter. Given the previous motifs we propose`
+- 7467 **T**: `and tempering by Undercorp` → `and tampering by Undercorp`
+- 7467 **T**: `pistons themselves of a Dark Matter substitute` → `pistons themselves or a Dark Matter substitute`
+- 7467 **G**: `Given case of lumbers` → `Given the case of lumbers`
+- 7467 **A**: `In case of corrupted tortodrones,` → `In the case of corrupted tortodrones,`
+- 7467 **A**: `due to presence of Dark Matter,` → `due to the presence of Dark Matter,`
+- 7467 **A**: `one of ritual circle devised to` → `one of a ritual circle devised to`
+- 7467 **A**: `civilizations of material realm.` → `civilizations of the material realm.`
+- 7469 **A**: `idea of fiendish, more complex mechanism of securing mineral, power source, through the` → `idea of a fiendish, more complex mechanism of securing the mineral, the power source, through the`
+- 7469 **A**: `form of [warding properties of Circles` → `form of [the warding properties of Circles`
+- 7471 **T**: `by margin, one of most metaphysically` → `by a margin, one of the most metaphysically`
+- 7471 **A**: `-- of evil eye used to` → `-- of the evil eye used to`
+- 7471 **A**: `technology of material realm tied to` → `technology of the material realm tied to`
+- 7471 **A**: `course, given abundant presence of eyes` → `course, given the abundant presence of eyes`
+- 7481 **T**: `grown through the course of transformation as serves` → `grown through the course of transformation (stray "as serves")`
+- 7481 **T**: `at largest known scale, forming a legion of Ur, an evidently one of` → `at the largest known scale, forming the Legion of Ur, evidently one of`
+- 7481 **A**: `altered to equine anatomy driven by symbolic role of their` → `altered to an equine anatomy driven by the symbolic role of their`
+- 7482 **T**: `formerly and Isoran` → `formerly an Isoran`
+- 7482 **A**: `chamber of Blackened Shrine, which also` → `chamber of the Blackened Shrine, which also`
+- 7482 **A**: `carrier for lord's soul instead of soul being seated completely` → `carrier for the lord's soul instead of the soul being seated completely`
+- 7483 **A**: `some of body horror attributes in` → `some of the body horror attributes in`
+- 7483 **A**: `machinery through act of violent introduction of Dark` → `machinery through the act of the violent introduction of Dark`
+- 7483 **A**: `introduced through disassembly of tortodrone's shell, carving ritual circle on its` → `introduced through the disassembly of the tortodrone's shell, carving a ritual circle on its`
+- 7484 **A**: `particular bear cracked shimmering texture, while` → `particular bear a cracked shimmering texture, while`
+- 7485 **T**: `bears most of characteristics of lovecraftian` → `bears most of the characteristics of a lovecraftian`
+- 7485 **A**: `glowing with intense and monotone pink` → `glowing with an intense and monotone pink`
+- 7485 **A**: `guided by one of the Swarm,` → `guided by the one of the Swarm,`
+- 7485 **A**: `speculation, given lack of analysis of` → `speculation, given the lack of analysis of`
+- 7491 **G**: `integrated into nature of` → `integrated into the nature of`
+- 7491 **T**: `observed across being from` → `observed across beings from`
+- 7491 **A**: `detached from properties of material realm and approaches` → `detached from the properties of the material realm and approaches`
+- 7491 **A**: `process of **transformation of a body,` → `process of the **transformation of a body,`
+- 7491 **A**: `suggested by origin of gorgos and physical changes observed across` → `suggested by the origin of gorgos and the physical changes observed across`
+- 7493 **A**: `change in nature of one's being,` → `change in the nature of one's being,`
+- 7493 **A**: `relation, as aura and as a` → `relation, as an aura and as a`
+- 7495 **A**: `body to fiendish or undead physiology` → `body to a fiendish or undead physiology`
+- 7495 **A**: `characteristic of inhabitants of Underworld. This` → `characteristic of the inhabitants of Underworld. This`
+- 7497 **T**: `are weaker to the greater extent to piercing` → `are weaker to a greater extent to piercing`
+- 7497 **T**: `originating from the heaven` → `originating from the heavens`
+- 7497 **T**: `and refined of it [Sun Silver]` → `and the [Sun Silver] refined from it`
+- 7499 **T**: `Those divine of heavenly realms are the candidates to being` → `Those divine or heavenly realms are the candidates for being`
+- 7499 **A**: `originates from identified [location of paradise], realm of Spirit Mother,` → `originates from the identified [location of paradise], the realm of Spirit Mother,`
+- 7499 **A**: `cases of universal medium of energy,` → `cases of the universal medium of energy,`
+- 7501 **T**: `Apocrea realm exists` → `the Apocrean realm exists`
+- 7501 **T**: `capable to capture souls` → `capable of capturing souls`
+- 7501 **A**: `Previously established energy within` → `The previously established energy within`
+- 7501 **A**: `souls after death of their corporeal` → `souls after the death of their corporeal`
+- 7501 **A**: `Within it, Apocrean realm, Underworld, and` → `Within it, the Apocrean realm, Underworld, and`
+- 7505 **T**: `As souls becomes bound` → `As a soul becomes bound`
+- 7507 **A**: `conduit for unlimited source of energy.` → `conduit for an unlimited source of energy.`
+- 7508 **?**: `[pink lightnings reaching` → `[pink lightning reaching`
+- 7508 **T**: `the curse serves means of` → `the curse serves as a means of`
+- 7508 **A**: `as in case of [pink lightnings reaching material realm], the curse` → `as in the case of [pink lightnings reaching the material realm], the curse`
+- 7508 **A**: `system of body and a soul` → `system of a body and a soul`
+- 7510 **T**: `_Lingering of a souls manifests` → `_Lingering of a soul manifests`
+- 7512 **?**: `we suggest **soul is the unlimited but continuous` → `we suggest **the soul is a limited but continuous (check: "unlimited" vs "limited")`
+- 7512 **T**: `For this we reference to` → `For this we refer to`
+- 7512 **T**: `as being with no souls` → `as beings with no souls`
+- 7512 **T**: `the traces of his souls` → `the traces of his soul`
+- 7512 **A**: `animation of undead, we suggest **soul` → `animation of the undead, we suggest **soul`
+
+## Chapter IX (lines 7522–10126)
+
+- 7536 **A**: `correlation between idea of Iron Law` → `correlation between the idea of Iron Law`
+- 7538 **T**: `soon that there are other methods of punishment](#camp-crimson), apart from` → `soon, there are other methods of punishment apart from`
+- 7542 **Q**: `the kind is never seen` → `the king is never seen`
+- 7546 **T**: `Form here on out` → `From here on out`
+- 7546 **A**: `to such impression to be created` → `to such an impression to be created`
+- 7548 **Q**: `its so convincing` → `it's so convincing`
+- 7550 **T**: `The colony wih the capital "C"` → `The colony with the capital "C"`
+- 7562 **T**: `in order to order Emberlight destruction` → `in order to order Emberlight's destruction`
+- 7564 **T**: `during events of Projects R` → `during the events of Project R`
+- 7564 **T**: `serve the means of also accessing` → `serve as a means of also accessing`
+- 7564 **T**: `when the Artifact was stollen` → `when the Artifact was stolen`
+- 7564 **A**: `elements of kingdom of Almire were` → `elements of the kingdom of Almire were`
+- 7564 **A**: `cross Emberlight, acquisition of Haven during` → `cross Emberlight, the acquisition of Haven during`
+- 7568 **T**: `it because of Haven being central` → `is because of Haven being central`
+- 7568 **A**: `to witness creation of Clockworks, we` → `to witness the creation of Clockworks, we`
+- 7568 **A**: `them being alien species to the` → `them being an alien species to the`
+- 7568 **A**: `central to Isoran operation.` → `central to the Isoran operation.`
+- 7570 **T**: `as Emberlight is supposedly under risk` → `as Emberlight is supposedly at risk`
+- 7570 **A**: `and given hostility of Great Colony` → `and given the hostility of Great Colony`
+- 7570 **A**: `propose that presence of Spiral Order` → `propose that the presence of Spiral Order`
+- 7575 **T**: `Without addition of the monitors located at a room` → `With the addition of the monitors located in a room (check meaning)`
+- 7579 **A**: `used within state's hierarchy, as a` → `used within the state's hierarchy, as a`
+- 7581 **A**: `body under patronage of a king,` → `body under the patronage of a king,`
+- 7581 **A**: ``proxy for king's authority (`Crimson Order`` → ``proxy for the king's authority (`Crimson Order``
+- 7583 **T**: `why would Tinkinzar be alone to uphold the law since Crimson Order exist` → `why Tinkinzar would be alone to uphold the law since Crimson Order exists`
+- 7583 **A**: `assume that presence of Herex creates` → `assume that the presence of Herex creates`
+- 7587 **T**: `The phrase Seerus uses mirror the quote` → `The phrase Seerus uses mirrors the quote`
+- 7591 **A**: `but given existence of their insignia` → `but given the existence of their insignia`
+- 7595 **T**: `in regards to location Ironclaw Munitions Factory` → `in regard to the Ironclaw Munitions Factory location`
+- 7595 **T**: `Spiral Order's operation to infiltrate the factory was successful` → `that Spiral Order's operation to infiltrate the factory was successful`
+- 7595 **A**: `Factory and nature of Roarmulus Twins` → `Factory and the nature of Roarmulus Twins`
+- 7595 **A**: `due to absence of Herex Spiral` → `due to the absence of Herex Spiral`
+- 7599 **T**: `reminiscent of Seerus quote` → `reminiscent of Seerus's quote`
+- 7599 **A**: `Order. In case of Seerus being` → `Order. In the case of Seerus being`
+- 7603 **T**: `suggest it in an unknown but likely fundamental capacity to be broken` → `suggests it to be broken in an unknown but likely fundamental capacity`
+- 7605 **A**: `` not acknowledging existence of `the Truth` `` → `` not acknowledging the existence of `the Truth` ``
+- 7609 **T**: `We are interested in a long term in the reason` → `In the long term, we are interested in the reason`
+- 7609 **T**: `by the order and the king` → `by the Order and the king`
+- 7609 **A**: `should've had most complete understanding of` → `should've had the most complete understanding of`
+- 7609 **A**: `and therefore architecture of Clockworks and nature of the Core.` → `and therefore the architecture of Clockworks and the nature of the Core.`
+- 7609 **A**: `gap in understanding of Clockworks by` → `gap in the understanding of Clockworks by`
+- 7611 **A**: `Shadow Lairs to which Herex is associated, and elevators of which remain` → `Shadow Lairs with which Herex is associated, and the elevators of which remain`
+- 7613 **A**: `can outline basic premise and relation` → `can outline the basic premise and relation`
+- 7618 **G**: `we can link act of treachery being considered as such` → `we can link the act of treachery being considered as such`
+- 7618 **G**: `by very act of disobedience` → `by the very act of disobedience`
+- 7622 **A**: `this directive, existence of Emberlight and` → `this directive, the existence of Emberlight and`
+- 7622 **A**: `harmful to plan's execution.` → `harmful to the plan's execution.`
+- 7626 **A**: ``Hammer, as acknowledgement by Seerus: `Who`` → ``Hammer, as the acknowledgement by Seerus: `Who``
+- 7628 **G**: `understand basic idea behind` → `understand the basic idea behind`
+- 7630 **G**: `Due to unknown nature of this plan` → `Due to the unknown nature of this plan`
+- 7632 **A**: `delusion, given eventual appearance of eldritch` → `delusion, given the eventual appearance of eldritch`
+- 7634 **T**: `we can derive 2 general interpretation` → `we can derive 2 general interpretations`
+- 7641 **A**: `example, as heavenly kingdom or Tortomega?` → `example, as the heavenly kingdom or Tortomega?`
+- 7643 **T**: `all of the above civilization despite` → `all of the above civilizations despite`
+- 7643 **A**: `par with urban occult setting of` → `par with the urban occult setting of`
+- 7643 **A**: `as Undercorp, heavenly kingdom of Valkyries` → `as Undercorp, the heavenly kingdom of Valkyries`
+- 7643 **A**: `Academy, and kingdom of Almire, Gremlins,` → `Academy, and the kingdom of Almire, Gremlins,`
+- 7645 **T**: `it is due Pakrat's recount of events it is known that a many years had passed` → `it is known from Pakrat's account of events that many years had passed`
+- 7645 **A**: `Clockworks and mechanization of Cradle_. Yet,` → `Clockworks and the mechanization of Cradle_. Yet,`
+- 7649 **A**: `expected of Gremlin species. We have` → `expected of the Gremlin species. We have`
+- 7649 **A**: `made such conclusion based on the` → `made such a conclusion based on the`
+- 7652 **T**: `unobfuscated enough to be reinstated` → `unobfuscated enough to be restated`
+- 7654 **T**: `Though this relation we can formulate` → `Through this relation we can formulate`
+- 7656 **A**: `the monarch, leader of Crimson Order.` → `the monarch, the leader of Crimson Order.`
+- 7658 **?**: `Crimson Order are the arbiters` → `Crimson Order is the arbiter`
+- 7658 **A**: `arbiters of king's will and of` → `arbiters of the king's will and of`
+- 7664 **A**: `explanation of events of [Ghosts in` → `explanation of the events of [Ghosts in`
+- 7666 **A**: `present on Big Iron battlepod. [This` → `present on the Big Iron battlepod. [This`
+- 7666 **A**: `bridge of Isoran Vessel in the` → `bridge of the Isoran Vessel in the`
+- 7668 **T**: `is based of the fact` → `is based on the fact`
+- 7668 **A**: `analysis of Big Iron battlepod that presence of wires] and battlepod itself suggests Gremlins'` → `analysis of the Big Iron battlepod that the presence of wires] and the battlepod itself suggests Gremlins'`
+- 7670 **A**: `If Gremlin king was near-immortal,` → `If the Gremlin king was near-immortal,`
+- 7670 **A**: `old are members of Crimson Order?` → `old are the members of Crimson Order?`
+- 7676 **A**: `characterized as Gremlin capital on Cradle.` → `characterized as the Gremlin capital on Cradle.`
+- 7682 **T**: `one of more significant locations` → `one of the more significant locations`
+- 7682 **T**: `taking in account that` → `taking into account that`
+- 7684 **Q**: `are responsable` → `are responsible`
+- 7685 **Q**: `its all a bit too convenient` → `it's all a bit too convenient`
+- 7687 **T**: `Electron_Bomb))` → `Electron_Bomb) (extra ")")`
+- 7697 **T**: `would have to arrive to Cradle` → `would have to have arrived at Cradle`
+- 7697 **T**: `sets us at lower boundary of hundred of years` → `sets us at a lower boundary of hundreds of years`
+- 7697 **A**: `to remove unnatural longevity of Gremlin elite. Yet, such interpretation would require means` → `to remove the unnatural longevity of the Gremlin elite. Yet, such an interpretation would require means`
+- 7699 **Q**: `are responsable` → `are responsible`
+- 7700 **Q**: `its all a bit too convenient` → `it's all a bit too convenient`
+- 7702 **T**: `it is not the location itself is important` → `it is not the location itself that is important`
+- 7702 **A**: `happened before current hierarchy of clans` → `happened before the current hierarchy of clans`
+- 7708 **A**: `of all known volume of the` → `of all the known volume of the`
+- 7712 **Q**: `enormous parches of disparate` → `enormous patches of disparate`
+- 7714 **Q**: `enormous parches of disparate` → `enormous patches of disparate`
+- 7716 **T**: `build Clockworks form inside` → `build Clockworks from inside`
+- 7718 **A**: `explanations have vague foundation based on` → `explanations have a vague foundation based on`
+- 7720 **T**: `symbols and civilization they belong` → `symbols and civilizations they belong to`
+- 7720 **A**: `all of prior civilizations**, with Gremlins` → `all of the prior civilizations**, with Gremlins`
+- 7720 **A**: `future past disappearance of Owlites.` → `future past the disappearance of Owlites.`
+- 7722 **T**: `all discussed civilization across` → `all discussed civilizations across`
+- 7722 **T**: `with each of epochs, but rather brings` → `with each of the epochs, but rather bring`
+- 7722 **A**: `them together on a defined location,` → `them together in a defined location,`
+- 7728 **A**: `past before creation of Clockworks based` → `past before the creation of Clockworks based`
+- 7734 **G**: `by margin the most` → `by a margin the most`
+- 7734 **T**: `ones in Emberlights and Haven` → `ones in Emberlight and Haven`
+- 7734 **A**: `All of known Gremlin clans presumably` → `All of the known Gremlin clans presumably`
+- 7734 **A**: `corresponding to specifics of Clockworks' depths` → `corresponding to the specifics of Clockworks' depths`
+- 7738 **A**: `still wear similar uniform and have` → `still wear a similar uniform and have`
+- 7740 **T**: `for Gremlin eyesights` → `for Gremlin eyesight`
+- 7740 **A**: `they inhabit internal volume of the` → `they inhabit the internal volume of the`
+- 7746 **A**: `case of Crimson Order member Seerus,` → `case of the Crimson Order member Seerus,`
+- 7748 **T**: `designs remains a mystery` → `designs remain a mystery`
+- 7748 **A**: `is in case of Seerus, through` → `is in the case of Seerus, through`
+- 7748 **A**: `unique only for him -- _bright` → `unique only to him -- _bright`
+- 7748 **A**: `This, with perception of Seerus being` → `This, with the perception of Seerus being`
+- 7754 **T**: `as the prior is round` → `as the former is round`
+- 7754 **A**: `latter has slitted design. Tenderfoot Gremlins` → `latter has a slitted design. Tenderfoot Gremlins`
+- 7754 **A**: `also follow Ironclaw design pattern.` → `also follow the Ironclaw design pattern.`
+- 7756 **T**: `possess a _less restricting lenses` → `possess _less restricting lenses`
+- 7756 **A**: `sunlight. As Darkfang clan inhabits the` → `sunlight. As the Darkfang clan inhabits the`
+- 7756 **A**: `depth among 3 major clans, omitting` → `depth among the 3 major clans, omitting`
+- 7756 **A**: `due to potential lack of light` → `due to a potential lack of light`
+- 7762 **A**: `focus on Emberlight cook, Groat, and` → `focus on the Emberlight cook, Groat, and`
+- 7764 **T**: `During Groat's the possession` → `During Groat's possession`
+- 7764 **T**: `is lifted goggle's lenses obtain a` → `is lifted the goggles' lenses obtain a`
+- 7772 **A**: `due to nature of the sources` → `due to the nature of the sources`
+- 7774 **T**: `Googles are mounted` → `Goggles are mounted`
+- 7774 **A**: `rest of accessories and equipment within` → `rest of the accessories and equipment within`
+- 7776 **T**: `possess a few instance of` → `possesses a few instances of`
+- 7782 **A**: `to link fur coat color of` → `to link the fur coat color of`
+- 7782 **A**: `idea of richness of color for` → `idea of the richness of color for`
+- 7784 **A**: `characterized by presence of sunlight and` → `characterized by the presence of sunlight and`
+- 7788 **A**: `which possess characteristic mane reflected in` → `which possess a characteristic mane reflected in`
+- 7788 **A**: `would require an extensive protection from the` → `would require extensive protection from the`
+- 7794 **A**: `Presence of substitute Sun` → `The presence of substitute Sun`
+- 7794 **A**: `purpose within larger Clockworks. The moon` → `purpose within the larger Clockworks. The moon`
+- 7794 **A**: `identical to one on Cradle's orbit, as` → `identical to the one in Cradle's orbit, as`
+- 7794 **A**: `for such function, being _service tunnels_.` → `for such a function, being _service tunnels_.`
+- 7798 **D**: `This would mean 2 important to elements` → `This would mean 2 important elements`
+- 7798 **G**: `either nocturnal species` → `either a nocturnal species`
+- 7798 **A**: `Gremlins, as species, had to consider` → `Gremlins, as a species, had to consider`
+- 7798 **A**: `presence on planetary surface was impossible` → `presence on the planetary surface was impossible`
+- 7800 **T**: `imply at Gremlins natural activity` → `imply Gremlins' natural activity`
+- 7800 **A**: `resulted in a poorer eyesight, which had` → `resulted in poorer eyesight, which had`
+- 7802 **A**: `than process entirety of the planet` → `than process the entirety of the planet`
+- 7804 **T**: `the rest fo Clockworks` → `the rest of Clockworks`
+- 7804 **A**: `This separation onto skydomes and the` → `This separation into skydomes and the`
+- 7806 **A**: `now discuss entirety of known Gremlin` → `now discuss the entirety of known Gremlin`
+- 7816 **T**: `those structure there are` → `those structures there are`
+- 7816 **T**: `largest and well known examples` → `largest and best-known examples`
+- 7824 **T**: `One of more characteristic` → `One of the more characteristic`
+- 7828 **A**: ``found during [Toy Soldiers mission]: `Recon`` → ``found during the [Toy Soldiers mission]: `Recon``
+- 7836 **T**: `separately yet arriving to a common appearance,` → `separately yet arriving at a common appearance,`
+- 7842 **A**: `found during [Shocking Sentient Sentries mission]` → `found during the [Shocking Sentient Sentries mission]`
+- 7848 **?**: `The fact of its belonging` → `The fact of its ownership`
+- 7850 **A**: `frontlines by remote generation of artificial` → `frontlines by the remote generation of artificial`
+- 7852 **T**: `one of Crimson Order secret research facility` → `one of Crimson Order's secret research facilities`
+- 7862 **T**: `One of testing laboratories` → `One of the testing laboratories`
+- 7862 **G**: `This implies existence of` → `This implies the existence of`
+- 7862 **A**: `to contain schematics for Roarmulus Twins,` → `to contain the schematics for Roarmulus Twins,`
+- 7868 **A**: `Trap Chamber is introduced` → `The Trap Chamber is introduced`
+- 7876 **G**: `Mission [Sewer Stash](https://wiki.spiralknights.com/Sewer_Stash) establishes existence` → `The mission Sewer Stash establishes the existence`
+- 7878 **T**: `munitions storages and factories` → `munitions storage sites and factories`
+- 7878 **A**: `explored through [Assault on Machine Shop` → `explored through the [Assault on Machine Shop`
+- 7878 **A**: ``machines,` proving presence of factories across`` → ``machines,` proving the presence of factories across``
+- 7880 **A**: `Presence of lost factories` → `The presence of lost factories`
+- 7886 **A**: `Existence of Crimson Order` → `The existence of Crimson Order`
+- 7888 **A**: `itself as one belonging to Herex` → `itself as the one belonging to Herex`
+- 7888 **A**: `such through symbolism of _green Crimson` → `such through the symbolism of _green Crimson`
+- 7888 **A**: `insignia_ and presence of the Swarm.` → `insignia_ and the presence of the Swarm.`
+- 7890 **T**: `T reach the facility` → `To reach the facility`
+- 7892 **G**: `we have to consider general theme` → `we have to consider the general theme`
+- 7892 **G**: `in proximity to arctic circle` → `in proximity to the arctic circle`
+- 7892 **G**: `as for artificial biosphere` → `as for the artificial biosphere`
+- 7892 **A**: `or, given context of Clockworks, [Cooling` → `or, given the context of Clockworks, [Cooling`
+- 7892 **A**: `Chambers'] effects onto the surroundings. The` → `Chambers'] effects on the surroundings. The`
+- 7894 **?**: `it is the last gateway, which has blown open` → `it is the last gateway which has blown-open`
+- 7896 **A**: `it being personal quarters in case of emergency. The [size] of` → `it being the personal quarters in the case of an emergency. The [size] of`
+- 7899 **A**: `- Workstation with vials and` → `- A workstation with vials and`
+- 7901 **A**: `itself resembles Gremlin town of [Emberlight],` → `itself resembles the Gremlin town of [Emberlight],`
+- 7901 **A**: `would suffice a few Gremlins for` → `would suffice for a few Gremlins for`
+- 7909 **A**: `specializes in production of bioweapons. It` → `specializes in the production of bioweapons. It`
+- 7911 **T**: `removing all of evidence of its existence` → `removing all evidence of its existence`
+- 7919 **T**: `intelligence of standard bio-toxin question are` → `intelligence of a standard bio-toxin in question are`
+- 7921 **G**: `the developed bio-toxin. But, this puts in question a natural origin` → `the developed bio-toxin. But this puts in question the natural origin`
+- 7921 **T**: `which does not seem to be connected` → `which do not seem to be connected`
+- 7929 **Q**: `as their origin would be` → `as to their origin would be`
+- 7939 **A**: `Existence of chemical plants` → `The existence of chemical plants`
+- 7947 **A**: `relation to maskeraith's analysis is their` → `relation to the maskeraith's analysis is their`
+- 7949 **A**: `part of larger shattered landmass of Tortomega homeland.` → `part of the larger shattered landmass of the Tortomega homeland.`
+- 7951 **T**: `they are found hear the pile` → `they are found near the pile`
+- 7951 **A**: `visited in Lockdown mode -- with` → `visited in the Lockdown mode -- with`
+- 7955 **A**: `As far as analysis goes, we can` → `As far as the analysis goes, we can`
+- 7957 **A**: `found during a [Plan of Attack],` → `found during the [Plan of Attack],`
+- 7965 **A**: `Depth of [Camp Crimson]` → `The depth of [Camp Crimson]`
+- 7967 **T**: `The camp within a proximity of an entrance contains` → `The camp, in the proximity of the entrance, contains`
+- 7967 **T**: `armed with an artillery cannons on the their roofs` → `armed with artillery cannons on their roofs`
+- 7969 **T**: `the depth of a camp` → `the depth of the camp`
+- 7973 **G**: `Entirety of the camp's site` → `The entirety of the camp's site`
+- 7973 **?**: `search lights` → `searchlights`
+- 7973 **A**: `upwards with widespread usage of Crimson` → `upwards with the widespread usage of Crimson`
+- 7973 **A**: `Crimson and later discussed Complex 357.` → `Crimson and the later discussed Complex 357.`
+- 7975 **A**: `context of clan and Crimson Order` → `context of the clan and Crimson Order`
+- 7975 **A**: `_severely punishing lack of perceived loyalty_.` → `_severely punishing the lack of perceived loyalty_.`
+- 7977 **A**: `there are events of [Great Escape]:` → `there are the events of the [Great Escape]:`
+- 7983 **T**: `not restricted to an imprisonment` → `not restricted to imprisonment`
+- 7983 **T**: `The fact that this solution` → `Given the fact that this solution`
+- 7994 **A**: `statues, as ones found across the` → `statues, as the ones found across the`
+- 7995 **T**: `Largest to date amount of battlepods` → `The largest amount of battlepods to date`
+- 7995 **A**: `found. Contrasting to Grand Arsenal, those` → `found. Contrasting with the Grand Arsenal, those`
+- 8004 **Q**: `The Nine are quite but we will silence them. The Knights persue but` → `The Nine are quiet ... pursue (check source)`
+- 8004 **A**: `Order and declaration of the intent` → `Order and the declaration of the intent`
+- 8006 **A**: `issues with identification of those constructs.` → `issues with the identification of those constructs.`
+- 8010 **A**: ``elevator to the Complex 357 reports: `We've`` → ``elevator to Complex 357 reports: `We've``
+- 8012 **A**: `likely, given severely damaged state of` → `likely, given the severely damaged state of`
+- 8012 **A**: `sabotage of Grand Arsenal cannons.` → `sabotage of the Grand Arsenal cannons.`
+- 8014 **T**: `While a speculation` → `While this is a speculation`
+- 8024 **?**: `Nameless knight right of the Veteran Knight` → `Nameless knight to the right of the Veteran Knight`
+- 8026 **T**: `As the events of the attack on the Laboratory, Herex is familiar with such approach` → `As seen in the events of the attack on the Laboratory, Herex is familiar with such an approach`
+- 8030 **T**: `poison-themes constructs` → `poison-themed constructs`
+- 8031 **T**: `being remaining, left behind forces` → `being the remaining, left-behind forces`
+- 8033 **T**: `we can image how it had happened` → `we can imagine how it had happened`
+- 8033 **A**: `Given sudden decline in facility's activity, we can` → `Given the sudden decline in the facility's activity, we can`
+- 8033 **A**: `performed through underlying Clockwork Tunnels below Haven Laboratory.` → `performed through the underlying Clockwork Tunnels below the Haven Laboratory.`
+- 8035 **G**: `resolve the issue of a transportation` → `resolve the issue of the transportation`
+- 8035 **A**: `this strategy onto the complex, we` → `this strategy to the complex, we`
+- 8037 **?**: `compared to the New Threat` → `compared to A New Threat`
+- 8037 **T**: `And, small army of constructs` → `And a small army of constructs`
+- 8039 **T**: `based on other his appearances` → `based on his other appearances`
+- 8045 **T**: `Gremlins which accompanying Herex` → `Gremlins who accompany Herex`
+- 8047 **T**: `we propose that are the` → `we propose that they are the`
+- 8047 **A**: `Inner fold Gremlins, given group's name, seem to` → `The inner fold Gremlins, given the group's name, seem to`
+- 8053 **A**: `explicitly mistakes knights of Spiral Order` → `explicitly mistakes the knights of Spiral Order`
+- 8055 **T**: `the knights referred here as the assassins` → `the knights referred to here as the assassins`
+- 8055 **T**: `such case being infiltration of` → `such as the infiltration of`
+- 8055 **A**: `stalkers being primary unit through which` → `stalkers being the primary unit through which`
+- 8055 **A**: `or utilizing more direct force as` → `or utilizing a more direct force as`
+- 8063 **A**: `Given events of Operation Crimson` → `Given the events of Operation Crimson`
+- 8063 **A**: `preparations during Artifact retrieval before [The` → `preparations during the Artifact retrieval before [The`
+- 8065 **?**: `Entirety of Crimson Order facility Complex 357 was dispatched` → `The entire Crimson Order facility, Complex 357, was dispatched (check meaning: "dispatched")`
+- 8065 **T**: `shift in herex's strategy` → `shift in Herex's strategy`
+- 8065 **Q**: `The Nine are quite but we will silence them. The Knights persue` → `The Nine are quiet ... pursue (check source)`
+- 8073 **G**: `any visual signs of being Crimson Order facility` → `any visual signs of being a Crimson Order facility`
+- 8073 **A**: `With aforementioned notions considered, we` → `With the aforementioned notions considered, we`
+- 8073 **A**: `signs affirming facility's ownership tend to` → `signs affirming the facility's ownership tend to`
+- 8075 **T**: `As such design pattern in absent in complex 357` → `As such a design pattern is absent in Complex 357`
+- 8077 **A**: `expand on presence of constructs:` → `expand on the presence of constructs:`
+- 8081 **A**: `gates of innermost facility_.` → `gates of the innermost facility_.`
+- 8083 **A**: `not explain aforementioned placement as defensive one.` → `not explain the aforementioned placement as a defensive one.`
+- 8085 **A**: `sides of central battlepod in the` → `sides of the central battlepod in the`
+- 8087 **T**: `establish a patten of a battlepod` → `establish a pattern of a battlepod`
+- 8087 **A**: `elevator and potential location of schematics behind the battlepod,` → `elevator and a potential location of the schematics behind the battlepod,`
+- 8091 **A**: `which evoke imagery of Roarmulus Twins'` → `which evoke the imagery of Roarmulus Twins'`
+- 8091 **A**: `done by sole actions of Herex,` → `done by the sole actions of Herex,`
+- 8091 **A**: `those are ones present in Deconstruction` → `those are the ones present in Deconstruction`
+- 8091 **A**: `this seems as a plausible explanation.` → `this seems like a plausible explanation.`
+- 8093 **G**: `Throughout entirety of the facility` → `Throughout the entirety of the facility`
+- 8095 **T**: `minerals, as Moonstone` → `minerals as Moonstone`
+- 8101 **T**: `Apart the above elements` → `Apart from the above elements`
+- 8101 **A**: `rooms with more research-and-development-oriented design, with` → `rooms with a more research-and-development-oriented design, with`
+- 8105 **T**: `2 clips, and several depicting static` → `2 clips, and several monitors depicting static`
+- 8108 **T**: `[a specific design patten` → `[a specific design pattern`
+- 8108 **T**: `as one of grinded minerals` → `as one of ground minerals`
+- 8110 **T**: `Norse of the most-west section` → `North of the western-most section`
+- 8112 **T**: `several large books: as one is opened at the table` → `several large books, such as one opened on the table`
+- 8116 **T**: `a multi-purposed research facility` → `a multi-purpose research facility`
+- 8118 **T**: `to those ones we cover` → `to those once we cover`
+- 8126 **A**: `explained by an application of shadow` → `explained by the application of shadow`
+- 8128 **T**: `Seerus and his devices bombs` → `Seerus and his devised bombs`
+- 8128 **G**: `seems as likely explanation` → `seems a likely explanation`
+- 8128 **A**: `Usage of shadow damage` → `The usage of shadow damage`
+- 8134 **T**: `Roarmulus Twins given latter's larger screen time` → `Roarmulus Twins, given the latter's larger screen time`
+- 8140 **G**: `we came to conclusion` → `we came to the conclusion`
+- 8140 **G**: `prior to arrival of Spiral Order` → `prior to the arrival of Spiral Order`
+- 8140 **A**: `due to ability to capture Knights` → `due to the ability to capture Knights`
+- 8142 **A**: `of having similar design of wrenches` → `of having a similar design of wrenches`
+- 8144 **T**: `One of greater importance elements of its arsenal` → `One of the more important elements of its arsenal`
+- 8144 **T**: `**explosion has an antique evil eye** to appear` → `**explosion causes an antique evil eye** to appear`
+- 8144 **T**: `separate from Gremlin technology](#ghost-blocks-and-the-core)` → `separately from Gremlin technology]`
+- 8144 **A**: `iris_ seems as an intentional design` → `iris_ seems like an intentional design`
+- 8148 **A**: `the same as the Collector**. Moreover, Arkus also` → `the same as those of the Collector**. Moreover, Arkus also`
+- 8148 **A**: `although of purple color, same as` → `although of a purple color, same as`
+- 8150 **T**: `If it would not be for the evil eye` → `If it were not for the evil eye`
+- 8150 **A**: `Underworld and application of shadow damage` → `Underworld and the application of shadow damage`
+- 8152 **T**: `We were to develop this idea further, of` → `Were we to develop this idea further, of`
+- 8152 **T**: `designed by Seerus, as there are other 7 members` → `designed by Seerus, as there are 7 other members`
+- 8152 **A**: `construct unit, application of shadow damage` → `construct unit, the application of shadow damage`
+- 8152 **A**: `scale of entire battlefield, reminiscent of` → `scale of the entire battlefield, reminiscent of`
+- 8152 **A**: `Gremlins as species vulnerable to shadow` → `Gremlins as a species vulnerable to shadow`
+- 8154 **T**: `The Collector possess a system` → `The Collector possesses a system`
+- 8160 **A**: `shape as Collector's shadow explosion. The` → `shape as the Collector's shadow explosion. The`
+- 8162 **T**: `invented in different period of time` → `invented in different periods of time`
+- 8170 **T**: `based of the [Graviton Bomb]` → `based off the [Graviton Bomb]`
+- 8170 **A**: `Bomb] through introduction of their own` → `Bomb] through the introduction of their own`
+- 8170 **A**: `likely through application of [Storm Chasers],` → `likely through the application of [Storm Chasers],`
+- 8172 **A**: `[later that entirety of Clockworks at` → `[later that the entirety of Clockworks at`
+- 8174 **T**: `is also used transmute` → `is also used to transmute`
+- 8174 **A**: `reason for devilish material, [Forbidden Fruit],` → `reason for the devilish material, [Forbidden Fruit],`
+- 8180 **T**: `Multiple [Gremlins incinerators]` → `Multiple Gremlin incinerators`
+- 8180 **T**: `are found in the end of Compound 42 have a unique uniform` → `found at the end of Compound 42 have a unique uniform`
+- 8180 **T**: `Not only they are as large` → `Not only are they as large`
+- 8180 **T**: `regular wielding masks` → `regular welding masks`
+- 8180 **T**: `more similar of an eye` → `more similar to an eye`
+- 8180 **A**: `height of helm's surface as it` → `height of the helm's surface as it`
+- 8182 **T**: `are an elite units implied to be under a command of` → `are elite units implied to be under the command of`
+- 8182 **T**: `representative of a **elite branch` → `representative of an **elite branch`
+- 8188 **G**: `One of a few elements` → `One of the few elements`
+- 8190 **T**: `compared to one of Camp Crimson` → `compared to that of Camp Crimson`
+- 8191 **T**: `explanation is those railways` → `explanation is that those railways`
+- 8191 **A**: `facility above power complex, wherein [unused` → `facility above the power complex, wherein [unused`
+- 8191 **A**: `enough] for Gremlin insignia to be` → `enough] for the Gremlin insignia to be`
+- 8193 **?**: `it is not the production lines` → `they are not production lines`
+- 8193 **A**: `systems, as evident by both the metal` → `systems, as evident from both the metal`
+- 8201 **A**: `found, with Crimson Order tapestry hanging` → `found, with a Crimson Order tapestry hanging`
+- 8201 **A**: `part of facility is the only` → `part of the facility is the only`
+- 8203 **A**: `suspect such application by 2 design` → `suspect such an application by 2 design`
+- 8205 **T**: `As due to its unique execution` → `Due to its unique execution`
+- 8205 **T**: `by hulls or built inactive Roarmulus Twins` → `by hulls of built, inactive Roarmulus Twins`
+- 8205 **A**: `execution with Crimson Order throne present` → `execution with the Crimson Order throne present`
+- 8208 **G**: `On sides of the throne` → `On the sides of the throne`
+- 8208 **T**: `an important strategic data` → `important strategic data`
+- 8212 **A**: `suggested by existence of the Ironclaw` → `suggested by the existence of the Ironclaw`
+- 8220 **A**: `We consider regular shock-themed factory and` → `We consider the regular shock-themed factory and`
+- 8222 **T**: `go through both iteration of the factory` → `go through both iterations of the factory`
+- 8232 **T**: `While this themes of powerful weapons is present` → `While this theme of powerful weapons is present`
+- 8232 **T**: `experimental weapon.` → `experimental weapons.`
+- 8232 **A**: `engineered under command of Seerus, this` → `engineered under the command of Seerus, this`
+- 8234 **Q**: `Spiral HQ know knows` → `Spiral HQ now knows`
+- 8237 **G**: `at least hundred years old` → `at least a hundred years old`
+- 8237 **A**: `analysis of Big Iron battlepod lasers]` → `analysis of the Big Iron battlepod lasers]`
+- 8237 **A**: `due to presence of laser technology.` → `due to the presence of laser technology.`
+- 8243 **T**: `as much as its name suggest` → `as much as its name suggests`
+- 8243 **A**: `led up to structural damage and abandonment` → `led up to the structural damage and abandonment`
+- 8243 **A**: `operational, evident by the ongoing production` → `operational, evident from the ongoing production`
+- 8243 **A**: `components, and later change from electric` → `components, and the later change from electric`
+- 8245 **T**: `with the state complex 357 is found in` → `with the state Complex 357 is found in`
+- 8245 **A**: `state of munitions factory, it suggests` → `state of the munitions factory, it suggests`
+- 8247 **?**: `an 11 tile width road` → `an 11-tile-wide road`
+- 8247 **A**: `Entrance to the factory` → `The entrance to the factory`
+- 8247 **A**: `crossing the walls of the facility. The Complex 357 in that` → `crossing the walls of the facility. Complex 357 in that`
+- 8249 **T**: `3 structure support beams` → `3 structural support beams`
+- 8259 **A**: `reminiscent of previously discussed Compound 42's` → `reminiscent of the previously discussed Compound 42's`
+- 8261 **T**: `while the path their remains intact` → `while the path there remains intact`
+- 8261 **A**: `walls. During infiltration it is notable that western wing of the` → `walls. During the infiltration it is notable that the western wing of the`
+- 8263 **T**: `3 spaciously places support pillars` → `3 spaciously placed support pillars`
+- 8263 **T**: `left wing which allows to understand approximate size of the` → `left wing which allows us to understand the approximate size of the`
+- 8271 **T**: `Followed by the central to the depth platform` → `Following the platform central to the depth,`
+- 8271 **T**: `surrounding the exist elevator` → `surrounding the exit elevator`
+- 8277 **T**: `we have suggest that` → `we have suggested that`
+- 8277 **T**: `is reminiscent to Seerus's` → `is reminiscent of Seerus's`
+- 8277 **A**: `involvement with the Project R, we are` → `involvement with Project R, we are`
+- 8277 **A**: `leaning to an idea of at` → `leaning to the idea of at`
+- 8284 **A**: `or even existence of the king,` → `or even the existence of the king,`
+- 8286 **G**: `Due to proximity of the mission` → `Due to the proximity of the mission`
+- 8286 **T**: `he was noted absent and _let to the weapon` → `he was noted absent, which _led to the weapon`
+- 8286 **T**: `due to Herex's arrival to its console he` → `due to Herex's arrival at its console he`
+- 8294 **T**: `even gun puppets remain` → `even gun puppies remain`
+- 8296 **T**: `Yet, those devices are seem to be` → `Yet, those devices seem to be`
+- 8296 **T**: `Presence of shadow elements and Underworld's symbolism while is subtle, is` → `The presence of shadow elements and Underworld's symbolism, while subtle, is`
+- 8296 **T**: `Consider here instances as such as` → `Consider here instances such as`
+- 8296 **A**: `are kept to upper classes of Gremlin hierarchy -- such` → `are kept for the upper classes of the Gremlin hierarchy -- such`
+- 8300 **A**: `Order in [Built to Destroy! mission]` → `Order in the [Built to Destroy! mission]`
+- 8300 **A**: `technology, acknowledging multitude of other motifs` → `technology, acknowledging the multitude of other motifs`
+- 8304 **A**: `Power Grid is hidden` → `The Power Grid is hidden`
+- 8310 **A**: `activity and tone of other descriptions that the` → `activity and the tone of the other descriptions that the`
+- 8310 **A**: `is done with a high pace` → `is done at a high pace`
+- 8314 **Q**: `that gremlins seems to be` → `that gremlins seem to be`
+- 8324 **A**: `were harvesting trees of [Aurora Isles],` → `were harvesting the trees of [Aurora Isles],`
+- 8326 **A**: `the mission knight is rewarded with` → `the mission the knight is rewarded with`
+- 8326 **A**: `This seems as a direct connection` → `This seems like a direct connection`
+- 8328 **A**: `correspond to types of wood found` → `correspond to the types of wood found`
+- 8328 **A**: `Clockworks through existence of other types` → `Clockworks through the existence of other types`
+- 8328 **A**: `present during existence of the Ironmight` → `present during the existence of the Ironmight`
+- 8334 **T**: `All of bracelets made of wood` → `All of the bracelets made of wood`
+- 8334 **T**: `a parity to according materials based on` → `a parity with the corresponding materials based on`
+- 8336 **T**: `([ironwood](https://wiki.spiralknights.com/Ironwood))` → `([Ironwood](...))`
+- 8340 **T**: `Driftwood Bracelet it is acquired for` → `Driftwood Bracelet is acquired for`
+- 8340 **A**: `Bracelet] has pale brown color scheme, as driftwood inventory icon. Driftwood` → `Bracelet] has a pale brown color scheme, as the driftwood inventory icon. Driftwood`
+- 8341 **A**: `Bracelet] has bright red color scheme, while Redwood inventory icon has pale red or pink` → `Bracelet] has a bright red color scheme, while the Redwood inventory icon has a pale red or pink`
+- 8342 **A**: `same as Ironwood inventory icon has metallic grey color scheme.` → `same as the Ironwood inventory icon has a metallic grey color scheme.`
+- 8345 **T**: `where the prior may be related` → `where the former may be related`
+- 8347 **T**: `wyrms and celestial being may be seem as applicable` → `wyrms and celestial beings may be seen as applicable`
+- 8347 **T**: `and moore precisely` → `and more precisely`
+- 8347 **T**: `in the _Book of Revelations_` → `in the _Book of Revelation_`
+- 8347 **A**: `as possessing celestial origin. Lastly, in` → `as possessing a celestial origin. Lastly, in`
+- 8347 **A**: `stars and celestial motif, wyrmwood and` → `stars and the celestial motif, wyrmwood and`
+- 8359 **A**: `extending beyond regular interpretation of wormwood.` → `extending beyond the regular interpretation of wormwood.`
+- 8359 **A**: `nonetheless, evident by a bracelet of` → `nonetheless, evident from a bracelet of`
+- 8369 **T**: `We have proposed, the tier 1` → `We have proposed that the tier 1`
+- 8371 **?**: `The tier 1 origin's idea` → `The idea of the tier 1 origin`
+- 8371 **A**: `as lacking more complex metal designs` → `as lacking the more complex metal designs`
+- 8371 **A**: `rest of Gremlin constructs, apart from` → `rest of the Gremlin constructs, apart from`
+- 8373 **A**: `they possess consistent stone-like design, without` → `they possess a consistent stone-like design, without`
+- 8375 **T**: `for Tortomega utilize metal-made` → `for Tortomega to utilize metal-made`
+- 8375 **T**: `in no-less effective` → `using depleted mineral shards in a no less effective`
+- 8375 **A**: `argued that rocket puppy is on` → `argued that the rocket puppy is on`
+- 8375 **A**: `abilities of Tortomega civilization, albeit focused` → `abilities of the Tortomega civilization, albeit focused`
+- 8383 **T**: `Apart from those design` → `Apart from those designs`
+- 8383 **A**: `Twins in most proper manner.` → `Twins in the most proper manner.`
+- 8385 **A**: `we reiterate on the specificity of their` → `we reiterate the specificity of their`
+- 8387 **T**: `seem mat mean that` → `seems to mean that`
+- 8387 **T**: `rather extrapolated of present` → `rather extrapolated from present`
+- 8387 **T**: `and reduces the other` → `and reduces others`
+- 8387 **A**: `reminiscent of more deteriorated state of` → `reminiscent of the more deteriorated state of`
+- 8387 **A**: `of curse onto beings of material realm.` → `of curse on beings of the material realm.`
+- 8391 **A**: `Fiery variant of gun` → `The fiery variant of gun`
+- 8393 **T**: `Red rovers have an attack same as` → `Red rovers have the same attack as`
+- 8393 **A**: `extent of powers of the cursed` → `extent of the powers of the cursed`
+- 8395 **T**: `which are encountered only one at` → `which are encountered only once at`
+- 8395 **A**: `have only external layer of armor` → `have only the external layer of armor`
+- 8397 **T**: `at which elemental properties` → `to which elemental properties`
+- 8397 **T**: `with a greater risks of the _resulting constructing becoming` → `with greater risks of the _resulting construct becoming`
+- 8397 **A**: `existence of far more hazardous construction` → `existence of the far more hazardous construction`
+- 8403 **A**: `existence of slime family of monsters` → `existence of the slime family of monsters`
+- 8403 **A**: `introduced in [Alien Ooze mission], where` → `introduced in the [Alien Ooze mission], where`
+- 8405 **A**: `to such classification is the physiology` → `to such a classification is the physiology`
+- 8407 **A**: `And, given general setting and presence of royal attributes,` → `And, given the general setting and the presence of royal attributes,`
+- 8409 **T**: `Jellies are the descendant` → `Jellies are the descendants`
+- 8409 **A**: `social structure. A following comparison of` → `social structure. The following comparison of`
+- 8413 **T**: `as a single, unified organisms` → `as single, unified organisms`
+- 8413 **T**: `as the amount of core of the Ice Queen suggests` → `as the number of cores of the Ice Queen suggests`
+- 8413 **T**: `The amount of cores can` → `The number of cores can`
+- 8413 **A**: `functions as evident by existence of a monarchy` → `functions as evident from the existence of a monarchy`
+- 8415 **A**: `cores rotating a larger one. We` → `cores rotating around a larger one. We`
+- 8415 **A**: `of such pattern of rotation, as,` → `of such a pattern of rotation, as,`
+- 8415 **A**: `center of Jelly's body, the most` → `center of the Jelly's body, the most`
+- 8417 **T**: `**european Imperial Crown**` → `**European Imperial Crown**`
+- 8424 **T**: `We known that the Jelly core are` → `We know that the Jelly cores are`
+- 8426 **A**: `used in alchemy of [Jelly Helm]:` → `used in the alchemy of [Jelly Helm]:`
+- 8426 **A**: `who guard entrance to the [Garden` → `who guard the entrance to the [Garden`
+- 8428 **A**: `Cradle, including depiction of Gremlin fortresses.` → `Cradle, including the depiction of Gremlin fortresses.`
+- 8430 **T**: `outline a vague roles` → `outline vague roles`
+- 8430 **A**: `characterized by coupling of rarity identified` → `characterized by the coupling of rarity identified`
+- 8430 **A**: `nobles. Given prior identification of 2-star Gel Core as` → `nobles. Given the prior identification of the 2-star Gel Core as`
+- 8436 **T**: `utilized for it set` → `utilized for its set`
+- 8440 **A**: `- [Brute Jelly Band] trinket` → `- The [Brute Jelly Band] trinket`
+- 8442 **T**: `A brute, considering medieval themes of Jelly kingdom, considering specifics of hierarchy of brutes, rocks and royals, we may suggest the prior serves to castle's of kingdom's army.` → `Considering ... we may suggest the former serve in the castle of the kingdom's army (garbled)`
+- 8449 **T**: `subspecies of slimes does not seem` → `subspecies of slimes do not seem`
+- 8449 **A**: `scope of presence of sleep status effect, as` → `scope of the presence of the sleep status effect, as`
+- 8455 **A**: `themes of sturdiness of rock, also` → `themes of the sturdiness of rock, also`
+- 8459 **Q**: `its a wonder that` → `it's a wonder that`
+- 8468 **A**: `most of 5-star slime-themed equipment, such` → `most of the 5-star slime-themed equipment, such`
+- 8470 **T**: `line of trinket of` → `line of trinkets of`
+- 8476 **A**: `tree of jelly shields:` → `tree of the jelly shields:`
+- 8481 **A**: ``with consideration of danger of slime, `Please`` → ``with consideration of the danger of slime, `Please``
+- 8483 **A**: `due to anatomical and biological similarity` → `due to the anatomical and biological similarity`
+- 8483 **A**: `slimes, have _visible core as large` → `slimes, have _a visible core as large`
+- 8487 **A**: `important in general context to connect` → `important in the general context to connect`
+- 8489 **T**: `it is the left ambiguous` → `it is left ambiguous`
+- 8489 **T**: `came to existence` → `came into existence`
+- 8495 **?**: ``digested by a Sloombargo,` also suggests`` → ``digested by a Sloombargo,` and also suggests``
+- 8495 **T**: `somnambulist totem` → `Somnambulist's Totem`
+- 8497 **G**: `has similar theme` → `has a similar theme`
+- 8497 **T**: `through a phenomenon somnambulistic walk` → `through the phenomenon of a somnambulistic walk`
+- 8497 **A**: `due to accent on sleep-inducing mist.` → `due to the accent on the sleep-inducing mist.`
+- 8499 **A**: `recipe combines concepts of day and` → `recipe combines the concepts of day and`
+- 8504 **T**: `celestial metal in this cosmology` → `celestial metals in this cosmology`
+- 8506 **G**: `one of more distilled` → `one of the more distilled`
+- 8508 **A**: `attributed to Sun and day, red` → `attributed to the Sun and day, red`
+- 8508 **A**: `characteristics of Sun and Moon.` → `characteristics of the Sun and the Moon.`
+- 8520 **T**: `are only species which have a distinct biological features` → `are the only species which have distinct biological features`
+- 8528 **T**: `become more so nuanced` → `become even more nuanced`
+- 8528 **A**: `of slimes, existence of [ice cubes],` → `of slimes, the existence of [ice cubes],`
+- 8530 **A**: `had gained understanding of slimes' physiology` → `had gained an understanding of slimes' physiology`
+- 8538 **T**: `_Collector's bombs_ to have a` → `_Collector's bombs_ seem to have a`
+- 8538 **A**: `Under current proposal we suggest` → `Under the current proposal we suggest`
+- 8538 **A**: `propose such origin due to cubes' unique and unstable` → `propose such an origin due to the cubes' unique and unstable`
+- 8538 **D**: `there is existence of an explored` → `there is an explored`
+- 8540 **A**: `depending on Clockworks tier.` → `depending on the Clockworks tier.`
+- 8542 **A**: `Cubes give impression of cooler areas on top of heated surface, _reminiscent of` → `Cubes give the impression of cooler areas on top of a heated surface, _reminiscent of`
+- 8542 **A**: `which, given location's name, seem to` → `which, given the location's name, seem to`
+- 8544 **A**: `main body of slime, an established so` → `main body of the slime, an established so`
+- 8546 **T**: `stability of they body seem` → `stability of their body seems`
+- 8546 **T**: `Jelly Kings' and Ice Queen's defeat` → `Jelly King's and Ice Queen's defeat`
+- 8546 **T**: `suggesting that it being the energy source` → `suggesting that it is the energy source`
+- 8546 **A**: `confinement of main body of slime across all explosive` → `confinement of the main body of the slime across all explosive`
+- 8552 **T**: `within the context of they placement` → `within the context of their placement`
+- 8556 **T**: `As rocket clocks are usually` → `As rocket blocks are usually`
+- 8556 **T**: `As the prior is more complex` → `As the former is more complex`
+- 8556 **A**: `coupled with presence of gun puppies,` → `coupled with the presence of gun puppies,`
+- 8560 **G**: `while origin of _blast cubes_` → `while the origin of _blast cubes_`
+- 8562 **T**: `become more so important` → `becomes even more important`
+- 8562 **A**: `similar to explosive sphere within the` → `similar to the explosive sphere within the`
+- 8562 **A**: `one within collapsed Grim Gates' portal,` → `one within the collapsed Grim Gates' portal,`
+- 8564 **T**: `which case its instance within the Core` → `whose instance within the Core (garbled "which case")`
+- 8572 **T**: `weapons were derived of slimes` → `weapons_ were derived from slimes`
+- 8574 **T**: `the slime generator, while in-game were seen` → `the slime generators, which in-game were seen`
+- 8574 **A**: `Events of The Vile` → `The events of The Vile`
+- 8574 **A**: `capable of production of both, judging` → `capable of the production of both, judging`
+- 8574 **A**: `resulting in creation of the Rotting` → `resulting in the creation of the Rotting`
+- 8580 **A**: `[oilers], evident by the tubes of ` → `[oilers], evident from the tubes of`
+- 8580 **A**: `are found in the end of Compound 42 and cisterns in the final` → `are found at the end of Compound 42 and the cisterns in the final`
+- 8582 **A**: `suggests in most direct manner **capacity of Gremlin researchers` → `suggests in the most direct manner **the capacity of Gremlin researchers`
+- 8584 **A**: `Notably, when oiler is ignited, its` → `Notably, when an oiler is ignited, its`
+- 8584 **A**: `in such state. This industrial motif` → `in such a state. This industrial motif`
+- 8590 **T**: `as [oiler were used` → `as [oilers were used`
+- 8592 **T**: `is lichens' name -- quicksilver -- is an archaic` → `is lichens' name -- quicksilver is an archaic`
+- 8592 **T**: `suggest it being true, as quicksilver has same` → `suggests it being true, as quicksilver has the same`
+- 8594 **T**: `look at other aspect of their design` → `look at another aspect of their design`
+- 8594 **A**: `mercury and self healing of those` → `mercury and the self healing of those`
+- 8598 **T**: `the mail remain with present name` → `the mail retains its present name (check)`
+- 8598 **A**: `itself, as alchemy of the next` → `itself, as the alchemy of the next`
+- 8599 **T**: `upgrade of the prior with instruction of` → `upgrade of the former with the introduction of`
+- 8601 **A**: `description of set's [Charged Quicksilver Helm],` → `description of the set's [Charged Quicksilver Helm],`
+- 8603 **A**: `attributed to properties of mercury as` → `attributed to the properties of mercury as`
+- 8604 **G**: `be physically separate material` → `be a physically separate material`
+- 8604 **A**: `- Same motif of speed` → `- The same motif of speed`
+- 8608 **A**: `far as initial role of quicksilvers` → `far as the initial role of quicksilvers`
+- 8610 **T**: `during the [The Vile Engine mission]` → `during [The Vile Engine mission]`
+- 8612 **T** (in comment): `existence of those generator` → `existence of those generators`
+- 8618 **T**: `general strategic role of the prior` → `general strategic role of the former`
+- 8618 **A**: `is of purely functional role of` → `is of a purely functional role of`
+- 8620 **A**: `commit to environmental aspect of Gremlins` → `commit to the environmental aspect of Gremlins`
+- 8622 **A**: `degradation of [quicksilvers] to [toxigels], _mirroring the` → `degradation of [quicksilvers] into [toxigels], _mirroring the`
+- 8624 **A**: `based more in the motifs which,` → `based more on the motifs which,`
+- 8630 **A**: `In case of Gremlins it was creation of artificial subspecies` → `In the case of Gremlins it was the creation of artificial subspecies`
+- 8636 **T**: `Gremlins went with engineering purposed species` → `Gremlins went to with engineering purpose-built species`
+- 8636 **T**: `boundaries on what to be expected` → `boundaries on what is to be expected`
+- 8640 **Q**: `This caloused carving crusher` → `This calloused carving crusher`
+- 8645 **T**: `The rhyming description are identical` → `The rhyming descriptions are identical`
+- 8647 **A**: `understanding of slime family of monsters,` → `understanding of the slime family of monsters,`
+- 8651 **T**: `the object they surrounds` → `the object they surround`
+- 8651 **A**: `based on devices' names and inward` → `based on the devices' names and inward`
+- 8651 **A**: `surrounds. In case of the container` → `surrounds. In the case of the container`
+- 8651 **A**: `and for receiver, it is the` → `and for the receiver, it is the`
+- 8653 **A**: `Jellies, with exception of minis and` → `Jellies, with the exception of minis and`
+- 8653 **A**: `and relation of bone marrow and` → `and relation to bone marrow and`
+- 8659 **G**: `lack such feature and a glowing core` → `lack such a feature and a glowing core`
+- 8659 **G**: `lack a complete, strongly connected geometry with no loose nodes of node equipment` → `lack the complete, strongly connected geometry with no loose nodes of node equipment`
+- 8659 **A**: `of shields, entirety of the alchemy` → `of shields, the entirety of the alchemy`
+- 8659 **A**: `equipment. Notably, corresponding equipment, such as` → `equipment. Notably, the corresponding equipment, such as`
+- 8665 **Q**: `from the air; known as` → `from the air, known as`
+- 8669 **T**: `as it bear no energy symbol` → `as it bears no energy symbol`
+- 8671 **A**: `tanks on knight's armor, we propose` → `tanks on the knight's armor, we propose`
+- 8675 **A**: `found in Jelly kingdom and its` → `found in the Jelly kingdom and its`
+- 8679 **T**: `a regular lineup or jelly-based armors` → `a regular lineup of jelly-based armors`
+- 8679 **T**: `it is this alchemy tree's equipment can be transmuted` → `it is this alchemy tree's equipment that can be transmuted`
+- 8679 **T**: `Alchemy Machine which appear to contain` → `Alchemy Machine which appears to contain`
+- 8679 **A**: `Given existence of a regular` → `Given the existence of a regular`
+- 8679 **A**: `container and utilization of node field, relying solely` → `container and the utilization of the node field, relying solely`
+- 8685 **T**: `Starlight Cradle while is of the same nature` → `Starlight Cradle, while of the same nature`
+- 8685 **A**: ``instrumental to area's environment, `Beneath a`` → ``instrumental to the area's environment, `Beneath a``
+- 8687 **T**: `as is it on meteor lichens were supposed to arrive` → `as it is on a meteor that lichens were supposed to arrive`
+- 8687 **T**: `[scenario room with a smoldering meteor](https://wiki.spiralknights.com/File:Scenario_Room-Lichenous_Lair_1.png) exist` → `scenario room with a smoldering meteor exists`
+- 8687 **T**: `convey a general ide of` → `convey a general idea of`
+- 8687 **T**: `meteor lichens had arrived to Cradle` → `meteor on which lichens had arrived at Cradle`
+- 8687 **A**: `Meteor motif within this` → `The meteor motif within this`
+- 8687 **A**: `bears such specific name.` → `bears such a specific name.`
+- 8689 **A**: `look at properties of the equipment,` → `look at the properties of the equipment,`
+- 8691 **A**: `Among currently present sequences of` → `Among the currently present sequences of`
+- 8693 **T**: `in the similar manner to the Royal Jelly Palace` → `in a similar manner to the Royal Jelly Palace`
+- 8693 **G**: `would not explain nature of sleep` → `would not explain the nature of sleep`
+- 8693 **A**: `due to relation to meteors and unique state lichens are found in,` → `due to the relation to meteors and the unique state the lichens are found in,`
+- 8699 **T**: `Most of the related to this location gear uses` → `Most of the gear related to this location uses`
+- 8699 **A**: `Themes of stars and` → `The themes of stars and`
+- 8703 **T**: `Aurora Isles are particularly aerial region` → `Aurora Isles are a particularly aerial region`
+- 8703 **T**: `context of lichens' arrival to Cradle, introducing Gremlins to further creation of artificial` → `context of lichens' arrival on Cradle, introducing Gremlins to the further creation of artificial`
+- 8703 **A**: `Wildwoods and general Aurora Isles.` → `Wildwoods and the general Aurora Isles.`
+- 8705 **T**: `Clockworks construction had initially began` → `Clockworks construction had initially begun`
+- 8705 **A**: `propose that **existence of slime species` → `propose that **the existence of slime species`
+- 8709 **A**: `Hunting Coat]). A wording of star-soaked` → `Hunting Coat]). The wording of star-soaked`
+- 8715 **Q**: `its surprisingly soft inside` → `it's surprisingly soft inside`
+- 8731 **T**: `derived [of a variant of a tortodrone]` → `derived [from a variant of a tortodrone]`
+- 8731 **T**: `there are no evidence of` → `there is no evidence of`
+- 8734 **A**: `([Somnambulist's Totem]). Naming of a totem` → `([Somnambulist's Totem]). The naming of a totem`
+- 8736 **T**: `As Apocrea was mention in the` → `As Apocrea was mentioned in the`
+- 8736 **G**: `referencing short story` → `referencing the short story`
+- 8736 **T**: `H.P. Lovecraft and and the broader` → `H.P. Lovecraft and the broader`
+- 8736 **A**: `far as appearance of the mist-covered` → `far as the appearance of the mist-covered`
+- 8736 **A**: `to connect nature of the mist` → `to connect the nature of the mist`
+- 8748 **A**: `center of region's identity and reason for its in-Universe` → `center of the region's identity and the reason for its in-Universe`
+- 8748 **A**: `Torporal Titan. Naming convention of titan is very rare` → `Torporal Titan. The naming convention of the titan is very rare`
+- 8750 **G**: `meant for bearer of such power` → `meant for a bearer of such power`
+- 8750 **A**: `relates to different epoch of Ironmight kingdom. It should` → `relates to a different epoch of the Ironmight kingdom. It should`
+- 8750 **A**: `detrimental to sleep status effect which` → `detrimental to the sleep status effect which`
+- 8758 **T**: `Given out proposal of titans` → `Given our proposal of titans`
+- 8758 **A**: `Undercorp through corruption of Tortomega, we` → `Undercorp through the corruption of Tortomega, we`
+- 8760 **A**: `narrative of remaining titans fleeing the` → `narrative of the remaining titans fleeing the`
+- 8766 **G**: `Ice Queen and rest of` → `Ice Queen and the rest of`
+- 8766 **A**: `re-frosted through application of frost status effect. As` → `re-frosted through the application of the frost status effect. As`
+- 8766 **A**: `Maulos where **frozen over Royal Jelly Palace is most reminiscent of frozen Amu-Sol through presence of supernatural cold**.` → `Maulos where **the frozen over Royal Jelly Palace is most reminiscent of the frozen Amu-Sol through the presence of supernatural cold**.`
+- 8768 **T**: `we suspect of the same power` → `we suspect the same power`
+- 8768 **A**: `other than presence of Everfrost, a` → `other than the presence of Everfrost, a`
+- 8768 **A**: `in such detrimental manner while centered` → `in such a detrimental manner while centered`
+- 8770 **G**: `due to innate nature of Ice cubes` → `due to the innate nature of Ice Cubes`
+- 8770 **?**: `of generating ice on their own will or presence of` → `of generating ice on their own will or in the presence of`
+- 8770 **A**: `we suggest freezing of Royal Jelly` → `we suggest the freezing of Royal Jelly`
+- 8772 **T**: `but the context of explicit royalty appearing in tandem with the Swarm it seems too specific` → `but in the context of explicit royalty appearing in tandem with the Swarm it seems too specific`
+- 8774 **T**: `seen both of her variant` → `seen both on her variant`
+- 8774 **A**: `there is presence of evil eye` → `there is the presence of evil eye`
+- 8774 **A**: `it through connection to Everfrost, as` → `it through the connection to Everfrost, as`
+- 8776 **T**: `onto the crow of slime royalty` → `onto the crown of slime royalty`
+- 8776 **A**: `conjunction with usage of the ore` → `conjunction with the usage of the ore`
+- 8778 **T**: `the Underworld to the perpetrator` → `the Underworld to be the perpetrator`
+- 8784 **A**: `to both Jelly kingdom and Undercorp,` → `to both the Jelly kingdom and Undercorp,`
+- 8786 **T**: `we get a few trivia regarding` → `we get some trivia regarding`
+- 8786 **A**: `trivia regarding operation of Undercorp and` → `trivia regarding the operation of Undercorp and`
+- 8786 **A**: `well as physiology of Jellies, despite` → `well as the physiology of Jellies, despite`
+- 8792 **G**: `contains de-spiked ice cube` → `contains a de-spiked ice cube`
+- 8796 **T**: `one can become a nobility` → `one can become a noble`
+- 8796 **A**: `used by Jelly kingdom, one could` → `used by the Jelly kingdom, one could`
+- 8805 **G**: `it is existence of the casino` → `it is the existence of the casino`
+- 8807 **G**: `we can identify presence of _noir_, both through environment of the location` → `we can identify the presence of _noir_, both through the environment of the location`
+- 8807 **?**: `_High Wobbler Longue_` → `_High Wobbler Lounge_`
+- 8807 **A**: `sign of narrative's ambiguous morality seen through comedic rendition and art` → `sign of the narrative's ambiguous morality seen through the comedic rendition and art`
+- 8813 **T**: `is a uniquely performed by` → `is uniquely performed by`
+- 8813 **T**: `within the spell if one of` → `within the spell is one of`
+- 8813 **A**: `Gremlin spell colloquially called` → `The Gremlin spell colloquially called`
+- 8813 **A**: `menders of Darkfang clan. The emblem` → `menders of the Darkfang clan. The emblem`
+- 8813 **A**: `Gremlins in Spiral Order enemy classification` → `Gremlins in the Spiral Order enemy classification`
+- 8815 **T**: `all known clans abide to the latter` → `all known clans abide by the latter`
+- 8817 **A**: `emblem or symbol of order, might be resolved` → `emblem or a symbol of the order, might be resolved`
+- 8819 **G**: `rather than one of Gremlins'` → `rather than one of the Gremlins'`
+- 8819 **T**: `affiliations may allow to understand the meaning` → `affiliations may allow us to understand the meaning`
+- 8829 **G**: `toolboxes which have familiar symbol` → `toolboxes which have a familiar symbol`
+- 8829 **A**: `look at Gremlin mender's staff --` → `look at the Gremlin mender's staff --`
+- 8829 **A**: `Due to presence of Gremlin menders` → `Due to the presence of Gremlin menders`
+- 8829 **A**: `parity of prime mineral and Gremlin` → `parity of the prime mineral and Gremlin`
+- 8829 **A**: `wherein, seemingly, mineral's color sets the` → `wherein, seemingly, the mineral's color sets the`
+- 8833 **A**: `emblem with green background, those menders` → `emblem with a green background, those menders`
+- 8834 **A**: `- Ironclaw clan is primarily` → `- The Ironclaw clan is primarily`
+- 8835 **A**: `- Darkfang clan is purple,` → `- The Darkfang clan is purple,`
+- 8835 **A**: `menders of darkfang clan use Dark` → `menders of the darkfang clan use Dark`
+- 8837 **A**: `it resembles _post-mortem healing field of` → `it resembles _the post-mortem healing field of`
+- 8837 **A**: `rune through usage of a wrench` → `rune through the usage of a wrench`
+- 8839 **A**: `we suggest totems' placement here is` → `we suggest the totems' placement here is`
+- 8839 **A**: `prior to knight's arrival.` → `prior to the knight's arrival.`
+- 8843 **T**: `group of Gremlin -- knockers --` → `group of Gremlins -- knockers --`
+- 8843 **A**: `their weapons. Most common example here` → `their weapons. The most common example here`
+- 8847 **?**: `inflicts frost` → `inflicts frost.`
+- 8848 **A**: `consists of Moonstone and Valestone alloy,` → `consists of a Moonstone and Valestone alloy,`
+- 8852 **T**: `**strategic placement of minerals is explained by their explosive nature** of their interactions` → `**... explosive nature** of their interactions (doubled "nature of")`
+- 8852 **T**: `why frequent minerals are also present` → `why are frequent minerals also present`
+- 8854 **A**: `notion, of concept of **Five Elements` → `notion, of the concept of **Five Elements`
+- 8856 **A**: `context of fictional reality of Spiral` → `context of the fictional reality of Spiral`
+- 8866 **T**: `is described as as essence` → `is described as an essence`
+- 8866 **A**: `element, in most simple terms here` → `element, in the most simple terms here`
+- 8866 **A**: `it has very similar cosmic motif,` → `it has a very similar cosmic motif,`
+- 8866 **A**: `relation to existence of auras and` → `relation to the existence of auras and`
+- 8868 **T**: `one of most prevalent to the timeline minerals` → `one of the minerals most prevalent to the timeline`
+- 8868 **T**: `seem to correlate` → `seems to correlate`
+- 8870 **A**: `species of material realm, the bright` → `species of the material realm, the bright`
+- 8870 **A**: `correlating with supreme meaning of the` → `correlating with the supreme meaning of the`
+- 8878 **A**: `parity between symbol of Spiral Order` → `parity between the symbol of Spiral Order`
+- 8882 **T**: `those prior possess an emblem` → `the former possess an emblem`
+- 8882 **A**: `Gremlins to ones of Great Colony` → `Gremlins to the ones of Great Colony`
+- 8884 **T**: `Emberlight emblem to one of` → `Emberlight emblem to that of`
+- 8884 **A**: `similar to presence and meaning of Crimson Order emblem implying` → `similar to the presence and meaning of the Crimson Order emblem implying`
+- 8886 **G**: `The presence of the symbol across common wares, we propose, announces it not as representative of Iron Law specifically, but Great Colony` → `... but of the Great Colony`
+- 8886 **A**: `applied to Gremlin emblem. The presence` → `applied to the Gremlin emblem. The presence`
+- 8892 **T**: `we come by a certain notion` → `we come across a certain notion`
+- 8892 **T**: `of minerals being grinded into a powder` → `of minerals being ground into a powder`
+- 8892 **A**: `look into applications of minerals, we` → `look into the applications of minerals, we`
+- 8894 **?**: `possessed by [Dread Velvet](https://wiki.spiralknights.com/Dread_Velvet#Dread_Velvet) [Groat]` → `[Groat], possessed by [Dread Velvet], (word order)`
+- 8894 **A**: `seen during [A Gremlin in Knead] mission` → `seen during the [A Gremlin in Knead] mission`
+- 8896 **A**: `due to application of Dark Matter_,` → `due to the application of Dark Matter_,`
+- 8898 **T**: `reminiscent to Dark Matter` → `reminiscent of Dark Matter`
+- 8898 **A**: `reason for hostile nature of creep` → `reason for the hostile nature of creep`
+- 8900 **T**: `and the fact creep cakes` → `and the fact that creep cakes`
+- 8900 **T**: `present in regards to Groat, apart` → `present in regard to Groat, apart`
+- 8900 **A**: `amplified by introduction of Moonstone through actions of Dread Velvet` → `amplified by the introduction of Moonstone through the actions of Dread Velvet`
+- 8902 **A**: `have analyzed properties of Dark Matter` → `have analyzed the properties of Dark Matter`
+- 8904 **A**: `- Supposedly, introduction of Dark Matter` → `- Supposedly, the introduction of Dark Matter`
+- 8907 **?**: `but, as Current Cakes possess retrodes` → `But, as Current Cakes possess retrodes (check word "retrodes")`
+- 8915 **T**: `being _grinded to powder_` → `being _ground to powder_`
+- 8917 **A**: `important role to the research within` → `important role in the research within`
+- 8919 **T**: `those as paste are pumped with tubes` → `those are pumped as paste through tubes`
+- 8919 **T**: `norse-east of` → `north-east of`
+- 8919 **A**: `placed in proximity of 2 opposing` → `placed in the proximity of 2 opposing`
+- 8923 **T**: `those minerals being grinded either to gel` → `those minerals being ground either to gel`
+- 8923 **T**: `minerals to be grinded into dust` → `minerals being ground into dust`
+- 8923 **T**: `_mineral powder or grinded down mineral dust_` → `_mineral powder or ground-down mineral dust_`
+- 8923 **A**: `but, given current focus of dust, as a` → `but, given the current focus on dust, as a`
+- 8923 **A**: `Kitchen, Biscotti]), presence of battle sprite` → `Kitchen, Biscotti]), the presence of battle sprite`
+- 8937 **A**: `instance of different phenomenon -- of` → `instance of a different phenomenon -- of`
+- 8937 **A**: `forming through influx of curse_ where` → `forming through an influx of curse_ where`
+- 8937 **A**: `conduit for trojan's soul.` → `conduit for the trojan's soul.`
+- 8938 **A**: `drawn of same mineral, as ritual` → `drawn of the same mineral, as ritual`
+- 8939 **T**: `protection of an encircles element` → `protection of an encircled element`
+- 8939 **A**: `element through application of Circle of Art made` → `element through the application of the Circle of Art made`
+- 8940 **T**: `which _allow minerals' power` → `which _allows minerals' power`
+- 8941 **T**: `inscribed onto pages or form a text` → `inscribed onto pages or formed into a text`
+- 8944 **T**: `of energy possessing flowing from` → `of energy flowing from`
+- 8944 **A**: `manifesting in material realm in many` → `manifesting in the material realm in many`
+- 8944 **A**: `aspects of universal medium of energy.` → `aspects of the universal medium of energy.`
+- 8958 **T**: `had to be contained though application` → `had to be contained through application`
+- 8958 **T**: `and the prior is organically integrated` → `and the former is organically integrated`
+- 8958 **A**: `In case of creep cakes,` → `In the case of creep cakes,`
+- 8958 **A**: `integrated into host's physiology?` → `integrated into the host's physiology?`
+- 8962 **T**: `from more mote to stone` → `from mote to stone (stray "more")`
+- 8962 **T**: `with _focus of mineral dust_` → `with _focus on mineral dust_`
+- 8962 **A**: `terms of relation to sprite foods,` → `terms of the relation to sprite foods,`
+- 8962 **A**: `hint at existence of a _novel` → `hint at the existence of a _novel`
+- 8968 **T**: `found across most civilization of Cradle` → `found across most civilizations of Cradle`
+- 8974 **A**: ``Life before energy system rework (`The`` → ``Life before the energy system rework (`The``
+- 8974 **A**: `introduced in Blast Network update of` → `introduced in the Blast Network update of`
+- 8974 **A**: `2011-08-02], after Roarmulus Twins mission.` → `2011-08-02], after the Roarmulus Twins mission.`
+- 8978 **A**: ``used in creation of [Voltedge]: `Combining`` → ``used in the creation of [Voltedge]: `Combining``
+- 8982 **A**: `counterparts** within fire-themed Ironclaw Munitions Factory.` → `counterparts** within the fire-themed Ironclaw Munitions Factory.`
+- 8988 **A**: `Utilization of Flame Souls` → `The utilization of Flame Souls`
+- 8988 **A**: ``alchemy and description of [Combuster]: `Combining`` → ``alchemy and the description of [Combuster]: `Combining``
+- 8988 **A**: `rest of alchemy line of Combuster:` → `rest of the alchemy line of Combuster:`
+- 8990 **A**: `Given defined name of the` → `Given the defined name of the`
+- 8990 **A**: `debris from excavation of Cradle and later creation of metals` → `debris from the excavation of Cradle and the later creation of metals`
+- 8996 **A**: `added to 3-star [Fireburst Brandish], compared to 2-star [Brandish], is [Torchstone]:` → `added to the 3-star [Fireburst Brandish], compared to the 2-star [Brandish], is [Torchstone]:`
+- 8998 **A**: `burn, too, example being charged Dark Matter of` → `burn, too, an example being the charged Dark Matter of`
+- 9000 **T**: `are the only shield with` → `are the only shields with`
+- 9000 **T**: `Battlepod's shield are` → `Battlepod's shields are`
+- 9000 **T**: `which through the color scheme of the prior 2 transmutable shields, the way we see to be made with _Dark Matter_, as fiery variant of those shields is orange, as frost variant is light-blue` → `garbled: "... as the fiery variant of those shields is orange and the frost variant is light blue"`
+- 9002 **G**: `shield with hexagonal pattern` → `shield with a hexagonal pattern`
+- 9004 **T**: `which, as we have discussed in relation to [Roarmulus Twins and Ironwood](#ironwood-wyrmwood-and-twisting-trees).` → `sentence is incomplete`
+- 9010 **T**: `Previously Cooling chambers were` → `Previously Cooling Chambers were`
+- 9010 **T**: `those chambers are means to provide cooling for` → `those chambers are meant to provide cooling for`
+- 9010 **A**: `climate within volume of Clockworks. Through` → `climate within the volume of Clockworks. Through`
+- 9010 **A**: `cause such decrease in temperature, therefore` → `cause such a decrease in temperature, therefore`
+- 9018 **T**: `upgrade to devoid of elemental infusion 2-star` → `upgrade to the 2-star, devoid of elemental infusion,`
+- 9020 **A**: ``followed by 4-star [Blizzbrand], `A high-tech`` → ``followed by the 4-star [Blizzbrand], `A high-tech``
+- 9020 **A**: `it possesses magical origin, rather than artificial.` → `it possesses a magical origin, rather than an artificial.`
+- 9022 **T**: `there are other 4-star material in` → `there are other 4-star materials in`
+- 9022 **T**: `as both acquired for` → `as both are acquired for`
+- 9022 **T**: `their natural origin seem to be` → `their natural origin seems to be`
+- 9024 **G**: `New 5-star material is` → `A new 5-star material is`
+- 9024 **T**: `matches now [known powers of Everfrost]` → `now matches the known powers of Everfrost`
+- 9030 **A**: `importance of shock status within Gremlin` → `importance of the shock status within Gremlin`
+- 9030 **A**: `transmuted through utilization of 3-star [Volt` → `transmuted through the utilization of 3-star [Volt`
+- 9030 **A**: `is still elemental essence of lightning,` → `is still the elemental essence of lightning,`
+- 9030 **A**: `Brandish] describes addition of Volt Oil:` → `Brandish] describes the addition of Volt Oil:`
+- 9032 **T**: `Despite it, the technology of large, weaponized capacitors belong to Gremlins` → `Despite it, the technology of large, weaponized capacitors belongs to Gremlins`
+- 9034 **?**: `utilizing its unique property in alchemy` → `utilizing its unique properties in alchemy`
+- 9034 **A**: `and given Isoran focus on alchemy` → `and given the Isoran focus on alchemy`
+- 9034 **A**: `reaches beyond physical nature of the` → `reaches beyond the physical nature of the`
+- 9036 **A**: `this context usage of [Thunderball] in` → `this context the usage of [Thunderball] in`
+- 9036 **A**: `implies that _electron variant of Graviton Bomb is of` → `implies that _the electron variant of the Graviton Bomb is of`
+- 9036 **A**: `proposal, establishing **electron variant of the` → `proposal, establishing **the electron variant of the`
+- 9042 **A**: `As with prior instance of Spiral` → `As with the prior instance of Spiral`
+- 9042 **A**: `also across Pulsar alchemy tree.` → `also across the Pulsar alchemy tree.`
+- 9046 **G**: `judging by design of weapon itself` → `judging by the design of the weapon itself`
+- 9050 **T**: `Its also here we revisit` → `It's also here that we revisit`
+- 9050 **T**: `stem from a common principles` → `stem from common principles`
+- 9050 **A**: `souls, in lesser manner similar to` → `souls, in a lesser manner similar to`
+- 9050 **A**: `_while abiding to orbital movement pattern_.` → `_while abiding by the orbital movement pattern_.`
+- 9052 **G**: `As for rest of bombs` → `As for the rest of the bombs`
+- 9052 **?**: ``[Stagger Storm](https://wiki.spiralknights.com/Stagger_Storm), and `Though`` → `[Stagger Storm](...), and ... (garbled list: stray "and")`
+- 9052 **T**: `_alchemical expertize of Isorans` → `_alchemical expertise of Isorans`
+- 9054 **A**: `designed as Gremlin instrument to possess` → `designed as a Gremlin instrument to possess`
+- 9056 **T**: `It is also here must be noted` → `It is also here that we must note`
+- 9056 **A**: `material abiding to earlier principle of` → `material abiding by the earlier principle of`
+- 9058 **A**: `utilized during Morai Wars.` → `utilized during the Morai Wars.`
+- 9064 **T**: `as the part of this section` → `as a part of this section`
+- 9064 **T**: `across by Gremlins` → `by Gremlins`
+- 9064 **T**: `had utilized at construction of` → `had utilized in the construction of`
+- 9064 **A**: `based on application of magical, supernatural` → `based on the application of magical, supernatural`
+- 9073 **D**: `Cooling Chamber to maintain` → `Cooling Chambers are used to maintain`
+- 9073 **A**: `Clockworks, through application of _Everfrost_.` → `Clockworks, through the application of _Everfrost_.`
+- 9075 **A**: `smelting and general operation of Clockworks.` → `smelting and the general operation of Clockworks.`
+- 9075 **A**: `occasionally causing emergence of undeath without proper darkness of Underworld.` → `occasionally causing the emergence of undeath without the proper darkness of Underworld.`
+- 9076 **T**: `which connects the megastructure` → `which connect the megastructure`
+- 9082 **T**: `implying settlements and, potentially, farther tunnels` → `implying settlements and, potentially, further tunnels`
+- 9082 **T**: `assuming that the tunnels connect or placed into those pillars` → `assuming that the tunnels connect to or are placed into those pillars`
+- 9084 **T**: `are the bulk of the megastructure, are incorporated` → `are the bulk of the megastructure and are incorporated`
+- 9084 **A**: `explanation for existence of Gremlin caverns and general plated architecture of` → `explanation for the existence of Gremlin caverns and the general plated architecture of`
+- 9086 **T**: `separation onto skydome and the rest of the service machine` → `separation into skydomes and the rest of the service machine`
+- 9086 **T**: `being both well-design and maintained` → `being both well-designed and maintained`
+- 9088 **T**: `some structure of Cradle before` → `some structures of Cradle before`
+- 9096 **G**: `Whether Great Colony` → `Whether the Great Colony`
+- 9096 **A**: `_incorporated into natural environments of skydomes_` → `_incorporated into the natural environments of skydomes_`
+- 9096 **A**: `undeath, seem as a generally better` → `undeath, seem like a generally better`
+- 9098 **G**: `it is skydome which rotates` → `it is the skydome which rotates`
+- 9098 **T**: `identified by the open gap top of` → `identified by the open gap at the top of`
+- 9098 **A**: `Contents of **skydomes possess` → `The contents of **skydomes possess`
+- 9100 **Q**: `rivals anything to ever to roll off the Gremlin assembly line!` → `rivals anything to ever roll off (source quote)`
+- 9100 **Q**: ``packed with some of the gear that rivals anything to ever to roll off the Gremlin assembly line` may suggest`` → `rivals anything to ever roll off (source quote)`
+- 9100 **A**: `With addition of [Clockworks Prize` → `With the addition of [Clockworks Prize`
+- 9100 **A**: `to evoke design of Clockworks. [Deconstruction` → `to evoke the design of Clockworks. [Deconstruction`
+- 9100 **A**: `utilized in construction of skydomes and` → `utilized in the construction of skydomes and`
+- 9102 **T**: `it is those pillar which are referred as bones` → `it is those pillars which are referred to as bones`
+- 9104 **T**: `levels and serve as self-sufficient` → `levels and serving as self-sufficient`
+- 9104 **A**: ``megastructure with megastructure of `Blame!`, the`` → ``megastructure with the megastructure of `Blame!`, the``
+- 9104 **A**: `separated by series of _mostly empty` → `separated by a series of _mostly empty`
+- 9106 **A**: `closest to megastructure's builder civilization.` → `closest to the megastructure's builder civilization.`
+- 9108 **T**: `one os those pillars` → `one of those pillars`
+- 9108 **T**: `never traversing a disjointed gears not there were tangible example we can currently list` → `never traversing disjointed gears, nor are there tangible examples we can currently list`
+- 9108 **A**: `identified through analysis of the map` → `identified through the analysis of the map`
+- 9108 **A**: `fact of knight never traversing a` → `fact of the knight never traversing a`
+- 9110 **T**: `elevator of has Lieutenant Feron` → `elevator has Lieutenant Feron`
+- 9110 **A**: `suggest that facility's location is in` → `suggest that the facility's location is in`
+- 9116 **T**: `**the skydomes nor Clockwork pillars are lit**` → `**neither the skydomes nor Clockwork pillars are lit**`
+- 9118 **A**: `that despite thematic difference from other` → `that despite the thematic difference from other`
+- 9118 **A**: `_resulting in near-total shutdown of its` → `_resulting in a near-total shutdown of its`
+- 9120 **T**: `containing an _unthemed, yellow Clockworks tunnels_` → `containing _unthemed, yellow Clockworks tunnels_`
+- 9120 **A**: `being in such state -- of haunting` → `being in such a state -- of haunting`
+- 9122 **T**: `a Clockwork Tunnels inhabited by` → `Clockwork Tunnels inhabited by`
+- 9122 **A**: `extent of presence of Undercorp and` → `extent of the presence of Undercorp and`
+- 9124 **T**: `the everpresent role` → `the ever-present role`
+- 9124 **T**: `Isorans' descend to the Core` → `Isorans' descent to the Core`
+- 9124 **A**: `even without dangers of the Swarm,` → `even without the dangers of the Swarm,`
+- 9132 **T**: `the dreadnoughts raise more question` → `the dreadnoughts raise more questions`
+- 9134 **A**: `reminiscent of earlier Frankenstein's monster cinematic` → `reminiscent of the earlier Frankenstein's monster cinematic`
+- 9136 **A**: `as it is most supernatural of all` → `as it is the most supernatural of all`
+- 9136 **A**: `the areas, most remote, unaffected by` → `the areas, the most remote, unaffected by`
+- 9138 **A**: `remnants of Almirian armies as the` → `remnants of the Almirian armies as the`
+- 9140 **G**: `explained in following ways` → `explained in the following ways`
+- 9140 **A**: `Presence of bombies in` → `The presence of bombies in`
+- 9142 **T**: `had already skill of weaponizing` → `already had the skill of weaponizing`
+- 9142 **T**: `the kingdom is position as one` → `the kingdom is positioned as one`
+- 9143 **?**: `present a causal opportunity` → `present a causal opportunity (check: "casual")`
+- 9143 **A**: `chances than living kingdom of Almire` → `chances than the living kingdom of Almire`
+- 9143 **A**: `but with addition of power and will of` → `but with the addition of the power and will of`
+- 9144 **?**: `or the last option.` → `or the last option. (sentence is unclear)`
+- 9144 **A**: `- Creation of bombies is` → `- The creation of bombies is`
+- 9144 **A**: `as on one hand we do` → `as on the one hand we do`
+- 9151 **G**: `have unique, futuristic design of` → `have a unique, futuristic design of`
+- 9151 **A**: `depths of Isoran vessel, but general presence of dreadnoughts` → `depths of the Isoran vessel, but the general presence of dreadnoughts`
+- 9153 **A**: `similar to design pattern of 3-star pulsars, specifically [Kilowatt` → `similar to the design pattern of the 3-star pulsars, specifically [Kilowatt`
+- 9155 **T**: `All dreadnoughts wear an armor` → `All dreadnoughts wear armor`
+- 9155 **T**: `more associating with giants` → `more associated with giants`
+- 9155 **A**: `proposal of nature of zombies as` → `proposal of the nature of zombies as`
+- 9155 **A**: `remain as ones _far surpassing any` → `remain as the ones _far surpassing any`
+- 9157 **G**: `in attempt to properly define` → `in an attempt to properly define`
+- 9157 **A**: `long as perished undead's skull remains` → `long as the perished undead's skull remains`
+- 9157 **A**: `_with all knowledge of current metaphysics in attempt` → `_with all the knowledge of the current metaphysics in attempt`
+- 9159 **A**: `technology with accent on purple energy and incorporation of face-like patterns.` → `technology with an accent on purple energy and the incorporation of face-like patterns.`
+- 9169 **A**: `returning to material realm on Cradle,` → `returning to the material realm on Cradle,`
+- 9169 **A**: `terms of spirit leaving and returning` → `terms of the spirit leaving and returning`
+- 9169 **A**: `observed in case of fallen Isoran vessel during events of [Ghosts in` → `observed in the case of the fallen Isoran vessel during the events of [Ghosts in`
+- 9175 **T**: `[soul with curse being linger within the armor as his retrieved finery]` → `soul with curse lingering within the armor as his retrieved finery`
+- 9175 **A**: `and in case of our cosmology,` → `and in the case of our cosmology,`
+- 9175 **A**: `instances of soul leaving instantly, as` → `instances of the soul leaving instantly, as`
+- 9177 **T**: `where souls is meant to inhabit` → `where a soul is meant to inhabit`
+- 9177 **A**: `In case of zombies, presence of a soul` → `In the case of zombies, the presence of a soul`
+- 9177 **A**: `to explain nature of Lord Vanaduke's` → `to explain the nature of Lord Vanaduke's`
+- 9177 **A**: `container for lord's soul.` → `container for the lord's soul.`
+- 9179 **G**: `we don't yet know nature of heat` → `we don't yet know the nature of heat`
+- 9183 **A**: `essential for operation of Grim Gates,` → `essential for the operation of Grim Gates,`
+- 9184 **A**: `- Usage and storage of` → `- The usage and storage of`
+- 9185 **A**: `- Detection of living beings` → `- The detection of living beings`
+- 9186 **A**: `powered by power of Dark Matter mineral, as` → `powered by the power of the Dark Matter mineral, as`
+- 9186 **A**: `to allow Dark Matter crystal to` → `to allow the Dark Matter crystal to`
+- 9187 **T**: `- Dark matter crystal of` → `- The Dark Matter crystal of`
+- 9188 **A**: `- Dread seal and paper` → `- The dread seal and paper`
+- 9188 **A**: `and focusing properties of souls within` → `and focusing the properties of souls within`
+- 9192 **G**: `that is a case of Blackened Shrine` → `that is the case of the Blackened Shrine`
+- 9192 **A**: `to this, Grim Totem only resurrects,` → `to this, the Grim Totem only resurrects,`
+- 9192 **A**: `used on undead, rather than fiends` → `used on the undead, rather than fiends`
+- 9194 **T**: `which is rebound to a corpse, _it is being empowered` → `which is rebound to a corpse, and _is being empowered`
+- 9194 **A**: `empowered by emitted shadow energy of` → `empowered by the emitted shadow energy of`
+- 9200 **T**: `dark energy by its nature behave` → `dark energy by its nature behaves`
+- 9200 **T**: `a far more tangible concept what it was presented originally` → `a far more tangible concept than what was presented originally`
+- 9200 **A**: `and necessity to the _containment of` → `and necessity of the _containment of`
+- 9202 **T**: `Shadow energy is then had to be emitted` → `Shadow energy then has to be emitted`
+- 9202 **A**: `emissions of totem by the fact` → `emissions of the totem by the fact`
+- 9204 **T**: `dreadnoughts possessing same power ties with their nature` → `dreadnoughts possessing the same power ties into their nature`
+- 9204 **T**: `the mythological, which transition into pop-culture, inspirations` → `the mythological inspirations, which transition into pop culture`
+- 9208 **G**: `from the bones of improperly buried` → `from the bones of the improperly buried`
+- 9208 **T**: `We can also male a guess that the fact dreadnoughts` → `We can also make a guess that, by the fact dreadnoughts`
+- 9216 **D**: `so will of any entity affiliated with Underworld, can exert` → `so any entity affiliated with the Underworld can exert`
+- 9216 **T**: `which makes surrounding dreadnought undead to be resurrected**. As Lord` → `which makes the undead that surround the dreadnought resurrected**. As Lord`
+- 9216 **A**: `its will onto material realm and souls.` → `its will on the material realm and souls.`
+- 9218 **T**: `observed in Grim Totems and Dreadnaughts` → `observed in Grim Totems and Dreadnoughts`
+- 9218 **A**: `much as metaphysics of curse and` → `much as the metaphysics of curse and`
+- 9218 **A**: `concerned with, energy of a soul,` → `concerned with, the energy of a soul,`
+- 9218 **A**: `and in case of dreadnoughts, supposedly,` → `and in the case of dreadnoughts, supposedly,`
+- 9224 **T**: `a single Dreadnaught seems as of similar nature` → `a single Dreadnought seems of a similar nature`
+- 9224 **T**: `the interconnected by a single compound bony collection of souls become` → `the bony collection of souls, interconnected by a single compound, becomes`
+- 9224 **A**: `lowered in proximity of Underworld through presence of souls there,` → `lowered in the proximity of Underworld through the presence of souls there,`
+- 9224 **A**: `pulled into darkness of Underworld, the` → `pulled into the darkness of Underworld, the`
+- 9226 **T**: `The association of abstract concept` → `With the association of the abstract concept`
+- 9226 **T**: `through folklore, we arrive to a concept of` → `through folklore, we arrive at a concept of`
+- 9228 **A**: `nature of Dark Matter mineral fits` → `nature of the Dark Matter mineral fits`
+- 9234 **T**: `unique to Clockworks' environment properties, those being a carved on a near surface symbol of an eye` → `properties unique to the Clockworks' environment, those being a symbol of an eye carved on a near surface`
+- 9234 **A**: `of light. Symbol of evil eye was attributed` → `of light. The symbol of the evil eye was attributed`
+- 9236 **G**: `relation to divinity as element of natural order` → `relation to divinity as an element of natural order`
+- 9236 **T**: `possessing an uncharacteristic to Clockworks machinery property` → `possessing a property uncharacteristic of Clockworks machinery`
+- 9236 **A**: `scheme and foreign nature of the` → `scheme and the foreign nature of the`
+- 9238 **A**: `Presence of the eye` → `The presence of the eye`
+- 9238 **A**: `constructs, including depiction of a titan` → `constructs, including the depiction of a titan`
+- 9238 **A**: `specifics of eye's appearance here seem` → `specifics of the eye's appearance here seem`
+- 9238 **A**: `coupled with composition of the block` → `coupled with the composition of the block`
+- 9240 **T**: `This which would make it similar` → `This would make it similar`
+- 9242 **T**: `ghost black are _one of two objects` → `ghost blocks are _one of two objects`
+- 9250 **T**: `in an uncharacteristic to most Clockworks technology manner` → `in a manner uncharacteristic of most Clockworks technology`
+- 9250 **A**: `function of ghost block makes surrounding` → `function of the ghost block makes surrounding`
+- 9252 **T**: `_capacity of phase out from the material realm` → `_capacity to phase out from the material realm`
+- 9252 **A**: `similar to phasing effect of phantom-like` → `similar to the phasing effect of phantom-like`
+- 9252 **A**: `related to nature of Whitespace of` → `related to the nature of Whitespace of`
+- 9252 **A**: `name of ghost block may in` → `name of the ghost block may in`
+- 9252 **A**: `more information of the nature of` → `more information on the nature of`
+- 9252 **A**: `itself and physical principles of its` → `itself and the physical principles of its`
+- 9254 **T**: `we will keep a track of once` → `we will keep track of once`
+- 9254 **T**: `all of accompanying it entities` → `all of its accompanying entities`
+- 9256 **T**: `we propose that ghost blocks are of the similar origin` → `we propose that ghost blocks are of a similar origin`
+- 9256 **T**: `the [largest to date amount of applications of the eye design` → `the largest amount of applications of the eye design to date`
+- 9256 **T**: `related to celestial being and divinity` → `related to celestial beings and divinity`
+- 9256 **A**: `connection between symbol of an evil` → `connection between the symbol of an evil`
+- 9262 **?**: `Lightnings and abundance of power` → `Lightning and abundance of power`
+- 9262 **A**: `one of more important aspects of` → `one of the more important aspects of`
+- 9262 **A**: `Passage, wherein same arcs of lightning` → `Passage, wherein the same arcs of lightning`
+- 9266 **A**: `us to further presence of dualities` → `us to the further presence of dualities`
+- 9266 **A**: `secrets of creation of matter and` → `secrets of the creation of matter and`
+- 9268 **T**: `in one of its many interpretation` → `in one of its many interpretations`
+- 9268 **T**: `it is one of elements from which all of matter is built` → `it is one of the elements from which all matter is built`
+- 9268 **A**: `one of three primes -- it` → `one of the three primes -- it`
+- 9270 **T**: `Here we should note on the` → `Here we should note the`
+- 9274 **A**: `we explained seemingly unrelated presence of energy symbol both for` → `we explained the seemingly unrelated presence of the energy symbol both for`
+- 9280 **G**: `Then there was symbol of an Orb` → `Then there is the symbol of an Orb`
+- 9280 **A**: `presence of energy symbol and of` → `presence of the energy symbol and of`
+- 9282 **T**: `with the a few ways of their acquisition being discovery across` → `with the few ways of their acquisition being discovery across`
+- 9282 **A**: `Alchemy possess far more magical design,` → `Alchemy possess a far more magical design,`
+- 9282 **A**: `incompatible with designs of Whitespace. Orbs` → `incompatible with the designs of Whitespace. Orbs`
+- 9284 **T**: `requires a knight to ascent a staircase, and met with` → `requires a knight to ascend a staircase, and be met with`
+- 9284 **T**: `from which in a root-like patterns` → `from which in root-like patterns`
+- 9284 **A**: `similar to one of Alchemy Stations` → `similar to the one of Alchemy Stations`
+- 9286 **G**: `with latter's roots` → `with the latter's roots`
+- 9286 **A**: `relation to divine water from Spirit` → `relation to the divine water from Spirit`
+- 9286 **A**: `identified as water from Spirit Mother's` → `identified as the water from Spirit Mother's`
+- 9286 **A**: `` water_ within alchemical framework, `aqua mercurialis,` `` → `` water_ within the alchemical framework, `aqua mercurialis,` ``
+- 9292 **T**: `at a guard of the paradise` → `as a guard of the paradise`
+- 9292 **A**: `scenario presumes existence of Orbs of` → `scenario presumes the existence of Orbs of`
+- 9292 **A**: `and given context of Sanctuary Alchemy` → `and given the context of Sanctuary Alchemy`
+- 9292 **A**: `due to presence of the same` → `due to the presence of the same`
+- 9292 **A**: `realms of heavenly kingdom, specifically, the` → `realms of the heavenly kingdom, specifically, the`
+- 9292 **A**: `element to existence and operation of` → `element to the existence and operation of`
+- 9292 **A**: `transmutation taking concrete and unchanging form` → `transmutation taking a concrete and unchanging form`
+- 9292 **A**: `paradise and heavenly kingdom -- the` → `paradise and the heavenly kingdom -- the`
+- 9292 **A**: `inhabitants of heavenly kingdom.` → `inhabitants of the heavenly kingdom.`
+- 9294 **G**: `Given so far particularly abstract nature` → `Given the so far particularly abstract nature`
+- 9294 **T**: `influencing with its energy power of the orbs` → `influencing with its energy the power of the orbs`
+- 9294 **A**: `correlation of Orb's power to its` → `correlation of the Orb's power to its`
+- 9294 **A**: `chaos of Nameless realm.` → `chaos of the Nameless realm.`
+- 9296 **A**: `alchemy and nature of Whitespace. But,` → `alchemy and the nature of Whitespace. But,`
+- 9296 **A**: `infographics on activated console's interface in` → `infographics on the activated console's interface in`
+- 9298 **?**: `industrial motifs and physicality of material realm_ being ghost blocks` → `... being ghost blocks (garbled)`
+- 9298 **A**: `as mimicking contents of the Core,` → `as mimicking the contents of the Core,`
+- 9300 **A**: `identical to completion of Great Work.` → `identical to the completion of the Great Work.`
+- 9301 **T**: `The vortex-like behavior of vortex block, explosive nature of explosive blocks, and illusive property of ghost block reminds us` → `The vortex-like behavior of vortex blocks ... remind us`
+- 9307 **T**: `while there were no information of` → `while there was no information of`
+- 9307 **A**: `contrary to a belief that only` → `contrary to the belief that only`
+- 9309 **T**: `design of station of 2-layers design` → `design of the station's 2-layer design`
+- 9310 **A**: `- Presence of monitors is` → `- The presence of monitors is`
+- 9311 **A**: `appearance and lack of blueprints.` → `appearance and the lack of blueprints.`
+- 9314 **?**: `alchemy preset for Gremlin` → `alchemy preset for Gremlins`
+- 9314 **A**: `similarity of Stations' designs with the` → `similarity of the Stations' designs with the`
+- 9314 **A**: `Gremlin, despite existence of the Sanctuary,` → `Gremlin, despite the existence of the Sanctuary,`
+- 9314 **A**: `hand. Such explanation would provide a` → `hand. Such an explanation would provide a`
+- 9314 **A**: `means to Stations' designs while acknowledging lack of alchemy as` → `means to the Stations' designs while acknowledging the lack of alchemy as`
+- 9316 **T**: `as we have suggest them being constructed` → `as we have suggested them being constructed`
+- 9316 **T**: `a common elements of` → `common elements of`
+- 9316 **A**: `constructed by heavenly kingdom, they would` → `constructed by the heavenly kingdom, they would`
+- 9318 **G**: `it adopting Isoran designs, as creator of Echo Stones` → `it adopting Isoran designs, as the creator of the Echo Stones`
+- 9318 **A**: `had witnessed arrival of Isorans on` → `had witnessed the arrival of Isorans on`
+- 9324 **A**: `Order and foundation of Clockworks as` → `Order and the foundation of Clockworks as`
+- 9326 **T**: `deep despise towards the order` → `deep contempt towards the Order`
+- 9326 **T**: `of ones operation in accordance with` → `of one's operation in accordance with`
+- 9326 **T**: `such Gremlins of Emberlight` → `such as Gremlins of Emberlight`
+- 9326 **T**: `which makes accent on` → `which puts an accent on`
+- 9326 **A**: `establishment of present factions, of ones` → `establishment of the present factions, of ones`
+- 9328 **T**: `frames king Tinkinzar as in a similar light` → `frames King Tinkinzar in a similar light`
+- 9328 **T**: `The telescreen on their own serve` → `The telescreens on their own serve`
+- 9328 **T**: `further underlying the totalitarian motif` → `further underlining the totalitarian motif`
+- 9328 **A**: `imagery of Crimson Order symbol on` → `imagery of the Crimson Order symbol on`
+- 9328 **A**: `itself and vague gremlin hierarchy, we` → `itself and the vague gremlin hierarchy, we`
+- 9328 **A**: `technology and range of technological advancements` → `technology and the range of technological advancements`
+- 9328 **A**: `inventions of 20th century and highly-advanced,` → `inventions of the 20th century and highly-advanced,`
+- 9330 **T**: `creator of Clockworks, which are, by the factor` → `creator of the Clockworks, which, by the factor`
+- 9330 **A**: `definition of megastructure with eldritch presence.` → `definition of a megastructure with an eldritch presence.`
+- 9332 **T**: `starting from more simple` → `starting from the simplest`
+- 9334 **A**: `responsible for engineering and creation of` → `responsible for the engineering and creation of`
+- 9335 **A**: `existed but nature of Gremlin civilization` → `existed but the nature of Gremlin civilization`
+- 9336 **A**: `- Gremlin king had never` → `- A Gremlin king had never`
+- 9342 **A**: `but in a current context requiring` → `but in the current context requiring`
+- 9344 **T**: `While the bolt is held within the teeth of a wrench is a subject` → `While the bolt held within the teeth of a wrench is a subject`
+- 9344 **T**: `Gremlins ideology` → `Gremlins' ideology`
+- 9344 **T**: `not holding the bold` → `not holding the bolt`
+- 9344 **T**: `where we go so far to suggest` → `where we go so far as to suggest`
+- 9344 **A**: `to suggest a following interpretation when` → `to suggest the following interpretation when`
+- 9350 **T**: `and completely control the bolt` → `and completely controls the bolt`
+- 9352 **T**: `within Crimson Order terminal suggest correlate with` → `within the Crimson Order terminal suggest a correlation with`
+- 9356 **A**: `wrench. Both wrench's head and the` → `wrench. Both the wrench's head and the`
+- 9358 **T**: `both serves it the foundation` → `both serves as its foundation`
+- 9358 **A**: `the tool onto the gear, its` → `the tool on the gear, its`
+- 9358 **A**: `beneficial _through lack of angular lines` → `beneficial _through the lack of angular lines`
+- 9360 **T**: `are meant to be nine member of` → `are meant to be the nine members of`
+- 9360 **T**: `central to order operation` → `central to the Order's operation`
+- 9360 **A**: `relation between order and himself, the` → `relation between the order and himself, the`
+- 9362 **A**: `some point, **living Gremlin, respected by` → `some point, **a living Gremlin, respected by`
+- 9364 **T**: `compared to one of Iron Law` → `compared to that of Iron Law`
+- 9366 **A**: `favour of existence of the king` → `favour of the existence of the king`
+- 9366 **A**: `structures, with artificial day-night cycle. The` → `structures, with an artificial day-night cycle. The`
+- 9366 **A**: `leaders, implies an existence of a skilled` → `leaders, implies the existence of a skilled`
+- 9366 **A**: `expected of known members of Crimson` → `expected of the known members of Crimson`
+- 9368 **T**: `had initially lead us to the idea of concept of` → `had initially led us to the idea of a concept of`
+- 9368 **T**: `the symbolism at absence of physical evidence is what we were operating` → `the symbolism in the absence of physical evidence is what we were operating on`
+- 9368 **T**: `had us to commit to idea of` → `had us commit to the idea of`
+- 9368 **A**: `strictly from lack of any physical` → `strictly from the lack of any physical`
+- 9368 **A**: `responsible for existence of Clockworks.` → `responsible for the existence of Clockworks.`
+- 9370 **A**: `from before creation of Clockworks to` → `from before the creation of Clockworks to`
+- 9378 **T**: `in the similar manner` → `in a similar manner`
+- 9378 **Q**: `I'm starting to think its like a cat` → `it's like a cat`
+- 9380 **G**: `Due to total absence` → `Due to the total absence`
+- 9380 **G**: `but one which is not Sleeper itself` → `but one which is not the Sleeper itself`
+- 9380 **A**: `apart from abstraction of the Swarm,` → `apart from the abstraction of the Swarm,`
+- 9388 **T**: `as far as direct observation suggest` → `as far as direct observation suggests`
+- 9390 **A**: `from the rest of depths in greatest detail. We will` → `from the rest of the depths in the greatest detail. We will`
+- 9394 **A**: `- Existence of _White Clockwork_` → `- The existence of _White Clockwork_`
+- 9395 **T**: `Both platform have similar proportions` → `Both platforms have similar proportions`
+- 9395 **A**: `tiles depth, Whitespace version has depth of 10 tiles.` → `tiles depth, the Whitespace version has a depth of 10 tiles.`
+- 9396 **T**: `This designs choice` → `This design choice`
+- 9396 **T**: `on each angle of the main` → `on each corner of the main`
+- 9402 **T**: `to an abstract shapes of Whitespace` → `to abstract shapes of Whitespace`
+- 9402 **A**: `- Transition from the metal` → `- The transition from the metal`
+- 9403 **G**: `as portion of the tunnel was destroyed` → `as a portion of the tunnel was destroyed`
+- 9405 **A**: `connection of Whitespace theme being referred` → `connection of the Whitespace theme being referred`
+- 9405 **A**: `nature of divine color scheme and divine nature of Whitespace**.` → `nature of the divine color scheme and the divine nature of Whitespace**.`
+- 9407 **T**: `whose role was important in relation to Fallen Valkyrian is what interests us` → `... Fallen Valkyrian, which interests us`
+- 9407 **T**: `materials and being of celestial origin` → `materials and beings of celestial origin`
+- 9407 **A**: `investigation of Nameless realm and other` → `investigation of the Nameless realm and other`
+- 9407 **A**: `nature of heavenly kingdom, also identified` → `nature of the heavenly kingdom, also identified`
+- 9407 **A**: `prior to arrival of Gremlin empire_. There were` → `prior to the arrival of the Gremlin empire_. There were`
+- 9409 **?**: `classical, mythologic motifs` → `classical, mythological motifs`
+- 9409 **A**: `mind, as proper identification of Whitespace` → `mind, as the proper identification of Whitespace`
+- 9409 **A**: `relation to heavenly kingdom, and now` → `relation to the heavenly kingdom, and now`
+- 9409 **A**: `Gremlins of modern period of time` → `Gremlins of the modern period of time`
+- 9415 **?**: `rather than explicitly grey` → `nor explicitly grey`
+- 9415 **A**: `related to heavenly kingdom. But the` → `related to the heavenly kingdom. But the`
+- 9417 **T**: `Grey Prise Box` → `Grey Prize Box`
+- 9417 **A**: `connection through monochromatic pattern is attributed` → `connection through the monochromatic pattern is attributed`
+- 9417 **A**: `and, also, knight's costume gear.` → `and, also, the knight's costume gear.`
+- 9419 **A**: `Core, with an addition of [grey` → `Core, with the addition of [grey`
+- 9421 **A**: `beings and motif of [divinity of` → `beings and the motif of [divinity of`
+- 9423 **T**: `but itself, is mostly lacks color` → `but itself mostly lacks color`
+- 9423 **A**: `Silver, by nature of the name,` → `Silver, by the nature of the name,`
+- 9423 **A**: `on the pure grey design of non-prismatic elements of [Heavenly` → `on the pure grey design of the non-prismatic elements of [Heavenly`
+- 9423 **A**: `transmuted with application of [Celestial Ore],` → `transmuted with the application of [Celestial Ore],`
+- 9423 **A**: `tie it to Grey Prize Box, but,` → `tie it to the Grey Prize Box, but,`
+- 9429 **G**: `As in case of the` → `As in the case of the`
+- 9434 **G**: `given present circumstances of Swarm being present` → `given the present circumstances of the Swarm being present`
+- 9434 **T**: `instance of perviously associated with` → `instance of the previously associated`
+- 9434 **A**: `doors] bear image of an eye with significantly larger iris and` → `doors] bear an image of an eye with a significantly larger iris and`
+- 9434 **A**: `reminiscent of curse more than Swarm's pink, but, given` → `reminiscent of curse more than of the Swarm's pink, but, given`
+- 9436 **A**: `- Square spiral pattern is` → `- The square spiral pattern is`
+- 9442 **A**: `latter being evident by a circular mechanical` → `latter being evident from a circular mechanical`
+- 9444 **T**: `Except for the color of the outer plating is different` → `Except that the color of the outer plating is different`
+- 9444 **A**: `proof of console's Gremlin origin, is` → `proof of the console's Gremlin origin, is`
+- 9444 **A**: `plating of more bright color. And exactly` → `plating of a brighter color. And exactly`
+- 9444 **A**: `fitting considering generally different design of` → `fitting considering the generally different design of`
+- 9446 **A**: `the wires. Color of those elements` → `the wires. The color of those elements`
+- 9446 **A**: `is the same as the component of the same` → `is the same as that of the component of the same`
+- 9448 **T**: `and the pattern the Artifact's lid` → `and the pattern on the Artifact's lid`
+- 9448 **T**: `specific patten **of a square spiral` → `specific pattern **of a square spiral`
+- 9448 **A**: `_meander pattern_. Greek key specifically was found across` → `_meander pattern_. The Greek key specifically was found across`
+- 9448 **A**: `naming conventions, primary instance being the` → `naming conventions, the primary instance being the`
+- 9450 **G**: `in attempt to fill in` → `in an attempt to fill in`
+- 9452 **A**: `Due to proximity of consoles' design` → `Due to the proximity of consoles' design`
+- 9452 **A**: `design possesses much greater importance to` → `design possesses a much greater importance to`
+- 9452 **A**: `insignia and symbol of Great Colony].` → `insignia and the symbol of Great Colony].`
+- 9454 **T**: `is one we are tracking since identification` → `is one we have been tracking since the identification`
+- 9454 **A**: `Whitespace_, and concept of mirrors in` → `Whitespace_, and the concept of mirrors in`
+- 9454 **A**: `both evoke _metaphysical nature of dreams_.` → `both evoke _the metaphysical nature of dreams_.`
+- 9456 **T**: `slot for the artifact` → `slot for the Artifact`
+- 9456 **T**: `currently, in regards to the slot` → `currently, in regard to the slot`
+- 9462 **G**: `we will use most similar roster of symbols` → `we will use the most similar roster of symbols`
+- 9462 **A**: `instances of Gremlin written language, we` → `instances of the Gremlin written language, we`
+- 9462 **A**: `block symbols]. Gremlin language is encountered` → `block symbols]. The Gremlin language is encountered`
+- 9464 **T**: `it is important to establish _how to transcribe those symbols_` → `It is important ... (capital "I")`
+- 9464 **T**: `Does the dark element within the square frame should be the letter or it is the white form with the frame is the letter we are looking for?` → `Should the dark element within the square frame be the letter, or is the white form with the frame the letter we are looking for?`
+- 9468 **T**: `with the frame bing painted` → `with the frame being painted`
+- 9468 **A**: `First is on the side` → `The first is on the side`
+- 9468 **A**: `painted with application of negative space` → `painted with the application of negative space`
+- 9470 **A**: `read. As console screen depicts rows` → `read. As the console screen depicts rows`
+- 9472 **T**: `or as the letters background` → `or as the letter's background`
+- 9472 **A**: `with their frames of white. We may` → `with their frames in white. We may`
+- 9472 **A**: `squares as letter's component or as` → `squares as the letter's component or as`
+- 9472 **A**: `it requires less elaborate process in` → `it requires a less elaborate process in`
+- 9476 **T**: `the patter of the symbol is black` → `the pattern of the symbol is black`
+- 9477 **T**: `the row of 3 symbol on` → `the row of 3 symbols on`
+- 9478 **A**: `look for white pattern on black background.` → `look for a white pattern on a black background.`
+- 9479 **A**: `due to lack of the frame,` → `due to the lack of the frame,`
+- 9479 **A**: `addition to Gremlin emblem painted with` → `addition to the Gremlin emblem painted with`
+- 9479 **A**: `color and presence of an empty` → `color and the presence of an empty`
+- 9479 **A**: `suggest that frame is present only` → `suggest that the frame is present only`
+- 9497 **A**: `positioned above rightmost pulse line.` → `positioned above the rightmost pulse line.`
+- 9505 **A**: `located in a lower half of` → `located in the lower half of`
+- 9508 **A**: `- Below rightmost section the Artifact` → `- Below the rightmost section the Artifact`
+- 9508 **A**: `is seen. Flowing pattern is seen to go` → `is seen. The flowing pattern is seen to go`
+- 9518 **T**: `We will looks for` → `We will look for`
+- 9520 **A**: ``~~`x`~~ denotes lack of circle's surface.`` → ``~~`x`~~ denotes the lack of circle's surface.``
+- 9521 **A**: ``~~`_`~~ denotes lack of light on`` → ``~~`_`~~ denotes the lack of light on``
+- 9527 **A**: `- Marking pointing to the` → `- A marking pointing to the`
+- 9529 **T**: `we can conclude that is the only symbol` → `we can conclude that it is the only symbol`
+- 9529 **A**: `Due to lack of space above` → `Due to the lack of space above`
+- 9529 **A**: `due to presence of a next` → `due to the presence of a next`
+- 9533 **T**: `will lead followed up symbols to be transcribed` → `will lead the following symbols to be transcribed`
+- 9535 **T**: `which might five a hint` → `which might give a hint`
+- 9537 **A**: `depicted as on the Twins themselves.` → `depicted as they are on the Twins themselves.`
+- 9539 **A**: `Mention of Gremlin cryptography` → `The mention of Gremlin cryptography`
+- 9541 **T**: `case of Roarmulus twins` → `case of the Roarmulus Twins`
+- 9541 **T**: `Such purpose has not intent of being encrypted` → `Such a purpose has no intent of being encrypted`
+- 9541 **A**: `and in case of console and` → `and in the case of console and`
+- 9541 **A**: `display, _serving functional, infographic purpose_. Such` → `display, _serving a functional, infographic purpose_. Such`
+- 9547 **A**: `specifics of Gremlin language, we were` → `specifics of the Gremlin language, we were`
+- 9555 **T**: `the room the supposed schematics were located` → `the room in which the supposed schematics were located`
+- 9555 **T**: `we can came to a series of suggestion` → `we can come to a series of suggestions`
+- 9563 **A**: `fits with a common militaristic motif` → `fits with the common militaristic motif`
+- 9563 **A**: `used for operation of Clockworks' service` → `used for the operation of Clockworks' service`
+- 9565 **A**: `far as tomes' design goes and` → `far as the tomes' design goes and`
+- 9569 **T**: `[Plant of Attack]` → `[Plan of Attack]`
+- 9572 **?**: `from being not digitalized` → `from being not digitized`
+- 9572 **?**: `kept in secrecy there is not much` → `kept in secrecy, there is not much`
+- 9572 **A**: `And given presence of paper clips` → `And given the presence of paper clips`
+- 9576 **A**: `- Study of [rocket blocks], connection to mineral or crystal blocks and capacity to demolish those.` → `- The study of [rocket blocks], the connection to mineral or crystal blocks and the capacity to demolish those.`
+- 9577 **A**: `- Excess presence of aforementioned crystals across complex grounds.` → `- The excess presence of the aforementioned crystals across the complex grounds.`
+- 9578 **T**: `Valestone being grinded to powder` → `Valestone being ground to powder`
+- 9579 **A**: `- Presence of ancient tomes.` → `- The presence of ancient tomes.`
+- 9581 **T**: `had infiltrated th complex` → `had infiltrated the complex`
+- 9581 **T**: `before Herex's descend into the Core` → `before Herex's descent into the Core`
+- 9583 **T**: `first direct hint of Swarms' existence` → `first direct hint of the Swarm's existence`
+- 9583 **A**: `usually hinting his direct and physical` → `usually hinting at his direct and physical`
+- 9583 **A**: `Due to existence of those modules` → `Due to the existence of those modules`
+- 9587 **T**: `With the presence information on` → `With the presence of information on`
+- 9589 **T**: `discover it, opened, or created` → `discover it, but opened or created it`
+- 9589 **A**: `discussions [regarding nature and symbolism of Nameless realm] and [Metaphysical` → `discussions [regarding the nature and symbolism of the Nameless realm] and [Metaphysical`
+- 9591 **D**: `The fact Knight can get lost` → `Given the fact that the knight can get lost`
+- 9593 **G**: `whether it is effect of` → `whether it is the effect of`
+- 9593 **A**: `responsible for chaotic pathways within the` → `responsible for the chaotic pathways within the`
+- 9593 **A**: `The retrieval of specification of the Core` → `The retrieval of the specification of the Core`
+- 9593 **A**: `step of preparations before descending into` → `step of the preparations before descending into`
+- 9595 **T**: `As far Spiral Order is aware` → `As far as Spiral Order is aware`
+- 9595 **G**: `movement of large region` → `movement of a large region`
+- 9595 **A**: `argued that members of Crimson Order` → `argued that the members of Crimson Order`
+- 9601 **T**: `schematics would allow to some degree gain control` → `schematics would allow one to some degree to gain control`
+- 9607 **A**: `suggested that combination of the Artifact and console is capable of` → `suggested that the combination of the Artifact and the console is capable of`
+- 9609 **T**: `as evident by Herex and Razwog dialogue` → `as evident by Herex and Razwog's dialogue`
+- 9622 **A**: `unknown whether generator was originally found` → `unknown whether the generator was originally found`
+- 9624 **A**: `between Rescue Camp and south of Haven. It` → `between Rescue Camp and the south of Haven. It`
+- 9624 **A**: `by the fact of confrontation with the knights,` → `by the fact of the confrontation with the knights,`
+- 9626 **T**: `Then it is the other matter is of the fact` → `Then there is the other matter of the fact`
+- 9626 **T**: `several important implication in regards to` → `several important implications in regard to`
+- 9632 **T**: `power was seemingly diverted of it` → `power was seemingly diverted from it`
+- 9634 **?**: `by Herex in means of recharging it` → `by Herex as a means of recharging it`
+- 9634 **T**: `both him and Crimson Order knows` → `both he and Crimson Order know`
+- 9639 **Q**: `The Nine are quite but we will silence them. The Knights persue` → `The Nine are quiet ... pursue (check source)`
+- 9649 **T**: `_The second time_ core was reported` → `_The second time_ the Core was reported`
+- 9651 **T**: `initialed by Shadowplay` → `initiated by Shadowplay`
+- 9651 **T**: `followed by Vaelyn contacting regarding the Core` → `followed by Vaelyn making contact regarding the Core`
+- 9651 **T**: `have no first-hand experiences of Alpha Squad` → `have no first-hand experience of Alpha Squad`
+- 9653 **A**: `due to activation of the console:` → `due to the activation of the console:`
+- 9659 **A**: `activated only by the time knight reaches throne room's console**, _as` → `activated only by the time the knight reaches the throne room's console**, _as`
+- 9661 **T**: `only after which the events of Dream and Nightmares` → `only after which the events of Dreams and Nightmares`
+- 9666 **A**: `possibility of knight first reaching the` → `possibility of the knight first reaching the`
+- 9666 **A**: `aware, whether effects of the Artifact` → `aware, whether the effects of the Artifact`
+- 9666 **A**: `state preceding events of Shadowplay as` → `state preceding the events of Shadowplay as`
+- 9666 **A**: `already had significant reigniting effect on` → `already had a significant reigniting effect on`
+- 9668 **T**: `as it is was stated` → `as it was stated`
+- 9673 **T**: `most of the cavern within which Firestorm Citadel is located, was mostly extinguished` → `most of the cavern ... was extinguished (doubled "most")`
+- 9675 **A**: `next mission a contact with the Core` → `next mission contact with the Core`
+- 9677 **T**: `in a form of a notice` → `in the form of a notice`
+- 9679 **T**: `Based of Herex's activity` → `Based on Herex's activity`
+- 9679 **G**: `emphasize the stakes at certain moment` → `emphasize the stakes at a certain moment`
+- 9679 **A**: `We considered inner group mainly due to presence of Gremlins in` → `We considered the inner group mainly due to the presence of Gremlins in`
+- 9679 **A**: `Herex. Here, real-time insertion of the` → `Herex. Here, the real-time insertion of the`
+- 9681 **T**: `before it energy signature of the Artifact was detected` → `before it the energy signature of the Artifact was detected`
+- 9681 **A**: `due to how narrative is posed, it is the most likely a causal` → `due to how the narrative is posed, it is most likely a causal`
+- 9683 **T**: `With this we have a following questions` → `With this we have the following questions`
+- 9685 **A**: `opening before events of Shadowplay, as` → `opening before the events of Shadowplay, as`
+- 9686 **T**: `Is the time of detected by Spiral HQ energy signature` → `Is the time of the energy signature detected by Spiral HQ`
+- 9686 **A**: `state to charged_ or is it of _console's activation with` → `state to charged_ or is it one of _console's activation with`
+- 9692 **T**: `the first time Core opening which was witnessed` → `the first time of the Core opening, which was witnessed`
+- 9696 **T**: `the console of Royal Jelly Palace was this source` → `the console of Royal Jelly Palace was the source`
+- 9696 **A**: `Dialogue happens _while the` → `The dialogue happens _while the`
+- 9698 **T**: `after the Artifact was stollen` → `after the Artifact was stolen`
+- 9698 **A**: `Lab, Kora]). Dialogue happens after the` → `Lab, Kora]). The dialogue happens after the`
+- 9699 **T**: `prior to descend to the Royal Jelly Palace` → `prior to the descent to the Royal Jelly Palace`
+- 9703 **T**: `when it has been charging` → `when it had been charging`
+- 9709 **Q**: `its coming from that strange device` → `it's coming from that strange device`
+- 9711 **A**: `console in Royal Jelly Palace_ as well` → `console in the Royal Jelly Palace_ as well`
+- 9713 **T**: `raise a following question` → `raise the following question`
+- 9713 **A**: `was in possession of Spiral Order` → `was in the possession of Spiral Order`
+- 9713 **A**: `up to events of A New` → `up to the events of A New`
+- 9715 **A**: `- **Is introduction of the Artifact` → `- **Is the introduction of the Artifact`
+- 9715 **A**: `identical to console being activated**?` → `identical to the console being activated**?`
+- 9724 **A**: `- Introduction of the Artifact` → `- The introduction of the Artifact`
+- 9724 **A**: `identical to console's activation.` → `identical to the console's activation.`
+- 9725 **A**: `- Activation of the console` → `- The activation of the console`
+- 9735 **T**: `There is an important elements to his quote` → `There is an important element to this quote`
+- 9745 **A**: `resulted in identification of the Royal` → `resulted in the identification of the Royal`
+- 9745 **A**: `signature of Royal Jelly Palace being one to be discovered` → `signature of Royal Jelly Palace being the one to be discovered`
+- 9747 **T**: `With those 2 interpretation` → `With those 2 interpretations`
+- 9749 **A**: `` note on knight being late `again.` `` → `` note on the knight being late `again.` ``
+- 9749 **A**: `console before arrival of the knight.` → `console before the arrival of the knight.`
+- 9751 **T**: `Herex's possession of the Artifact.:` → `Herex's possession of the Artifact. (stray ":")`
+- 9759 **Q**: `` for this setback.'` `` → `stray backtick at the end`
+- 9767 **A**: `case of console's activation being decoupled from Artifact's introduction seems to us as a more solid foundation` → `case of the console's activation being decoupled from Artifact's introduction seems to us a more solid foundation`
+- 9767 **A**: `work from based on currently derived information.` → `work from based on the currently derived information.`
+- 9771 **A**: `Given earlier context of [The` → `Given the earlier context of [The`
+- 9773 **A**: `case of abrupt end of communication,` → `case of an abrupt end of communication,`
+- 9773 **A**: `followed by opening of the Core` → `followed by the opening of the Core`
+- 9773 **A**: `and given circumstances of the ongoing` → `and given the circumstances of the ongoing`
+- 9773 **A**: `broadcast in attempt to, if not` → `broadcast in an attempt to, if not`
+- 9773 **A**: `jamming during extraction of the Artifact` → `jamming during the extraction of the Artifact`
+- 9775 **T**: `Kora]). Given presence of the Swarm, while it lacked in the Citadel, we` → `Kora]). Given the presence of the Swarm, while it was absent from the Citadel, we`
+- 9777 **T**: `Followed description of` → `The following description of`
+- 9781 **T**: `by the time Herex has activated` → `by the time Herex had activated`
+- 9781 **A**: `proposed logic, placement of the Artifact` → `proposed logic, the placement of the Artifact`
+- 9781 **T**: `process of Core opening -- which is seen twice and corresponding to both instances` → `process of the Core opening -- which is seen twice and corresponds to both instances`
+- 9783 **A**: `progression from Skylark crew crash-landing up to mission of [The Sovereign` → `progression from the Skylark crew crash-landing up to the mission of [The Sovereign`
+- 9787 **A**: `prior to Knights even reaching Haven:` → `prior to the Knights even reaching Haven:`
+- 9792 **A**: `the moment console was properly activated with introduction of the Artifact,` → `the moment the console was properly activated with the introduction of the Artifact,`
+- 9792 **A**: `prior to Core opening, we can` → `prior to the Core opening, we can`
+- 9798 **T**: `but, in order to work, to open the Core, each time Artifact had to be recharged, it was already charged` → `garbled: "... each time the Artifact had to be recharged; it was already charged"`
+- 9798 **A**: `Introduction of the Artifact` → `The introduction of the Artifact`
+- 9808 **A**: `opportunity for Alpha Squad, with which, as evident by The Path is S` → `opportunity for Alpha Squad, after which, as evident from The Path is S`
+- 9808 **A**: `result of Royal Jelly Palace console` → `result of the Royal Jelly Palace console`
+- 9810 **G**: `given scale of the megastructure` → `given the scale of the megastructure`
+- 9810 **T**: `the state the Core operates in a long term` → `the state the Core operates in for the long term`
+- 9810 **A**: `approach, only activation of all consoles` → `approach, only the activation of all consoles`
+- 9810 **A**: `not have an explanation to the earlier question` → `not have an explanation for the earlier question`
+- 9812 **A**: `not provide an answer when the Artifact was` → `not provide an answer to when the Artifact was`
+- 9812 **A**: `for decoupling activation of consoles from Artifact integration.` → `for decoupling the activation of consoles from the Artifact integration.`
+- 9816 **A**: `presenting it later into the console.` → `presenting it later to the console.`
+- 9817 **A**: `console, therefore collection of energy by` → `console, therefore the collection of energy by`
+- 9821 **T**: `until he mission The Sovereign Slime` → `until the mission The Sovereign Slime`
+- 9821 **T**: `this time period Herex was traversion Clockworks` → `that during this time period Herex was traversing the Clockworks`
+- 9821 **A**: `it resolves identification of a single` → `it resolves the identification of a single`
+- 9821 **A**: `to place charged Artifact into the` → `to place the charged Artifact into the`
+- 9827 **A**: `architecture of Clockwork Terminals starts to` → `architecture of the Clockwork Terminals starts to`
+- 9829 **A**: `Throughout terminals' analysis we will` → `Throughout the terminals' analysis we will`
+- 9833 **A**: `Primary element of all` → `The primary element of all`
+- 9833 **A**: `Passage, and elevator of the Rescue` → `Passage, and the elevator of the Rescue`
+- 9835 **T**: `encountered on par with other, considering` → `encountered on par with others, considering`
+- 9835 **T**: `setting of Clockworks as of the megastructure` → `setting of Clockworks as that of the megastructure`
+- 9835 **A**: `Given presence of many other` → `Given the presence of many other`
+- 9835 **A**: `regions], connecting megastructure's facilities, such as` → `regions], connecting the megastructure's facilities, such as`
+- 9841 **A**: `which contrasts the rest of Clockworks.` → `which contrasts with the rest of Clockworks.`
+- 9843 **A**: `or, in case of [Dreams and` → `or, in the case of [Dreams and`
+- 9843 **A**: `elevator icon of Shadow Lairs -- a pink eye on pure black static, with` → `elevator icon of Shadow Lairs -- a pink eye on a pure black static, with`
+- 9845 **T**: `standards from real-world second half of 20s century` → `standards of the real-world second half of the 20th century`
+- 9845 **T**: `the specific of its range` → `the specifics of its range`
+- 9845 **T**: `_prior's analog telescreens` → `_the former's analog telescreens`
+- 9845 **A**: `designs of Grand Arsenal, briefing room at the` → `designs of Grand Arsenal, the briefing room at the`
+- 9845 **A**: `Gremlin technology_. Monitors possess a retrofuturistic` → `Gremlin technology_. The monitors possess a retrofuturistic`
+- 9845 **A**: `reminiscent of analog television. Although trivial, evident by presence of color this` → `reminiscent of an analog television. Although trivial, evident from the presence of color this`
+- 9845 **A**: `applied to operate -- such example being a visual` → `applied to operate -- such an example being a visual`
+- 9845 **A**: `distinction between technology of Clockworks and` → `distinction between the technology of Clockworks and`
+- 9851 **T**: `the 3-tile widthwalkways` → `the 3-tile-width walkways`
+- 9851 **A**: `In case of the Unknown` → `In the case of the Unknown`
+- 9851 **A**: `seen through depth's layout -- **an` → `seen through the depth's layout -- **an`
+- 9851 **A**: `from which Swarm turrets strategically emerge.` → `from which the Swarm turrets strategically emerge.`
+- 9853 **T**: `is not a patterns restricted to` → `is not a pattern restricted to`
+- 9855 **T**: `directly on the norse` → `directly to the north`
+- 9855 **A**: `end, with established 5-tile width road` → `end, with an established 5-tile width road`
+- 9855 **A**: `looping layout of 3-tile width roads.` → `looping layout of the 3-tile width roads.`
+- 9857 **G**: `Entirety of west and east sides of larger structure` → `The entirety of the west and east sides of the larger structure`
+- 9859 **A**: `Tunnels, including ones in the Core` → `Tunnels, including the ones in the Core`
+- 9867 **T**: `identical to the **walkways` → `is identical to the **walkways`
+- 9867 **A**: `Haven. In case of the Core` → `Haven. In the case of the Core`
+- 9869 **A**: `designed for aforementioned purpose of observation of the facilities` → `designed for the aforementioned purpose of the observation of the facilities`
+- 9869 **A**: `related to operation of Core's hatch` → `related to the operation of Core's hatch`
+- 9875 **T**: `Surface of the Core, it shell` → `The surface of the Core, its shell`
+- 9879 **T**: `there are e few metal loop which` → `there are a few metal loops which`
+- 9879 **A**: `role for operation of the Core` → `role for the operation of the Core`
+- 9880 **A**: `- Seams between the plates` → `- The seams between the plates`
+- 9880 **A**: `at the bottom of knight's gate map.` → `at the bottom of the knight's gate map.`
+- 9881 **T**: `Core is suspended an empty volume` → `The Core is suspended in an empty volume`
+- 9881 **A**: `which allows contents of skydomes and` → `which allows the contents of skydomes and`
+- 9883 **T**: `Core's hatch possess distinct features` → `The Core's hatch possesses distinct features`
+- 9883 **T**: `seen from a top of` → `seen from the top of`
+- 9885 **A**: `from the rest of megastructure**. This separation seems` → `from the rest of the megastructure**. This separation seems`
+- 9885 **A**: `due to the specifics of an environment of the` → `due to the specifics of the environment of the`
+- 9893 **T**: `Core terminals has characteristic for tunnels elements` → `the Core Terminal has elements characteristic of tunnels`
+- 9897 **G**: `in such irregular pattern` → `in such an irregular pattern`
+- 9897 **T**: `the closest to access the Core` → `the closest access to the Core`
+- 9897 **A**: `obscure result of Swarm presence, the **monitors` → `obscure result of the Swarm presence, the **monitors`
+- 9897 **A**: `lock icon in elevator-like design, we have` → `lock icon in an elevator-like design, we have`
+- 9903 **A**: `that such placement is intentional and` → `that such a placement is intentional and`
+- 9903 **A**: `property of megastructure's design which we` → `property of the megastructure's design which we`
+- 9903 **A**: `will refer not as chaotic, as` → `will refer to not as chaotic, as`
+- 9903 **A**: `it contrasts rigidity of Clockworks' layout,` → `it contrasts with the rigidity of Clockworks' layout,`
+- 9906 **Q**: `its not a structure built` → `it's not a structure built`
+- 9914 **A**: `being juxtaposed by Vaelyn to an initial perception of` → `being juxtaposed by Vaelyn with the initial perception of`
+- 9916 **Q**: `I'm starting to think its like a cat` → `it's like a cat`
+- 9918 **T**: `preventing the Core to be ever opened` → `preventing the Core from ever being opened`
+- 9918 **A**: `reason for such placement of the monitors,` → `reason for such a placement of the monitors,`
+- 9918 **A**: `that preceded arrival of Skylark.` → `that preceded the arrival of Skylark.`
+- 9924 **A**: `monitors depict an imagery of a` → `monitors depict the imagery of a`
+- 9924 **A**: `background of 2-color pale pattern similar to established status effect of` → `background of a 2-color pale pattern similar to the established status effect of`
+- 9924 **A**: `found on elevator icons within the Core and seams of Core's shell plates` → `found on the elevator icons within the Core and the seams of Core's shell plates`
+- 9926 **A**: `the background. On the foreground, it` → `the background. In the foreground, it`
+- 9926 **A**: `are presented several instances of depths` → `are presented with several instances of depths`
+- 9928 **A**: `- Depth 23 Clockwork Terminal` → `- The depth 23 Clockwork Terminal`
+- 9928 **A**: `monitors depict symbol of Shadow Lairs.` → `monitors depict the symbol of Shadow Lairs.`
+- 9929 **T**: `those depth remain marked` → `those depths remain marked`
+- 9932 **T**: `there are location with presence` → `there are locations with presence`
+- 9934 **A**: `- Cooling chamber depth labeled` → `- The cooling chamber depth labeled`
+- 9934 **A**: `Maw] during [It Came From Below mission]` → `Maw] during the [It Came From Below mission]`
+- 9934 **A**: `is surrounded with black clouds and depicts Shadow Lairs' elevator` → `is surrounded by black clouds and depicts Shadow Lairs' elevator`
+- 9936 **A**: `- Clockwork Terminal at depth 23` → `- The Clockwork Terminal at depth 23`
+- 9938 **?**: `Descend Into Darkness` → `A Descent into Darkness (check the official title first)`
+- 9938 **G**: `one of locations with` → `one of the locations with`
+- 9940 **T**: `the icon is derived of the elevators` → `the icon is derived from the elevators`
+- 9940 **A**: `pattern of presence of an eye` → `pattern of the presence of an eye`
+- 9940 **A**: `enemy type of a target depth. The theme and monster type are predetermined` → `enemy type of the target depth. The theme and the monster type are predetermined`
+- 9940 **A**: `identical between knight's interface and the` → `identical between the knight's interface and the`
+- 9942 **T**: `Some location which are present` → `Some locations which are present`
+- 9942 **T**: `Grand Arsenal, they possess a distinguished from the service tunnels icon` → `Grand Arsenal, possess an icon distinguished from the service tunnels`
+- 9942 **A**: `present in planet's volume, but either` → `present in the planet's volume, but either`
+- 9942 **A**: `corresponds to contents of those depths.` → `corresponds to the contents of those depths.`
+- 9944 **T**: `where only the prior has a distinct icon` → `where only the former has a distinct icon`
+- 9946 **A**: `characteristic of mechanical motif of Great` → `characteristic of the mechanical motif of Great`
+- 9946 **A**: `coincide with location's purpose_.` → `coincide with the location's purpose_.`
+- 9948 **A**: `separately from depths' icons, leading us` → `separately from the depths' icons, leading us`
+- 9950 **A**: `now identify role of Shadow Lairs'` → `now identify the role of Shadow Lairs'`
+- 9954 **T**: `Gremlin's identification of the Swarm` → `Gremlins' identification of the Swarm`
+- 9957 **T**: `the symbols itself is not yet explained` → `the symbol itself is not yet explained`
+- 9959 **A**: `to consider presence of **this entity` → `to consider the presence of **this entity`
+- 9961 **T**: `required for gremlins to observe` → `required for Gremlins to observe`
+- 9961 **A**: `depict it within the elevators.` → `depict it on the elevators.`
+- 9964 **T**: `we should note on the Core Terminal monitors` → `we should note the Core Terminal monitors`
+- 9964 **?**: `whether it is an accounted state` → `whether it is an accounted-for state`
+- 9966 **T**: `In order to arrive to a definitive conclusion` → `In order to arrive at a definitive conclusion`
+- 9966 **A**: `must recover current knowledge of Shadow` → `must recover the current knowledge of Shadow`
+- 9972 **A**: `console has an effect onto the surrounding environment` → `console has an effect on the surrounding environment`
+- 9972 **A**: `communications noise. Presence of energy in preparations to Artifact connection with` → `communications noise. The presence of energy in preparation for the Artifact connection with`
+- 9976 **T**: `Herex in possession of a charged at Razwog's facility Artifact` → `Herex, in possession of the Artifact charged at Razwog's facility,`
+- 9976 **A**: `By the time existence of Royal Jelly Palace` → `By the time the existence of Royal Jelly Palace`
+- 9976 **A**: `Swarm in proximity of opening Core.` → `Swarm in the proximity of the opening Core.`
+- 9978 **A**: `as stated in the beginning of` → `as stated at the beginning of`
+- 9978 **A**: `it through **complete acknowledgement of Undercorp` → `it through **the complete acknowledgement of Undercorp`
+- 9978 **A**: `paramount to current state of Cradle**` → `paramount to the current state of Cradle**`
+- 9978 **A**: `responsible for existence of those depths` → `responsible for the existence of those depths`
+- 9984 **A**: `position within a timeline as following` → `position within the timeline as following`
+- 9984 **A**: `now in absence of Lord Vanaduke.` → `now in the absence of Lord Vanaduke.`
+- 9986 **A**: `we proposed involvement of Underworld as` → `we proposed the involvement of Underworld as`
+- 9986 **A**: `curse to such extent, linking it both` → `curse to such an extent, linking it both`
+- 9988 **T**: `with a few its portions` → `with a few of its portions`
+- 9988 **A**: `the evidence for his soul remnants` → `the evidence of his soul remnants`
+- 9990 **A**: `Based on earlier analysis of black` → `Based on the earlier analysis of black`
+- 9990 **A**: `idea of dread seals of purple color to be` → `idea of the dread seals of a purple color to be`
+- 9990 **A**: `Underworld, while Avenger's alchemy tree and` → `Underworld, while the Avenger's alchemy tree and`
+- 9990 **A**: `armor was prime argument for Underworld's` → `armor was a prime argument for Underworld's`
+- 9990 **A**: `departure and reignition of fires through` → `departure and the reignition of fires through`
+- 9990 **A**: `Steel with a purpose of securing` → `Steel with the purpose of securing`
+- 9992 **G**: `logical leaps resolve most of causal conflicts` → `logical leaps resolve most of the causal conflicts`
+- 9994 **A**: `to justify existence of Shadow Lairs` → `to justify the existence of Shadow Lairs`
+- 10000 **T**: `annihilation of Tortomega civilization fall` → `the fall of Tortomega civilization (doubled "annihilation ... fall")`
+- 10000 **A**: `Undercorp reenacting events of annihilation of` → `Undercorp reenacting the events of annihilation of`
+- 10000 **A**: `paired with potential of Spiral Order discovering staging area of corrupted` → `paired with the potential of Spiral Order discovering the staging area of corrupted`
+- 10006 **A**: `Through discussion of the specifics of Frost Cubes and Ice Queen` → `Through the discussion of the specifics of the Frost Cubes and Ice Queen`
+- 10006 **A**: `proposal of Shadow Royal Jelly Palace` → `proposal of the Shadow Royal Jelly Palace`
+- 10006 **T**: `so Ice Queen's arrival to the Royal Jelly` → `so Ice Queen's arrival at the Royal Jelly`
+- 10008 **A**: `regulation, and existence of **Ice Queen` → `regulation, and the existence of **Ice Queen`
+- 10008 **A**: `technology within present conflict _as it` → `technology within the present conflict _as it`
+- 10014 **A**: `associated with application of fire across` → `associated with the application of fire across`
+- 10014 **A**: `` Arsenal during Isoran operation `Crimson Hammer.` `` → `` Arsenal during the Isoran operation `Crimson Hammer.` ``
+- 10016 **G**: `led to suggestion that` → `led to the suggestion that`
+- 10016 **T**: `and abide to Iron Law` → `and abide by Iron Law`
+- 10016 **A**: `while in possession of Ironclaw Gremlin clan, was` → `while in the possession of the Ironclaw Gremlin clan, was`
+- 10018 **T**: `the event regarding Roarmulus Twins' destruction were happening` → `the events regarding Roarmulus Twins' destruction were happening`
+- 10018 **A**: `place after_ [Built to Destroy! mission],` → `place after_ the [Built to Destroy! mission],`
+- 10020 **G**: `as latter's engineer` → `as the latter's engineer`
+- 10020 **A**: `justification of Red Roarmulus Twins existence` → `justification of the Red Roarmulus Twins existence`
+- 10022 **A**: `Universe], referred in the context of` → `Universe], referred to in the context of`
+- 10022 **A**: `and, particularly, [ability to contain hazardous` → `and, particularly, the [ability to contain hazardous`
+- 10022 **A**: `built in proximity of the Firestorm` → `built in the proximity of the Firestorm`
+- 10024 **A**: `restricted to Dry Docks, as we` → `restricted to the Dry Docks, as we`
+- 10026 **T**: `had began after Isorans crash-landed` → `had begun after Isorans crash-landed`
+- 10026 **T**: `as disruptive to Tinkinzar's plan as much as presence` → `as disruptive to Tinkinzar's plan as the presence`
+- 10026 **A**: `there is presence of Isorans as` → `there is the presence of Isorans as`
+- 10026 **A**: `decision of destruction of Haven, as` → `decision of the destruction of Haven, as`
+- 10028 **T**: `as for prior described Shadow Lairs' regions` → `as for previously described Shadow Lairs' regions`
+- 10028 **A**: `nature to properties of Underworld in` → `nature to the properties of Underworld in`
+- 10028 **A**: `potentially even with assistance of Underworld directly,` → `potentially even with the assistance of Underworld directly,`
+- 10028 **A**: `We consider involvement of Underworld here` → `We consider the involvement of Underworld here`
+- 10030 **A**: `for such design choice from the` → `for such a design choice from the`
+- 10030 **A**: `Gremlins and approval or initiation from` → `Gremlins and the approval or initiation from`
+- 10032 **A**: `entering in proximity of Firestorm Citadel` → `entering in the proximity of Firestorm Citadel`
+- 10032 **A**: `integration into suppression arsenal of Gremlins.` → `integration into the suppression arsenal of Gremlins.`
+- 10034 **A**: `of replicating state of Firestorm Citadel` → `of replicating the state of Firestorm Citadel`
+- 10036 **T**: `with its the battlepods` → `with its battlepods`
+- 10036 **A**: `affiliations with fire status effect and greater Crimson Order.` → `affiliations with the fire status effect and the greater Crimson Order.`
+- 10038 **T**: `Given that Herex works as a rogue member separate from the Order, ad at that point` → `separate from the Order, and at that point`
+- 10038 **A**: `seen as further escalation of the` → `seen as a further escalation of the`
+- 10038 **A**: `conflict, wherein creation of another wonder-weapon` → `conflict, wherein the creation of another wonder-weapon`
+- 10038 **A**: `idea of Iron Law as one of perpetual status quo of` → `idea of Iron Law as one of the perpetual status quo of`
+- 10038 **A**: `directly as most prominent, living figure` → `directly as the most prominent, living figure`
+- 10044 **A**: `explanations for Shadow Lairs existence and justification within a single` → `explanations for the Shadow Lairs existence and the justification within a single`
+- 10046 **T**: `now we will use make a proper introduction` → `now we will make a proper introduction`
+- 10046 **A**: `peculiarities of Passage's design, but now` → `peculiarities of the Passage's design, but now`
+- 10046 **A**: `point of megastructure's architecture.` → `point of the megastructure's architecture.`
+- 10050 **T**: `one we are observe as less conflicting` → `one we observe as less conflicting`
+- 10052 **T**: `capable of influencing the surrounding it areas` → `capable of influencing the areas surrounding it`
+- 10052 **A**: `areas through manifestation of Whitespace.` → `areas through the manifestation of Whitespace.`
+- 10054 **T**: `the only proved so far instance` → `the only instance proven so far`
+- 10054 **?**: `[A Descend into Darkness]` → `[A Descent into Darkness] (check the official title first)`
+- 10054 **A**: `so that entrance to the Core was` → `so that the entrance to the Core was`
+- 10054 **A**: `would contradict presence of Whitespace blocks,` → `would contradict the presence of Whitespace blocks,`
+- 10056 **T**: `of being set in different point in time` → `of being set at a different point in time`
+- 10056 **A**: `the same logic as one we applied to` → `the same logic as the one we applied to`
+- 10056 **A**: `due to sealed state of the Core in that moment in` → `due to the sealed state of the Core at that moment in`
+- 10058 **T**: `seem to imply that **Swarm can ascent above` → `seems to imply that the **Swarm can ascend above`
+- 10060 **G**: `then knight had to uncover` → `then the knight had to uncover`
+- 10060 **T**: `knight being unaware of the Swarms` → `the knight being unaware of the Swarm`
+- 10060 **A**: `happen, given presence of Vaelyn's on-site` → `happen, given the presence of Vaelyn's on-site`
+- 10062 **T**: `forbid further descend into the lairs` → `forbid further descent into the lairs`
+- 10082 **T**: `acknowledgement on the result of expeditions into th Shadow Lairs` → `acknowledgement of the results of expeditions into the Shadow Lairs`
+- 10082 **T**: `after the fist canon encounter` → `after the first canon encounter`
+- 10082 **A**: `Shadow Lairs. Events of [It Came` → `Shadow Lairs. The events of [It Came`
+- 10090 **G**: `First scenario suggests` → `The first scenario suggests`
+- 10096 **A**: `the contrary, depiction of its symbol` → `the contrary, the depiction of its symbol`
+- 10098 **A**: `suggested by binary state of the` → `suggested by the binary state of the`
+- 10102 **G**: `with elevator possessing a mechanical lock` → `with the elevator possessing a mechanical lock`
+- 10102 **A**: `Lastly, entrances to Shadow Lairs` → `Lastly, the entrances to Shadow Lairs`
+- 10104 **G**: `composed of large variety of depths` → `composed of a large variety of depths`
+- 10104 **T**: `Other depth apart from the Passage only possess` → `Other depths apart from the Passage only possess`
+- 10107 **?**: `Royal Jelly Palace one in the tunnels` → `Royal Jelly Palace, once in the tunnels,`
+- 10107 **A**: `is covered with blizzard, reminiscent of darkness of Owlite Academy.` → `is covered by a blizzard, reminiscent of the darkness of Owlite Academy.`
+- 10109 **A**: `remained there. Events of Shadowplay may` → `remained there. The events of Shadowplay may`
+- 10111 **T**: `cubes appear only within the Swarm avatar, we have may assume` → `we may assume`
+- 10111 **A**: `doors] _have dark purple eye of` → `doors] _have a dark purple eye of`
+- 10111 **A**: `gates have a distinct purple wireframe cubes,` → `gates have distinct purple wireframe cubes,`
+- 10111 **A**: `compared to _white and gold color of` → `compared to _the white and gold color of`
+- 10111 **A**: `of Swarm's influence onto Whitespace. On the` → `of Swarm's influence on Whitespace. On the`
+- 10111 **A**: `other hand, movement of those cubes` → `other hand, the movement of those cubes`
+- 10111 **A**: `the case of Core Terminal monitors, as` → `the case of the Core Terminal monitors, as`
+- 10113 **A**: `marked with Shadow Lairs icon, are` → `marked with the Shadow Lairs icon, are`
+- 10115 **?**: `not only a depth of Shadow Lairs proper as a source` → `the only depth of Shadow Lairs proper as a source`
+- 10115 **A**: `Among currently established location, each` → `Among the currently established location, each`
+- 10115 **A**: `outside of an area of Swarm's presence` → `outside of the area of Swarm's presence`
+- 10117 **G**: `all of depths other than Unknown Passage depths` → `all of the depths other than Unknown Passage depths`
+- 10117 **A**: `concept of volatile mobility of regions` → `concept of the volatile mobility of regions`
+- 10117 **A**: `and with involvement of Underworld actor.` → `and with the involvement of Underworld actor.`
+- 10119 **T**: `As those location are accessed` → `As those locations are accessed`
+- 10119 **A**: `hint at Swarm's presence, prime case being cooling chamber of [Into` → `hint at Swarm's presence, the prime case being the cooling chamber of [Into`
+- 10119 **A**: `are under control of the Swarm,` → `are under the control of the Swarm,`
+- 10119 **A**: `due to color of Unknown Passage's` → `due to the color of Unknown Passage's`
+- 10121 **T**: `appearing an It Came From Below as a reroute` → `appearing in It Came From Below as a reroute`
+- 10121 **A**: `by Swarm's ability to change gate's layout as a form of influence onto technology. **Unknown Passage` → `by Swarm's ability to change the gate's layout as a form of influence on technology. **Unknown Passage`
+- 10121 **A**: `origin point of Swarm's ascent into surrounding depths**.` → `origin point of Swarm's ascent into the surrounding depths**.`
+
+## Chapter IX-S (lines 10127–11801)
+
+- 10131 **A**: `majority of Gremlin civilization we will` → `majority of the Gremlin civilization we will`
+- 10137 **T**: `identified contents of only by the time` → `identified as such only by the time (garbled: "contents of")`
+- 10137 **A**: `First direct presence of` → `The first direct presence of`
+- 10137 **A**: `far as A New Threat dialogue` → `far as the A New Threat dialogue`
+- 10139 **T**: `while mark appearances of` → `while marking appearances of`
+- 10139 **A**: `Swarm across rank missions' progression.` → `Swarm across the rank missions' progression.`
+- 10141 **T**: `This act is by itself goes against` → `This act by itself goes against`
+- 10141 **A**: `Before arrival of Isorans [the` → `Before the arrival of Isorans [the`
+- 10141 **A**: `goes against approval of Crimson Order` → `goes against the approval of Crimson Order`
+- 10143 **A**: `constructed, as means of its construction` → `constructed, as a means of its construction`
+- 10151 **G**: `Laboratory is invaded by Herex` → `the Laboratory is invaded by Herex`
+- 10151 **T**: `Activated console requires and Artifact to be introduced in order to temporary open the Core` → `An activated console requires an Artifact to be introduced in order to temporarily open the Core`
+- 10151 **T**: `the Swarm retrieves back to into the Shadow Lairs` → `the Swarm retreats back into the Shadow Lairs`
+- 10151 **A**: `by traversing Clockwork Tunnels below Haven,` → `by traversing the Clockwork Tunnels below Haven,`
+- 10151 **A**: `was of console's activation. Activated console` → `was of the console's activation. Activated console`
+- 10153 **?**: `marking him as the traitor` → `marking him as a traitor`
+- 10153 **A**: `now, given contents of the transmission` → `now, given the contents of the transmission`
+- 10153 **A**: `the bottom of Ironclaw Munitions Factory it` → `the bottom of the Ironclaw Munitions Factory it`
+- 10153 **A**: `preoccupied with activation of the console` → `preoccupied with the activation of the console`
+- 10165 **T**: `as now considered a traitor` → `is now considered a traitor`
+- 10165 **T**: `It is also there an "inner fold"` → `It is also there that an "inner fold"`
+- 10167 **T**: `a series of intermediate missions is proceeded` → `a series of intermediate missions proceeds`
+- 10167 **A**: `of constructs onto Herex's hideout in proximity of Cooling Chambers.` → `of constructs on Herex's hideout in the proximity of Cooling Chambers.`
+- 10169 **?**: `Given Herex's status as defective` → `Given Herex's status as a defector`
+- 10169 **T**: `Then Spiral Order discover discovers presence` → `Then Spiral Order discovers the presence`
+- 10169 **T**: `corpses, suggesting a fight to take place. Given presence of the recon` → `corpses, suggesting that a fight took place. Given the presence of the recon`
+- 10171 **T**: `It is there presence of the Swarm` → `It is there that the presence of the Swarm`
+- 10171 **T**: `as ths event happen later in the timeline, we inclined to consider` → `as this event happens later in the timeline, we are inclined to consider`
+- 10175 **T**: `given Alpha Squads recordings of the descend had to last` → `given Alpha Squad's recordings, the descent had to last`
+- 10175 **A**: `passed since knight's expedition into Firestorm` → `passed since the knight's expedition into Firestorm`
+- 10175 **A**: `those missions, knight is required to reach Core Terminal` → `those missions, the knight is required to reach Core Terminal`
+- 10175 **A**: `now with presence of Vaelyn and` → `now with the presence of Vaelyn and`
+- 10177 **A**: `Crimson Chaos. Events of Spark and` → `Crimson Chaos. The events of Spark and`
+- 10179 **A**: `hard work in a goal of reaching` → `hard work with the goal of reaching`
+- 10181 **A**: `there are events of It Came` → `there are the events of It Came`
+- 10183 **T**: `a more throughout exploration` → `a more thorough exploration`
+- 10183 **T**: `we have place them after` → `we have placed them after`
+- 10183 **A**: `due to existence of Shadow Lairs` → `due to the existence of Shadow Lairs`
+- 10183 **A**: `Dreams and Nightmares and general underlying tone of` → `Dreams and Nightmares and the general underlying tone of`
+- 10183 **A**: `them after opening of the Core.` → `them after the opening of the Core.`
+- 10187 **T**: `With this we are left with. We are left with the question` → `stray sentence "With this we are left with."`
+- 10189 **A**: `the timeline knight had to traverse` → `the timeline that the knight had to traverse`
+- 10195 **?**: `We will begin from the` → `We will begin with the`
+- 10195 **T**: `at the face value` → `at face value`
+- 10197 **Q**: `its not a structure built` → `it's not a structure built`
+- 10200 **Q**: `I will make you its first victims` → `its first victims (check source)`
+- 10202 **T**: `we add a following quote` → `we add the following quote`
+- 10202 **T**: `Parma' Scout` → `Parma's Scout`
+- 10206 **T**: `at which Cradle had remain` → `at which Cradle had remained`
+- 10206 **A**: `time before arrival of Isorans.` → `time before the arrival of Isorans.`
+- 10208 **T**: `the Swarm had reach outside` → `the Swarm had to reach outside`
+- 10208 **A**: `Core, and power source is located` → `Core, and the power source is located`
+- 10210 **A**: `assumption of power source being outside` → `assumption of the power source being outside`
+- 10210 **A**: `location of most presence of the` → `location of the most presence of the`
+- 10210 **A**: `be in proximity of the breach.` → `be in the proximity of the breach.`
+- 10210 **A**: `the Sanctuary in the end of` → `the Sanctuary at the end of`
+- 10218 **A**: `and on depiction of an opened` → `and on the depiction of an opened`
+- 10220 **T**: `as long as Dream and Nightmares takes the knight` → `... Dreams and Nightmares ...`
+- 10220 **A**: `find such design apart from the` → `find such a design apart from the`
+- 10222 **T**: `this seems soo complex of a structure` → `this seems too complex of a structure`
+- 10224 **T**: `suggest it possessing a limited capacity` → `suggests it possessing a limited capacity`
+- 10224 **T**: `the those beings existing` → `those beings existing`
+- 10238 **T**: `and throughout rank mission -- in Dreams` → `and throughout the rank missions -- in Dreams`
+- 10240 **T**: `does not allow for such change of pace` → `do not allow for such change of pace`
+- 10240 **A**: `unconventional, as knight's pacing in relation` → `unconventional, as the knight's pacing in relation`
+- 10240 **A**: `it, given urgent context, does not` → `it, given the urgent context, does not`
+- 10242 **A**: `only during opened state of the` → `only during the opened state of the`
+- 10252 **T**: `as related of dreams` → `as related to dreams`
+- 10258 **A**: `energy accompanying consoles' activation. But, they` → `energy accompanying the consoles' activation. But, they`
+- 10258 **A**: `surges by activation of consoles during` → `surges by the activation of consoles during`
+- 10260 **A**: `Sanctuary skydome can potentially` → `The Sanctuary skydome can potentially`
+- 10262 **T**: `and by extensions, Shadow Lairs` → `and by extension, Shadow Lairs`
+- 10262 **T**: `the seemingly clear-cut case being presented with` → `the seemingly clear-cut case being presented`
+- 10264 **A**: `Whitespace design is nowhere present` → `The Whitespace design is nowhere present`
+- 10270 **A**: `overridden by icon of the Sanctuary` → `overridden by the icon of the Sanctuary`
+- 10272 **T**: `resolve much inconsistencies` → `resolve many inconsistencies`
+- 10274 **A**: `At a current point Swarm's location` → `At the current point Swarm's location`
+- 10276 **T**: `feeding of its energy externally` → `feeding off its energy externally`
+- 10278 **T**: `potential for Shadow Lair being in the Core` → `potential for Shadow Lairs being in the Core`
+- 10280 **T**: `_this interpretation seems appears us to complex_` → `_this interpretation appears to us too complex_`
+- 10280 **A**: `made between presence of energy across` → `made between the presence of energy across`
+- 10284 **A**: `Dream and act of mirroring in` → `Dream and the act of mirroring in`
+- 10284 **A**: `related to themes of Whitespace is` → `related to the themes of Whitespace is`
+- 10284 **A**: `due to lack of any other` → `due to the lack of any other`
+- 10289 **T**: `Dreams and Nightmare, Refuge` → `Dreams and Nightmares, Refuge`
+- 10291 **T**: `framed as an external to the Core action` → `framed as an action external to the Core`
+- 10293 **A**: `feeding on energy within the Core,` → `feeding on the energy within the Core,`
+- 10295 **A**: `seen in lesser amount, yet [growing` → `seen in a lesser amount, yet [growing`
+- 10295 **A**: `least by fact of currently absent` → `least by the fact of currently absent`
+- 10297 **A**: `are of divine theme.` → `are of the divine theme.`
+- 10315 **T**: `and _feeling Void's hunger_` → `and _felt the Void's hunger_`
+- 10323 **T**: `being temporary invulnerable` → `being temporarily invulnerable`
+- 10325 **T**: `There're mentions of a Dream` → `There are mentions of a Dream`
+- 10336 **A**: `to recall events of it dreaming.` → `to recall the events of it dreaming.`
+- 10338 **T**: `by the time it awakened by and act Swarm breaching` → `by the time it awakened by an act of the Swarm breaching`
+- 10338 **T**: `Dreams and Nightmare, Refuge` → `Dreams and Nightmares, Refuge`
+- 10342 **T**: `there are no evidence` → `there is no evidence`
+- 10342 **A**: `fortified against influence of the Swarm` → `fortified against the influence of the Swarm`
+- 10361 **T**: `Those statement make seem like the term` → `Those statements make it seem like the term`
+- 10363 **A**: `Sanctuary or at the volume of Whitespace` → `Sanctuary or in the volume of Whitespace`
+- 10371 **T**: `The spacial, abnormal state` → `The spatial, abnormal state`
+- 10371 **A**: `terms of material realm was previously` → `terms of the material realm was previously`
+- 10371 **A**: `know of ghost block's meaning apart` → `know of the ghost block's meaning apart`
+- 10373 **T**: `how Sleeper could grow weaker` → `how could Sleeper grow weaker`
+- 10373 **?**: `within an infinite space of white space` → `within an infinite space of Whitespace`
+- 10373 **G**: `Whitespace would be only volume` → `Whitespace would be the only volume`
+- 10375 **A**: `idea of infinite volume of Whitespace` → `idea of the infinite volume of Whitespace`
+- 10377 **T**: `literally, we are encountered with several issues:` → `literally, we encounter several issues:`
+- 10380 **T**: `the Whitespace of volume of the Core` → `the Whitespace volume of the Core`
+- 10387 **G**: `option of skydome and Whitespace` → `the option of skydome and Whitespace`
+- 10387 **A**: `opportunity for a World to be` → `opportunity for the World to be`
+- 10402 **A**: `current scenarios knight escapes into the` → `current scenarios the knight escapes into the`
+- 10406 **T**: `Parma mentions of exit` → `Parma mentions an exit`
+- 10406 **A**: `danger, as evident by higher Swarm presence, as` → `danger, as evident from the higher Swarm presence, as`
+- 10421 **A**: `2. Dream is the Core` → `2. The Dream is the Core`
+- 10421 **A**: `and accessing infinite energy of Whitespace,` → `and accessing the infinite energy of Whitespace,`
+- 10423 **T**: `are referred separately` → `are referred to separately`
+- 10423 **A**: `slept through construction of Clockworks. Namely` → `slept through the construction of Clockworks. Namely`
+- 10425 **?**: `Where Vaelyn was right and` → `Whether Vaelyn was right or (check meaning)`
+- 10425 **T**: `[Echo Stone: Ironclaw Munitions Factory](https://wiki.spiralknights.com/Echo_Stone:_Ironclaw_Munitions_Factory) tell` → `Echo Stone ... tells`
+- 10425 **T**: `the Sleeper was imprisoned at by Architect` → `the Sleeper was imprisoned at by the Architect (stray "at")`
+- 10425 **A**: `prison in a sense that the` → `prison in the sense that the`
+- 10432 **T**: `originally build with the Cradle` → `originally built with the Cradle`
+- 10432 **A**: `is of material realm. It would` → `is of the material realm. It would`
+- 10432 **A**: `part of protection originally build with` → `part of the protection originally build with`
+- 10438 **T**: `This idea ties to a the fact that` → `This idea ties to the fact that`
+- 10440 **A**: `would mean presence of mirrors in` → `would mean the presence of mirrors in`
+- 10440 **A**: `confinement. Such confinement being only the` → `confinement. Such a confinement being only the`
+- 10442 **T**: `Or, if Dream's space being Cradle` → `Or, if the Dream's space is Cradle`
+- 10442 **A**: `Whitespace and a concept of unlimited power source to` → `Whitespace and the concept of an unlimited power source to`
+- 10447 **T**: `those statements allow to suggest that the` → `those statements allow us to suggest that the`
+- 10451 **A**: `proven by presence of consoles. Whether` → `proven by the presence of consoles. Whether`
+- 10453 **T**: `accessing Core internal space` → `accessing the Core's internal space`
+- 10453 **?**: `was the more occupied by the Swarm` → `was the more occupied (check meaning)`
+- 10453 **A**: `sense, from infinity of Whitespace, which,` → `sense, from the infinity of Whitespace, which,`
+- 10453 **A**: `by Whitespace blocks at Sanctuary elevator from the` → `by Whitespace blocks at the Sanctuary elevator from the`
+- 10455 **T**: `it was already sleeping yet before` → `it was already sleeping before (stray "yet")`
+- 10457 **T**: `This is the only our proposal` → `This is our only proposal`
+- 10461 **A**: `several dimensions material realm is known` → `several dimensions the material realm is known`
+- 10467 **T**: `Gremlins had an assistance in building` → `Gremlins had assistance in building`
+- 10467 **T**: `based of its transition` → `based on its transition`
+- 10469 **A**: `it being the metaphor for creation:` → `it being a metaphor for creation:`
+- 10477 **A**: `is struck. Betrayal of the Pact` → `is struck. The betrayal of the Pact`
+- 10479 **G**: `transformation of creation of Cradle` → `transformation of the creation of Cradle`
+- 10481 **T**: `it also being form Gremlins' perspective` → `it also being from Gremlins' perspective`
+- 10483 **A**: `By that, maintenance of the Pact,` → `By that, the maintenance of the Pact,`
+- 10483 **A**: `and of broken Pact from the` → `and of the broken Pact from the`
+- 10483 **A**: `by all parties -- that opened Core and the` → `by all parties -- that the opened Core and the`
+- 10483 **A**: `present in proximity of each other.` → `present in the proximity of each other.`
+- 10487 **T**: `In both instances Crimson Oder` → `In both instances Crimson Order`
+- 10487 **T**: `explanation, which allows to resolve those conflicts,` → `explanation, which allows us to resolve those conflicts,`
+- 10487 **A**: `prior to Skylark crash-landing.` → `prior to the Skylark crash-landing.`
+- 10499 **T**: `one of larger issues` → `one of the larger issues`
+- 10499 **A**: `an imperative to Swarm's nature which` → `an imperative of the Swarm's nature which`
+- 10503 **A**: ``Then, given context of `WORLDS WERE`` → ``Then, given the context of `WORLDS WERE``
+- 10503 **A**: `one of Apocrean realm with the` → `one of the Apocrean realm with the`
+- 10505 **A**: `as one of iron prison is linked` → `as one of an iron prison is linked`
+- 10505 **A**: `sealed, as evident by Crimson Order hiding` → `sealed, as evident from Crimson Order hiding`
+- 10507 **T**: `which went though a process` → `which went through a process`
+- 10507 **A**: `Swarm in proximity of an act` → `Swarm in the proximity of an act`
+- 10509 **T**: `it seem to contain` → `it seems to contain`
+- 10509 **A**: `ancestry between nature of Whitespace and` → `ancestry between the nature of Whitespace and`
+- 10511 **T**: `The scenario of the Core had to be sealed` → `The scenario of the Core having to be sealed`
+- 10511 **T**: `which suggest a concept` → `which suggests a concept`
+- 10511 **T**: `which, while allowing to contain the Swarm` → `which, while allowing us to contain the Swarm`
+- 10515 **A**: `itself on energy of the Whitespace.` → `itself on the energy of the Whitespace.`
+- 10518 **T**: `rule out one of those interpretations we manage to identify` → `rule out one of those interpretations if we manage to identify`
+- 10524 **A**: `symbolism behind definition of energy.` → `symbolism behind the definition of energy.`
+- 10546 **T**: `through specific of the tunnels` → `through the specifics of the tunnels`
+- 10546 **T**: `across different period of time` → `across different periods of time`
+- 10546 **A**: `and, specifically, Nameless realm, as one` → `and, specifically, the Nameless realm, as one`
+- 10546 **A**: `matter. Such interpretation would **bridge the` → `matter. Such an interpretation would **bridge the`
+- 10548 **A**: `of Cradle first matter is found` → `of Cradle the first matter is found`
+- 10551 **T**: `Owlites studies magic` → `Owlites studied magic`
+- 10552 **T**: `Gremlins understood fist matter` → `Gremlins understood first matter`
+- 10552 **T**: `a being of a similar to appearance of whitespace entity as the Swarm` → `a being of an appearance similar to Whitespace, the Swarm`
+- 10554 **T**: `Among existing civilization only` → `Among existing civilizations only`
+- 10556 **A**: `chaos_ as first matter can be` → `chaos_ as the first matter can be`
+- 10560 **Q**: `on the cosmological plane-to chaos` → `plane to chaos`
+- 10562 **T**: `throughout knight's descend` → `throughout the knight's descent`
+- 10562 **A**: `everything across material realm, is shown` → `everything across the material realm, is shown`
+- 10562 **A**: `potentially, by blue glow of [silkwings'` → `potentially, by the blue glow of [silkwings'`
+- 10562 **A**: `surrounds_, as evident by the Core's influence` → `surrounds_, as evident from the Core's influence`
+- 10570 **T**: `Shadow Lairs' traversion` → `Shadow Lairs' traversal`
+- 10572 **T**: `The notion of a descend into` → `The notion of a descent into`
+- 10572 **A**: `relating to alchemical Great Work. The` → `relating to the alchemical Great Work. The`
+- 10572 **A**: `Sanctuary, and acquisition of a rare` → `Sanctuary, and the acquisition of a rare`
+- 10572 **A**: `_process of creation of the Great` → `_process of the creation of the Great`
+- 10574 **A**: `world, of subjective to explain objective` → `world, of the subjective to explain objective`
+- 10576 **T**: `This theme we a referring to` → `This theme we are referring to`
+- 10576 **T**: `from the english translation` → `from the English translation`
+- 10576 **T**: `to in regards to each expedition` → `to in regard to each expedition`
+- 10598 **Q**: `called the, the quartering of the philosophy` → `called the quartering of the philosophy`
+- 10612 **?**: `we are to apply this concept on Shadow Lairs` → `we are to apply this concept to Shadow Lairs`
+- 10614 **T**: `led by their search of an energy source` → `led by their search for an energy source`
+- 10614 **A**: `it after heavenly kingdom and, potentially,` → `it after the heavenly kingdom and, potentially,`
+- 10618 **G**: `We propose an existence of` → `We propose the existence of`
+- 10618 **A**: `process of transformation of Prima Materia.` → `process of the transformation of Prima Materia.`
+- 10622 **A**: `- Acquisition of [Gremlonium] being` → `- The acquisition of [Gremlonium] being`
+- 10625 **A**: `model of Great Work, and utilize 3 steps, as evident by the suggested role` → `model of the Great Work, and utilize 3 steps, as evident from the suggested role`
+- 10627 **A**: `due to traversal of the Shadow` → `due to the traversal of the Shadow`
+- 10629 **A**: `pasts through supernatural fire of the` → `pasts through the supernatural fire of the`
+- 10631 **T**: `this framework we arrive to the idea of` → `this framework we arrive at the idea of`
+- 10637 **T**: `In additional, while potentially misleading, component` → `An additional, while potentially misleading, component`
+- 10637 **A**: `arrangement of Red King and White Queen who through` → `arrangement of the Red King and the White Queen who through`
+- 10637 **A**: `metaphor of union create the divine` → `metaphor of the union create the divine`
+- 10641 **A**: `therefore attaining color red.` → `therefore attaining the color red.`
+- 10642 **A**: `paradise above heavenly kingdom, Sleeper and` → `paradise above the heavenly kingdom, Sleeper and`
+- 10642 **A**: `Sleeper exists in Gremlin plot. Here, we` → `Sleeper exists in the Gremlin plot. Here, we`
+- 10644 **T**: `requiring to achieve` → `required to achieve`
+- 10646 **T**: `seems as more distinct example` → `seems a more distinct example`
+- 10646 **A**: `relation to heavenly kingdom, as them` → `relation to the heavenly kingdom, as them`
+- 10646 **A**: `such, with references to paradise, seems` → `such, with the references to paradise, seems`
+- 10646 **A**: `Valkyries of heavenly kingdom had to` → `Valkyries of the heavenly kingdom had to`
+- 10648 **A**: `Earlier distinction between Sleeper's` → `The earlier distinction between Sleeper's`
+- 10648 **A**: `castles of heavenly kingdom which had` → `castles of the heavenly kingdom which had`
+- 10648 **A**: `existed between material realm and the` → `existed between the material realm and the`
+- 10650 **A**: `Cradle with a Core remaining open` → `Cradle with the Core remaining open`
+- 10652 **A**: `more importantly, figure of a king` → `more importantly, the figure of a king`
+- 10652 **A**: `we replace benevolence of deity with abstraction of **Whitespace with` → `we replace the benevolence of the deity with the abstraction of **Whitespace with`
+- 10652 **A**: `paradise above heavenly kingdom**.` → `paradise above the heavenly kingdom**.`
+- 10662 **A**: `supposedly preceded creation of the Swarm.` → `supposedly preceded the creation of the Swarm.`
+- 10664 **A**: `this, identifying precise nature of the` → `this, identifying the precise nature of the`
+- 10664 **T**: `progress in regards to understanding the` → `progress in regard to understanding the`
+- 10664 **A**: `happened between complete erasure of Owlites and arrival of Gremlins.` → `happened between the complete erasure of Owlites and the arrival of Gremlins.`
+- 10666 **A**: `energy took place of first matter,` → `energy took the place of first matter,`
+- 10668 **T**: `Isorans can be seem as` → `Isorans can be seen as`
+- 10670 **A**: `inhabitants of material realm**. As other` → `inhabitants of the material realm**. As other`
+- 10672 **A**: `consuming everything material realm is capable` → `consuming everything the material realm is capable`
+- 10672 **A**: `far, given consistency of currently introduced` → `far, given the consistency of currently introduced`
+- 10672 **A**: `to carry properties of the void,` → `to carry the properties of the void,`
+- 10674 **T**: `explicitly state on the malevolence` → `explicitly state the malevolence`
+- 10674 **A**: `rather that existence of the void within material realm is not natural arrangement of matter. The` → `rather that the existence of the void within the material realm is not a natural arrangement of matter. The`
+- 10674 **A**: `resulting in a current nature of` → `resulting in the current nature of`
+- 10676 **T**: `We are not aware, whether` → `We are not aware whether`
+- 10676 **A**: `belongs to nature of the Void,` → `belongs to the nature of the Void,`
+- 10678 **T**: `between nature fo Whitespace as extension` → `between the nature of Whitespace as an extension`
+- 10678 **A**: `extension of Nameless realm, and the` → `extension of the Nameless realm, and the`
+- 10680 **A**: `blocks and environment of Whitespace within` → `blocks and the environment of Whitespace within`
+- 10683 **A**: `to acknowledge widespread presence of opened` → `to acknowledge the widespread presence of opened`
+- 10683 **A**: `discussed _without acknowledgement of the curse` → `discussed _without the acknowledgement of the curse`
+- 10685 **A**: ``encompasses curse into its properties, `A`` → ``encompasses curse in its properties, `A``
+- 10685 **A**: `Cloak]), and chaos of [Dark matter],` → `Cloak]), and the chaos of [Dark matter],`
+- 10687 **T**: `all power sources and energy mediums as origination from` → `all power sources and energy mediums as originating from`
+- 10695 **T**: `from anything of Underworld of Apocrean origin` → `from anything of Underworld or Apocrean origin`
+- 10695 **A**: `while the Swarm, as extension of the Void,` → `while the Swarm, as an extension of the Void,`
+- 10695 **A**: `motif with the Apocrea_, and _eye motif of Underworld_.` → `motif with Apocrea_, and an _eye motif of Underworld_.`
+- 10701 **A**: `shift in Gremlin and Sleeper relation.` → `shift in the Gremlin and Sleeper relation.`
+- 10703 **A**: `Notably, themes of hunger are` → `Notably, the themes of hunger are`
+- 10708 **G**: `Earlier [organic motif](#organic-motif-and-duality)` → `The earlier organic motif`
+- 10708 **G**: `and in other case Cradle` → `and in the other case Cradle`
+- 10708 **T**: `a direct metaphor on the entrance` → `a direct metaphor for the entrance`
+- 10708 **A**: `reaffirmed through utilization of the Swarm` → `reaffirmed through the utilization of the Swarm`
+- 10708 **A**: `name of second depth of [It` → `name of the second depth of [It`
+- 10708 **A**: `whose maw knight descends and reaches` → `whose maw the knight descends and reaches`
+- 10710 **G**: `This further connects Swarm with` → `This further connects the Swarm with`
+- 10710 **Q**: `` HOLD DEARLY THIS FIRE IN YOU, FOR DARKNESS WILL CONSUME ALL THE NIGHT IF ITS STARS BEGIN TO FADE` `` → `the sentence "HOLD DEARLY ... FADE" is printed twice (check source)`
+- 10710 **A**: ``framed as fire of stars, `YOU`` → ``framed as the fire of stars, `YOU``
+- 10712 **T**: `omit much of details` → `omit much of the details`
+- 10712 **T**: `details in regards to the main` → `details in regard to the main`
+- 10712 **A**: `is endangering Sleeper_.` → `is endangering the Sleeper_.`
+- 10714 **A**: `point, through association of Sleeper with` → `point, through the association of Sleeper with`
+- 10714 **A**: `by [identifying physical location of Sleeper's` → `by [identifying the physical location of Sleeper's`
+- 10716 **A**: `suspected for Apocrean realm and Underworld` → `suspected for the Apocrean realm and Underworld`
+- 10716 **A**: `due to most present danger of` → `due to the most present danger of`
+- 10718 **T**: `can seen as an opposite` → `can be seen as an opposite`
+- 10718 **A**: `source of organic motif which from` → `source of the organic motif which from`
+- 10718 **A**: `perspective of megastructure can seen as` → `perspective of the megastructure can seen as`
+- 10718 **A**: `opposite to rigid operation of Clockworks` → `opposite to the rigid operation of Clockworks`
+- 10720 **A**: `for such thematic transition had to` → `for such a thematic transition had to`
+- 10720 **A**: `cascade of following events to happen:` → `cascade of the following events to happen:`
+- 10727 **A**: `sourced from Apocrean realm or Underworld` → `sourced from the Apocrean realm or Underworld`
+- 10735 **G**: `given latter's transformation` → `given the latter's transformation`
+- 10735 **A**: `Underworld or Apocrean realm.` → `Underworld or the Apocrean realm.`
+- 10737 **A**: `cases of such darkness were deeply connected` → `cases of such a darkness were deeply connected`
+- 10737 **A**: `from which darkness originates.` → `from which the darkness originates.`
+- 10739 **A**: `they affect material realm_.` → `they affect the material realm_.`
+- 10741 **A**: `above [through power of soul-powered engines` → `above [through the power of soul-powered engines`
+- 10741 **A**: `allow such metaphysical shift to happen].` → `allow such a metaphysical shift to happen].`
+- 10749 **A**: `[analysis of Apocrean realm] and Apocrea` → `[analysis of the Apocrean realm] and Apocrea`
+- 10749 **A**: `idea of supernatural nature of [Apocrea's` → `idea of the supernatural nature of [Apocrea's`
+- 10749 **A**: `to [bring currently known cosmology into` → `to [bring the currently known cosmology into`
+- 10751 **A**: `is through capture of souls through` → `is through the capture of souls through`
+- 10751 **A**: `engines created in the same principle` → `engines created on the same principle`
+- 10751 **A**: `supposed method the engines achieve this` → `supposed method by which the engines achieve this`
+- 10751 **A**: `act of [creation of those devices` → `act of [the creation of those devices`
+- 10753 **T**: `as for its result of dreaming is` → `as the result of its dreaming is`
+- 10753 **A**: `we compared motif of dreams to` → `we compared the motif of dreams to`
+- 10753 **A**: `concluded that **slumber of deities results in creation of matter and` → `concluded that **the slumber of deities results in the creation of matter and`
+- 10755 **T**: `have resulted in a concepts` → `have resulted in concepts`
+- 10755 **A**: `there was analysis of Sleeper, whose` → `there was the analysis of Sleeper, whose`
+- 10755 **A**: `dream, and act of dreaming also` → `dream, and the act of dreaming also`
+- 10757 **A**: `Apocrean dreaming motif itself` → `The Apocrean dreaming motif itself`
+- 10761 **Q**: `` `Through my eyes you will see `` → `'Through my eyes (missing opening quote mark)`
+- 10763 **D**: `such being [Apocrean harvester]. This paradigm` → `such as the [Apocrean harvester]. This paradigm`
+- 10769 **A**: `events of Swarm opening the Void.` → `events of the Swarm opening the Void.`
+- 10775 **T**: `fits to this requirement` → `fits this requirement`
+- 10775 **T**: `concept further, we arrive to the nature of` → `concept further, we arrive at the nature of`
+- 10777 **A**: `seen _as direct act of creation` → `seen _as a direct act of creation`
+- 10777 **A**: `which, given abstract architecture of Whitespace,` → `which, given the abstract architecture of Whitespace,`
+- 10779 **T**: `it can be thought of` → `It can be thought of`
+- 10779 **G**: `There is also instance of` → `There is also the instance of`
+- 10779 **A**: `transitions from abstract shapes of Whitespace` → `transitions from the abstract shapes of Whitespace`
+- 10779 **A**: `matter of material realm -- across` → `matter of the material realm -- across`
+- 10779 **A**: `metal of regular Clockwork Tunnels.` → `metal of the regular Clockwork Tunnels.`
+- 10781 **T**: `nor grass which found at` → `nor grass which is found at`
+- 10781 **A**: `not observed creation of metal tunnels` → `not observed the creation of metal tunnels`
+- 10783 **T**: `could have already provided resourced necessary` → `could have already provided resources necessary`
+- 10783 **A**: `itself into matter of tunnels. Presence of Blast Furnaces` → `itself into the matter of the tunnels. The presence of Blast Furnaces`
+- 10783 **A**: `required, as contents of the Core` → `required, as the contents of the Core`
+- 10785 **T**: `a working theory as following` → `a working theory as follows`
+- 10785 **A**: `in reality matter of Whitespace and` → `in reality the matter of Whitespace and`
+- 10793 **A**: `As it is described as void, primordial black, and` → `As it is described as a void, primordial black, and`
+- 10795 **A**: ``vast emptiness,` **as Swarm's Void**.`` → ``vast emptiness,` **as the Swarm's Void**.``
+- 10798 **A**: `them in case of the Swarm.` → `them in the case of the Swarm.`
+- 10802 **G**: `As concept of godhood` → `As the concept of godhood`
+- 10802 **A**: `Whitespace and general definition of divinity` → `Whitespace and the general definition of divinity`
+- 10802 **A**: `[Riders], and [nature of Nameless realm], the beast` → `[Riders], and [the nature of the Nameless realm], the beast`
+- 10802 **A**: `only through organic motif.` → `only through the organic motif.`
+- 10804 **?**: `**of god and of beast** \_to be present` → `stray "\_"`
+- 10804 **A**: `study of beast's motifs which _evidently` → `study of the beast's motifs which _evidently`
+- 10808 **T**: `a dreamt into the existence device` → `a device dreamt into existence`
+- 10808 **A**: `which, **through symbolism of water and` → `which, **through the symbolism of water and`
+- 10810 **A**: `Creation_, of aforementioned complexity and ultimate` → `Creation_, of the aforementioned complexity and ultimate`
+- 10810 **A**: `realms, given specificity of obsidian weapons_?` → `realms, given the specificity of obsidian weapons_?`
+- 10812 **T**: `In regards to Whitespace and` → `In regard to Whitespace and`
+- 10812 **A**: ``relation to Apocrean realm proper, `Within`` → ``relation to the Apocrean realm proper, `Within``
+- 10812 **A**: `realm has similar design to Whitespace, as now` → `realm has a similar design as Whitespace, as now`
+- 10814 **T**: `It lead to a following concept` → `It leads to the following concept`
+- 10814 **A**: `further link matter of Whitespace to` → `further link the matter of Whitespace to`
+- 10820 **T**: `responsible a culprit` → `a culprit responsible`
+- 10820 **A**: `concept of megastructure and a narrative].` → `concept of the megastructure and a narrative].`
+- 10822 **?**: `are all events, connected` → `are all events connected`
+- 10822 **A**: `his betrayal, opening of the Void` → `his betrayal, the opening of the Void`
+- 10822 **A**: `Swarm, and concept of madness sourced` → `Swarm, and the concept of madness sourced`
+- 10824 **G**: `by the time king went mad` → `by the time the king went mad`
+- 10824 **A**: `Given position of the Architect` → `Given the position of the Architect`
+- 10824 **A**: `an architect from Sleeper_. An event had` → `an architect from the Sleeper_. An event had`
+- 10824 **A**: `commit to concept of [the king` → `commit to the concept of [the king`
+- 10826 **T**: `that Iron Law is, while being established in response to Swarm's danger, as a recent` → `that Iron Law, while established in response to the Swarm's danger, is a recent`
+- 10828 **A**: `With consideration of this idea, disappearance of the king` → `With consideration of this idea, the disappearance of the king`
+- 10830 **T**: `Tinkinzar in a similar positions` → `Tinkinzar in similar positions`
+- 10832 **A**: `organic motif from Swarm's designs and` → `organic motif in the Swarm's designs and`
+- 10834 **T**: `even as reincarnation as battle sprites` → `even as reincarnations as battle sprites`
+- 10834 **T**: `became more so complex` → `became even more complex`
+- 10834 **A**: `phenomenon from effects of the Core` → `phenomenon from the effects of the Core`
+- 10834 **A**: `act of past civilizations emerging in` → `act of the past civilizations emerging in`
+- 10836 **?**: `early to Isorans' arrival` → `early, before Isorans' arrival`
+- 10836 **A**: `coupled with imprint of Underworld, allowing` → `coupled with the imprint of Underworld, allowing`
+- 10836 **A**: `of Core's influence onto technology introduced to` → `of Core's influence on technology introduced to`
+- 10838 **A**: `name, had energy aura radiating from` → `name, had an energy aura radiating from`
+- 10838 **A**: `closer to material realm] for the` → `closer to the material realm] for the`
+- 10842 **A**: `tools_, in case of Owlites being` → `tools_, in the case of Owlites being`
+- 10844 **A**: `similar to earlier proposal of the` → `similar to the earlier proposal of the`
+- 10846 **T**: `that that nature of the Swarm` → `that the nature of the Swarm`
+- 10846 **T**: `because of their appearances are so similar` → `because their appearances are so similar`
+- 10846 **A**: `In case of Gremlins and` → `In the case of Gremlins and`
+- 10846 **A**: `entity of same appearance as Whitespace,` → `entity of the same appearance as Whitespace,`
+- 10846 **A**: `similarity to environment of the Core.` → `similarity to the environment of the Core.`
+- 10848 **A**: `to observe state of Kat Tribe` → `to observe the state of Kat Tribe`
+- 10850 **A**: `Underworld to material realm for a` → `Underworld to the material realm for a`
+- 10850 **A**: `civilization of heavenly kingdom, could this` → `civilization of the heavenly kingdom, could this`
+- 10850 **A**: `much as heavenly kingdom was between material realm and paradise,` → `much as the heavenly kingdom was between the material realm and paradise,`
+- 10850 **A**: `darkness of Owlite Academy be on the same distance` → `darkness of Owlite Academy be at the same distance`
+- 10852 **A**: `an intervention with Whitespace would lead` → `an intervention of Whitespace would lead`
+- 10858 **T**: `quotes in regards to Swarm's power` → `quotes in regard to Swarm's power`
+- 10864 **A**: `name itself serves great importance. The` → `name itself is of great importance. The`
+- 10866 **T**: `by other mean of introducing` → `by other means of introducing`
+- 10870 **G**: `Cradle, _while act of dreaming` → `Cradle, _while the act of dreaming`
+- 10870 **T**: `should be looked at upon through` → `should be looked at through`
+- 10872 **?**: `As we have Swarm's themes, and operate` → `As we have the Swarm's themes, and operate`
+- 10872 **G**: `remains currently unexplored aspect of its nature` → `remains a currently unexplored aspect of its nature`
+- 10872 **A**: `which given further framing seem to` → `which given the further framing seem to`
+- 10874 **G**: `we will start from most direct definition` → `we will start from the most direct definition`
+- 10874 **A**: `will approach physicality and, eventually, nature` → `will approach the physicality and, eventually, nature`
+- 10882 **G**: `There is, of course, kingdom of Almire` → `There is, of course, the kingdom of Almire`
+- 10882 **T**: `We identified those 2 kingdom as` → `We identified those 2 kingdoms as`
+- 10882 **A**: `is also heavenly kingdom of Valkyries,` → `is also the heavenly kingdom of Valkyries,`
+- 10884 **A**: `kingdom through title of Gremlin king.` → `kingdom through the title of the Gremlin king.`
+- 10888 **G**: `is presence of the Swarm at Citadel's throne room` → `is the presence of the Swarm in the Citadel's throne room`
+- 10888 **A**: `Citadel, seems as an intentional design` → `Citadel, seems like an intentional design`
+- 10888 **A**: `same pattern of Shadow Ironclaw Munitions` → `same pattern as the Shadow Ironclaw Munitions`
+- 10888 **A**: `related to Echo Stone, which had` → `related to the Echo Stone, which had`
+- 10890 **T**: `souls being consumes` → `souls being consumed`
+- 10890 **A**: `Almire and heavenly kingdom respectively.` → `Almire and the heavenly kingdom respectively.`
+- 10892 **T**: `the state they are found -- the Legion` → `the state they are found in -- the Legion`
+- 10892 **T**: `the Citadel start to crumble` → `the Citadel starts to crumble`
+- 10892 **A**: `souls of king's people is, likely,` → `souls of the king's people is, likely,`
+- 10892 **A**: `Almire of undead, including cursed carnavons.` → `Almire of the undead, including cursed carnavons.`
+- 10892 **A**: ``due to lack of `an eternal`` → ``due to the lack of `an eternal``
+- 10894 **A**: `zombies, suggests [power of the void` → `zombies, suggests [the power of the void`
+- 10896 **T**: `corporeal form adn soul` → `corporeal form and soul`
+- 10898 **T**: `appears as much valid as` → `appears as valid as`
+- 10900 **T**: `downfall derived of their discovered technology` → `downfall derived from their discovered technology`
+- 10900 **A**: `afflicting them. Presence of the Swarm` → `afflicting them. The presence of the Swarm`
+- 10900 **A**: `which _encompasses influence of Underworld, which` → `which _encompasses the influence of Underworld, which`
+- 10906 **A**: `interpreted as removal of any elements` → `interpreted as the removal of any elements`
+- 10906 **A**: `due to structure of Clockworks, despite` → `due to the structure of Clockworks, despite`
+- 10908 **G**: `positions the Swarm as extension of Underworld` → `positions the Swarm as an extension of Underworld`
+- 10908 **A**: `identified as nature of Whitespace. Yet` → `identified as the nature of Whitespace. Yet`
+- 10916 **T**: `between life and undeath to thinning` → `between life and undeath to thin`
+- 10916 **A**: `Presence of souls was` → `The presence of souls was`
+- 10916 **A**: `in through direct influence of heavenly kingdom securing the` → `in through the direct influence of the heavenly kingdom securing the`
+- 10916 **A**: `paradise within material realm, assumed to` → `paradise within the material realm, assumed to`
+- 10920 **T**: `as well as, potentially ecosystem of Cradle` → `as well as, potentially, the ecosystem of Cradle`
+- 10920 **A**: `due to existence in the Abyss` → `due to the existence in the Abyss`
+- 10920 **A**: `related to nature of the Void**` → `related to the nature of the Void**`
+- 10920 **A**: `hints at void's compatibility and ability` → `hints at the void's compatibility and ability`
+- 10922 **T**: `This, ones again, brings` → `This, once again, brings`
+- 10922 **A**: `itself through act of consumption, which` → `itself through the act of consumption, which`
+- 10922 **A**: `Swarm in proximity of each other,` → `Swarm in the proximity of each other,`
+- 10928 **T**: `are defined identical` → `are defined as identical`
+- 10930 **?**: `perception of presence existence before` → `perception of present existence before`
+- 10938 **G**: `Moral concept of good and evil usually does not exist` → `The moral concept of good and evil usually does not exist`
+- 10938 **A**: `rely on Lovecraftian themes of eldritch` → `rely on the Lovecraftian themes of eldritch`
+- 10938 **A**: `being of divine origin which can` → `being of a divine origin which can`
+- 10938 **A**: `Sleeper. Such acknowledgment of morals is` → `Sleeper. Such an acknowledgment of morals is`
+- 10938 **A**: `in its relation to existential threat.` → `in its relation to the existential threat.`
+- 10956 **G**: `which would bridge the gap between nature of the Swarm` → `which would bridge the gap between the nature of the Swarm`
+- 10962 **A**: `Opening of the Void` → `The opening of the Void`
+- 10966 **T**: `It is derived of Dark Matter` → `It is derived from Dark Matter`
+- 10966 **T**: `So it is effect of chaos and of nothingness which take toll` → `So it is the effect of chaos and of nothingness which takes a toll`
+- 10966 **A**: `negation of order of matter and` → `negation of the order of matter and`
+- 10968 **A**: `the term Alpha Squad refers to` → `the term by which the Alpha Squad refers to`
+- 10974 **T**: `[Shadows Fal Over Cradle]` → `[Shadows Fall Over Cradle]`
+- 10980 **T**: `presents a case of an excess energy even is a current setting` → `presents a case of excess energy even in the current setting`
+- 10980 **T**: `we suggest, heat is of the same in nature, a form energy takes form when` → `heat is of the same nature, a form energy takes when`
+- 10980 **A**: `recalled in relation to weapons' level of heat.` → `recalled in relation to the weapons' level of heat.`
+- 10980 **A**: `Crystals have similar inner glow, implying presence of energy. Then` → `Crystals have a similar inner glow, implying the presence of energy. Then`
+- 10980 **A**: `be collected to crystals under the` → `be collected into crystals under the`
+- 10982 **T**: `we have are presented with` → `we are presented with`
+- 10988 **A**: `More connection can be` → `A further connection can be`
+- 10996 **A**: `and contrasts to the Swarm themes.` → `and contrasts with the Swarm themes.`
+- 10998 **A**: `either through consumption of energy by` → `either through the consumption of energy by`
+- 11002 **A**: `gains an accent pink color compared to gold of Whitespace.` → `gains an accent pink color compared to the gold of Whitespace.`
+- 11004 **T**: `symbolism of eys leading` → `symbolism of eyes leading`
+- 11004 **T**: `To identity it is to look for` → `To identify it is to look for`
+- 11004 **A**: `Swarm avatar], symbol of Unknown Passage,` → `Swarm avatar], the symbol of Unknown Passage,`
+- 11004 **A**: `look for meaning of pink and` → `look for the meaning of pink and`
+- 11010 **A**: `identified by knight's HUD_, we will` → `identified by the knight's HUD_, we will`
+- 11012 **T**: `in other context than` → `in any context other than`
+- 11012 **A**: `instances of both color pink and eyes` → `instances of both the color pink and eyes`
+- 11014 **T**: `as observed through analysis [color-coded` → `as observed through analysis of the [color-coded`
+- 11014 **T**: `all of them in the allude to eyes and color` → `all of them allude to eyes and color`
+- 11016 **A**: `Cradle before arrival of Gremlins -- in different form, but still` → `Cradle before the arrival of Gremlins -- in a different form, but still`
+- 11016 **A**: `age when heavenly kingdom had existed.` → `age when the heavenly kingdom had existed.`
+- 11016 **A**: `paradise] and corresponding Nameless realm.` → `paradise] and the corresponding Nameless realm.`
+- 11018 **T**: `how being of that nature would react to introduction of curse` → `how would a being of that nature react to the introduction of curse`
+- 11018 **A**: `realms, between material realm and Nameless realm, how being` → `realms, between the material realm and the Nameless realm, how being`
+- 11020 **A**: `As in case of darkfire we` → `As in the case of darkfire we`
+- 11020 **A**: `herein, **given presence of the Void` → `herein, **given the presence of the Void`
+- 11022 **T**: `we are required to cover of the rest of` → `we are required to cover the rest of`
+- 11022 **A**: `plausibility to exist for such entity of Whitespace coupled` → `plausibility to exist for such an entity of Whitespace coupled`
+- 11030 **T**: `massa confussa` → `massa confusa`
+- 11030 **T**: `but one we could not commit due to` → `but one we could not commit to due to`
+- 11030 **A**: `Under current interpretation Nameless realm presents a` → `Under the current interpretation the Nameless realm presents a`
+- 11030 **A**: `case of first matter being identified` → `case of the first matter being identified`
+- 11030 **A**: `noted on uniform nature of the` → `noted on the uniform nature of the`
+- 11034 **T**: `as the concepts from alchemy persists` → `as the concepts from alchemy persist`
+- 11036 **G**: `remains ancient element of the cosmology` → `remains an ancient element of the cosmology`
+- 11036 **T**: `formed** in the according creation myth, such` → `formed** in the corresponding creation myth, such`
+- 11038 **?**: `inherently dangerous substance` → `inherently dangerous substances`
+- 11038 **A**: `Blackness and Nameless realm**, reflective of` → `Blackness and the Nameless realm**, reflective of`
+- 11060 **A**: `due to present metaphor of a` → `due to the present metaphor of a`
+- 11067 **T**: `means by by this the Swarm` → `means by this the Swarm`
+- 11067 **T**: `There are also a physical shivers` → `There are also physical shivers`
+- 11069 **T**: `the analogue to being blind and deaf seem to fit by being cut off the truth` → `the analogue to being blind and deaf seems to fit by being cut off from the truth`
+- 11069 **T**: `decoupled state og the Core, which is resolved though its opening` → `decoupled state of the Core, which is resolved through its opening`
+- 11071 **T**: `loyal as the rest of the Order in their to the king` → `loyal as the rest of the Order to the king (stray "in their")`
+- 11073 **A**: `parallel to betrayal of the Architect,` → `parallel to the betrayal of the Architect,`
+- 11075 **A**: `opposition to natural order of material realm was found` → `opposition to the natural order of the material realm was found`
+- 11075 **A**: `be of similar nature to madness of certain Gremlins, despite lack of this intent,` → `be of a similar nature to the madness of certain Gremlins, despite the lack of this intent,`
+- 11075 **A**: `_identifiable through intent of the Swarm` → `_identifiable through the intent of the Swarm`
+- 11077 **A**: `opposition to material realm: Underworld or` → `opposition to the material realm: Underworld or`
+- 11077 **A**: `Apocrea. In case of Underworld we` → `Apocrea. In the case of Underworld we`
+- 11077 **A**: `proposed Fallen Valkyrian to be the entity behind trojan plot, but here` → `proposed Fallen Valkyrian to be the entity behind the trojan plot, but here`
+- 11085 **A**: `key across Core depths_.` → `key across the Core depths_.`
+- 11087 **A**: `Through divinity of Whitespace we` → `Through the divinity of Whitespace we`
+- 11087 **A**: `back to heavenly kingdom and rider` → `back to the heavenly kingdom and rider`
+- 11087 **A**: `entrance to heavenly kingdom, this divine` → `entrance to the heavenly kingdom, this divine`
+- 11087 **A**: `color and color of eye of rage is different` → `color and the color of the eye of rage is different`
+- 11087 **A**: `specifics of color for aforementioned crystals.` → `specifics of the color for the aforementioned crystals.`
+- 11089 **A**: `all of aspects previously split among` → `all of the aspects previously split among`
+- 11089 **A**: `mineral, through alchemical interpretation of gold,` → `mineral, through the alchemical interpretation of gold,`
+- 11095 **T**: `positions in it a way which` → `positions it in a way which`
+- 11095 **T**: `Swarm possess capacity and ability` → `The Swarm possesses the capacity and ability`
+- 11095 **A**: `motor, interfacing nature of the Swarm` → `motor, interfacing the nature of the Swarm`
+- 11095 **A**: `it as natural function of the` → `it as a natural function of the`
+- 11095 **A**: `sustenance through direct harvest of energy of the Core,` → `sustenance through the direct harvest of the energy of the Core,`
+- 11095 **A**: `are capable to influence gate map of` → `are capable of influencing the gate map of`
+- 11097 **A**: `extent of Sleeper's abilities to influence gate map can be` → `extent of Sleeper's abilities to influence the gate map can be`
+- 11097 **A**: `extrapolated on direct manipulation of matter` → `extrapolated on the direct manipulation of matter`
+- 11097 **A**: `wherein Swarm's abilities are Sleeper's capabilities to interface with reality of material realm.` → `wherein Swarm's abilities are Sleeper's capabilities to interface with the reality of the material realm.`
+- 11099 **A**: `monsters with presence of the void` → `monsters with the presence of the void`
+- 11101 **T**: `more prevalent in term sof its ability` → `more prevalent in terms of its ability`
+- 11101 **A**: `being through identification of the Swarm` → `being through the identification of the Swarm`
+- 11109 **A**: `to be nature of the Swarm,` → `to be the nature of the Swarm,`
+- 11109 **A**: `behavior and prior analysis of Sleeper's` → `behavior and the prior analysis of Sleeper's`
+- 11111 **A**: `was brought to existence through a` → `was brought into existence through a`
+- 11113 **?**: `We consider _how Underworld` → `If we consider _how Underworld`
+- 11113 **A**: `advancements of Gremlin empire and Swarm being` → `advancements of the Gremlin empire and Swarm being`
+- 11115 **A**: `to introduce aspect of the curse` → `to introduce the aspect of the curse`
+- 11115 **A**: `to complete Great Work or proper extraction of first` → `to complete the Great Work or the proper extraction of first`
+- 11119 **A**: `seen as Gremlin's Great Work in` → `seen as the Gremlin's Great Work in`
+- 11119 **A**: `built around slumbering Sleeper, who remains` → `built around the slumbering Sleeper, who remains`
+- 11119 **A**: `as of current discussion, when it` → `as of the current discussion, when it`
+- 11121 **A**: `Core, resembles themes of Underworld targeting` → `Core, resembles the themes of Underworld targeting`
+- 11125 **A**: `pre-Cradle Isorans, Wardens were the main` → `pre-Cradle Isorans, the Wardens were the main`
+- 11126 **A**: `command of kingdom's legions.` → `command of the kingdom's legions.`
+- 11127 **A**: `means of megastructure's construction.` → `means of the megastructure's construction.`
+- 11129 **T**: `this idea unconscious hunger` → `this idea of unconscious hunger`
+- 11129 **T**: `the eyes were as means of securing the mineral power source` → `the eyes were a means of securing the mineral power source`
+- 11129 **A**: `eye and power to directly manipulate` → `eye and the power to directly manipulate`
+- 11129 **A**: `associated with nature of curse in` → `associated with the nature of curse in`
+- 11129 **A**: `native to material realm methods of` → `native to the material realm methods of`
+- 11133 **A**: `now with addition of the **Void` → `now with the addition of the **Void`
+- 11133 **A**: `opposite of perfect order of Whitespace` → `opposite of the perfect order of Whitespace`
+- 11143 **T**: `Void monsters while are depicted as variants of most entities found on Cradle, behave differently` → `Void monsters, while depicted as variants of most entities found on Cradle, behave differently`
+- 11143 **A**: `creatures of material realm.` → `creatures of the material realm.`
+- 11145 **G**: `Given latter's name` → `Given the latter's name`
+- 11147 **A**: `thwackers, are main Gremlin enforcers, but` → `thwackers, are the main Gremlin enforcers, but`
+- 11148 **A**: `similar to apparition of a giant` → `similar to the apparition of a giant`
+- 11148 **A**: `transition into supernatural.` → `transition into the supernatural.`
+- 11153 **T**: `the pink represent the internals` → `the pink represents the internals`
+- 11153 **A**: `suggested by void variants of monsters,` → `suggested by the void variants of monsters,`
+- 11157 **T**: `pink cubes ascent from the void base` → `pink cubes ascend from the void base`
+- 11157 **A**: `base into turret's main body.` → `base into the turret's main body.`
+- 11158 **A**: `structures of Swarm source through which` → `structures of the Swarm source through which`
+- 11162 **T**: `in relation ot its` → `in relation to its`
+- 11162 **T**: `Host's soul is what left` → `The host's soul is what is left`
+- 11164 **A**: `Environment of the Core` → `The environment of the Core`
+- 11164 **A**: `similar to extinguished Firestorm Citadel, as` → `similar to the extinguished Firestorm Citadel, as`
+- 11164 **A**: `the Core presence of the Swarm is suppressed by weakened Sleeper's presence.` → `the Core the presence of the Swarm is suppressed by the weakened Sleeper's presence.`
+- 11166 **A**: `as possessing same void appearance as` → `as possessing the same void appearance as`
+- 11166 **A**: `matter of material realm or realms` → `matter of the material realm or realms`
+- 11168 **T**: `it does not reveal the process` → `but it does not reveal the process`
+- 11170 **A**: `suggest that encountered **void monsters are` → `suggest that the encountered **void monsters are`
+- 11172 **T**: `The details of the process remains unknown` → `The details of the process remain unknown`
+- 11172 **A**: `creatures of material realm _whose physiology` → `creatures of the material realm _whose physiology`
+- 11174 **T**: `potentially identifying a changed in vision` → `potentially identifying a change in the vision`
+- 11174 **T**: `which were not observed yet` → `which has not been observed yet`
+- 11174 **A**: `well as presence of only _a` → `well as the presence of only _a`
+- 11174 **A**: `color_ on dark shapes of monsters` → `color_ on the dark shapes of monsters`
+- 11174 **A**: `also note presence of, supposedly, _void` → `also note the presence of, supposedly, _void`
+- 11176 **T**: `as one of Whitespace being gaining will or instinct though introduction of said will -- in these case bing influence of the curse` → `as one of Whitespace gaining will or instinct through the introduction of said will -- in this case being the influence of the curse`
+- 11196 **A**: `similar to looping section of the` → `similar to the looping section of the`
+- 11198 **A**: `missing, revealing metallic carcass -- could` → `missing, revealing the metallic carcass -- could`
+- 11202 **A**: `_theme of unknown, unknowable, and unexplorable_,` → `_theme of the unknown, unknowable, and unexplorable_,`
+- 11204 **T**: `Clockwork Terminal are the only locations` → `Clockwork Terminals are the only locations`
+- 11206 **T**: `between entrance and the exist, actively designed` → `between the entrance and the exit, is actively designed`
+- 11206 **A**: `coupled with eldritch unknowable motif. The` → `coupled with the eldritch unknowable motif. The`
+- 11208 **A**: `Presence of Gremlin corpses` → `The presence of Gremlin corpses`
+- 11208 **A**: `This seems as an intentional design` → `This seems like an intentional design`
+- 11208 **A**: `obstacles and explosion of the bridge` → `obstacles and the explosion of the bridge`
+- 11210 **A**: `both in hidden hideout and Unknown Passage` → `both in the hidden hideout and Unknown Passage`
+- 11212 **A**: `In case of Unknown Passage` → `In the case of Unknown Passage`
+- 11214 **A**: `most remote to the incoming threat.` → `most remote from the incoming threat.`
+- 11216 **T**: `coming from the norse` → `coming from the north`
+- 11218 **T**: `to be the stopped by obstacles` → `to be stopped by obstacles`
+- 11218 **A**: `reminiscent of east wing of Complex` → `reminiscent of the east wing of Complex`
+- 11218 **A**: `stopped by explosion to be the` → `stopped by the explosion to be the`
+- 11220 **A**: `lack of distinction and lack of evidence, apart from position of Gremlin corpses,` → `lack of a distinction and the lack of evidence, apart from the position of Gremlin corpses,`
+- 11220 **A**: `potentially attaining current volume.` → `potentially attaining the current volume.`
+- 11226 **T**: `All loading screen present` → `All loading screens present`
+- 11228 **T**: `temporary suppressed` → `temporarily suppressed`
+- 11228 **T**: `Swarm source returns to it full state` → `Swarm source returns to its full state`
+- 11228 **T**: `the symbol at its center flickering 3 times` → `the symbol at its center flickers 3 times`
+- 11228 **A**: `source]. When Swarm source is temporary` → `source]. When the Swarm source is temporary`
+- 11230 **T**: `the surrounding void monster,` → `the surrounding void monsters,`
+- 11230 **T**: `It possesses and ability` → `It possesses an ability`
+- 11230 **A**: `Swarm source serves as` → `The Swarm source serves as`
+- 11230 **A**: `and, given design of its spanning,` → `and, given the design of its spanning,`
+- 11230 **A**: `and grants enhanced defense to monsters` → `and grants an enhanced defense to monsters`
+- 11232 **A**: `same as Swarm Portal, appears from` → `same as the Swarm Portal, appears from`
+- 11232 **A**: `herein being matter of Whitespace or ground of Clockwork Tunnels.` → `herein being the matter of Whitespace or the ground of Clockwork Tunnels.`
+- 11236 **G**: `and as result, one Crimson Order` → `and as a result, one Crimson Order`
+- 11236 **A**: `Paired with themes of the Swarm` → `Paired with the themes of the Swarm`
+- 11238 **A**: `to apply framing and interpretations for` → `to apply the framing and interpretations for`
+- 11240 **A**: `extrapolate its influence onto knight's HUD, therefore` → `extrapolate its influence on knight's HUD, therefore`
+- 11240 **A**: `being in proximity of Swarm's transformation` → `being in the proximity of Swarm's transformation`
+- 11244 **A**: `merged with [immaterial nature of Whitespace and incorporation of the Void].` → `merged with [the immaterial nature of Whitespace and the incorporation of the Void].`
+- 11246 **T**: `The sime-technological` → `The semi-technological`
+- 11246 **T**: `may serve as a the source` → `may serve as the source`
+- 11246 **T**: `to adopt to the same extent as Whitespace cubes exits with` → `to adapt to the same extent as Whitespace cubes exist with`
+- 11246 **T**: `we connect it wo the presentation` → `we connect it to the presentation`
+- 11248 **T**: `we have fathered in attempt to understand` → `we have gathered in an attempt to understand`
+- 11248 **A**: `nature. Since Swarm source appears in` → `nature. Since the Swarm source appears in`
+- 11250 **?**: `symbol to be the location of the concrete location` → `symbol to be the location of the concrete place (doubled "location")`
+- 11256 **A**: `Underworld and material realm.` → `Underworld and the material realm.`
+- 11260 **G**: `is seen in following instances` → `is seen in the following instances`
+- 11262 **A**: `explained as instant condensation of energy to crystals as we` → `explained as the instant condensation of energy into crystals as we`
+- 11263 **A**: `site in Moorcroft Manor prior to` → `site in the Moorcroft Manor prior to`
+- 11266 **A**: `lightning in presence of enemies.` → `lightning in the presence of enemies.`
+- 11267 **T**: `Gorgofist, a seemingly the same weapon` → `Gorgofist, seemingly the same weapon`
+- 11267 **A**: `attributed to Dark Matter mineral.` → `attributed to the Dark Matter mineral.`
+- 11270 **A**: `Presence of lightning across` → `The presence of lightning across`
+- 11272 **A**: `act of Swarm sustaining itself over Core's energy, and` → `act of Swarm sustaining itself on the Core's energy, and`
+- 11272 **A**: `further affirms nature of lightning as` → `further affirms the nature of lightning as`
+- 11278 **?**: `as stokes of red flames` → `as strokes of red flames`
+- 11280 **A**: `originating from heavens, while relating to` → `originating from the heavens, while relating to`
+- 11282 **T**: `Tha Callers allow us` → `The Callers allow us`
+- 11282 **T**: `an idea of a realms being connected` → `an idea of realms being connected`
+- 11282 **A**: `arrive from heavenly kingdom_. And, as` → `arrive from the heavenly kingdom_. And, as`
+- 11282 **A**: `closest to heavenly kingdom, we assume` → `closest to the heavenly kingdom, we assume`
+- 11284 **A**: `we consider presence of curse within` → `we consider the presence of curse within`
+- 11284 **A**: `being of material realm from the` → `being of the material realm from the`
+- 11286 **T**: `breach between of realms` → `breach between realms`
+- 11288 **T**: `the method Swarm prior to its infusion with the Void had opened it` → `the method by which the Swarm, prior to its infusion with the Void, had opened it`
+- 11302 **A**: `we apply alchemical narrative to this` → `we apply the alchemical narrative to this`
+- 11302 **A**: `followed by falling state of Gremlin Empire, does there` → `followed by the falling state of the Gremlin Empire, does there`
+- 11316 **?**: `is the essential of this process` → `is the essence of this process`
+- 11316 **?**: `As the Swarm devoid of primordiality` → `As the Swarm, devoid of primordiality`
+- 11316 **A**: `consumed by unconscious force.` → `consumed by an unconscious force.`
+- 11318 **T**: `the resemblance to water here seems us most fitting` → `the resemblance to water here seems most fitting to us`
+- 11320 **A**: `nature of pink color. At this` → `nature of the pink color. At this`
+- 11320 **A**: `be capable to justify its present appearance` → `be capable of justifying its present appearance`
+- 11322 **T**: `With this we arrive to the proposed identity` → `With this we arrive at the proposed identity`
+- 11324 **T**: `a paradise devoid of heavenly kingdom is recontained in the Core, was the force` → `a paradise devoid of the heavenly kingdom, recontained in the Core, was the force`
+- 11324 **A**: `force assisting Gremlin empire in physical construction of Clockworks` → `force assisting the Gremlin empire in the physical construction of Clockworks`
+- 11324 **A**: `named Sleeper -- and Gremlin king Tinkinzar, according` → `named Sleeper -- and the Gremlin king Tinkinzar, according`
+- 11324 **A**: `paradise after events of Kataclysm.` → `paradise after the events of Kataclysm.`
+- 11325 **T**: `a result of which a part of native to Whitespace being opens the Void` → `as a result of which a being native to Whitespace opens the Void`
+- 11325 **T**: `or by latter's being driven` → `or by the latter being driven`
+- 11325 **T**: `the resulting entity -- the Swarm -- gain power` → `the resulting entity -- the Swarm -- gains power`
+- 11325 **A**: `due to introduction of chaotic nature of the` → `due to the introduction of the chaotic nature of the`
+- 11326 **T**: `trapping in in the location` → `trapping it in the location`
+- 11326 **A**: `and sever the connection of it with the Swarm, trapping in in` → `and sever its connection with the Swarm, trapping in in`
+- 11326 **A**: `location in proximity of the Core,` → `location in the proximity of the Core,`
+- 11338 **T**: `Eventually we have arrived to a more complex` → `Eventually we have arrived at a more complex`
+- 11338 **A**: `which involves design of consoles and [symbolism of Gremlin emblems].` → `which involves the design of consoles and [the symbolism of Gremlin emblems].`
+- 11340 **T**: `Consoles are places behind` → `Consoles are placed behind`
+- 11340 **?**: `we suggested those consoles serving for` → `we suggest those consoles served`
+- 11340 **A**: `chamber behind monarch's protection for both heavenly kingdom and kingdom of Almire. Then, given established backgrounds and motifs,` → `chamber behind the monarch's protection for both the heavenly kingdom and the kingdom of Almire. Then, given the established backgrounds and motifs,`
+- 11340 **A**: `contexts, as mechanism operating the Core` → `contexts, as a mechanism operating the Core`
+- 11342 **A**: `motifs of modern Gremlin empire, we` → `motifs of the modern Gremlin empire, we`
+- 11342 **A**: `to how architecture of consoles and` → `to how the architecture of consoles and`
+- 11342 **A**: `devised by Early Gremlin Empire when` → `devised by the Early Gremlin Empire when`
+- 11344 **A**: `myth of foundation of Rome, coincidentally,` → `myth of the foundation of Rome, coincidentally,`
+- 11344 **A**: `foundation__ _for Early Gremlin Empire as` → `foundation__ _for the Early Gremlin Empire as`
+- 11354 **A**: `itself in fundamental properties of reality.` → `itself in the fundamental properties of reality.`
+- 11356 **A**: `- Metaphysical dreaming of Apocrea and Sleeper` → `- The metaphysical dreaming of Apocrea and Sleeper`
+- 11357 **A**: `slumber and creation of a multi-civilizational` → `slumber and the creation of a multi-civilizational`
+- 11362 **T**: `the highest stakes Cradle ever seen` → `the highest stakes Cradle has ever seen`
+- 11362 **A**: `madness, causing entire fortress to be` → `madness, causing the entire fortress to be`
+- 11363 **A**: `arbiter of king's will, Iron Law,` → `arbiter of the king's will, Iron Law,`
+- 11365 **T**: `over compromised by Underworld and Swarm megastructure` → `over the megastructure compromised by Underworld and the Swarm`
+- 11365 **A**: `are presented, nature of madness becomes` → `are presented, the nature of madness becomes`
+- 11365 **A**: `guardians of paradise -- Gremlins --` → `guardians of the paradise -- Gremlins --`
+- 11365 **A**: `spiral of slow loss of control` → `spiral of a slow loss of control`
+- 11367 **A**: `live through creation of Clockworks and` → `live through the creation of Clockworks and`
+- 11369 **T**: `As alchemical analysis so far was applied` → `Alchemical analysis so far was applied (stray "As")`
+- 11369 **T**: `narratives which involves kings` → `narratives which involve kings`
+- 11393 **T**: `required for a descend into` → `required a descent into`
+- 11393 **A**: `due to danger of the Swarm` → `due to the danger of the Swarm`
+- 11395 **A**: `dangers of opus itself, as an` → `dangers of the opus itself, as an`
+- 11395 **A**: `presented of symbolic role of protection` → `presented of the symbolic role of protection`
+- 11395 **A**: `element of opus which requires work of reconciliation on` → `element of the opus which requires the work of reconciliation on`
+- 11397 **T**: `we noted earlier on the naming convention` → `We noted earlier the naming convention`
+- 11397 **A**: `around preparations to Sleeper's awakening_. As Sleeper` → `around preparations for the Sleeper's awakening_. As Sleeper`
+- 11399 **T**: `And if the proposal regarding explosive blocks being a Whitespace technology, then` → `And if the proposal ... is correct, then`
+- 11401 **A**: `would explain existence of skydomes.` → `would explain the existence of skydomes.`
+- 11403 **T**: `We do not known whether` → `We do not know whether`
+- 11403 **?**: `who are presented a different side` → `who have presented a different side`
+- 11403 **A**: `hostility and presence of encouragement in` → `hostility and the presence of encouragement in`
+- 11405 **A**: `is one of more general trope of` → `is one of a more general trope of`
+- 11405 **A**: `for such narrative_, is the aforementioned` → `for such a narrative_, is the aforementioned`
+- 11405 **A**: `recounts of king's plan and wisdom:` → `recounts of the king's plan and wisdom:`
+- 11407 **Q**: `that the kind is never seen` → `that the king is never seen`
+- 11410 **A**: `by proxy king Tinkinzar, yet, given Roman motifs of [early` → `by proxy of king Tinkinzar, yet, given the Roman motifs of [early`
+- 11412 **A**: `a possession of technology, knowledge, and vision` → `a possession of the technology, knowledge, and vision`
+- 11412 **A**: `not have causal explanation nor reason` → `not have a causal explanation nor reason`
+- 11418 **T**: `_in its most broad meaning_ -- Apocrea` → `_in its broadest meaning_ -- Apocrea`
+- 11420 **T**: `greater Underworld was involved into previous conflicts` → `greater Underworld was involved in previous conflicts`
+- 11420 **A**: `deities, Undercorp, Nefarious Imp, and recently, Fallen` → `deities, Undercorp, the Nefarious Imp, and recently, Fallen`
+- 11422 **A**: `Lord Vanaduke. Few of them _had` → `Lord Vanaduke. A few of them _had`
+- 11424 **A**: `- Apocrean realm is represented` → `- The Apocrean realm is represented`
+- 11424 **A**: `reintroduced to material realm through their` → `reintroduced to the material realm through their`
+- 11424 **A**: `harvested through creation of dimensional traps within material realm through the` → `harvested through the creation of dimensional traps within the material realm through the`
+- 11426 **T**: `The only its corresponding representation of madness is later mental state` → `Its only corresponding representation of madness is the later mental state`
+- 11426 **?**: `one can not recover completely from` → `one from which one can not recover completely`
+- 11426 **A**: `compared to prior case of Underworld` → `compared to the prior case of Underworld`
+- 11428 **T**: `where Apocrean realm is a far more ancient because` → `where the Apocrean realm is far more ancient because`
+- 11428 **A**: `due to shared presence of circles` → `due to the shared presence of circles`
+- 11428 **A**: `of minerals, Apocrean realm and Underworld` → `of minerals, the Apocrean realm and Underworld`
+- 11430 **T**: `opposing to life nature` → `opposing to the nature of life`
+- 11430 **T**: `such being a case of` → `such being the case of`
+- 11430 **A**: `eldritch connection, Apocrean realm is perceived` → `eldritch connection, the Apocrean realm is perceived`
+- 11432 **T**: `orchestrator of many events relating to Cradle, come from` → `orchestrators of many events relating to Cradle, who come from`
+- 11432 **A**: `compared to Apocrean realm, due to` → `compared to the Apocrean realm, due to`
+- 11432 **A**: `operates within understandable interpretation of reality,` → `operates within an understandable interpretation of reality,`
+- 11432 **A**: `as through corporate setting of Undercorp.` → `as through the corporate setting of Undercorp.`
+- 11432 **A**: `Abyss and multitude of "dark gods,"` → `Abyss and the multitude of "dark gods,"`
+- 11432 **A**: `conquest of material realm is attributed` → `conquest of the material realm is attributed`
+- 11432 **A**: `motivated by expansion of Underworld's civilization` → `motivated by the expansion of Underworld's civilization`
+- 11436 **A**: `culminated in creation of the Swarm.` → `culminated in the creation of the Swarm.`
+- 11438 **A**: `is one of thematic elements for Apocrea` → `is one of the thematic elements for Apocrea`
+- 11438 **A**: `presence to properties of Dark Matter` → `presence to the properties of Dark Matter`
+- 11443 **A**: `due to metaphorical layering of Sleeper's speech` → `due to the metaphorical layering of Sleeper's speech`
+- 11445 **T**: `curse had not effect on motivation` → `curse had no effect on the motivation`
+- 11445 **T**: `Margrel attainment of` → `Margrel's attainment of`
+- 11447 **T**: `Within this paradigm in mind` → `With this paradigm in mind`
+- 11447 **?**: `derived of Architect's motivations` → `derived from the Architect's motivations`
+- 11447 **A**: `Architect's motivations, existence of Cradle and` → `Architect's motivations, the existence of Cradle and`
+- 11453 **A**: `means of guardian civilization was further` → `means of a guardian civilization was further`
+- 11457 **A**: `indirectly initiate creation of the Swarm.` → `indirectly initiate the creation of the Swarm.`
+- 11457 **A**: `own will. Possibility of presence of curse in Swarm's nature` → `own will. The possibility of the presence of curse in Swarm's nature`
+- 11459 **A**: `in preparation to it, currently identified` → `in preparation for it, currently identified`
+- 11461 **T**: `The only conflict we are aware for Gremlins` → `The only conflict we are aware of for Gremlins`
+- 11463 **A**: `work to, presence of undeath across Clockworks, application of monster doors` → `work to, the presence of undeath across Clockworks, the application of monster doors`
+- 11463 **A**: `that in case of construction of the megastructure,` → `that in the case of the construction of the megastructure,`
+- 11465 **A**: `reasons for Architect's madness to be one of similar origin as Lord` → `reasons for Architect's madness to be one of a similar origin as Lord`
+- 11469 **T**: `the nature of afflicted with curse entity` → `the nature of a curse-afflicted entity`
+- 11469 **T**: `but not explanation the reasoning` → `but not explain the reasoning`
+- 11471 **T**: `Eventually we arrived to the idea which` → `Eventually we arrived at the idea which`
+- 11471 **A**: `the Void, Nameless realm and primordial` → `the Void, the Nameless realm and primordial`
+- 11471 **A**: `states of first matter. This had` → `states of the first matter. This had`
+- 11471 **A**: `be involved into the events of` → `be involved in the events of`
+- 11479 **A**: `madness between themes of alchemical Great` → `madness between the themes of alchemical Great`
+- 11479 **A**: `aspect of above motif of cosmic horror story, reminiscent` → `aspect of the above motif of a cosmic horror story, reminiscent`
+- 11481 **A**: `an act of introduction of curse and` → `an act of the introduction of curse and`
+- 11483 **A**: `- Presence of cosmic horror` → `- The presence of cosmic horror`
+- 11485 **A**: `is revealing nature of truth as` → `is revealing the nature of truth as`
+- 11485 **A**: `recognized by seeming inexplicability of the` → `recognized by the seeming inexplicability of the`
+- 11489 **?**: `not unforgivable by Sleeper as it calls this act a betrayal` → `unforgivable by Sleeper as it calls this act a betrayal (check double negative)`
+- 11491 **T**: `This connection can be couple with` → `This connection can be coupled with`
+- 11493 **A**: `coupled with unique state of Cradle` → `coupled with the unique state of Cradle`
+- 11497 **T**: `eventually becoming and undead empire` → `eventually becoming an undead empire`
+- 11497 **A**: `In addition, **each iteration of that` → `In addition, **with each iteration of that`
+- 11497 **A**: `entirety of heavenly kingdom_, _Gremlins are` → `entirety of the heavenly kingdom_, _Gremlins are`
+- 11499 **A**: `justification behind introduction of curse to` → `justification behind the introduction of curse to`
+- 11509 **A**: `seen in case of the Swarm,` → `seen in the case of the Swarm,`
+- 11517 **A**: `nature of Architect's madness remains, as well as earlier question of why` → `nature of Architect's madness remains, as well as the earlier question of why`
+- 11519 **A**: `stems from influence of Apocrea.` → `stems from the influence of Apocrea.`
+- 11521 **A**: `we connected Apocrean realm and Underworld` → `we connected the Apocrean realm and Underworld`
+- 11523 **T**: `as the Swarm possess all essential` → `as the Swarm possesses all essential`
+- 11523 **A**: `to siege material realm, _the act` → `to siege the material realm, _the act`
+- 11525 **A**: `capacity for consumption of matter, including` → `capacity for the consumption of matter, including`
+- 11532 **A**: `- Act of hunger and` → `- The act of hunger and`
+- 11542 **A**: `Entrance to the Nexus` → `The entrance to the Nexus`
+- 11542 **A**: `traversal of Haunted Passage within the` → `traversal of the Haunted Passage within the`
+- 11544 **A**: `realm and Apocrean realm. And, as it is Apocrean entity, likely harvester, who captures the` → `realm and the Apocrean realm. And, as it is an Apocrean entity, likely the harvester, who captures the`
+- 11544 **A**: `potentially, within Apocrean realm proper.` → `potentially, within the Apocrean realm proper.`
+- 11546 **T**: `a connection between Realms` → `a connection between realms`
+- 11546 **A**: `other cases, Dark Ritual, summoning of black kats, summoning of Legion of Ur, initiation of the Kataclysm,` → `other cases, the Dark Ritual, the summoning of black kats, the summoning of Legion of Ur, the initiation of the Kataclysm,`
+- 11548 **T**: `the lines do to go along` → `the lines do not go along`
+- 11550 **A**: `floors, revealing glow of eternal energy` → `floors, revealing the glow of eternal energy`
+- 11556 **T**: `as polished obsidian floor are seen` → `as polished obsidian floors are seen`
+- 11558 **G**: `-- of cube on a pedestal` → `-- of a cube on a pedestal`
+- 11558 **A**: `pillars at pedestal corners. Both near surface of the cube` → `pillars at the pedestal corners. Both near the surface of the cube`
+- 11562 **A**: `Obelisk of Creation is` → `The Obelisk of Creation is`
+- 11562 **A**: `which allows creation of gear indistinguishable` → `which allows the creation of gear indistinguishable`
+- 11562 **A**: `traversing across material realm with, seemingly,` → `traversing across the material realm with, seemingly,`
+- 11570 **A**: `analysis of Apocrean realm. While all` → `analysis of the Apocrean realm. While all`
+- 11570 **A**: `relation to chaos and nothingness, as` → `relation to the chaos and nothingness, as`
+- 11576 **T**: `Those connection establish` → `Those connections establish`
+- 11576 **T**: `Archeron as prime example` → `Acheron as a prime example`
+- 11583 **A**: `similarity of obsidian obelisks and Swarm source:` → `similarity of the obsidian obelisks and the Swarm source:`
+- 11585 **T**: `which we can compare to pattern the Void possesses, also is found` → `which we can compare to the pattern the Void possesses, also found`
+- 11585 **A**: `tiles possess rectangular shape of varying` → `tiles possess a rectangular shape of varying`
+- 11587 **A**: `alternative to matter of Whitespace, wherein` → `alternative to the matter of Whitespace, wherein`
+- 11587 **A**: `due to visual similarities.` → `due to the visual similarities.`
+- 11589 **A**: `- Presence of a distinct` → `- The presence of a distinct`
+- 11589 **A**: `as one of more prominent symbols of` → `as one of the more prominent symbols of`
+- 11589 **A**: `energy behind manipulation of the Void,` → `energy behind the manipulation of the Void,`
+- 11591 **A**: `the shroud, internals of void monsters` → `the shroud, the internals of void monsters`
+- 11593 **T**: `we propose of **an inherent connection` → `we propose **an inherent connection`
+- 11593 **A**: `and of Apocrean realm**.` → `and of the Apocrean realm**.`
+- 11599 **?**: `farther Nameless realm` → `further Nameless realm`
+- 11599 **A**: `Void as pink hue and [pink` → `Void as a pink hue and [pink`
+- 11599 **A**: `due to [presence of curse].` → `due to [the presence of curse].`
+- 11605 **A**: `conflict with an established ideas of` → `conflict with the established ideas of`
+- 11605 **A**: `being of distinct color and possessing` → `being of a distinct color and possessing`
+- 11609 **T**: `as derived of _two opposites` → `as derived from _two opposites`
+- 11609 **A**: `same nature why Dark Matter is` → `same nature as the reason why Dark Matter is`
+- 11609 **A**: `entity of first matter perceived and` → `entity of the first matter perceived and`
+- 11611 **G**: `to [return rest of reality` → `to [return the rest of reality`
+- 11611 **G**: `capable of manipulating the Void, rest of the roster` → `capable of manipulating the Void, the rest of the roster`
+- 11611 **T**: `explaining the need in souls` → `explaining the need for souls`
+- 11611 **A**: `initial state], nature of chaos and` → `initial state], the nature of chaos and`
+- 11611 **A**: `roster of properties of that energy` → `roster of the properties of that energy`
+- 11644 **G**: `Items of Obsidian Prize Box` → `The items of the Obsidian Prize Box`
+- 11644 **A**: `case of prize box being _extracted into material realm_, with an` → `case of the prize box being _extracted into the material realm_, with an`
+- 11646 **G**: `seems as a plausible vector` → `seems a plausible vector`
+- 11646 **A**: `had acquired Obsidian Prize Box, but` → `had acquired the Obsidian Prize Box, but`
+- 11646 **A**: `connecting with Apocrean realm through its` → `connecting with the Apocrean realm through its`
+- 11648 **A**: `Since darkness of Underworld and threat of Apocrea are` → `Since the darkness of Underworld and the threat of Apocrea are`
+- 11650 **T**: `perception of Sleeper of the Architect as traitor` → `Sleeper's perception of the Architect as a traitor`
+- 11650 **G**: `we see as _conclusive enough_ explanation` → `we see as a _conclusive enough_ explanation`
+- 11650 **A**: `striking in most vulnerable aspects of targeted civilization_, now _with inclusion of Apocrea_, we` → `striking in the most vulnerable aspects of the targeted civilization_, now _with the inclusion of Apocrea_, we`
+- 11658 **A**: `Machine] given aforementioned context, becomes an` → `Machine] given the aforementioned context, becomes an`
+- 11658 **A**: `[Winterfest]. With inclusion of Winterfest, the` → `[Winterfest]. With the inclusion of Winterfest, the`
+- 11658 **A**: `refinement of symbolic and supernatural into` → `refinement of the symbolic and supernatural into`
+- 11660 **?**: `The mystery within this context, Station's` → `The mystery within this context is the Station's`
+- 11660 **T**: `from other Station during their manufacture` → `from other Stations during their manufacture`
+- 11660 **A**: `materials]. Within currently established system, we` → `materials]. Within the currently established system, we`
+- 11660 **A**: `similarly to _Isoran exploration of shadow` → `similarly to _the Isoran exploration of shadow`
+- 11668 **A**: `options during exploration of the figure` → `options during the exploration of the figure`
+- 11670 **T**: `nor they had any registered` → `nor did they have any registered`
+- 11670 **A**: `due to lack of presence of` → `due to the lack of presence of`
+- 11670 **A**: `registered notable influence onto history of Cradle.` → `registered notable influence on the history of Cradle.`
+- 11672 **A**: `opposed to natural order] within _cosmic horror narrative_.` → `opposed to the natural order] within a _cosmic horror narrative_.`
+- 11674 **A**: `than appearing on Apocrea's will.` → `than appearing by Apocrea's will.`
+- 11676 **T**: `which should be ones familiar with Apocrea` → `who should be familiar with Apocrea`
+- 11676 **T**: `yet serving a certain deity, therein we suggested to be Apocrea` → `yet serving a certain deity, which we suggested to be Apocrea`
+- 11676 **A**: `group Apocrea to Underworld through act of summoning. This` → `group Apocrea with Underworld through the act of summoning. This`
+- 11682 **T**: `as Apocrea, as it speaks through the mantles' descriptions, as Sleeper` → `as Apocrea speaks through the mantles' descriptions, as Sleeper (stray "as ... as it")`
+- 11682 **T**: `This and other factor had allowed us` → `This and other factors have allowed us`
+- 11684 **A**: `metaphors have corresponding reflection in physical reality of material realm.` → `metaphors have a corresponding reflection in the physical reality of the material realm.`
+- 11703 **T**: `what ever is the result` → `whatever is the result`
+- 11703 **A**: `abstraction attributes amount of, either repetitions,` → `abstraction attributes the amount of, either repetitions,`
+- 11705 **A**: `not by a mistake, but with purpose.` → `not by mistake, but with purpose.`
+- 11708 **T**: `unless madness is to interpreted as` → `unless madness is to be interpreted as`
+- 11708 **A**: `to inhabit material realm_.` → `to inhabit the material realm_.`
+- 11714 **A**: `of Ur, motif of hearts and` → `of Ur, the motif of hearts and`
+- 11714 **A**: `here, as physicality of heart and` → `here, as the physicality of heart and`
+- 11716 **A**: `due to supernatural element within the` → `due to the supernatural element within the`
+- 11716 **A**: `betrayal of Guardian's Oath.` → `betrayal of the Guardian's Oath.`
+- 11718 **A**: `interpretation applies for an eternal heart.` → `interpretation applies to an eternal heart.`
+- 11718 **A**: `state. Given context of false reality and motif of sight it` → `state. Given the context of false reality and the motif of sight it`
+- 11718 **A**: `Within this logic, pure mind would be` → `Within this logic, a pure mind would be`
+- 11720 **T**: `Those interpretation lead to` → `Those interpretations lead to`
+- 11720 **A**: `due to previous interpretation of pure` → `due to the previous interpretation of pure`
+- 11728 **A**: `similar to a phrase of "sharpen` → `similar to the phrase of "sharpen`
+- 11730 **T**: `seems here as more sitting since` → `seems here more fitting since`
+- 11738 **A**: `deity, given lovecraftian motifs, but also` → `deity, given the lovecraftian motifs, but also`
+- 11744 **A**: `with darkness. Welcoming of the night,` → `with darkness. The welcoming of the night,`
+- 11744 **A**: `([Danford]), and present metaphysics, we believe,` → `([Danford]), and the present metaphysics, we believe,`
+- 11746 **A**: `step describes darkness of the night` → `step describes the darkness of the night`
+- 11746 **A**: `darkness, alien for the material realm.` → `darkness, alien to the material realm.`
+- 11746 **A**: `night being the Apocrea and its realm being` → `night being Apocrea and its realm being`
+- 11750 **?**: `as welcoming of Apocrea not into` → `as welcoming Apocrea not into`
+- 11750 **A**: `not into material realm, but as` → `not into the material realm, but as`
+- 11750 **A**: `mentioned in previous quote. This interpretation` → `mentioned in the previous quote. This interpretation`
+- 11750 **A**: `of becoming Apocrean disciple in alienation` → `of becoming an Apocrean disciple in alienation`
+- 11752 **G**: `as aspect of transformation or body horror was present` → `as an aspect of transformation or body horror was present`
+- 11752 **A**: `one involving supernatural transformation, as aspect` → `one involving a supernatural transformation, as aspect`
+- 11754 **T**: `in existential oppositions to each other` → `in existential opposition to each other`
+- 11756 **T**: `which would provide explain his act` → `which would explain his act`
+- 11756 **A**: `can suggest involvement of the king` → `can suggest the involvement of the king`
+- 11756 **A**: `detrimental to divinity of the Sleeper,` → `detrimental to the divinity of the Sleeper,`
+- 11762 **A**: `kings carries inherent symbolism, associated with` → `kings carries an inherent symbolism, associated with`
+- 11762 **A**: `kings and absolute power of a` → `kings and the absolute power of a`
+- 11762 **A**: `outside of eldritch context becomes the` → `outside of the eldritch context becomes the`
+- 11764 **A**: `step seems to be one on harvesting or accepting` → `step seems to be one of harvesting or accepting`
+- 11764 **A**: `properties of eternal heart and pure` → `properties of the eternal heart and pure`
+- 11766 **T**: `most of its primary bearer were representative leaders` → `most of its primary bearers were representative leaders`
+- 11766 **?**: `would bring Margrel or Tinkinzar is absent` → `would bring Margrel or Tinkinzar (to that point) is absent`
+- 11768 **T**: `Those are the factor which` → `Those are the factors which`
+- 11768 **T**: `as far as gather information allows to speculate` → `as far as gathered information allows us to speculate`
+- 11768 **T**: `another question remain of` → `another question remains of`
+- 11768 **A**: `the reason of Architect's betrayal --` → `the reason for the Architect's betrayal --`
+- 11768 **A**: `rooted in opposition to life_. If` → `rooted in the opposition to life_. If`
+- 11768 **A**: `_how such figure as the Architect` → `_how such a figure as the Architect`
+- 11774 **A**: `both through creation of Cradle, finalizing` → `both through the creation of Cradle, finalizing`
+- 11774 **A**: `guided by respective deities.` → `guided by the respective deities.`
+- 11776 **A**: `completion of alchemical Great Work finalizing` → `completion of the alchemical Great Work finalizing`
+- 11778 **T**: `and enter of _transcendence_ which would to one found among` → `and enter a state of _transcendence_ similar to the one found among`
+- 11778 **?**: `if not apotheosis but a positive state` → `if not apotheosis then a positive state`
+- 11778 **A**: `the state heavenly kingdom was in` → `the state the heavenly kingdom was in`
+- 11778 **A**: `final state of guardian civilization and awakened Sleeper to surpass current civilization and enter` → `final state of the guardian civilization and the awakened Sleeper to surpass the current civilization and enter`
+- 11778 **A**: `following, bearing wings and crown of` → `following, bearing the wings and crown of`
+- 11778 **A**: `and invulnerability from presented dangers, while the` → `and invulnerability to the presented dangers, while the`
+- 11778 **A**: `coupled with presence of alchemical and` → `coupled with the presence of alchemical and`
+- 11778 **A**: `for such civilization, one we propose` → `for such a civilization, one we propose`
+- 11778 **A**: `being, contrasting to an oblivion or dissolution` → `being, contrasting with the oblivion or dissolution`
+- 11780 **?**: `a cosmogony a mythological Universe` → `a cosmogony that a mythological Universe`
+- 11780 **A**: `While Apocrean reality is framed` → `While the Apocrean reality is framed`
+
+## Chapter X (lines 11802–12116)
+
+- 11806 **T**: `born of its builders past` → `born of its builders' past`
+- 11806 **T**: `exploring of new world to becoming the guardians of new semi-artificial world` → `exploring a new world to becoming the guardians of a new semi-artificial world`
+- 11806 **A**: `past. Throughout manifestation of this threat,` → `past. Throughout the manifestation of this threat,`
+- 11806 **A**: `plot of stranded expedition exploring of` → `plot of a stranded expedition exploring of`
+- 11808 **G**: `We proposed existence of metaphysics` → `We proposed the existence of metaphysics`
+- 11808 **A**: `instance of greater plot of a` → `instance of a greater plot of a`
+- 11808 **A**: `each of presented civilizations to fall` → `each of the presented civilizations to fall`
+- 11808 **A**: `realms from one most rich in energy to one devoid of it.` → `realms from the one most rich in energy to the one devoid of it.`
+- 11810 **?**: `where the void precedes reality, it created existence` → `where the Void precedes reality; it created existence`
+- 11810 **A**: `identified by quality and quantity of` → `identified by the quality and quantity of`
+- 11810 **A**: `flowing into material realm, and then` → `flowing into the material realm, and then`
+- 11810 **A**: `intercepted by Apocrean realm. The Void and Nameless realm are two` → `intercepted by the Apocrean realm. The Void and the Nameless realm are two`
+- 11810 **A**: `chaos of Nameless realm.` → `chaos of the Nameless realm.`
+- 11812 **A**: `derived from alchemical first matter_.` → `derived from the alchemical first matter_.`
+- 11814 **A**: `due to conditions on Cradle as` → `due to the conditions on Cradle as`
+- 11816 **A**: `all of potential existence before Universe` → `all of the potential existence before Universe`
+- 11817 **A**: `the Void all potential that could be,` → `the Void all the potential that could be,`
+- 11817 **A**: `creation of Universe made of multiple` → `creation of a Universe made of multiple`
+- 11819 **T**: `the state void becomes ones it comes into being` → `the state the Void becomes once it comes into being`
+- 11819 **T**: `the remaining of world's matter` → `the remainder of the world's matter`
+- 11819 **A**: `primordial chaos. Nameless realm is the stat` → `primordial chaos. The Nameless realm is the stat`
+- 11819 **A**: `Abyss, and Apocrean realm.` → `Abyss, and the Apocrean realm.`
+- 11823 **A**: `  Nature of this realm` → `The nature of this realm`
+- 11825 **A**: `unable to form in larger entities, manifests` → `unable to form into larger entities, manifests`
+- 11827 **A**: `Nameless realm dragons are the most` → `Nameless realm the dragons are the most`
+- 11833 **T**: `Form wyverns, griffins evolve` → `From wyverns, griffins evolve`
+- 11838 **A**: `- By death of those dragons,` → `- By the death of those dragons,`
+- 11838 **A**: `to reshape material realm by demigods of heavenly kingdom, known as` → `to reshape the material realm by demigods of the heavenly kingdom, known as`
+- 11842 **A**: `prior to construction of Clockworks within` → `prior to the construction of Clockworks within`
+- 11844 **A**: `to enter material realm would later` → `to enter the material realm would later`
+- 11844 **A**: `contained within volume of the Core.` → `contained within the volume of the Core.`
+- 11846 **A**: `exist in proximity of the Nameless` → `exist in the proximity of the Nameless`
+- 11848 **A**: `allows for clearer perception of the` → `allows for a clearer perception of the`
+- 11850 **A**: `- Dragons of rage flee` → `- The dragons of rage flee`
+- 11850 **T**: `realm and dragons of frenzy resided in proximity of the Abyss` → `realm and the dragons of frenzy reside in the proximity of the Abyss`
+- 11852 **A**: `moved above 3 highest mountains of` → `moved above the 3 highest mountains of`
+- 11856 **A**: `aspect of rage of dragons of rage.` → `aspect of rage of the dragons of rage.`
+- 11858 **A**: `Tortomega homeland is located` → `The Tortomega homeland is located`
+- 11860 **A**: `- Existence of Apocrean realm and to` → `- The existence of the Apocrean realm and to`
+- 11860 **A**: `sustained through consumption of energy. The` → `sustained through the consumption of energy. The`
+- 11860 **A**: `only in form of the souls` → `only in the form of the souls`
+- 11860 **A**: `perishing within material realm creatures.` → `perishing within the material realm creatures.`
+- 11862 **A**: `one in proximity to Apocrean realm, is one` → `one in the proximity to the Apocrean realm, is one`
+- 11864 **A**: `Underworld and subsequently border on material realm Undercorp is` → `Underworld and subsequently the border with the material realm Undercorp is`
+- 11866 **A**: `figures -- Morgral'm and Nefarious Imp. Nefarious Imp possess the` → `figures -- Morgral'm and the Nefarious Imp. The Nefarious Imp possess the`
+- 11868 **A**: `arrive from material realm as their` → `arrive from the material realm as their`
+- 11870 **A**: `they encounter dragons of rage.` → `they encounter the dragons of rage.`
+- 11874 **A**: `hunted down dragons of rage primarily` → `hunted down the dragons of rage primarily`
+- 11874 **A**: `used in construction of armor.` → `used in the construction of armor.`
+- 11875 **T**: `Dragons are extinct of flee from Isora` → `Dragons are extinct or flee from Isora`
+- 11887 **A**: `initially utilizing power of Crimsonite --` → `initially utilizing the power of Crimsonite --`
+- 11889 **T**: `though which Devilite cities` → `through which Devilite cities`
+- 11889 **A**: `- Through further development of graviton` → `- Through the further development of graviton`
+- 11889 **A**: `transported into material realm, built by` → `transported into the material realm, built by`
+- 11891 **T**: `initiated their overtake, betraying Titans by` → `initiated their takeover, betraying Titans by`
+- 11893 **A**: `cities with the Dark Matter, existing primarily in` → `cities with Dark Matter, existing primarily in`
+- 11893 **A**: `onslaught of titans.` → `onslaught of the titans.`
+- 11895 **T**: `One of those initial location was` → `One of those initial locations was`
+- 11895 **A**: `known as Ancient Grove, or as` → `known as the Ancient Grove, or as`
+- 11897 **?**: `causes an unaccounted behavior of graviton technology to destabilize` → `causes an unaccounted-for destabilization of graviton technology`
+- 11899 **A**: `of explosions, improper breakage of the` → `of explosions, an improper breakage of the`
+- 11899 **A**: `curse into material realm, but native` → `curse into the material realm, but native`
+- 11901 **G**: `influenced by curse in uncontrolled manner` → `influenced by the curse in an uncontrolled manner`
+- 11901 **A**: `portals, afflicting wildlife. This phenomenon would` → `portals, afflicting the wildlife. This phenomenon would`
+- 11903 **A**: `effects of the curse onto the wildlife manifested` → `effects of the curse on the wildlife manifested`
+- 11905 **A**: `- Remaining Titans flee across` → `- The remaining Titans flee across`
+- 11907 **A**: `At Starlight Cradle titans fall into induced deep sleep in` → `At Starlight Cradle the titans fall into an induced deep sleep in`
+- 11913 **G**: `most of technological advancements` → `most of the technological advancements`
+- 11913 **G**: `to early medieval age` → `to the early medieval age`
+- 11913 **?**: `surviving an overtake by Underworld` → `surviving a takeover by the Underworld`
+- 11913 **A**: `are established: kingdom of Almire, kingdom of Ironmight, and` → `are established: the kingdom of Almire, the kingdom of Ironmight, and`
+- 11914 **A**: `inherited from titans heavy swords with` → `inherited from the titans heavy swords with`
+- 11915 **A**: `volcano in proximity of Almire, there` → `volcano in the proximity of Almire, there`
+- 11915 **T**: `technology which allows to imbue metal with` → `technology which allows us to imbue metal with`
+- 11916 **A**: `Isorans discover Underworldly presence of fire beast-deity Vog, they` → `Isorans discover the Underworldly presence of the fire beast-deity Vog, they`
+- 11917 **A**: `- Presence of undeath finalized` → `- The presence of undeath finalized`
+- 11918 **A**: `- Both kingdom of Almire, located` → `- Both the kingdom of Almire, located`
+- 11918 **A**: `mountains and kingdom of Ironmight discover` → `mountains and the kingdom of Ironmight discover`
+- 11918 **A**: `properties of ancient Tortomega homeland --` → `properties of the ancient Tortomega homeland --`
+- 11919 **A**: `Ur through actions of a Fallen` → `Ur through the actions of a Fallen`
+- 11919 **A**: `banished from heavenly kingdom as they` → `banished from the heavenly kingdom as they`
+- 11919 **A**: `to siege heavenly kingdom from the` → `to siege the heavenly kingdom from the`
+- 11922 **?**: `where he attained fiendish name of Ur` → `where they attained the fiendish name of Ur (check: earlier text uses "they")`
+- 11922 **?**: `the kingdom itself has distanced` → `the kingdom itself has distanced (tense: "distanced")`
+- 11932 **G**: `invaded by alliance of 2 kingdoms` → `invaded by an alliance of 2 kingdoms`
+- 11932 **A**: `2 kingdoms: kingdom of Ironmight, and` → `2 kingdoms: the kingdom of Ironmight, and`
+- 11932 **A**: `Spiral Raiders. Heavenly kingdom located above` → `Spiral Raiders. The heavenly kingdom located above`
+- 11934 **T**: `an Oni, which was guarding gates to heaven, instead he would find Vog` → `...; instead, he would find Vog`
+- 11934 **A**: `Vanaduke leaving into mountains motivated by` → `Vanaduke leaving for the mountains motivated by`
+- 11934 **A**: `He finds blackened shrine of fiendish cult. It curses` → `He finds the blackened shrine of a fiendish cult. It curses`
+- 11934 **A**: `and granting immortality.` → `and granting him immortality.`
+- 11938 **A**: `Ur, destroys remaining kingdoms and establishes` → `Ur, destroys the remaining kingdoms and establishes`
+- 11940 **A**: `outside of material realm. It prevents large-scale arrival of Undercorp into material realm.` → `outside of the material realm. It prevents the large-scale arrival of Undercorp into the material realm.`
+- 11944 **T**: `advances heavenly kingdom in far greater understanding` → `advances the heavenly kingdom to a far greater understanding`
+- 11944 **A**: `Philoso researches capabilities of curse based` → `Philoso researches the capabilities of curse based`
+- 11950 **A**: `time Sleeper remains under protection of heavenly kingdom.` → `time Sleeper remains under the protection of the heavenly kingdom.`
+- 11951 **T**: `which establishes a defective group` → `who establishes a defector group`
+- 11951 **A**: `Underworld contacts divine Kat Margrel, which` → `Underworld contacts the divine Kat Margrel, which`
+- 11951 **A**: `armed with powers of Underworld and` → `armed with the powers of Underworld and`
+- 11953 **A**: `they invade heavenly kingdom with the` → `they invade the heavenly kingdom with the`
+- 11955 **A**: `population of heavenly kingdom is erased` → `population of the heavenly kingdom is erased`
+- 11957 **G**: `far greater degree of danger` → `a far greater degree of danger`
+- 11957 **A**: `back to Apocrean realm. Through the` → `back to the Apocrean realm. Through the`
+- 11957 **A**: `darkness and metaphysics of lower realms,` → `darkness and the metaphysics of lower realms,`
+- 11957 **A**: `deities of Nameless realm.` → `deities of the Nameless realm.`
+- 11959 **T**: `lay dormant and undisturbed` → `lie dormant and undisturbed`
+- 11963 **A**: `In time, heavenly kingdom falls, with` → `In time, the heavenly kingdom falls, with`
+- 11963 **T**: `means to protect heavens the planet remains` → `means to protect the heavens; the planet remains`
+- 11963 **A**: `of entering material realm.` → `of entering the material realm.`
+- 11965 **A**: `discovered by Gremlin interstellar empire.` → `discovered by the Gremlin interstellar empire.`
+- 11969 **A**: `unprotected by heavenly kingdom, yet capable` → `unprotected by the heavenly kingdom, yet capable`
+- 11969 **A**: `place for Gremlin empire to exist,` → `place for the Gremlin empire to exist,`
+- 11971 **A**: `Great Colony, home for Gremlins, and a fortress for Sleeper` → `Great Colony, a home for Gremlins, and a fortress for Sleeper`
+- 11973 **A**: `knowledge of elemental magic from Owlites,` → `knowledge of the elemental magic from Owlites,`
+- 11975 **A**: `Most of power generation, construction and` → `Most of the power generation, construction and`
+- 11977 **A**: `to hinder approach to the most` → `to hinder the approach to the most`
+- 11979 **A**: `Most of planetary mass is either` → `Most of the planetary mass is either`
+- 11981 **A**: `a volume where Sleeper has control over -- being the` → `a volume over which the Sleeper has control -- being the`
+- 11981 **A**: `paradise before heavenly kingdom appeared in` → `paradise before the heavenly kingdom appeared in`
+- 11983 **A**: `to house Sleeper, to control operation of Clockworks, and` → `to house Sleeper, to control the operation of Clockworks, and`
+- 11985 **A**: `electricity throughout power complexes.` → `electricity throughout the power complexes.`
+- 11991 **A**: `defense in case of all of` → `defense in the case of all of`
+- 11993 **A**: `an Owlite castle and Great Citadel of Almire` → `an Owlite castle and the Great Citadel of Almire`
+- 11997 **A**: `damage for material realm in general,` → `damage for the material realm in general,`
+- 11998 **T**: `creating a possibility of Underworld to acquire` → `creating a possibility for Underworld to acquire`
+- 11998 **A**: `paradise and topmost Nameless realm.` → `paradise and the topmost Nameless realm.`
+- 12002 **T**: `as one Gremlins themselves were vulnerable` → `as one Gremlins themselves were vulnerable to`
+- 12004 **A**: `To assist further construction of Clockworks,` → `To assist the further construction of Clockworks,`
+- 12004 **A**: `realm within volume of Clockworks. In` → `realm within the volume of Clockworks. In`
+- 12004 **A**: `done through direct manipulation and transportation` → `done through the direct manipulation and transportation`
+- 12004 **A**: `matter across volume of Clockworks. This` → `matter across the volume of Clockworks. This`
+- 12006 **G**: `most prosperous time` → `the most prosperous time`
+- 12008 **A**: `meteor, containing slime family of monsters,` → `meteor, containing the slime family of monsters,`
+- 12010 **T**: `they biology proved to be useful` → `their biology proved to be useful`
+- 12010 **A**: `From it, slime family of monsters` → `From it, the slime family of monsters`
+- 12012 **T**: `As kingdom of Ironmight, Ironwood and Wyrmwood is used` → `As in the kingdom of Ironmight, Ironwood and Wyrmwood are used`
+- 12012 **A**: `used by Ironmight kingdom, are mass-produced as it provides one of resources to hold Clockworks` → `used by the Ironmight kingdom, are mass-produced as it provides one of the resources to hold Clockworks`
+- 12012 **A**: `par with Shadow Steel of Underworld.` → `par with the Shadow Steel of Underworld.`
+- 12014 **A**: `poison into nearby Devilite city, rendering` → `poison into the nearby Devilite city, rendering`
+- 12016 **A**: `gates -- Haven Arcade.` → `gates -- the Haven Arcade.`
+- 12018 **T**: `to search an unprecedented energy source` → `to search for an unprecedented energy source`
+- 12018 **A**: `to annihilate Isoran sun. This causes` → `to annihilate the Isoran sun. This causes`
+- 12020 **?**: `As the Citadel, and as undead, they are contained by Gremlins` → `garbled: "As the Citadel, and as undead"`
+- 12020 **A**: `- Morai vessel in their` → `- The Morai vessel in their`
+- 12020 **A**: `its defenses. Morai crew is brought back` → `its defenses. The Morai crew is brought back`
+- 12023 **A**: `sourced from Apocrean realm.` → `sourced from the Apocrean realm.`
+- 12024 **A**: `responsible for initial arrangement of Clockworks,` → `responsible for the initial arrangement of Clockworks,`
+- 12024 **A**: `resulting in initial creation of the` → `resulting in the initial creation of the`
+- 12024 **A**: `Swarm without incorporation of the Void.` → `Swarm without the incorporation of the Void.`
+- 12025 **A**: `Void from material realm in proximity of the Core,` → `Void from the material realm in the proximity of the Core,`
+- 12026 **A**: `Swarm enters volume of the Core` → `Swarm enters the volume of the Core`
+- 12028 **A**: `rule in absence of the king.` → `rule in the absence of the king.`
+- 12028 **A**: `Swarm at a cost of sealing` → `Swarm at the cost of sealing`
+- 12029 **T**: `access Clockwork Terminal are destroyed` → `access Clockwork Terminals are destroyed`
+- 12032 **T** (in comment): `bringing with the Underworld's darkness` → `bringing with them the Underworld's darkness`
+- 12045 **T**: `Alpha Squad begins a descend` → `Alpha Squad begins a descent`
+- 12049 **A**: `they contain far greater amount of` → `they contain a far greater amount of`
+- 12049 **A**: `contained within same mechanism in design` → `contained within the same mechanism in design`
+- 12051 **A**: `- Skylark crew retrieves vessel's secondary generator, moving` → `- The Skylark crew retrieves the vessel's secondary generator, moving`
+- 12051 **A**: `establishing there prime research facility with most of retrieved artifacts/boss trophies nearby` → `establishing there a prime research facility with most of the retrieved artifacts/boss trophies nearby`
+- 12054 **A**: `relocated into Haven Laboratory.` → `relocated into the Haven Laboratory.`
+- 12058 **A**: `subsequently, Swarm felt Core opening, approaching its` → `subsequently, Swarm felt the Core opening, approaching its`
+- 12060 **A**: `- Remaining members of the` → `- The remaining members of the`
+- 12064 **A**: `the Core, Apocrean realm itself makes appearance, manifesting directly in` → `the Core, the Apocrean realm itself makes an appearance, manifesting directly in`
+- 12065 **T**: `by attempting bringing back` → `by attempting to bring back`
+- 12065 **A**: `progress is made to the Core, Undercorp` → `progress is made towards the Core, Undercorp`
+- 12065 **A**: `Tortodrones, reenacting events of the erasure` → `Tortodrones, reenacting the events of the erasure`
+- 12065 **A**: `cursed miasma, summoning of black kats.` → `cursed miasma, the summoning of black kats.`
+- 12066 **A**: `- Events of Heart of` → `- The events of Heart of`
+- 12067 **T**: `reaching for lower depth of Clockworks` → `reaching for lower depths of Clockworks`
+- 12068 **G**: `one of more concealed Crimson Order facilities` → `one of the more concealed Crimson Order facilities`
+- 12070 **G**: `In attempt to replicate` → `In an attempt to replicate`
+- 12070 **A**: `acquiring Grand Arsenal, forces Ironclaw Munitions Factory to` → `acquiring Grand Arsenal, forces the Ironclaw Munitions Factory to`
+- 12070 **A**: `modified with extreme application of elemental` → `modified with an extreme application of elemental`
+- 12071 **A**: `- Charged artifact is brought` → `- The charged artifact is brought`
+- 12071 **A**: `Firestorm Citadel. Activation of the console causes resurgence of curse, and causes events of Shadowplay to` → `Firestorm Citadel. The activation of the console causes the resurgence of curse, and causes the events of Shadowplay to`
+- 12074 **T**: `Undercorp make one of larger moves` → `Undercorp makes one of its larger moves`
+- 12075 **G**: `as aftereffect of sabotaged` → `as an aftereffect of the sabotaged`
+- 12075 **A**: `now activity nearby the Core allows greater connection with the` → `now activity near the Core allows a greater connection with the`
+- 12077 **A**: `armor forged of Shadow Steel.` → `armor forged from Shadow Steel.`
+- 12079 **A**: `bodies in material realm, curse is` → `bodies in the material realm, curse is`
+- 12079 **A**: `seals onto entirety of the Citadel,` → `seals onto the entirety of the Citadel,`
+- 12079 **A**: `resulting in creation of Darkfire Lord` → `resulting in the creation of Darkfire Lord`
+- 12081 **A**: `pulled in proximity of the Unknown` → `pulled in the proximity of the Unknown`
+- 12081 **A**: `due to gained experiences of Firestorm` → `due to the gained experiences of Firestorm`
+- 12083 **A**: `- Respective consoles of the` → `- The respective consoles of the`
+- 12085 **T**: `the consumed by the Swarm depths` → `the depths consumed by the Swarm`
+- 12085 **A**: `placing locks to those elevators. Those` → `placing locks on those elevators. Those`
+- 12091 **A**: `Apocrea of Apocrean realm; dragons, as most ancient creatures; Devilites` → `Apocrea of the Apocrean realm; dragons, as the most ancient creatures; Devilites`
+- 12093 **A**: `Then, within material realm, specifically on` → `Then, within the material realm, specifically on`
+- 12093 **A**: `entrance to paradise since heavenly kingdom of Rider` → `entrance to the paradise since the heavenly kingdom of Rider`
+- 12095 **A**: `The method deities of paradise had used to` → `The method by which the deities of the paradise had used to`
+- 12095 **A**: `Underworld and Apocrean realm was through` → `Underworld and the Apocrean realm was through`
+- 12097 **T**: `the kingdom of heavenly kingdom` → `the heavenly kingdom (doubled "kingdom of")`
+- 12097 **A**: `myth of a completion of alchemical Great Work. This` → `myth of the completion of the alchemical Great Work. This`
+- 12097 **A**: `end goal of Great Work is an` → `end goal of the Great Work is an`
+- 12097 **A**: `of Valkyries, kingdom of Almire, and Great Colony of Gremlin empire.` → `of Valkyries, the kingdom of Almire, and Great Colony of the Gremlin empire.`
+- 12099 **?**: `since their dependency on energy` → `... due to their dependency on energy (check)`
+- 12099 **?**: `as well as farther Apocrean realm` → `as well as the further Apocrean realm`
+- 12099 **A**: `plan of Underworld to attain paradise since their dependency` → `plan of Underworld to attain the paradise since their dependency`
+- 12099 **A**: `existing in transfer of energy and` → `existing in the transfer of energy and`
+- 12099 **A**: `on it in far greater degree than` → `on it in a far greater degree than`
+- 12099 **A**: `deities of paradise due to nature of the prior.` → `deities of the paradise due to the nature of the prior.`
+- 12101 **A**: `Almire, then entirety of Valkyries and` → `Almire, then the entirety of Valkyries and`
+- 12101 **A**: `Owlites as only guardians of what` → `Owlites as the only guardians of what`
+- 12101 **A**: `Gremlins and remains of other civilizations,` → `Gremlins and the remains of other civilizations,`
+- 12101 **A**: `totality of material realm at risk.` → `totality of the material realm at risk.`
+- 12103 **T**: `Isoran, who have crash-landed` → `Isorans, who have crash-landed`
+- 12103 **A**: `Swarm through rank missions' narrative revolving around Sleeper and themes of guardianship.` → `Swarm through the rank missions' narrative revolving around Sleeper and the themes of guardianship.`
+- 12105 **A**: `-- from volume of the planet` → `-- from the volume of the planet`
+- 12105 **A**: `existence in events of their own` → `existence in the events of their own`
+- 12107 **T**: `Both are tether in a state` → `Both are tethered in a state`
+- 12107 **A**: `Here, greatest failure to achieve` → `Here, the greatest failure to achieve`
+- 12107 **A**: `duality of alchemical rebis, a divine` → `duality of the alchemical rebis, a divine`
+- 12107 **A**: `due to introduction of Underworld-native curse through actions of Underworld. While` → `due to the introduction of Underworld-native curse through the actions of Underworld. While`
+- 12109 **G**: `is disguised as collection of` → `is disguised as a collection of`
+- 12109 **A**: `Lastly, totality of stories on` → `Lastly, the totality of stories on`
+- 12109 **A**: `together within unnatural proximity of each` → `together within the unnatural proximity of each`
+
+## Final Chapter (lines 12117–13400)
+
+- 12121 **A**: `within Universe of Spiral Knights, was established and expanded throughout player's progression.` → `within Universe of Spiral Knights, was established and expanded throughout the player's progression.`
+- 12129 **G**: `willing with assistance of another to go to such extent` → `willing, with the assistance of another, to go to such an extent`
+- 12129 **A**: `presented through Isoran perspective as the` → `presented through the Isoran perspective as the`
+- 12129 **A**: `marked by existence of Clockworks.` → `marked by the existence of Clockworks.`
+- 12131 **A**: `to challenging Isoran worldview and understanding` → `to challenging the Isoran worldview and understanding`
+- 12133 **A**: ``not of megastructure of `Blame!` which`` → ``not of the megastructure of `Blame!` which``
+- 12133 **A**: `compared against aforementioned settings.` → `compared against the aforementioned settings.`
+- 12135 **?**: `Indeed while` → `Indeed, while`
+- 12141 **T**: `we noted on the challenge` → `we noted the challenge`
+- 12141 **A**: `challenge from Isoran perspective, Cradle inherently` → `challenge from the Isoran perspective, Cradle inherently`
+- 12141 **A**: `limits of what _fictional Universe of Spiral` → `limits of what _the fictional Universe of Spiral`
+- 12143 **A**: `and as _foundation for a magitech` → `and as a _foundation for a magitech`
+- 12145 **A**: `3. degree, intensity, and variety` → `3. the degree, intensity, and variety`
+- 12145 **A**: `such as presence of curses and` → `such as the presence of curses and`
+- 12148 **A**: `symbol of World Tree -- Axis` → `symbol of the World Tree -- Axis`
+- 12148 **A**: `-- within established cosmology, implicitly connecting to most of present realms. Despite Cradle's` → `-- within the established cosmology, implicitly connecting to most of the present realms. Despite Cradle's`
+- 12148 **A**: `manifested through symbolic nature of Sleeper` → `manifested through the symbolic nature of Sleeper`
+- 12148 **A**: `particular and effects of energy onto the environment.` → `particular and the effects of energy on the environment.`
+- 12150 **?**: `a unique in its composition setting` → `a setting unique in its composition`
+- 12150 **A**: `Presentation of Cradle through Isoran perspective is the` → `The presentation of Cradle through the Isoran perspective is the`
+- 12150 **A**: `work of setting's establishment and characterization` → `work of the setting's establishment and characterization`
+- 12150 **A**: `achieved by exploration of Cradle through` → `achieved by the exploration of Cradle through`
+- 12154 **A**: `sense of exploration of respective settings, be it` → `sense of exploration of the respective settings, be it`
+- 12158 **A**: `medium, and knight's narrative and perspective,` → `medium, and the knight's narrative and perspective,`
+- 12165 **A**: `setting through establishment of a distinction between appearances of Spiral Order.` → `setting through the establishment of a distinction between the appearances of Spiral Order.`
+- 12165 **A**: `dichotomy between protagonist knight's perception of` → `dichotomy between the protagonist knight's perception of`
+- 12167 **A**: `separately from in-Universe inhabitants' experience of` → `separately from the in-Universe inhabitants' experience of`
+- 12173 **?**: `and;` → `and`
+- 12173 **A**: `presence of Isoran civilization, of their` → `presence of the Isoran civilization, of their`
+- 12174 **A**: `Cradle beyond Isoran perspective and occupation,` → `Cradle beyond the Isoran perspective and occupation,`
+- 12174 **A**: `of Cradle's influence onto Isorans.` → `of Cradle's influence on Isorans.`
+- 12176 **T**: `player's perspectives is inherently tied` → `player's perspective is inherently tied`
+- 12176 **A**: `_proxy of player's perspective and agency_.` → `_proxy of the player's perspective and agency_.`
+- 12176 **A**: `this framing **player's experience of Cradle` → `this framing **the player's experience of Cradle`
+- 12178 **A**: `difference in perception of Cradle and` → `difference in the perception of Cradle and`
+- 12178 **A**: `presented through medium of the game` → `presented through the medium of the game`
+- 12178 **A**: `distinct_, than game's visual design language` → `distinct_, than the game's visual design language`
+- 12230 **A**: `Terminal, but present acknowledgement of this` → `Terminal, but the present acknowledgement of this`
+- 12230 **A**: `forwards beyond player's perspective.` → `forwards beyond the player's perspective.`
+- 12232 **A**: `a lens**, other side of which` → `a lens**, the other side of which`
+- 12232 **A**: `displayed through medium of the game` → `displayed through the medium of the game`
+- 12250 **A**: `Clockworks and base concepts of technology` → `Clockworks and the base concepts of technology`
+- 12250 **A**: `Gremlins interfacing and utilizing concepts of` → `Gremlins interfacing with and utilizing concepts of`
+- 12252 **A**: `  Presence of other alien` → `The presence of other alien`
+- 12252 **A**: `which deepens megastructure's perceived scale and` → `which deepens the megastructure's perceived scale and`
+- 12252 **A**: `ecosystems. Compare habitats of wolvers, slimes,` → `ecosystems. Compare the habitats of wolvers, slimes,`
+- 12254 **T**: `as incorporating both magic` → `as it incorporates both magic`
+- 12254 **T**: `ending in a blend of those notion` → `ending in a blend of those notions`
+- 12254 **A**: `notion in transformation of battle sprites,` → `notion in the transformation of battle sprites,`
+- 12263 **T**: `also as alchemy, is a perceived as volatile medium` → `also as alchemy, is perceived as a volatile medium`
+- 12263 **A**: `be with symbolism of futuristic megastructures.` → `be with the symbolism of futuristic megastructures.`
+- 12269 **A**: `Stations, with placement of Orbs of` → `Stations, with the placement of Orbs of`
+- 12271 **A**: `assembly, but combination of metaphysical, including` → `assembly, but a combination of metaphysical, including`
+- 12274 **A**: `source of megastructure's facilities and weapons,` → `source of the megastructure's facilities and weapons,`
+- 12275 **A**: `used in construction of weapons, but` → `used in the construction of weapons, but`
+- 12275 **A**: `armor with focus on lingering spirits` → `armor with a focus on lingering spirits`
+- 12276 **T**: `whose unaffected by curse existence allows only though` → `whose existence, unaffected by the curse, allows only through`
+- 12276 **A**: `and without influence of alchemy are` → `and without the influence of alchemy are`
+- 12276 **A**: `intervention at smaller scale confined to Almirian narrative.` → `intervention at a smaller scale confined to the Almirian narrative.`
+- 12278 **A**: `arc across Isoran progression, to emotionally` → `arc across the Isoran progression, to emotionally`
+- 12280 **?**: `which are as much concealed for other narratives` → `unclear sentence, check the meaning`
+- 12280 **A**: `similar to characterization of specific arcs` → `similar to the characterization of specific arcs`
+- 12280 **A**: `milestones across protagonists' journey.` → `milestones across the protagonists' journey.`
+- 12282 **A**: `Almire in prior case is not a single example, but one most distinguished, as in the` → `Almire in the prior case is not a single example, but the most distinguished one, as in the`
+- 12282 **A**: `without such focus on specific characters.` → `without such a focus on specific characters.`
+- 12284 **A**: `while conveying desired themes and moods` → `while conveying the desired themes and moods`
+- 12292 **A**: `due to nature of contents of the megastructure` → `due to the nature of the contents of the megastructure`
+- 12292 **A**: `role as World Axis.` → `role as the World Axis.`
+- 12298 **A**: `coexisting with nature of skydomes, extending` → `coexisting with the nature of skydomes, extending`
+- 12298 **A**: `devoid in varying degree of Clockworks'` → `devoid in a varying degree of Clockworks'`
+- 12300 **A**: `Most importantly, existence of those landmasses` → `Most importantly, the existence of those landmasses`
+- 12302 **?**: `` `NOiSE` prior to `Blame!` An element `` → `` missing period after `Blame!` ``
+- 12304 **A**: `other hand, megastructure can emerge originally as celebration and manifestation of` → `other hand, the megastructure can emerge originally as a celebration and manifestation of`
+- 12304 **A**: `But, as postmodern framing of megastructure demonstrates, such as` → `But, as the postmodern framing of the megastructure demonstrates, such as`
+- 12304 **A**: `overshadowed by image of the megastructure as embodiment of industrialization.` → `overshadowed by the image of the megastructure as an embodiment of industrialization.`
+- 12306 **A**: `established through [conceptualization of Early Gremlin Empire], a` → `established through the [conceptualization of the Early Gremlin Empire], a`
+- 12308 **A**: `means of setting's characterization by _interfacing` → `means of the setting's characterization by _interfacing`
+- 12314 **A**: `aspects of setting confined -- the` → `aspects of the setting confined -- the`
+- 12314 **A**: `way articulate metaphysics of the setting.` → `way articulate the metaphysics of the setting.`
+- 12316 **A**: `is the way player experiences this Universe` → `is the way the player experiences this Universe`
+- 12316 **A**: `art style as means to leave a` → `art style as a means to leave a`
+- 12318 **A**: `to which player's perspective is attached,` → `to which the player's perspective is attached,`
+- 12318 **A**: `experienced through player's perspective, rolled into` → `experienced through the player's perspective, rolled into`
+- 12318 **A**: `through which player experiences the setting` → `through which the player experiences the setting`
+- 12320 **A**: `to leave present impression while keeping` → `to leave a present impression while keeping`
+- 12328 **A**: `narratives from megastructure and settings' designs` → `narratives from the megastructure and settings' designs`
+- 12330 **A**: `and given above prerequisites **Cradle becomes a gallery for regions' settings and a` → `and given the above prerequisites **Cradle becomes a gallery for the regions' settings and a`
+- 12330 **A**: `And then exploration of those regions` → `And then the exploration of those regions`
+- 12332 **T**: `measured by a their _idealistic` → `measured by their _idealistic`
+- 12332 **A**: `separated from prior stories is positioned` → `separated from the prior stories is positioned`
+- 12340 **T**: `cyberpunk punk-attributed genres` → `other punk-attributed genres ("cyberpunk punk" doubled)`
+- 12340 **T**: `about the setting their characterize` → `about the setting they characterize`
+- 12340 **A**: `Aforementioned dieselpunk does not` → `The aforementioned dieselpunk does not`
+- 12340 **A**: `emergent from application of those ideas` → `emergent from the application of those ideas`
+- 12342 **A**: `in-Universe nature to Isorans with presence of Gremlins as` → `in-Universe nature towards Isorans with the presence of Gremlins as`
+- 12342 **A**: `as dieselpunk. Presence of factories, production` → `as dieselpunk. The presence of factories, production`
+- 12342 **A**: `due to observation of the processes` → `due to the observation of the processes`
+- 12342 **A**: `rather than exploration of its fronts,` → `rather than the exploration of its fronts,`
+- 12344 **A**: `explicitly mechanical, clock-like design becomes clockpunk,` → `explicitly mechanical, the clock-like design becomes clockpunk,`
+- 12344 **A**: `extend beyond general application of gears` → `extend beyond the general application of gears`
+- 12346 **T**: `Those location, from Deconstruction Zones` → `Those locations, from Deconstruction Zones`
+- 12348 **G**: `physical confinement of megastructure` → `physical confinement of the megastructure`
+- 12348 **A**: `_correspond to narratives of their stories` → `_correspond to the narratives of their stories`
+- 12354 **A**: `death with physicality and presence, counter` → `death with a physicality and presence, counter`
+- 12355 **G**: `In case of Spiral Knights` → `In the case of Spiral Knights`
+- 12355 **A**: `systems of classical elements of water,` → `systems of the classical elements of water,`
+- 12356 **A**: `emerge from preestablished metaphysics as a` → `emerge from the preestablished metaphysics as a`
+- 12356 **A**: `tool for production of goods which` → `tool for the production of goods which`
+- 12356 **A**: ``iconography and languages of `The Key`` → ``iconography and the languages of `The Key``
+- 12356 **A**: `Apocrea, and more utilitarian application in` → `Apocrea, and a more utilitarian application in`
+- 12360 **A**: `Megastructure becomes the symbol` → `The megastructure becomes the symbol`
+- 12369 **G**: `possess theme of coexisting` → `possess a theme of coexisting`
+- 12370 **A**: `- Forest nature of Tortomega` → `- The forest nature of Tortomega`
+- 12370 **A**: `appearance through [introduction of equipment made` → `appearance through [the introduction of equipment made`
+- 12371 **A**: `one of more dangerous weapons on` → `one of the more dangerous weapons on`
+- 12371 **A**: `surpassing Gremlins' Roarmulus Twins of modern age, comparable to` → `surpassing Gremlins' Roarmulus Twins of the modern age, comparable to`
+- 12372 **T**: `This concepts reaches` → `This concept reaches`
+- 12372 **G**: `through effects Dark Matter and shadow introduce` → `through the effects Dark Matter and shadow introduce`
+- 12372 **A**: `tortodrones through power of minerals, a` → `tortodrones through the power of minerals, a`
+- 12372 **A**: `state with application of Dark Matter,` → `state with the application of Dark Matter,`
+- 12372 **A**: `leading to physical corruption of a` → `leading to the physical corruption of a`
+- 12372 **A**: `introduce to material realm.` → `introduce to the material realm.`
+- 12378 **A**: `Damned] of Dark Cities. A [Vice` → `Damned] of the Dark Cities. A [Vice`
+- 12378 **A**: `Due to presence of Dark Matter,` → `Due to the presence of Dark Matter,`
+- 12380 **A**: `corporation in pursuit of strategic usurpation of the` → `corporation in the pursuit of the strategic usurpation of the`
+- 12381 **A**: `developed from initially classic occult aesthetics` → `developed from the initially classic occult aesthetics`
+- 12381 **A**: `a method to treat present physical laws.` → `a method of treating the present physical laws.`
+- 12387 **?**: `by time represented through deterioration` → `by time, presented through deterioration ("represented" doubled)`
+- 12391 **T**: `for other side of the spectrum in-Universe magic is treated` → `for the other side of the spectrum by which in-Universe magic is treated`
+- 12399 **T**: `the player is presented after the tutorial` → `the player is presented with after the tutorial`
+- 12399 **A**: `with Strangers, planet's surface in general.` → `with Strangers, the planet's surface in general.`
+- 12401 **T**: `further expands on this relation` → `further expand on this relation`
+- 12402 **T**: `making them more so believable` → `making them even more believable`
+- 12402 **A**: `while showcasing complexity of their culture,` → `while showcasing the complexity of their culture,`
+- 12408 **T**: `proportional to isorans scale reminiscent of` → `scale proportional to Isorans are reminiscent of`
+- 12408 **A**: `Universe with addition of technological advancements.` → `Universe with the addition of technological advancements.`
+- 12409 **T**: `cultures though alchemy` → `cultures through alchemy`
+- 12409 **A**: `- Mimicry of other civilizations and incorporation of their cultures` → `- The mimicry of other civilizations and the incorporation of their cultures`
+- 12412 **G**: `Alchemy allows to pull items` → `Alchemy allows one to pull items`
+- 12412 **A**: `past through acquisition of recipes and association of thematically embodying` → `past through the acquisition of recipes and the association of thematically embodying`
+- 12414 **T**: `as a balance between a distinct goal` → `a balance between a distinct goal (stray "as")`
+- 12414 **A**: `- Morai Wars and relation to energy create,` → `- The Morai Wars and the relation to energy create,`
+- 12414 **A**: `both through assessment of present threats of Cradle` → `both through the assessment of the present threats of Cradle`
+- 12420 **T**: `celtic and germanic` → `Celtic and Germanic`
+- 12420 **A**: `- Kingdom of Almire is` → `- The Kingdom of Almire is`
+- 12420 **A**: `customs through presence of themes of` → `customs through the presence of themes of`
+- 12422 **G**: `allows for greater degree of mythologization` → `allows for a greater degree of mythologization`
+- 12422 **A**: `Praising recounts of this` → `The praising recounts of this`
+- 12422 **A**: `conjunction with benevolent presence of Spirit` → `conjunction with the benevolent presence of Spirit`
+- 12422 **A**: `deepened by appearances of restored Almirian` → `deepened by the appearances of restored Almirian`
+- 12422 **A**: `by the fact of great difference in appearance from present "fallen" Almire.` → `by the fact of the great difference in appearance from the present "fallen" Almire.`
+- 12424 **T**: `due to its supernatural origin exists even in undeath, it has` → `due to its supernatural origin, exists even in undeath; it has`
+- 12424 **T**: `leaving the only option an intervention` → `leaving as the only option an intervention`
+- 12424 **A**: `depth through transformation of the kingdom` → `depth through the transformation of the kingdom`
+- 12432 **T**: `bear same curse which they brought into existences` → `bear the same curse which they brought into existence`
+- 12433 **T**: `despite which their were overtaken` → `despite which they were overtaken`
+- 12433 **A**: `- Kat Tribe, separate faction of divine` → `- Kat Tribe, a separate faction of divine`
+- 12435 **A**: `habitat of heavenly kingdom of Owlites` → `habitat of the heavenly kingdom of Owlites`
+- 12435 **A**: `affiliating with symbolism of evil eye.` → `affiliating with the symbolism of the evil eye.`
+- 12441 **A**: `Swarm through removal of observed certainty` → `Swarm through the removal of observed certainty`
+- 12441 **A**: `introducing Unknown Passage as a change from standard route in the` → `introducing Unknown Passage as a change from the standard route in the`
+- 12442 **A**: `- Presence of eldritch gods is presence of concealed final` → `- The presence of eldritch gods is the presence of concealed final`
+- 12443 **T**: `desires consumption` → `desires consumption. (missing period)`
+- 12445 **A**: `undoing of existing complexity of the` → `undoing of the existing complexity of the`
+- 12447 **G**: `contribute to yet-to-be-seen concept` → `contribute to the yet-to-be-seen concept`
+- 12447 **A**: `- Cosmic mechanics of souls` → `- The cosmic mechanics of souls`
+- 12448 **?**: `As souls, being consciousnesses, still function` → `Souls, being consciousnesses, still function (sentence fragment)`
+- 12450 **A**: `- Appearances of eldritch deities` → `- The appearances of eldritch deities`
+- 12450 **A**: `or squares. Simplicity of the shape` → `or squares. The simplicity of the shape`
+- 12450 **A**: `alienating from designs of material realm, like the` → `alienating from the designs of the material realm, like the`
+- 12456 **G**: `eroded by lack of physical transition` → `eroded by a lack of physical transition`
+- 12458 **A**: `cases being Firestorm Citadel, Vile Engine, or Royal Jelly` → `cases being Firestorm Citadel, the Vile Engine, or Royal Jelly`
+- 12460 **T**: `on all aspects` → `in all aspects`
+- 12460 **T**: `and the resulting from bi-directional influence of one onto another environment` → `and the environment resulting from the bi-directional influence of one onto another`
+- 12460 **A**: `elevator, such case being Gloaming Wildwoods,` → `elevator, such a case being Gloaming Wildwoods,`
+- 12460 **A**: `allow for megastructure's presence to establish` → `allow for the megastructure's presence to establish`
+- 12460 **A**: `allow for far more extensive characterization` → `allow for a far more extensive characterization`
+- 12468 **A**: `nature, with later addition of minerals.` → `nature, with the later addition of minerals.`
+- 12470 **A**: `warfare through introduction of [cursed miasma]` → `warfare through the introduction of [cursed miasma]`
+- 12472 **T**: `in all their complexity to exist` → `in all their complexity, to exist`
+- 12472 **A**: `to exist. Presence of megastructure is felt through reemergence of Devilite presence,` → `to exist. The presence of the megastructure is felt through the reemergence of Devilite presence,`
+- 12474 **A**: `compared to explicitly haunted state of Candlestick Keep, the fortress` → `compared to the explicitly haunted state of the Candlestick Keep, the fortress`
+- 12474 **A**: `location with research taking place across` → `location with the research taking place across`
+- 12478 **A**: `coupled with generally **preserved, undeterred, royal` → `coupled with the generally **preserved, undeterred, royal`
+- 12478 **A**: `complexity of industrial nature of Clockworks_` → `complexity of the industrial nature of Clockworks_`
+- 12480 **G**: `since disappearance of its owners` → `since the disappearance of its owners`
+- 12482 **G**: `as the remains of heavenly kingdom` → `as the remains of the heavenly kingdom`
+- 12484 **?**: `As Scarlet Fortress, this castle` → `Like Scarlet Fortress, this castle`
+- 12486 **T**: `which had made the castle _not to be stripped of its symbolic role_` → `which had kept the castle from being stripped of its symbolic role`
+- 12486 **G**: `under an occupation of alien life form` → `under the occupation of an alien life form`
+- 12488 **G**: `under a rule of alien civilization` → `under the rule of an alien civilization`
+- 12488 **A**: `exists throughout Jelly kingdom's history in the form of Royal Jelly's and Ice` → `exists throughout the Jelly kingdom's history in the form of the Royal Jelly's and Ice`
+- 12490 **?**: `Maulos's overtake of Amu-Sol` → `Maulos's takeover of Amu-Sol`
+- 12492 **A**: `Megastructure reveals itself as` → `The megastructure reveals itself as`
+- 12494 **G**: `as extension of the megastructure, adds the new layer` → `as an extension of the megastructure, adds a new layer`
+- 12494 **A**: `designs through distinctly different appearance of` → `designs through the distinctly different appearance of`
+- 12496 **T**: `as an important to Clockwork's operation location` → `as a location important to Clockworks' operation`
+- 12500 **G**: `and center of a fallen kingdom` → `and the center of a fallen kingdom`
+- 12500 **A**: `surrounded by remnants of Owlite civilization while attracting` → `surrounded by the remnants of the Owlite civilization while attracting`
+- 12502 **G**: `through particularly grim combination` → `through a particularly grim combination`
+- 12502 **A**: `perpetuated by supernaturality of curse, therefore` → `perpetuated by the supernaturality of curse, therefore`
+- 12504 **A**: `due to presence of concrete characters` → `due to the presence of concrete characters`
+- 12504 **A**: `by introducing Darkfire Firestorm Citadel.` → `by introducing the Darkfire Firestorm Citadel.`
+- 12506 **A**: `Contrary to bygone or, in part,` → `Contrary to the bygone or, in part,`
+- 12508 **A**: `allows for elevation and deepening of` → `allows for the elevation and deepening of`
+- 12508 **A**: `relation between the megastructure and integrated regions in respect to specifics of each region.` → `relation between the megastructure and the integrated regions in respect to the specifics of each region.`
+- 12516 **T**: `In emergence of video games` → `With the emergence of video games`
+- 12516 **T**: `we are presented an array of settings to which Spiral Knights can now be compared against` → `we are presented with an array of settings against which Spiral Knights can now be compared`
+- 12518 **A**: `conjunction with character of Gremlins, eventually` → `conjunction with the character of Gremlins, eventually`
+- 12520 **A**: `infiltrate Firestorm Citadel, investigations regarding Royal Jelly Palace, and research into Ironclaw Munitions Factory.` → `infiltrate Firestorm Citadel, the investigations regarding Royal Jelly Palace, and the research into the Ironclaw Munitions Factory.`
+- 12522 **T**: `seen as more so peculiar` → `seen as even more peculiar`
+- 12522 **T**: `are encountered, it briefly regains` → `are encountered that it briefly regains`
+- 12522 **T**: `regain relevancy ones all the obstacles` → `regain relevancy once all the obstacles`
+- 12522 **A**: `don't get exceptional focus by the` → `don't get an exceptional focus by the`
+- 12522 **A**: `relevancy and interest of characters revolving around the` → `relevancy and the interest of the characters revolving around the`
+- 12524 **T**: `start from Clockworks identity` → `start from Clockworks' identity`
+- 12526 **A**: `- Isoran narrative is driven` → `- The Isoran narrative is driven`
+- 12526 **A**: `on through statements and samples of` → `on through the statements and samples of`
+- 12526 **A**: `such as transformation of battle sprites.` → `such as the transformation of battle sprites.`
+- 12527 **A**: `megastructure, and semi-hazard nature of their` → `megastructure, and the semi-hazard nature of their`
+- 12528 **A**: `[dieselpunk] of Deconstruction Zones, steampunk of` → `[dieselpunk] of the Deconstruction Zones, steampunk of`
+- 12529 **A**: `manifests in megastructure's slow decline and` → `manifests in the megastructure's slow decline and`
+- 12534 **A**: `- Regular Clockworks appear peaceful` → `- The regular Clockworks appear peaceful`
+- 12536 **T**: `specifically at Core's sealed state` → `specifically in the Core's sealed state`
+- 12536 **G**: `bear motif of incomprehensible engine` → `bear a motif of an incomprehensible engine`
+- 12536 **A**: `devoid of player's experience of the` → `devoid of the player's experience of the`
+- 12536 **A**: `through its appearances and Isoran narrations framing it` → `through its appearances and the Isoran narrations framing it`
+- 12538 **A**: `We include the Core into the character of` → `We include the Core in the character of`
+- 12538 **A**: `Arcade or Shadow Lairs run.` → `Arcade or the Shadow Lairs run.`
+- 12540 **T**: `further emphasizes its alien nature` → `further emphasize its alien nature`
+- 12540 **T**: `a gateway to the residing within Clockworks and Gremlins ongoing conflict` → `a gateway to the ongoing conflict residing within Clockworks and Gremlins`
+- 12542 **G**: `the way setting was initially presented` → `the way the setting was initially presented`
+- 12548 **T**: `a character on itself` → `a character of its own`
+- 12548 **A**: `allows now for megastructure to become a` → `allows now for the megastructure to become a`
+- 12548 **A**: `and possesses hazardous nature through its` → `and possesses a hazardous nature through its`
+- 12550 **?**: `driven works of, in comparison,` → `garbled: "... works of, in comparison, more idealistic ... view"`
+- 12550 **G**: `as pinnacle of engineering` → `as a pinnacle of engineering`
+- 12550 **A**: `Taking current and pre-existing landscape` → `Taking the current and pre-existing landscape`
+- 12552 **T**: `If were to go further` → `If we were to go further`
+- 12552 **G**: ``between motifs `Blame!` and Clockworks`` → ``between the motifs `Blame!` and Clockworks``
+- 12554 **T**: `Silicon life` → `Silicon Life`
+- 12554 **G**: `in full extent` → `to the full extent`
+- 12554 **A**: `outside of Netsphere, while both have` → `outside of the Netsphere, while both have`
+- 12555 **T**: `which unreachable, separate` → `which, unreachable, separate`
+- 12555 **A**: `containing both technologically advanced and divine` → `containing both a technologically advanced and divine`
+- 12556 **A**: `emerged from actions of a third` → `emerged from the actions of a third`
+- 12557 **A**: `` `NOiSE`. In case of Spiral Knights, `` → `` `NOiSE`. In the case of Spiral Knights, ``
+- 12557 **A**: `labeled as Early Gremlin Empire, characterized` → `labeled as the Early Gremlin Empire, characterized`
+- 12560 **T**: `harbingers of greater in scope narrative` → `harbingers of a narrative greater in scope`
+- 12560 **T**: `serve the milestones` → `serve as milestones`
+- 12560 **A**: `connect to operation of the Core` → `connect to the operation of the Core`
+- 12560 **A**: `milestones in knight's campaign, eventually connect` → `milestones in the knight's campaign, eventually connect`
+- 12560 **A**: `while making relevant appearance of Cradle` → `while making a relevant appearance of Cradle`
+- 12562 **T**: `through established of Cradle` → `through the establishment of Cradle`
+- 12562 **A**: `location with presence of the divine,` → `location with the presence of the divine,`
+- 12562 **A**: `Tree through connection of multiple realms` → `Tree through the connection of multiple realms`
+- 12564 **?**: `through wrapping into Whitespace` → `through warping into Whitespace (check word "wrapping")`
+- 12564 **A**: `i.e. paradise and more alchemical Nameless realm.` → `i.e. paradise and the more alchemical Nameless realm.`
+- 12565 **T**: `in the context of a World Tree viewed as` → `in the context of a World Tree is viewed as`
+- 12565 **G**: `seizing material realm` → `seizing the material realm`
+- 12565 **A**: `Blinding Abyss, Apocrean realm. The Underworld` → `Blinding Abyss, the Apocrean realm. The Underworld`
+- 12565 **A**: `part of souls' lifecycle, it is` → `part of the souls' lifecycle, it is`
+- 12565 **A**: `Yet, in case of Cradle the` → `Yet, in the case of Cradle the`
+- 12565 **A**: `state through recognition of symbolism and reoccurring design patterns of Underworld total.` → `state through the recognition of symbolism and the reoccurring design patterns of the Underworld total.`
+- 12566 **G**: `as valuable and malleable resource` → `as a valuable and malleable resource`
+- 12566 **T**: `reserving to essential element of the divine in one accessing it` → `reserving an essential element of the divine to one accessing it`
+- 12566 **A**: `accessed on terms of beings which` → `accessed on the terms of beings which`
+- 12566 **A**: `exist beyond material realm, this places` → `exist beyond the material realm, this places`
+- 12566 **A**: `inhabitants of material realm, reserving to` → `inhabitants of the material realm, reserving to`
+- 12572 **T**: `the Swarm or Underworld appear as complex` → `the Swarm or Underworld appears as complex`
+- 12572 **A**: `environments in richness of their symbolism` → `environments in the richness of their symbolism`
+- 12578 **T**: `a mark of whether Underworld's` → `a mark of Underworld's (stray "whether")`
+- 12578 **A**: `One of major elements associated with` → `One of the major elements associated with`
+- 12580 **A**: `to the same extent Swarm was not acknowledged` → `to the same extent that the Swarm was not acknowledged`
+- 12580 **A**: `up to most direct confrontation. And,` → `up to the most direct confrontation. And,`
+- 12580 **A**: `depths of megastructure before its proper` → `depths of the megastructure before its proper`
+- 12582 **T**: `those unknown elements operation` → `those unknown elements' operation`
+- 12582 **A**: `tied to nature and goals of` → `tied to the nature and goals of`
+- 12584 **T**: `note on permanent presence` → `note the permanent presence`
+- 12584 **T**: `noted earlier though constant presence` → `noted earlier through the constant presence`
+- 12586 **A**: `in nature, prime examples of the` → `in nature, the prime examples of the`
+- 12586 **A**: `source of corruption of prior kingdoms` → `source of the corruption of prior kingdoms`
+- 12588 **T**: `a megastructure build by Gremlins` → `a megastructure built by Gremlins`
+- 12588 **T**: `in proposition of Cradle being compromised furthermore` → `in the proposition of Cradle being further compromised`
+- 12588 **A**: `portions of megastructure are covered with presence of Underworld. Through` → `portions of the megastructure are covered with the presence of Underworld. Through`
+- 12588 **A**: `appearances of Moorcroft Manor and more expansive Haunted Passages` → `appearances of the Moorcroft Manor and the more expansive Haunted Passages`
+- 12588 **A**: `part of a standard roster of` → `part of the standard roster of`
+- 12588 **A**: `by Gremlins. Addition of other antagonistic` → `by Gremlins. The addition of other antagonistic`
+- 12592 **?**: `Functional fountain of magitech` → `Functional foundation of magitech (check word "fountain")`
+- 12592 **T**: `This foundations remains` → `This foundation remains`
+- 12592 **A**: `specifically minerals. Entirety of the narrative` → `specifically minerals. The entirety of the narrative`
+- 12594 **A**: `- Physical foundation and raw` → `- The physical foundation and raw`
+- 12595 **A**: `iteration of guardian civilization falls to` → `iteration of the guardian civilization falls to`
+- 12596 **A**: `- Remnants of those kingdoms` → `- The remnants of those kingdoms`
+- 12597 **A**: `distinction between architecture of the confinements of inner sanctum -- contents of the Core` → `distinction between the architecture of the confinements of the inner sanctum -- the contents of the Core`
+- 12597 **A**: `present in palaces of prior kingdoms.` → `present in the palaces of prior kingdoms.`
+- 12598 **T**: `magitech technology start to incorporate` → `magitech technology starts to incorporate`
+- 12598 **T**: `the megastructures is deeply compromised` → `the megastructure is deeply compromised`
+- 12599 **A**: `- From complexity of the megastructure's` → `- From the complexity of the megastructure's`
+- 12600 **G**: `stemming from absent king's own court` → `stemming from the absent king's own court`
+- 12600 **A**: `due to internal instability stemming from` → `due to the internal instability stemming from`
+- 12601 **A**: `- Status quo of the` → `- The status quo of the`
+- 12603 **T**: `as there presence on Cradle` → `as their presence on Cradle`
+- 12603 **T**: `across the timeline  we` → `across the timeline, we`
+- 12603 **A**: `result in establishment of their distinct` → `result in the establishment of their distinct`
+- 12603 **A**: `motivation nor identification of a pattern.` → `motivation nor the identification of a pattern.`
+- 12603 **A**: `But, with addition of other civilizations` → `But, with the addition of other civilizations`
+- 12603 **A**: `resonate through observation of its iteration` → `resonate through the observation of its iteration`
+- 12609 **T**: `In the same extent Clockworks` → `To the same extent that Clockworks`
+- 12609 **T**: `and distinct location, so presence` → `and distinct locations, so the presence`
+- 12611 **T**: `to an already complex designs in the similar manner` → `to already complex designs in a similar manner`
+- 12611 **A**: `appealing_ through harmony of the designs` → `appealing_ through the harmony of the designs`
+- 12611 **A**: `civilizations of material realm. Shadow damage` → `civilizations of the material realm. Shadow damage`
+- 12615 **G**: `as in case of the rest` → `as in the case of the rest`
+- 12615 **A**: `Found through Kat Tribe, supposedly divine Kats wear` → `Found through Kat Tribe, the supposedly divine Kats wear`
+- 12615 **A**: `yet with antique evil eye designs` → `yet with the antique evil eye designs`
+- 12615 **A**: `represents one of two most infused with` → `represents one of the two most infused with`
+- 12619 **A**: `both in character and perception, an` → `both in the character and perception, an`
+- 12619 **A**: `Kats of Kat Tribe with addition of specific to` → `Kats of Kat Tribe with the addition of specific to`
+- 12623 **A**: `the campaign knight unlocks recipes which retain general appearance of non-shadow` → `the campaign the knight unlocks recipes which retain the general appearance of non-shadow`
+- 12624 **A**: `Driver] preserve purple color with minimal difference from their` → `Driver] preserve the purple color with a minimal difference from their`
+- 12625 **G**: `attain different design` → `attain a different design`
+- 12626 **A**: `appearance, fitting to the urban setting` → `appearance, fitting for the urban setting`
+- 12627 **A**: `decorative elements, barrel in particular.` → `decorative elements, the barrel in particular.`
+- 12628 **T**: `in first tiers it shares` → `in the first tiers, shares`
+- 12632 **T**: `in advent of their fall` → `at the advent of their fall`
+- 12632 **T**: `such appearance of` → `such as the appearance of`
+- 12632 **A**: `such as appearances of a single` → `such as the appearances of a single`
+- 12638 **A**: `act of megastructure's construction or being` → `act of the megastructure's construction or being`
+- 12638 **A**: `past, when megastructure is large and` → `past, when the megastructure is large and`
+- 12640 **T**: `see the horror to be _manmade` → `see the horror being _manmade`
+- 12640 **A**: `which surpasses individual's existence. Among instances` → `which surpasses the individual's existence. Among instances`
+- 12640 **A**: `megastructure as microcosm of reality.` → `megastructure as a microcosm of reality.`
+- 12642 **T**: `which has similar to Underworld themes` → `which has themes similar to Underworld's`
+- 12642 **T**: `Lastly, its the Swarm` → `Lastly, it is the Swarm`
+- 12642 **A**: `In case of Cradle, we` → `In the case of Cradle, we`
+- 12642 **A**: `can consider more mundane Undercorp, but it is an invader, outsider to Cradle. Then` → `can consider the more mundane Undercorp, but it is an invader, an outsider to Cradle. Then`
+- 12642 **A**: `there is Apocrean realm, which has` → `there is the Apocrean realm, which has`
+- 12642 **A**: `instance of eldritch horror, but one` → `instance of an eldritch horror, but one`
+- 12646 **T**: `require a throughout investigation` → `require a thorough investigation`
+- 12648 **A**: `allows for alien design of the` → `allows for the alien design of the`
+- 12648 **A**: `element of megastructure's story.` → `element of the megastructure's story.`
+- 12650 **T**: `but further their respective power` → `but furthers their respective power`
+- 12652 **T**: `Horror exists at the bottom of the megastructure presents a case of a ailment` → `Horror existing at the bottom of the megastructure presents a case of an ailment`
+- 12652 **G**: `requires same degree of terror` → `requires the same degree of terror`
+- 12654 **A**: `Such actor must breach` → `Such an actor must breach`
+- 12656 **A**: `- Rain World: Rot, up to and` → `- Rain World: The Rot, up to and`
+- 12658 **A**: ``Evolution` at a cost of completely`` → ``Evolution` at the cost of completely``
+- 12660 **T**: `At this moment rot can be compared` → `At this moment the Rot can be compared`
+- 12660 **A**: `Swarm through corruption of the environment.` → `Swarm through the corruption of the environment.`
+- 12662 **G**: `With introduction of Watcher campaign` → `With the introduction of the Watcher campaign`
+- 12664 **T**: `of respective entities allows us` → `of respective entities that allows us`
+- 12664 **A**: `While Swarm avatar may be` → `While the Swarm avatar may be`
+- 12664 **A**: `prior to Watcher's campaign is initially` → `prior to the Watcher's campaign is initially`
+- 12666 **T**: `In regards to the mimicry,` → `In regard to the mimicry,`
+- 12666 **A**: `compared to more alien appearances of rot, other than one` → `compared to the more alien appearances of the rot, other than one`
+- 12668 **A**: `physical origin. Swarm avatar is the` → `physical origin. The Swarm avatar is the`
+- 12668 **A**: `to possess more organic appearance, most evident by its eye. In b` → `to possess a more organic appearance, most evident from its eye. In b`
+- 12670 **T**: `The Rot, reminiscent of the Swarm, also possess` → `The Rot, reminiscent of the Swarm, also possesses`
+- 12670 **T**: `which while varies across` → `which, while it varies across`
+- 12670 **A**: `breeds of Rot, is as much symbolic as pink color and static` → `breeds of the Rot, is as much symbolic as the pink color and static`
+- 12670 **A**: `Swarm, in prior case may be representative of depictions of highest karma and karma` → `Swarm, in the prior case may be representative of the depictions of the highest karma and karma`
+- 12670 **A**: `` `X`. In case of the Swarm `` → `` `X`. In the case of the Swarm ``
+- 12670 **A**: `relation between symbolism of curse and` → `relation between the symbolism of curse and`
+- 12672 **T**: `Additionally, here is the Void sea` → `Additionally, there is the Void sea`
+- 12672 **T**: `creation of a corrupted forms` → `creation of corrupted forms`
+- 12672 **A**: `foundations of present landscape, as seen` → `foundations of the present landscape, as seen`
+- 12672 **A**: `complexity species beings emergent from rot.` → `complexity species being the beings emergent from the rot.`
+- 12674 **A**: `- The Expanse: Protomolecule, up to and` → `- The Expanse: The Protomolecule, up to and`
+- 12676 **A**: `Protomolecule, when let loose,` → `The protomolecule, when let loose,`
+- 12676 **A**: `instance being Eros station prior to` → `instance being the Eros station prior to`
+- 12678 **T**: `creating of different kind of technology` → `creating a different kind of technology`
+- 12678 **A**: `nature without revelation of the end result is shared between above examples.` → `nature without the revelation of the end result is shared between the above examples.`
+- 12680 **A**: `development of protomolecule, which can be` → `development of the protomolecule, which can be`
+- 12680 **A**: `compared to nature of Rot through Prince.` → `compared to the nature of the Rot through the Prince.`
+- 12682 **A**: `as much as Swarm avatar may present` → `as much as the Swarm avatar may present`
+- 12682 **A**: `ending with Dreams and Nightmares mission.` → `ending with the Dreams and Nightmares mission.`
+- 12686 **T**: `driven to ascent the substructure` → `driven to ascend the substructure`
+- 12686 **A**: `due to, seemingly, climber's appearance at its` → `due to, seemingly, the climber's appearance at its`
+- 12688 **T**: `Swarm would ascent from` → `Swarm would ascend from`
+- 12688 **A**: `while Shadow Lairs would form from corresponding locations being pulled in proximity of Unknown Passage` → `while Shadow Lairs would form from the corresponding locations being pulled in the proximity of Unknown Passage`
+- 12690 **T**: `settings in regards to those threats'` → `settings in regard to those threats'`
+- 12694 **G**: `in both cases concept of the Void` → `in both cases the concept of the Void`
+- 12694 **A**: `entities of Broken Script and its` → `entities of the Broken Script and its`
+- 12696 **A**: `Compared to above examples, this Void` → `Compared to the above examples, this Void`
+- 12696 **A**: `part of threat's physiology. Yet, it` → `part of the threat's physiology. Yet, it`
+- 12698 **A**: `and including Dreams and Nightmares mission.` → `and including the Dreams and Nightmares mission.`
+- 12700 **A**: `would connect instance of eldritch horror tied to` → `would connect the instance of the eldritch horror tied to`
+- 12700 **A**: `and in lesser manner Apocrea can` → `and in a lesser manner Apocrea can`
+- 12702 **T**: `As were discussing` → `As we were discussing`
+- 12702 **G**: `most clearly as entity` → `most clearly as an entity`
+- 12708 **G**: `one of more difficult` → `one of the more difficult`
+- 12708 **T**: `if not the stakes but the level of danger` → `if not the stakes then the level of danger`
+- 12708 **A**: `time during [It Came From Below]` → `time during the [It Came From Below]`
+- 12708 **A**: `encounter, if mission's Gate Map is` → `encounter, if the mission's Gate Map is`
+- 12708 **A**: `much as depth's name by invoking` → `much as the depth's name by invoking`
+- 12708 **A**: `sense of far greater threat as` → `sense of a far greater threat as`
+- 12710 **A**: `knight through appearance of additional turrets,` → `knight through the appearance of additional turrets,`
+- 12712 **A**: `most of enemy categories are present` → `most of the enemy categories are present`
+- 12714 **A**: `paired with eldritch nature of the` → `paired with the eldritch nature of the`
+- 12716 **T**: `framed lesser of a danger due to knights capacity` → `framed as less of a danger due to the knight's capacity`
+- 12716 **A**: `somber, as evident by framing of the Departure,` → `somber, as evident from the framing of the Departure,`
+- 12718 **A**: `the campaign. Aspect of Swarm's scale` → `the campaign. The aspect of Swarm's scale`
+- 12718 **A**: `concealed within deepest Clockworks makes it` → `concealed within the deepest Clockworks makes it`
+- 12732 **T**: `two distinct antagonistic in classical sense forces` → `two distinct forces, antagonistic in the classical sense`
+- 12732 **T**: `achieved though complex manipulations` → `achieved through complex manipulations`
+- 12732 **T**: `to negate a reality` → `to negate reality`
+- 12732 **A**: `and has high possibility of using` → `and has a high possibility of using`
+- 12734 **A**: `natural entity in cosmogonic sense -- it` → `natural entity in the cosmogonic sense -- it`
+- 12734 **A**: `proxy for cosmic horror narrative and` → `proxy for the cosmic horror narrative and`
+- 12736 **A**: `existence without acknowledgement of self as` → `existence without the acknowledgement of self as`
+- 12736 **A**: `in relation with it.` → `in relation to it.`
+- 12738 **T**: `their contras to the natural originals` → `their contrasts to the natural originals`
+- 12738 **T**: `through their aesthetics become far more expansive` → `through their aesthetics becomes far more expansive`
+- 12738 **A**: `Body and cosmic horror` → `The body and cosmic horror`
+- 12738 **A**: `It is then Void monsters whose origin` → `It is then the Void monsters whose origin`
+- 12738 **A**: `setting and game present through their` → `setting and the game present through their`
+- 12744 **A**: `But, in the speculative fiction and mythology,` → `But, in speculative fiction and mythology,`
+- 12748 **T**: `but, is we look further` → `but, if we look further`
+- 12748 **A**: `concept of unknown.` → `concept of the unknown.`
+- 12750 **G**: `As we get Unknown Passage` → `As we get the Unknown Passage`
+- 12750 **T**: `coupled with the descend narrative` → `coupled with the descent narrative`
+- 12752 **A**: `which introduce void in varying degree of hostility` → `which introduce the void in a varying degree of hostility`
+- 12752 **A**: `similarities between Rot of Rain World` → `similarities between the Rot of Rain World`
+- 12754 **A**: `result in cataclysmic shift for the` → `result in a cataclysmic shift for the`
+- 12756 **T**: `nature of those concept across` → `nature of those concepts across`
+- 12756 **A**: `concept across concrete metaphysics of each` → `concept across the concrete metaphysics of each`
+- 12762 **A**: `apart from context of the equipment,` → `apart from the context of the equipment,`
+- 12766 **G**: `through concept of alchemy` → `through the concept of alchemy`
+- 12766 **A**: `are presented into the setting, we` → `are presented in the setting, we`
+- 12766 **A**: `nature of futuristic setting in the` → `nature of the futuristic setting in the`
+- 12768 **A**: `Alchemy is more distinct magitech element,` → `Alchemy is a more distinct magitech element,`
+- 12768 **A**: `either through sci-fi context of technologically` → `either through the sci-fi context of technologically`
+- 12770 **A**: `Defining element of bullet` → `The defining element of bullet`
+- 12770 **A**: `combat overtaking entire playable area at` → `combat overtaking the entire playable area at`
+- 12776 **A**: `- Segments of Jigsaw Valley have gun` → `- The segments of the Jigsaw Valley have gun`
+- 12776 **A**: `through which knight has to traverse` → `through which the knight has to traverse`
+- 12777 **T**: `a source of a patterns of bullets` → `a source of patterns of bullets`
+- 12777 **A**: `- In Clockwork Tunnels, occasionally, an` → `- In the Clockwork Tunnels, occasionally, an`
+- 12777 **A**: `bullets, reaching entirety of an arena.` → `bullets, reaching the entirety of an arena.`
+- 12778 **T**: `when polyp type enemy of monsters is placed` → `when polyp-type monsters are placed`
+- 12778 **A**: `- Majority of slime family of monsters` → `- The majority of the slime family of monsters`
+- 12780 **A**: `- Increasing across tiers of` → `- The increasing across tiers of`
+- 12781 **T**: `Both Ironclaw Munitions Factory, Roarmulus Twins, and` → `Ironclaw Munitions Factory, Roarmulus Twins, and (stray "Both")`
+- 12781 **A**: `- Bullet spread and rocket attacks of Roarmulus` → `- The bullet spread and rocket attacks of Roarmulus`
+- 12781 **A**: `arena at Engines of War present` → `arena at the Engines of War present`
+- 12782 **A**: `- Loose patterns of lasers` → `- The loose patterns of lasers`
+- 12783 **T**: `finalizing in Margrel' fight` → `finalizing in Margrel's fight`
+- 12783 **A**: `a need in dodging projectiles, finalizing` → `a need for dodging projectiles, finalizing`
+- 12783 **A**: `Margrel with summoned black kats presents` → `Margrel with the summoned black kats presents`
+- 12783 **A**: `layout, despite lack of distinct pattern.` → `layout, despite the lack of a distinct pattern.`
+- 12784 **?**: `due to content and arena-wide presence` → `due to constant and arena-wide presence`
+- 12784 **T**: `a well as presence of Void Souls` → `as well as the presence of Void Souls`
+- 12784 **T**: `using similar to bullet hell strategies` → `using strategies similar to bullet hell`
+- 12784 **A**: `Swarm possesses properties of bullet hell` → `Swarm possesses the properties of bullet hell`
+- 12784 **A**: `be acknowledged. Relative development of this` → `be acknowledged. The relative development of this`
+- 12785 **T**: `This is most direct, distinct, and undeluded by other mechanics, most direct instance` → `This is the most direct, distinct, and undiluted by other mechanics instance ("most direct" doubled; "undeluded" -> "undiluted")`
+- 12785 **A**: `- Cursed magic of Lord` → `- The cursed magic of Lord`
+- 12787 **T**: `a descend into metaphorical Underworld` → `a descent into metaphorical Underworld`
+- 12787 **T**: `Firestorm Citadel present itself` → `Firestorm Citadel presents itself`
+- 12787 **A**: `bastion in localized "hell," a milestone.` → `bastion in a localized "hell," a milestone.`
+- 12789 **T**: `but also links this instance` → `but also linking this instance`
+- 12789 **A**: `discussion of [metaphysics of curse], but` → `discussion of [the metaphysics of curse], but`
+- 12789 **A**: `even changes player's perspective.` → `even changes the player's perspective.`
+- 12791 **A**: `fantasy-themed designs into the setting, but` → `fantasy-themed designs in the setting, but`
+- 12791 **A**: `of conveying power of a wielder` → `of conveying the power of a wielder`
+- 12793 **A**: `variation of refined bullet hell combat,` → `variation of the refined bullet hell combat,`
+- 12799 **T**: `as out referential megastructure` → `as our referential megastructure`
+- 12799 **A**: ``Compared to solitude of `Blame!` as`` → ``Compared to the solitude of `Blame!` as``
+- 12801 **A**: `timeline behind present setting, and to` → `timeline behind the present setting, and to`
+- 12803 **T**: `As we have have discussed` → `As we have discussed`
+- 12803 **A**: `less prevalent to the current time` → `less prevalent in the current time`
+- 12803 **A**: `(due to unfinished state of the` → `(due to the unfinished state of the`
+- 12805 **A**: `contribute both to character depth of Gremlins` → `contribute both to the character depth of Gremlins`
+- 12805 **A**: `itself through variety of latter's presences, now identified` → `itself through the variety of the latter's presences, now identified`
+- 12807 **T**: `borne from their role` → `born from their role`
+- 12809 **T**: `An Antagonists: Comic Relief Villains` → `Antagonists: Comic Relief Villains`
+- 12813 **A**: `gaps between story arcs of rank missions while being` → `gaps between the story arcs of the rank missions while being`
+- 12815 **T**: `narrative of rank mission is one` → `narrative of rank missions is one`
+- 12815 **A**: `level since they do not make substantial reappearance, such cases` → `level since they do not make a substantial reappearance, such cases`
+- 12815 **A**: `the rematch with the Collector, Sparkcaster subplots, and various` → `the rematch with the Collector, the Sparkcaster subplots, and various`
+- 12815 **A**: `facilities, with more elaborate setup present` → `facilities, with a more elaborate setup present`
+- 12817 **A**: `reasons behind Spark and Roar mission, anomalous state of Hidden Hideout, search of the schematics at` → `reasons behind the Spark and Roar mission, the anomalous state of Hidden Hideout, the search for the schematics at`
+- 12817 **A**: `very beginning, retrieval of the Artifact` → `very beginning, the retrieval of the Artifact`
+- 12819 **T**: `the prior Gremlins arcs` → `the prior Gremlin arcs`
+- 12819 **A**: `followed after other substantial arc of kingdom of Almire, the` → `followed after the other substantial arc of the kingdom of Almire, the`
+- 12819 **A**: `against which eldritch horror of the` → `against which the eldritch horror of the`
+- 12821 **A**: `Hammer, and intermediate missions, such as` → `Hammer, and the intermediate missions, such as`
+- 12821 **A**: `related to militaristic motif of Gremlins.` → `related to the militaristic motif of Gremlins.`
+- 12827 **T**: `appearance_ coexist with their role` → `appearance_ coexists with their role`
+- 12827 **A**: `appearances and non-hostile design of Isorans** as stand-in for humanity and` → `appearances and the non-hostile design of Isorans** as a stand-in for humanity and`
+- 12829 **A**: `opposite to hazardous appearance and designs` → `opposite to the hazardous appearance and designs`
+- 12829 **A**: `hierarchy with depicted ill-organization, and totalitarian` → `hierarchy with the depicted ill-organization, and totalitarian`
+- 12831 **T**: `danger and tone of Gremlins changes` → `danger and tone of Gremlins change`
+- 12837 **A**: `First impression we noted` → `The first impression we noted`
+- 12839 **G**: `Due to scale of the tutorial` → `Due to the scale of the tutorial`
+- 12839 **A**: `facility, and implications of greater organization being present.` → `facility, and the implications of a greater organization being present.`
+- 12841 **T**: `the Artifact is stollen` → `the Artifact is stolen`
+- 12841 **A**: `essential to actualization of Herex's plot.` → `essential to the actualization of Herex's plot.`
+- 12841 **A**: `which shape image of Gremlins as` → `which shape the image of Gremlins as`
+- 12843 **T**: `as a descend narrative` → `as a descent narrative`
+- 12843 **A**: `tutorial and entirety of rank missions` → `tutorial and the entirety of rank missions`
+- 12851 **A**: `it after creation of the Swarm.` → `it after the creation of the Swarm.`
+- 12851 **A**: `falling under third-party's control -- of` → `falling under a third-party's control -- of`
+- 12851 **A**: `Factory, and non-Gremlin inhabited and overtaken` → `Factory, and the non-Gremlin inhabited and overtaken`
+- 12853 **T**: `we had made the final summary` → `we had made in the final summary`
+- 12853 **A**: `motif appears -- of a loss of control` → `motif appears -- of the loss of control`
+- 12855 **G**: `leading to a formation of dehumanizing environment` → `leading to the formation of a dehumanizing environment`
+- 12855 **A**: `seen in designs and architecture of` → `seen in the designs and architecture of`
+- 12857 **G**: `such as surface entrance of Complex 357` → `such as the surface entrance of Complex 357`
+- 12857 **G**: `for identity of Gremlins` → `for the identity of Gremlins`
+- 12857 **A**: `Grand Arsenal, designs of Crimson Order` → `Grand Arsenal, the designs of Crimson Order`
+- 12857 **A**: `rest of common Clockworks' architecture apart` → `rest of the common Clockworks' architecture apart`
+- 12859 **T**: `cosmic horror of proper to Cradle scale` → `cosmic horror of a scale proper to Cradle`
+- 12859 **A**: `narrative after no less emotionally heavy` → `narrative after the no less emotionally heavy`
+- 12859 **A**: `comparison to prior arcs, leading up` → `comparison to the prior arcs, leading up`
+- 12859 **A**: `Below, with reveal of corresponding elements of cosmic` → `Below, with the reveal of the corresponding elements of cosmic`
+- 12859 **A**: `totality of architecture of Clockworks.` → `totality of the architecture of Clockworks.`
+- 12861 **A**: `Amplification of the stakes` → `The amplification of the stakes`
+- 12863 **T**: `environment storytelling` → `environmental storytelling`
+- 12863 **A**: `Megastructure is ever-present throughout the campaign and Arcade, and so are` → `The megastructure is ever-present throughout the campaign and the Arcade, and so are`
+- 12863 **A**: `pacing of rank missions. As the` → `pacing of the rank missions. As the`
+- 12863 **A**: `one of large physical scale and` → `one of a large physical scale and`
+- 12865 **A**: `While nature and character of` → `While the nature and character of`
+- 12865 **A**: `effect Gremlins have onto it remains natural` → `effect Gremlins have on it remains natural`
+- 12865 **A**: `due to transparency of this relation` → `due to the transparency of this relation`
+- 12865 **A**: `the campaign, personal narrative of the` → `the campaign, the personal narrative of the`
+- 12871 **A**: `prior to creation of Clockworks, led` → `prior to the creation of Clockworks, led`
+- 12871 **A**: `change in trajectory of the state` → `change in the trajectory of the state`
+- 12871 **A**: `motif of failing state, utilizing the` → `motif of a failing state, utilizing the`
+- 12871 **A**: `point through Crusader's Armor and Furniture,` → `point through the Crusader's Armor and Furniture,`
+- 12871 **A**: `timeline, despite simplicity and unreliability of` → `timeline, despite the simplicity and unreliability of`
+- 12873 **T**: `the chracteristic trait` → `the characteristic trait`
+- 12873 **A**: `to achieve a desired effect of` → `to achieve the desired effect of`
+- 12873 **A**: `representative of greater connection with the` → `representative of a greater connection with the`
+- 12875 **T**: `appears contradictive` → `appears contradictory`
+- 12875 **T**: `before it fall` → `before its fall`
+- 12875 **A**: `Gremlins as species juxtaposed to Isorans,` → `Gremlins as a species juxtaposed to Isorans,`
+- 12875 **A**: `direction as kingdom of Almire was` → `direction as the kingdom of Almire was`
+- 12877 **A**: `discussion of symbolism of bullet hell,` → `discussion of the symbolism of bullet hell,`
+- 12877 **A**: `focused on aforementioned designs and the` → `focused on the aforementioned designs and the`
+- 12877 **A**: `character of Gremlin king even without` → `character of the Gremlin king even without`
+- 12886 **A**: `- totalitarian nature of their` → `- the totalitarian nature of their`
+- 12887 **?**: `militarism, we have proposed` → `militarism -- we have proposed (list runs into the main sentence)`
+- 12887 **A**: `- focus on development of weapons and` → `- the focus on the development of weapons and`
+- 12887 **A**: `precursor of above developments.` → `precursor of the above developments.`
+- 12889 **T**: `serves an essential element` → `serves as an essential element`
+- 12889 **A**: `the present imperial tendencies manifest as` → `the present the imperial tendencies manifest as`
+- 12889 **A**: `of Clockworks, orientation on technology, and militaristic ideology allow for` → `of Clockworks, the orientation towards technology, and the militaristic ideology allow for`
+- 12889 **A**: `difficulties of such existence, among other instances` → `difficulties of such an existence, among other instances`
+- 12891 **T**: `Cradle and Gremlins exists in` → `Cradle and Gremlins exist in`
+- 12891 **T**: `due to internal to the megastructure eldritch in its perceived nature threat` → `due to a threat internal to the megastructure and eldritch in its perceived nature`
+- 12891 **T**: `and effects Gremlins` → `and affects Gremlins`
+- 12891 **A**: `erosion provides means of nuance and` → `erosion provides a means of nuance and`
+- 12891 **A**: `escalated into appearance of agents of` → `escalated into the appearance of agents of`
+- 12893 **T**: `characterized most distinctly design of consoles` → `characterized most distinctly by the design of consoles`
+- 12893 **T**: `bearing yellow and black exist between` → `bearing yellow and black, exist between`
+- 12893 **A**: `origin of imperial motif, we have` → `origin of the imperial motif, we have`
+- 12893 **A**: `concept of Early Gremlin Empire, characterized` → `concept of the Early Gremlin Empire, characterized`
+- 12893 **A**: `opened Core, complete alliance of Gremlins` → `opened Core, a complete alliance of Gremlins`
+- 12893 **A**: `Core, and presence of the Gremlin` → `Core, and the presence of the Gremlin`
+- 12907 **T**: `If we rely onto those principles` → `If we rely on those principles`
+- 12919 **?**: `oscillating between a nuanced one` → `oscillating with a nuanced one`
+- 12921 **T**: `it is itself is assembled of a varying degree` → `it is itself assembled of varying degrees`
+- 12921 **A**: `resulting from in-Universe Gremlin vision and` → `resulting from the in-Universe Gremlin vision and`
+- 12923 **A**: `found across entirety of the game,` → `found across the entirety of the game,`
+- 12923 **A**: `as part of game's identity.` → `as part of the game's identity.`
+- 12925 **G**: `providing greater array of points` → `providing a greater array of points`
+- 12925 **A**: `oscillation provides the greater gradient of` → `oscillation provides a greater gradient of`
+- 12935 **T**: `we suggest a following characterization` → `we suggest the following characterization`
+- 12947 **T**: `but primarily _a standalone species_` → `but primarily as _a standalone species_`
+- 12947 **A**: `elements of megastructure's architecture, in order` → `elements of the megastructure's architecture, in order`
+- 12947 **A**: `to dissect properties of Gremlins not` → `to dissect the properties of Gremlins not`
+- 12953 **A**: `Industrial theming is essential` → `The industrial theming is essential`
+- 12953 **A**: `Clockworks and Gremlin uniform -- industrial` → `Clockworks and the Gremlin uniform -- industrial`
+- 12953 **A**: `reminiscent of Spiral Order armor but with greater accent on _cloth_` → `reminiscent of the Spiral Order armor but with a greater accent on _cloth_`
+- 12955 **T**: `If the name of Gremlin is to originate` → `If the name "Gremlin" is to originate`
+- 12957 **A**: `Then, relation through malfunction is` → `Then, the relation through malfunction is`
+- 12957 **A**: `its malfunction on a base level.` → `its malfunction at a base level.`
+- 12957 **A**: `character and haphazard danger of the` → `character and the haphazard danger of the`
+- 12957 **A**: `is transformed to be the result of` → `is transformed into the result of`
+- 12959 **A**: `organization during game's events -- those` → `organization during the game's events -- those`
+- 12965 **G**: `was conceived in attempt` → `was conceived in an attempt`
+- 12965 **T**: `Gremlins as illusive` → `Gremlins as elusive`
+- 12965 **A**: `own and continuation of the above` → `own and a continuation of the above`
+- 12965 **A**: `which in broader context was conceived` → `which in a broader context was conceived`
+- 12965 **A**: `unknown through identification of distinct actors` → `unknown through the identification of distinct actors`
+- 12967 **T**: `movie of year 1984` → `movie of 1984`
+- 12967 **A**: `which through existence of Grinchlin clan revolving around` → `which through the existence of the Grinchlin clan revolving around`
+- 12973 **A**: `compared to reptilian appearances of Gremlins_,` → `compared to the reptilian appearances of Gremlins_,`
+- 12975 **T**: `and were there at a certain point an influence` → `and whether there was at a certain point an influence`
+- 12977 **A**: `work from a perspective, wherein **both movie's Gremlins and Spiral Knights Gremlins** _do` → `work from the perspective, wherein **both the movie's Gremlins and the Spiral Knights Gremlins** _do`
+- 12977 **A**: `taken from an aircraft folklore of_` → `taken from the aircraft folklore of_`
+- 12979 **T**: `Cradle's Gremlins anatomy` → `Cradle's Gremlins' anatomy`
+- 12979 **A**: `such as bipedal digitigrade method of` → `such as a bipedal digitigrade method of`
+- 12981 **T**: `an implicit emphasis is performed on` → `an implicit emphasis is placed on`
+- 12981 **A**: `of using digitigrade design, an implicit` → `of using a digitigrade design, an implicit`
+- 12983 **T**: `may invoke a sense of it being raspy` → `may evoke a sense of it being raspy`
+- 12983 **A**: `- Sound of Gremlins, voice` → `- The sound of Gremlins, voice`
+- 12983 **A**: `raspy, with occasional usage of consonants,` → `raspy, with the occasional usage of consonants,`
+- 12983 **A**: `Gremlins, but smaller mammals of real world with higher` → `Gremlins, but the smaller mammals of the real world with higher`
+- 12983 **T**: `tonalities. This allows to perceive _Gremlins as` → `tonalities. This allows us to perceive _Gremlins as`
+- 12984 **A**: `unless the behavior of first-generation mogwai such as` → `unless the behavior of the first-generation mogwai such as`
+- 12986 **A**: `nudge to relation with technology is` → `nudge to the relation with technology is`
+- 12988 **T**: `wherein Gremlin of Cradle are given time` → `wherein Gremlins of Cradle are given time`
+- 12988 **A**: `take in prior inspirations of elf-like human design of` → `take in the prior inspirations of the elf-like human design of`
+- 12990 **T**: `no other work of art we had found that had reinvented` → `we had found no other work of art that had reinvented`
+- 12990 **T**: `with an anthropomorphic design, this similarity` → `with an anthropomorphic design; this similarity`
+- 12990 **A**: ``propose that `Gremlins` movie could have`` → ``propose that the `Gremlins` movie could have``
+- 12993 **T**: `the name came to be the first` → `the name came first`
+- 12994 **T**: `a firm visual and mythological foundations` → `firm visual and mythological foundations`
+- 12994 **A**: `species through potential deconstruction of the` → `species through the potential deconstruction of the`
+- 12996 **A**: `anatomical, through subversion, reconstruction, direct utilization` → `anatomical, through the subversion, reconstruction, direct utilization`
+- 12996 **A**: `impression of organic emergence of those` → `impression of an organic emergence of those`
+- 12996 **A**: `concepts in Spiral Knights Gremlin species,` → `concepts in the Spiral Knights Gremlin species,`
+- 12998 **A**: `followed by further development of the` → `followed by the further development of the`
+- 13000 **?**: `_rarefy compound element of the design_` → `check wording: "rarefy compound element" (clarify compound elements?)`
+- 13000 **T**: `the source the perceived` → `the source of the perceived`
+- 13000 **G**: `through multimodal medium` → `through the multimodal medium`
+- 13006 **T**: `We have noted on it in previous section` → `We have noted it in the previous section`
+- 13006 **G**: `in attempt to compare` → `in an attempt to compare`
+- 13006 **A**: `narrative with one of Cradle.` → `narrative with the one of Cradle.`
+- 13008 **A**: `manifests at civilization-wide scale for Cradle's` → `manifests at a civilization-wide scale for Cradle's`
+- 13008 **A**: ``relation applies for folklore Gremlins, `Spiral`` → ``relation applies to folklore Gremlins, `Spiral``
+- 13010 **T**: `coexists with other notion` → `coexists with another notion`
+- 13010 **A**: `mythologization and highly symbolic presence of` → `mythologization and the highly symbolic presence of`
+- 13012 **A**: `Consoles, as most advanced technology, integrate` → `Consoles, as the most advanced technology, integrate`
+- 13012 **A**: `post-modern into ontology of the past_` → `post-modern into the ontology of the past_`
+- 13014 **T**: `Compared to previous discussed iterations` → `Compared to previously discussed iterations`
+- 13014 **T**: `we can obverse` → `we can observe`
+- 13014 **A**: `technology through designs of their weapons,` → `technology through the designs of their weapons,`
+- 13020 **T**: `focus of goggle in greater capacity` → `focus on goggles in greater capacity`
+- 13020 **A**: `aspects_ of Spiral Knights Universe as` → `aspects_ of the Spiral Knights Universe as`
+- 13022 **T**: `by margin` → `by a wide margin`
+- 13022 **T**: `we suggest, is the defining feature` → `we suggest, the defining feature ("is" doubled)`
+- 13022 **T**: `a distinct set contexts` → `a distinct set of contexts`
+- 13022 **A**: `Presence of goggles is,` → `The presence of goggles is,`
+- 13024 **G**: `through Gremlin named Groat` → `through a Gremlin named Groat`
+- 13024 **A**: `on the initial identification of goggles' design through Gremlin` → `on the initial identification of the goggles' design through Gremlin`
+- 13026 **T**: `which while may convey` → `which, while it may convey`
+- 13026 **A**: `state of Gremlin Goggles accessory possess slitted design, which while` → `state of the Gremlin Goggles accessory possess a slitted design, which while`
+- 13026 **A**: `it against goggles' design of tier` → `it against the goggles' design of tier`
+- 13026 **A**: `Gremlins and possessed state of Groat` → `Gremlins and the possessed state of Groat`
+- 13028 **T**: `in the possesses state` → `in the possessed state`
+- 13028 **T**: `In is when we apply` → `It is when we apply`
+- 13028 **A**: `Gremlins with pink inner glow as` → `Gremlins with a pink inner glow as`
+- 13030 **A**: `replicas of most weaponized variants of` → `replicas of the most weaponized variants of`
+- 13032 **A**: `group with circular design.` → `group with a circular design.`
+- 13033 **T**: `a Gremlin at the foreground` → `a Gremlin in the foreground`
+- 13033 **T**: `meant to hint the Swarm` → `meant to hint at the Swarm`
+- 13033 **T**: `artistic and composition choice` → `artistic and compositional choice`
+- 13033 **A**: `knights. If horror aspect were to` → `knights. If the horror aspect were to`
+- 13035 **T**: `which is present essential for Gremlins` → `which is essential for Gremlins (stray "present")`
+- 13035 **A**: `tie to it grotesque depictions of wolvers` → `tie to it the grotesque depictions of wolvers`
+- 13037 **G**: `through act of concealing` → `through the act of concealing`
+- 13037 **A**: `connects to unpredictability and unknown intent` → `connects to the unpredictability and unknown intent`
+- 13041 **T**: `achieves a effect of mystery` → `achieves an effect of mystery`
+- 13041 **T**: `if no goggle were present` → `if no goggles were present`
+- 13041 **A**: `part of wearer's identity, most importantly` → `part of the wearer's identity, most importantly`
+- 13043 **A**: `reveal part of species' physiology allows for` → `reveal part of the species' physiology allows for`
+- 13043 **A**: `eye_ in case of Punch, or` → `eye_ in the case of Punch, or`
+- 13043 **A**: `design_ of native to Haven Strangers.` → `design_ of the native to Haven Strangers.`
+- 13043 **A**: `goggles or general obscurity in consideration` → `goggles or the general obscurity in consideration`
+- 13043 **A**: `to evoke. Such example being Gremlin sharp designs mixed with Strangers' asymmetrical designs, resulting` → `to evoke. Such an example being the Gremlin sharp designs mixed with the Strangers' asymmetrical designs, resulting`
+- 13051 **T**: `during wartime` → `during wartime. (missing period)`
+- 13054 **A**: `well as general motif of technology` → `well as the general motif of technology`
+- 13056 **T**: `as if mogwai shown general` → `as if mogwai showed a general`
+- 13056 **G**: `rather than being direct reason` → `rather than being the direct reason`
+- 13058 **G**: `took as foundation` → `took as a foundation`
+- 13058 **T**: `digitigrade characteristic and proportions` → `digitigrade characteristics and proportions`
+- 13058 **A**: `Gremlins, and general mischievousness of their` → `Gremlins, and the general mischievousness of their`
+- 13058 **A**: `background underpinning entirety of Spiral Knights` → `background underpinning the entirety of Spiral Knights`
+- 13060 **A**: `positive, but haphazard nature remains. As` → `positive, but the haphazard nature remains. As`
+- 13062 **A**: `technology at interstellar level became the` → `technology at the interstellar level became the`
+- 13062 **A**: ``Gremlins in direct manner, compared to `Gremlins` movie, still inhabiting`` → ``Gremlins in a direct manner, compared to the `Gremlins` movie, still inhabiting``
+- 13064 **A**: `injected through means of explaining the` → `injected through the means of explaining the`
+- 13066 **T**: `given already lovecraftian narrative` → `given the already Lovecraftian narrative`
+- 13066 **A**: `integrated through general metaphysics of magic` → `integrated through the general metaphysics of magic`
+- 13068 **A**: `3. Wartime aircraft folklore found` → `3. The wartime aircraft folklore found`
+- 13070 **T**: `with inclination on military conflict` → `with an inclination toward military conflict`
+- 13070 **G**: `into game's aesthetics` → `into the game's aesthetics`
+- 13070 **A**: `Wartime folklore introduced _foundational human nature to` → `The wartime folklore introduced a _foundational human nature to`
+- 13070 **A**: `allows for horror-oriented framing of animalistic features of Gremlins.` → `allows for the horror-oriented framing of the animalistic features of Gremlins.`
+- 13072 **G**: `by species of highly animalistic` → `by a species of highly animalistic`
+- 13078 **A**: `Clockworks. Without given themes nor Gremlins` → `Clockworks. Without the given themes nor Gremlins`
+- 13080 **T**: `illumination Clockworks` → `illuminating Clockworks`
+- 13080 **A**: `and Roar). Identification of a transition` → `and Roar). The identification of a transition`
+- 13080 **A**: `are taken in solidifying a new` → `are taken towards solidifying a new`
+- 13082 **T**: `struggle of Gremlins renders them human` → `struggle of Gremlins render them human`
+- 13082 **G**: `bear most animalistic appearance` → `bear the most animalistic appearance`
+- 13082 **T**: `humanly relatable civilizations` → `humanly relatable civilization`
+- 13082 **A**: `Gremlins extends definition of human condition outside of human or Isoran body` → `Gremlins extends the definition of the human condition outside of the human or Isoran body`
+- 13084 **T**: `as native to this Universe element` → `as an element native to this Universe`
+- 13084 **A**: `soul makes reappearance here, as through metaphysics of material realm, it is` → `soul makes a reappearance here, as through the metaphysics of the material realm, it is`
+- 13084 **A**: `narratives regarding manipulation of souls --` → `narratives regarding the manipulation of souls --`
+- 13084 **A**: `between a soul and malleable body.` → `between a soul and a malleable body.`
+- 13086 **T**: `lost souls and undead, souls themselves are` → `lost souls and the undead. Souls themselves are`
+- 13086 **A**: `souls as volatile identity, from a` → `souls as a volatile identity, from a`
+- 13088 **T**: `goes along the changes in one's mind` → `goes along with the changes in one's mind`
+- 13088 **G**: `still allows to recognize each other's human condition` → `still allows them to recognize each other's human condition`
+- 13088 **A**: `the body, transformation of which also` → `the body, the transformation of which also`
+- 13092 **T**: `_instinct nature of their animalistic bodies_` → `_instinctive nature of their animalistic bodies_`
+- 13094 **G**: `as extension of animalistic appearance` → `as an extension of animalistic appearance`
+- 13094 **T**: `In this contrast is shaped as one of central element which makes their case valid` → `This contrast is shaped as one of the central elements which make their case valid`
+- 13094 **A**: `body -- from human perspective -- of` → `body -- from a human perspective -- of`
+- 13094 **A**: `appearance with recognition of human condition. In this` → `appearance with the recognition of the human condition. In this`
+- 13094 **A**: `alien and familiar, of animal body and shared` → `alien and the familiar, of the animal body and shared`
+- 13096 **T**: `to what is shadow damage is` → `to what shadow damage is`
+- 13096 **A**: `consideration of metaphysics of Cradle the` → `consideration of the metaphysics of Cradle the`
+- 13096 **A**: `manifestation of metaphorical umbrella term "darkness"` → `manifestation of the metaphorical umbrella term "darkness"`
+- 13096 **A**: `circling back to alchemical or Jungian reading` → `circling back to the alchemical or Jungian reading`
+- 13102 **A**: `perspective of an Isoran knight and outsider to ecosystems of Cradle.` → `perspective of an Isoran knight and an outsider to the ecosystems of Cradle.`
+- 13108 **T**: `towards a more serious can be observed` → `towards a more serious one can be observed`
+- 13108 **A**: `Camp -- introductory part of the` → `Camp -- the introductory part of the`
+- 13118 **G**: `since tutorial is much shorter` → `since the tutorial is much shorter`
+- 13118 **T**: `its progression onto stages` → `its progression into stages`
+- 13118 **A**: `allows for more concise separation of` → `allows for a more concise separation of`
+- 13120 **G**: `by introduction of a herald of crisis, representative of unknown world` → `by the introduction of a herald of crisis, representative of the unknown world`
+- 13120 **G**: `it is catastrophic arrival` → `it is the catastrophic arrival`
+- 13121 **A**: `- Aid. Encounter of a mentor` → `- Aid. The encounter of a mentor`
+- 13121 **A**: `an assistance. Introduction to other surviving members of` → `an assistance. An introduction to the other surviving members of`
+- 13122 **A**: `Threshold guardian. Confrontation with Ironwood Sentinel. For the` → `Threshold guardian. The confrontation with the Ironwood Sentinel. For the`
+- 13122 **A**: `entirety of rank missions it is` → `entirety of the rank missions it is`
+- 13123 **T**: `Arrival to the Rescue Camp` → `Arrival at the Rescue Camp`
+- 13124 **T**: `recovery of the artifact and powering` → `recovery of the Artifact and powering`
+- 13124 **T**: `powering of the Camp, the artifact is located` → `powering of the Camp; the artifact is located`
+- 13124 **T**: `announces a descend into` → `announces a descent into`
+- 13126 **T**: `follows though symbolic` → `follows through symbolic`
+- 13126 **A**: `- Transformation. Burning of the facility,` → `- Transformation. The burning of the facility,`
+- 13126 **A**: `symbol of fiery abyss wherein a` → `symbol of the fiery abyss wherein a`
+- 13128 **A**: `- Atonement. Encounter of Feron and ascent from the facility.` → `- Atonement. The encounter with Feron and the ascent from the facility.`
+- 13129 **T**: `Arrival to Haven` → `Arrival at Haven`
+- 13129 **T**: `presence of the Spiral Order their` → `presence of the Spiral Order there`
+- 13131 **T**: `The arcs across of rank mission` → `The arcs across rank missions`
+- 13131 **T**: `presenting as the smallest scale` → `presenting at the smallest scale`
+- 13131 **T**: `then in was expanded` → `then it was expanded`
+- 13131 **A**: `significantly through events of A New` → `significantly through the events of A New`
+- 13131 **A**: `explicitly unites megastructure and the regions through relevance of Herex's plot` → `explicitly unites the megastructure and the regions through the relevance of Herex's plot`
+- 13133 **G**: `represented by kingdom of Almire arc` → `represented by the kingdom of Almire arc`
+- 13133 **T**: `eldrich appearance` → `eldritch appearance`
+- 13133 **A**: `escalation of stakes allows for a` → `escalation of the stakes allows for a`
+- 13133 **A**: `reminiscent of JRPG-esque escalation of power` → `reminiscent of the JRPG-esque escalation of power`
+- 13135 **T**: `in preparation of a greater scope narrative` → `in preparation for a greater scope narrative`
+- 13135 **T**: `With it begins of a phase` → `With it begins a phase`
+- 13135 **T**: `driven by search of the Alpha Squad` → `driven by the search for the Alpha Squad`
+- 13137 **G**: `into the single narrative through introduction of arc` → `into a single narrative through the introduction of an arc`
+- 13137 **A**: `elaboration on cessation of Owlites and nature of Kats --` → `elaboration on the cessation of Owlites and the nature of Kats --`
+- 13139 **G**: `had studied history of Almire` → `had studied the history of Almire`
+- 13139 **G**: `directly facing master of the realm` → `directly facing the master of the realm`
+- 13139 **A**: `impact through many-sided characterization of Almire.` → `impact through the many-sided characterization of Almire.`
+- 13139 **A**: `or not Darkfire Firestorm Citadel is` → `or not the Darkfire Firestorm Citadel is`
+- 13145 **A**: `result of such reclamation was flawed by` → `result of such a reclamation was flawed by`
+- 13149 **Q**: `mythology and fain' tale` → `mythology and fairy tale`
+- 13155 **T**: `The accumulation of those narratives as spanning` → `As those narratives accumulate, spanning (broken sentence)`
+- 13155 **G**: `through mystery of schematics` → `through the mystery of schematics`
+- 13155 **G**: `at planet's Core` → `at the planet's Core`
+- 13155 **A**: `Swarm through most detailed elaboration on` → `Swarm through the most detailed elaboration on`
+- 13155 **A**: `sequences of Crimson Hammer, and ending` → `sequences of the Crimson Hammer, and ending`
+- 13155 **A**: `eventually merging ongoing plots of Alpha Squad` → `eventually merging the ongoing plots of Alpha Squad`
+- 13160 **T**: `Archetypical Descend Narrative` → `Archetypical Descent Narrative`
+- 13164 **T**: `by a need of energy` → `by a need for energy`
+- 13164 **G**: `or how pull of the Abyss` → `or how the pull of the Abyss`
+- 13164 **A**: `element of _Spiral Knights_ and _Made` → `element of the _Spiral Knights_ and _Made`
+- 13164 **A**: `environments. Such progression organically fits with` → `environments. Such a progression organically fits with`
+- 13164 **A**: `structure of archetypal Hero's Journey in` → `structure of the archetypal Hero's Journey in`
+- 13166 **T**: `the _descend narrative_` → `the _descent narrative_`
+- 13166 **A**: `shift from beginning to the end` → `shift from the beginning to the end`
+- 13166 **A**: `direction of Hero's Journey, the _descend` → `direction of the Hero's Journey, the _descend`
+- 13172 **G**: `superseded by presence of the Swarm` → `superseded by the presence of the Swarm`
+- 13174 **T**: `The descend into the Underworld` → `The descent into the Underworld`
+- 13176 **A**: `underworld through acknowledgement of the rest` → `underworld through the acknowledgement of the rest`
+- 13183 **T**: `Swarm is the opposites of previously established` → `The Swarm is the opposite of the previously established`
+- 13191 **A**: `transition presumes complete mastery of skill` → `transition presumes a complete mastery of skill`
+- 13191 **A**: `rest of reality of Cradle.` → `rest of the reality of Cradle.`
+- 13211 **Q**: `realm of the deads` → `realm of the dead`
+- 13213 **Q**: `These are all the elements of a katábasis` → `paragraph repeats the end of line 13211; delete the copy`
+- 13215 **T**: `her descend in the Abyss` → `her descent into the Abyss`
+- 13215 **?**: `do not possess an extraordinarity` → `do not possess an extraordinariness`
+- 13215 **T**: `and ones to descend into the Shadow Lairs, experience` → `and one to descend into the Shadow Lairs and experience`
+- 13215 **A**: `applied to narratives of Made in Abyss` → `applied to the narratives of Made in Abyss`
+- 13215 **A**: `Riko and protagonist knight possess a` → `Riko and the protagonist knight possess a`
+- 13215 **A**: `extraordinary. In case of the protagonist` → `extraordinary. In the case of the protagonist`
+- 13215 **A**: `forefront of Isoran exploration of Cradle,` → `forefront of the Isoran exploration of Cradle,`
+- 13217 **T**: `The descend itself` → `The descent itself`
+- 13217 **T**: `between the descend and ascent` → `between the descent and ascent`
+- 13217 **T**: `act of continuous descend` → `act of continuous descent`
+- 13217 **G**: `of reaching Core` → `of reaching the Core`
+- 13219 **T**: `but also an culmination of multitude of attempts` → `but also a culmination of a multitude of attempts`
+- 13219 **T**: `as an most important faction` → `as a most important faction`
+- 13219 **T**: `whom throughout history were only a few` → `of which throughout history there were only a few`
+- 13219 **A**: `shadow of Hero's Journey, one that` → `shadow of the Hero's Journey, one that`
+- 13221 **T**: `Dream and Nightmare, while are located` → `Dreams and Nightmares, while located`
+- 13221 **A**: `located deeper into the Clockworks by` → `located deeper in the Clockworks by`
+- 13221 **A**: `exist after first exploration of the` → `exist after the first exploration of the`
+- 13223 **T**: `artifacts presence of Sanctuary` → `artifacts, the presence of the Sanctuary`
+- 13223 **T**: `one by great margin most difficult` → `one by a great margin the most difficult`
+- 13229 **T**: `take Refuge in account` → `take Refuge into account`
+- 13229 **T**: `an instrumental knowledge on the Swarm` → `instrumental knowledge of the Swarm`
+- 13229 **G**: `to late-game narrative` → `to the late-game narrative`
+- 13229 **T**: `further expanding it and positioned the next` → `further expanding it and positioning the next`
+- 13229 **A**: `Sleeper, introducing deific property to late-game` → `Sleeper, introducing a deific property to late-game`
+- 13231 **A**: `Through symbolic crossing of the` → `Through the symbolic crossing of the`
+- 13231 **A**: `being bearing most special knowledge.` → `being bearing the most special knowledge.`
+- 13233 **T**: `above the Core civilizations are rendered` → `above the Core, civilizations are rendered`
+- 13233 **T**: `foundations of the settings` → `foundations of the setting`
+- 13249 **T**: `the descend narrative` → `the descent narrative`
+- 13249 **A**: `but also the setting of Made` → `but also to the setting of Made`
+- 13255 **T**: `would not allow us for a proper evaluation` → `would not allow for a proper evaluation`
+- 13255 **A**: `Identity of Cradle without` → `The identity of Cradle without`
+- 13255 **A**: `counterbalance to themes of Clockworks as` → `counterbalance to the themes of Clockworks as`
+- 13255 **A**: `which aligns perspective of the player` → `which aligns the perspective of the player`
+- 13255 **A**: `verticality, with complexity and variety of` → `verticality, with the complexity and variety of`
+- 13255 **A**: `presented through late-game arc after kingdom of Almire.` → `presented through the late-game arc after the kingdom of Almire.`
+- 13263 **G**: `this aesthetic serves different purpose` → `this aesthetic serves a different purpose`
+- 13265 **T**: `on the background for the core gameplay loop` → `in the background of the core gameplay loop`
+- 13265 **A**: `design and placement of its story` → `design and the placement of its story`
+- 13267 **T**: `Spiral Knights aesthetic practices` → `Spiral Knights' aesthetic practices`
+- 13267 **A**: `loop between aesthetics and the player.` → `loop between the aesthetics and the player.`
+- 13269 **T**: `Descend Narrative` → `Descent Narrative`
+- 13273 **G**: `with greater degree of danger` → `with a greater degree of danger`
+- 13273 **A**: `style and safety of the City` → `style and the safety of the City`
+- 13273 **A**: `fantasy of ecosystems being present as` → `fantasy of the ecosystems being present as`
+- 13275 **G**: `while Abyss does not present` → `while the Abyss does not present`
+- 13277 **T**: `In the end of the descend fit within a narrative structure milestones` → `At the end of the descent, which fits within a narrative structure, milestones (broken sentence)`
+- 13277 **T**: `While Spiral Knights narrative is at its most broad sense was extraction` → `While the Spiral Knights narrative in its broadest sense was extraction`
+- 13277 **T**: `and reconciliated` → `and reconciled`
+- 13277 **T**: `continuous confronting with manifestations` → `continuous confrontation with manifestations`
+- 13277 **?**: `require overpowerment` → `require overpowering`
+- 13277 **A**: `emerging threats (Gremlins, Alpha Squad trail) and` → `emerging threats (Gremlins, the Alpha Squad trail) and`
+- 13277 **A**: `(Firestorm Citadel), Made in Abyss narrative` → `(Firestorm Citadel), the Made in Abyss narrative`
+- 13279 **A**: `both cases protagonists' surface goal had` → `both cases the protagonists' surface goal had`
+- 13279 **A**: `be it nature and role of` → `be it the nature and role of`
+- 13279 **A**: `Core with introduction of eldritch horror` → `Core with the introduction of eldritch horror`
+- 13279 **A**: `underpinned by experiences of prior layers.` → `underpinned by the experiences of prior layers.`
+- 13281 **T**: `Descend Architecture` → `Descent Architecture`
+- 13285 **T**: `separated onto tiers and layers` → `separated into tiers and layers`
+- 13285 **A**: `they have less distinguished presence compared` → `they have a less distinguished presence compared`
+- 13287 **A**: `blessings, and concept of souls within` → `blessings, and the concept of souls within`
+- 13289 **A**: `restricted to knight's rank or delver's whistle color. They` → `restricted to the knight's rank or the delver's whistle color. They`
+- 13289 **A**: `of overpowering physical boundaries and therefore mastery over the unknown` → `of overpowering the physical boundaries and therefore the mastery over the unknown`
+- 13291 **A**: `emerge from actual physical restrictions placed onto the delvers, but` → `emerge from the actual physical restrictions placed on the delvers, but`
+- 13291 **A**: `those are select few locations, being` → `those are a select few locations, being`
+- 13293 **T**: `while may appear similar, they separate` → `while they may appear similar, separate`
+- 13293 **T**: `and therefore present a tough choice` → `and therefore presents a tough choice`
+- 13293 **G**: `reframes nature of Cradle` → `reframes the nature of Cradle`
+- 13293 **?**: `extending marginally beyond` → `extending far beyond ("marginally" means "slightly"; check intent)`
+- 13293 **A**: `Clockworks and Ido Front while may` → `Clockworks and the Ido Front while may`
+- 13293 **A**: `one tied to eldritch narrative. Yet, both` → `one tied to the eldritch narrative. Yet, both`
+- 13295 **T**: `resulting in creating of near-mythical gear` → `resulting in the creation of near-mythical gear`
+- 13295 **T**: `or  transcending time perfect replica` → `or a perfect, time-transcending replica`
+- 13295 **A**: `defined by star rating, resulting in` → `defined by the star rating, resulting in`
+- 13297 **T**: `they ascent and descend` → `they ascend and descend`
+- 13297 **T**: `an irreversible descend` → `an irreversible descent`
+- 13297 **T**: `in case of Spiral Knights is found` → `in the case of Spiral Knights it is found`
+- 13297 **T**: `surrounding descend into the Core` → `surrounding the descent into the Core`
+- 13297 **A**: `protagonist. Only Hello Abyss team performs` → `protagonist. Only the Hello Abyss team performs`
+- 13297 **A**: `milestone within present cosmology. In case of Made in` → `milestone within the present cosmology. In the case of Made in`
+- 13299 **T**: `Ido front within the Abyss` → `Ido Front within the Abyss`
+- 13299 **?**: `Forward Operation Base` → `Forward Operating Base`
+- 13301 **T**: `In that regards to the crossing` → `In regard to the crossing`
+- 13301 **G**: `the best of the best respective factions` → `the best of the best the respective factions`
+- 13301 **A**: `parallels between framing of Alpha Squad` → `parallels between the framing of Alpha Squad`
+- 13309 **T**: `we note on the specifics` → `we note the specifics`
+- 13309 **T**: `at the Sixths Layer` → `at the Sixth Layer`
+- 13309 **A**: `of what Abyss's metaphysics are (Ido` → `of what the Abyss's metaphysics are (Ido`
+- 13311 **?**: `A few of those notions to showcase in detail` → `A few of those notions which showcase in detail`
+- 13311 **T**: `as everpresent and in some aspects amplified form` → `in an ever-present and in some aspects amplified form`
+- 13311 **T**: `depending on the perspective can be viewed` → `depending on the perspective, can be viewed`
+- 13313 **G**: `immune to curse of the Abyss` → `immune to the curse of the Abyss`
+- 13313 **T**: `It complex nature emergent from` → `Its complex nature, emergent from`
+- 13313 **G**: `and proposed nature of the Swarm` → `and the proposed nature of the Swarm`
+- 13314 **G**: `presence of Toha Heavy Industries transcends fictional setting` → `the presence of Toha Heavy Industries transcends the fictional setting`
+- 13315 **G**: `its uniqueness and uniqueness of its regions` → `its uniqueness and the uniqueness of its regions`
+- 13316 **T**: `while was positioned as an anomaly` → `while positioned as an anomaly`
+- 13316 **A**: `followed by Darkfire Firestorm Citadel, while` → `followed by the Darkfire Firestorm Citadel, while`
+- 13316 **A**: `curse and eternal nature of its` → `curse and the eternal nature of its`
+- 13316 **A**: `origin of Darkfire Firestorm Citadel, its` → `origin of the Darkfire Firestorm Citadel, its`
+- 13316 **A**: `discussion of setting's metaphysics.` → `discussion of the setting's metaphysics.`
+- 13317 **T**: `while is of ancient origin` → `while of ancient origin`
+- 13317 **T**: `as the Bondrewd's headquarters` → `as Bondrewd's headquarters`
+- 13317 **T**: `curse of the abyss` → `curse of the Abyss`
+- 13317 **A**: `role of seat of authority as Ido Front remains operational` → `role of a seat of authority as the Ido Front remains operational`
+- 13318 **T**: `presenting a instance` → `presenting an instance`
+- 13318 **T**: `Gremlins designs` → `Gremlins' designs`
+- 13319 **G**: `the Swarm possesses motif of electricity` → `the Swarm possesses a motif of electricity`
+- 13319 **A**: `Core integrates artificial appearance of cubic` → `Core integrates the artificial appearance of cubic`
+- 13323 **T**: `stationed to Abyss's Layers` → `stationed at the Abyss's Layers`
+- 13324 **G**: `Advanced nature of safeguards` → `The advanced nature of safeguards`
+- 13326 **A**: `- Unique nature of the` → `- The unique nature of the`
+- 13326 **A**: `the Abyss, excess of energy across Cradle, and energy reserves of Safeguards` → `the Abyss, the excess of energy across Cradle, and the energy reserves of Safeguards`
+- 13326 **A**: `to power Graviton Beam emitters.` → `to power the Graviton Beam emitters.`
+- 13327 **A**: `- Cyclopean infrastructure of the` → `- The cyclopean infrastructure of the`
+- 13327 **A**: `Terminal and intricate designs of the` → `Terminal and the intricate designs of the`
+- 13328 **T**: `origin of mutated on Cradle e-class battle sprites` → `origin of e-class battle sprites mutated on Cradle`
+- 13336 **T**: `we should note on a more subtle notion` → `we should note a more subtle notion`
+- 13336 **A**: `leader of Hello Abyss team being` → `leader of the Hello Abyss team being`
+- 13336 **A**: `of Isorans to Cradle as it` → `of Isorans on Cradle as it`
+- 13336 **A**: `responsible for in-Universe existence of those` → `responsible for the in-Universe existence of those`
+- 13338 **G**: `threatens megastructure's present state` → `threatens the megastructure's present state`
+- 13338 **A**: `Authority and search for Terminal Genes` → `Authority and the search for Terminal Genes`
+- 13340 **G**: `highlight katabatic narrative` → `highlight the katabatic narrative`
+- 13340 **G**: `essentials of Spiral Knights setting` → `essentials of the Spiral Knights setting`
+- 13346 **G**: `connect aforementioned themes` → `connect the aforementioned themes`
+- 13349 **A**: `2. Environments represent unrestricted variety of the` → `2. The environments represent the unrestricted variety of the`
+- 13350 **A**: `3. Player's perspective is one` → `3. The player's perspective is one`
+- 13352 **T**: `a hero's descend narrative` → `a hero's descent narrative`
+- 13354 **?**: `extranaturality` → `supernaturality (non-standard word)`
+- 13354 **A**: `are placed onto spectrums, such as` → `are placed on spectrums, such as`
+- 13356 **T**: `invoke the aforementioned sense` → `evoke the aforementioned sense`
+- 13356 **T**: `emerging from spacial` → `emerging from spatial`
+- 13356 **A**: `foundations with feel, mood, and quality` → `foundations with a feel, mood, and quality`
+- 13358 **A**: `emerge from experiences of exploration through` → `emerge from the experiences of exploration through`
+- 13360 **T**: `between tyhose essentials` → `between those essentials`
+- 13362 **T**: `metaphysical state of cradle` → `metaphysical state of Cradle`
+- 13362 **T**: `inside and outside of cradle but` → `inside and outside of Cradle but`
+- 13362 **T**: `with accompanied conflicts` → `with accompanying conflicts`
+- 13362 **T**: `through isoran point of view` → `through the Isoran point of view`
+- 13366 **T**: `symbolically resonant artifact of embedded into it themes` → `a symbolically resonant artifact of the themes embedded into it`
+- 13373 **G**: `providing chapter 10 cover artwork` → `providing the chapter 10 cover artwork`
+- 13374 **A**: `providing insight on game's evolution throughout` → `providing insight into the game's evolution throughout`
+- 13375 **A**: `the assistance on the analysis of official wiki's history.` → `the assistance with the analysis of the official wiki's history.`
+- 13377 **A**: `findings throughout development of the analysis.` → `findings throughout the development of the analysis.`
+
+## Sources and Credits (lines 13401–13451)
+
+- 13409 **T**: `The Key of Solomon the king` → `The Key of Solomon the King`
+- 13442 **T**: `New World Encyclopedia, the materials` → `New World Encyclopedia; the materials`
+- 13446 **G**: `by Chymistry of Isaac Newton Project` → `by the Chymistry of Isaac Newton Project`
+
+## Third pass
+
+This pass read the full text again: prose, headings, quotes, and HTML comments. It looked for special patterns and checked the items of the first two passes.
+
+- It adds 1947 items.
+- It corrects 34 older items in place and removes 5 wrong older items.
+- If a third-pass item and an older item change the same words, use the third-pass item.
+
+Special patterns to search for:
+
+- A similar word that spell check accepts: "though" / "through", "of" / "or", "form" / "from", "to" / "too", "ones" / "once", "worm" / "worn", "ascent" / "ascend", "descend" / "descent", "build" / "built", "inflicted" / "afflicted", "illusive" / "elusive", "cabal" / "capable".
+- "its" / "it's", and "its" / "their".
+- A lost small word: "which", "that", "as", "are", "is".
+- A doubled word or a doubled idea: "it is itself is", "we suggest, is ... is".
+- The modifier is before the noun: "the previously fallen to Underworld civilizations" → "the civilizations which had previously fallen to Underworld".
+- A question has the word order of a statement: "Why the Void was not opened?" → "Why was the Void not opened?"
+- "as" used for "like" or "such as": "As other terminals" → "Like other terminals".
+- "nor" used for "or", and "which" used for people ("who").
+- "It is here we" → "It is here that we".
+- "finalizing in" → "culminating in". "reoccurring" → "recurring". "recounts" (noun) → "accounts".
+
+The text mixes British and American spelling. These cases are not single items. The author must choose one style:
+
+- "characterise" on lines 998, 2969, 3309, 5283, 5380, 5646, 6727, 8249, 11250. All other lines use "characterize". "symbolise" is on line 2781.
+- "favour" on all lines, but "color" and "center" in American spelling.
+- "labelled" / "labelling" and "labeled" have almost equal counts.
+- "defence" on lines 533, 693, 12275. All other lines use "defense".
+- "flavoured" on line 7514.
+
+### Third pass: Front matter
+
+- 94 **D**: `prior established through chapters 1-10 timeline` → `prior timeline established through chapters 1-10`
+
+### Third pass: Chapter I
+
+- 214 **D**: `More so, we` → `Moreover, we`
+- 256 **T**: `naming convention -- it is a smaller, isolated topic -- compared` → `naming convention is that it is a smaller, isolated topic compared`
+- 256 **D**: `concealed by metaphors events described` → `events concealed by metaphors and described`
+- 370 **D**: `makes them by definition as such, special,` → `makes them by definition such, special,`
+- 379 **T**: `gate pillars is practically the same` → `gate pillars are practically the same`
+- 471 **T**: `large scale changes` → `large-scale changes`
+- 501 **T**: ``term of `true dragon` is`` → ``term `true dragon` is``
+- 501 **D**: `and attributed to them power capable of destruction` → `and the power capable of destruction attributed to them`
+- 511 **T**: `and their civilizations' partial` → `and its civilizations' partial`
+- 592 **A**: `_Existence of an ancient conflict_` → `_The existence of an ancient conflict_`
+- 616 **A**: `associate them to titans` → `associate them with titans`
+- 626 **D**: `in their, corresponding to alchemical dragon, opposite principles, actions and physiology` → `in their opposite principles, actions and physiology, corresponding to the alchemical dragon`
+
+### Third pass: Chapter II
+
+- 693 **T**: `disallows Devilites to leave the planet` → `prevents Devilites from leaving the planet`
+- 719 **T**: `we will analyze closer in` → `we will analyze more closely in`
+- 808 **T**: `and are related to the state` → `and being related to the state`
+- 824 **D**: `despite being embers, distinctly separate` → `which, despite being embers, distinctly separate`
+
+### Third pass: Chapter III
+
+- 847 **T**: `it is the differences` → `it is the difference`
+- 853 **?**: `whose place of all seem to belong` → `whose place, above all, seems to belong (meaning unclear)`
+- 890 **T**: `with mystery of the Long Migration makes us` → `with the mystery of the Long Migration, it also makes us`
+- 890 **T**: `It is also here we point` → `It is also here that we point`
+- 910 **D**: `currently goes beyond current discussion` → `goes beyond the current discussion`
+- 922 **A**: `yet of same draconic` → `yet of the same draconic`
+- 928 **A**: `stone shell of a tortoise, presence` → `stone shell of a tortoise, the presence`
+- 936 **T**: `engineering skills are Gremlins` → `engineering skills is Gremlins`
+- 942 **A**: `it may seem as compelling` → `it may seem like compelling`
+- 946 **A**: `The rest of connections` → `The rest of the connections`
+- 946 **A**: `of which we will evaluate` → `in which we will evaluate`
+- 958 **T**: `this seems more of a` → `this seems more like a`
+- 969 **D**: `but explicitly stated` → `but are explicitly stated`
+- 971 **T**: `and were inhabitants of` → `and as inhabitants of`
+- 1027 **T**: `also is being set apart` → `is also set apart`
+- 1042 **T**: `possess most of the potential` → `possess the most potential`
+- 1051 **D**: `More so, the` → `Moreover, the`
+- 1065 **A**: `as terrestrial reptilian species` → `as a terrestrial reptilian species`
+- 1069 **A**: `Cultural and spiritual meaning` → `The cultural and spiritual meaning`
+
+### Third pass: Chapter IV
+
+- 1122 **A**: `has distinct [round helm design]` → `has a distinct [round helm design]`
+- 1167 **A**: `We suggest such explanation` → `We suggest such an explanation`
+- 1221 **D**: `distinct dislocation outside` → `distinct location outside`
+- 1244 **T**: `frames it more so hidden` → `frames it as even more hidden`
+- 1251 **T**: `necropolis] connects` → `necropolis] connect`
+- 1267 **T**: `graveyards and its variations` → `graveyards and their variations`
+- 1297 **A**: `has mossy green color` → `has a mossy green color`
+- 1313 **T**: `Two of each gun puppies` → `Two of the gun puppies`
+- 1313 **T**: `the other being gun puppies` → `the others being gun puppies`
+- 1315 **A**: `Such description on its own` → `Such a description on its own`
+- 1386 **T**: `development could come later` → `development could have come later`
+- 1410 **T**: `lasted the most` → `lasted the longest`
+- 1436 **D**: `why would not those species, Devilites or Tortomega, be` → `why would those species, Devilites or Tortomega, not be`
+- 1440 **T**: `is embodied the closest in` → `is embodied most closely in`
+- 1470 **A**: `This symbol is tied with` → `This symbol is tied to`
+- 1474 **D**: `the context of Undercorp and Gremlins connection` → `the context of the connection between Undercorp and Gremlins`
+- 1500 **T**: `and be related to` → `and related to`
+- 1514 **A**: `capacity of temporary flight` → `capacity for temporary flight`
+- 1516 **T**: `above ground, as Scarlet Fortress` → `above ground, like Scarlet Fortress`
+- 1516 **D**: `from _either dragons and be` → `from _dragons and be`
+- 1518 **T**: `framing of dragons, makes us` → `framing of dragons make us`
+
+### Third pass: Chapter V
+
+- 1542 **D**: `Isoran past military tradition` → `the past Isoran military tradition`
+- 1544 **T**: `dream-like theme created an` → `dream-like theme, creates an`
+- 1573 **A**: `used to create current theme` → `used to create the current theme`
+- 1598 **A**: `used in production of` → `used in the production of`
+- 1608 **A**: `Within this context Isoran` → `Within this context the Isoran`
+- 1614 **A**: `Such interpretation would` → `Such an interpretation would`
+- 1626 **D**: `the method Dragon Scales are found` → `the method by which Dragon Scales are found`
+- 1628 **T**: `are in possession or collected and being spread` → `are possessed or collected and spread`
+- 1632 **A**: `by greater reality of Cradle beyond game's scope` → `by the greater reality of Cradle beyond the game's scope`
+- 1638 **A**: `of such material` → `of such a material`
+- 1645 **D**: `Tortomega came from.` → `Tortomega came.`
+- 1661 **T**: `century Europe military` → `century European military`
+- 1681 **A**: `justify mainly symbolic` → `justify the mainly symbolic`
+- 1681 **A**: `allow for such interpretation` → `allow for such an interpretation`
+- 1685 **D**: `More so, this` → `Moreover, this`
+- 1717 **T**: `a solid enough evidence` → `solid enough evidence`
+- 1737 **D**: `identify this element being another` → `identify this element as another`
+- 1739 **D**: `Notably, it is in the description` → `Notably, it is the description`
+- 1822 **D**: `will be deeper analyzed` → `will be analyzed more deeply`
+- 1824 **T**: `real world inspirations` → `real-world inspirations`
+- 1874 **D**: `no decoherence between` → `no discrepancy between`
+- 1929 **T**: `comes that close as the spiral` → `comes as close as the spiral`
+- 1933 **D**: `the same notion as of mythological` → `the same notion as that of mythological`
+- 1960 **A**: `inspired by fiendish Legion` → `inspired by the fiendish Legion`
+- 1974 **T**: `similar to Gremlin's Iron Law` → `similar to Gremlins' Iron Law`
+- 1986 **D**: `it is here _Isoran` → `it is here that _Isoran`
+- 1996 **A**: `pointed out a cultural` → `pointed out the cultural`
+- 2000 **A**: `concept of spiral at` → `concept of a spiral at`
+- 2031 **A**: `within science fiction genre` → `within the science fiction genre`
+- 2078 **D**: `so do Morai_` → `so are Morai_`
+- 2082 **D**: `afflicting piercing damage` → `inflicting piercing damage`
+- 2113 **T**: `a possibility of raiders to be associated` → `a possibility of raiders being associated`
+- 2117 **A**: `in _attempt to identify` → `in an _attempt to identify`
+- 2127 **T**: `possibility of Almire to be identified` → `possibility of Almire being identified`
+- 2133 **T**: `the possibility of the same event to happen` → `the possibility of the same event happening`
+- 2135 **A**: `people of other 2 kingdoms` → `people of the other 2 kingdoms`
+- 2145 **T**: `is designed similar to` → `is designed similarly to`
+- 2172 **D**: `More so, as` → `Moreover, as`
+- 2176 **A**: `with elemental damage type present` → `with the elemental damage type present`
+- 2185 **T**: `a possibility of _Rider gods to be potentially identified` → `a possibility of _Rider gods being potentially identified`
+- 2187 **D**: `More so, energy` → `Moreover, energy`
+- 2221 **A**: `In Hall of Heroes` → `In the Hall of Heroes`
+- 2221 **D**: `tells that Owlites` → `tells us that Owlites`
+- 2221 **A**: `it was known technology` → `it was a known technology`
+- 2237 **D**: `As for Spiral Order to extract` → `For Spiral Order to extract`
+- 2249 **A**: `there is [Padded Armor alchemy tree]` → `there is the [Padded Armor alchemy tree]`
+- 2259 **A**: `as environmental, natural hazard` → `as an environmental, natural hazard`
+- 2335 **?**: `undead static dreadnaughts` → `undead static dreadnoughts (the game name is "Deadnaught")`
+- 2349 **A**: `arrived to Cradle's surface` → `arrived at Cradle's surface`
+- 2349 **T**: `or not allowed to leave it` → `or not being allowed to leave it`
+- 2365 **A**: `laws and supernatural` → `laws and the supernatural`
+- 2367 **D**: `And to go not so far ahead` → `And, not to go so far ahead`
+- 2375 **A**: `as was the case of Almirian necropolis` → `as was the case with the Almirian necropolis`
+- 2406 **D**: `it is highly possible due to a sequence` → `it is highly possible that a sequence`
+- 2406 **D**: `event which had led to its` → `events had led to its`
+
+### Third pass: Chapter VI
+
+- 2450 **A**: `around inactive tortodrone` → `around an inactive tortodrone`
+- 2533 **T**: `making the pentacles to be associated` → `making the pentacles associated`
+- 2557 **T**: `as a generally applicable in fantasy genre` → `as generally applicable in the fantasy genre`
+- 2573 **A**: `existence of several inspirations` → `the existence of several inspirations`
+- 2581 **A**: `as derived of a niche` → `as derived from a niche`
+- 2669 **D**: `same _ornament evil eye` → `same _ornamental evil eye`
+- 2691 **T**: `strategic grouping is made` → `strategic grouping are made`
+- 2693 **T**: `with an opened portals in` → `with opened portals in`
+- 2714 **D**: `that its original name of the material` → `that the original name of the material`
+- 2719 **A**: `including it into a greater` → `including it in a greater`
+- 2799 **A**: `application as data storage` → `application as a data storage`
+- 2805 **T**: `glyphs to be energy carriers` → `glyphs energy carriers`
+- 2833 **A**: `arrived to the` → `arrived at the`
+- 2841 **A**: `phase prior to explosion` → `phase prior to the explosion`
+- 2843 **A**: `If Grim Gate's portal` → `If a Grim Gate's portal`
+- 2843 **A**: `element of _portal's` → `element of _the portal's`
+- 2849 **D**: `More so, given` → `Moreover, given`
+- 2849 **D**: `is banished, the maelstrom disappears` → `is banished does the maelstrom disappear`
+- 2863 **A**: `propose that pink hue` → `propose that the pink hue`
+- 2873 **A**: `is with white accent` → `is with a white accent`
+- 2877 **T**: `be a metaphorical writing` → `be metaphorical writing`
+- 2905 **A**: `draw parallels of` → `draw parallels to`
+- 2909 **D**: `also is required to cover now metaphysics` → `is now also required to cover the metaphysics`
+- 2911 **D**: `same as the Abyss of` → `just as the Abyss of`
+- 2917 **A**: `one of 2 primary` → `one of the 2 primary`
+- 2932 **D**: `Tortomega and suggested here and by` → `Tortomega and the connection (move this word here from "connection with Devilites"), suggested here and by`
+- 2936 **T**: `5 and 4 stars'` → `5 and 4-star`
+- 2943 **D**: `the name of natural and accompanied Snarbolax's design solidifies it` → `the name "Natural" and the accompanying design of Snarbolax solidify it`
+- 2959 **D**: `[Ghost Bell] accordingly` → `[Ghost Bell] respectively`
+- 2961 **T**: `[Savage Tortoise], it has` → `[Savage Tortoise], which has`
+- 2965 **D**: `tortodrone-derived technology device` → `tortodrone-derived technology`
+- 2975 **A**: `Such interpretation would` → `Such an interpretation would`
+- 2983 **D**: `that both Grim Gates require` → `that both Grim Gates and tortodrones require (words lost after "both")`
+- 2991 **T**: `The main element, which ties both gun puppies and tortodrones is` → `The main element which ties gun puppies and tortodrones together is`
+- 2993 **A**: `has stone exterior` → `has a stone exterior`
+- 2993 **D**: `it is Dark Matter what influences` → `it is Dark Matter that influences`
+- 2995 **A**: `we lean to tortodrones` → `we lean towards tortodrones`
+- 2995 **D**: `rather than becoming one through` → `rather than becoming stone through`
+- 2997 **T**: `as Morgral'm memos` → `as Morgral'm's memos`
+- 3003 **A**: `names derived of Devilite` → `names derived from Devilite`
+- 3003 **A**: `Grim Gates and torn state` → `Grim Gates and the torn state`
+- 3003 **T**: `a much larger Grim Gates` → `much larger Grim Gates`
+- 3005 **D**: `as two Devilish` → `as in two Devilish`
+- 3009 **D**: `used in greavers' helms made of metal` → `used in greavers' helms`
+- 3011 **D**: `tempering tortodrones` → `tampering with tortodrones`
+- 3013 **D**: `of such tempering` → `of such tampering`
+- 3019 **T**: `Crimsonite had to be addressed` → `Crimsonite has to be addressed`
+- 3025 **T**: `lesser than non-depleted` → `less than that of non-depleted Crimsonite`
+- 3025 **D**: `unleash areal damage` → `unleash area damage`
+- 3048 **T**: `[only one], was` → `[only one] was`
+- 3050 **D**: `this is the only, if not most widespread, mineral` → `this is the most widespread, if not the only, mineral`
+- 3084 **T**: `in the similar notion of` → `in a similar notion to`
+- 3097 **A**: `disposing depleted` → `disposing of depleted`
+- 3131 **T**: `course of Everfrost establishment` → `course of Everfrost's establishment`
+- 3131 **D**: `Through this almost relation` → `Through this relation (a word is missing after "almost")`
+- 3137 **A**: `seems as a trap` → `seems like a trap`
+- 3137 **A**: `with natural life-cycle` → `with the natural life-cycle`
+- 3139 **D**: `we have found both sentient` → `we have also found sentient`
+- 3143 **A**: `equal at least in application as other` → `equal at least in application to other`
+- 3145 **A**: `has different symbolic meaning` → `has a different symbolic meaning`
+- 3177 **T**: `become an essential in` → `become essential in`
+- 3186 **T**: `from minerals, mineral so far` → `from minerals, minerals so far`
+- 3192 **D**: `efficient and multipurposed` → `efficient and multipurpose`
+- 3198 **A**: `with addition of` → `with the addition of`
+- 3234 **A**: `with an aforementioned potential` → `with the aforementioned potential`
+- 3236 **T**: `consider them being` → `consider them to be`
+- 3243 **A**: `preserving _electrical` → `preserving the _electrical`
+- 3245 **T**: `Amu-Sol being of salt` → `Amu-Sol to be of salt`
+- 3265 **A**: `conflict of differing appearance` → `conflict of the differing appearance`
+- 3273 **A**: `minerals and greater concept` → `minerals and the greater concept`
+- 3283 **A**: `have [less common` → `have a [less common`
+- 3291 **A**: `includes Apocrean realm` → `includes the Apocrean realm`
+- 3295 **A**: `onto normalcy` → `on normalcy`
+- 3299 **A**: `in relation and application of` → `in the relation to, and application of,`
+- 3321 **T**: `for a control or reign` → `for control or reign`
+- 3337 **T**: `pattern on its cover` → `pattern on their covers`
+- 3349 **D**: `More so, the` → `Moreover, the`
+- 3383 **D**: `Albeit here the` → `However, here the`
+- 3391 **A**: `Zone with a name` → `Zone with the name`
+- 3393 **T**: `Gremlins to guard the` → `Gremlins guarding the`
+- 3399 **D**: `More so, Royal` → `Moreover, Royal`
+- 3409 **A**: `by a figure of king` → `by the figure of king`
+- 3463 **T**: `wings], and later applied` → `wings], and was later applied`
+- 3463 **D**: `symbolic value, it became` → `symbolic value did it become`
+- 3465 **A**: `discard such possibility` → `discard such a possibility`
+- 3471 **A**: `integration of fiendish` → `integration of the fiendish`
+- 3475 **T**: `similar to fiends' of fiend family emblem` → `similar to those of the fiend family emblem`
+- 3493 **T**: `undead Dreadnaughts` → `undead dreadnoughts`
+- 3495 **A**: `a manipulation with the` → `a manipulation of the`
+- 3513 **T**: `an unprecedented control` → `unprecedented control`
+- 3548 **A**: `compared to smithwork` → `compared to the smithwork`
+- 3548 **A**: `pattern of inner angular` → `pattern of an inner angular`
+- 3550 **A**: `identify imp's armor` → `identify the imp's armor`
+- 3558 **A**: `to surface-level, predominantly western` → `to the surface-level, predominantly Western`
+- 3572 **D**: `, we suggest, might imply` → `, we suggest that it might imply`
+- 3585 **T**: `arctic designs, evil eye symbol` → `arctic designs and the evil eye symbol`
+- 3592 **T**: `suggest its owner to be Isoran` → `suggest that its owner was Isoran`
+- 3604 **T**: `as it was likely summoned` → `as he was likely summoned`
+- 3618 **A**: `Maulos into material realm` → `Maulos into the material realm`
+- 3624 **A**: `was affiliated and imprisoned within` → `was affiliated with and imprisoned within`
+- 3624 **A**: `narrative of Frozen Throne` → `narrative of the Frozen Throne`
+- 3629 **D**: `as a summoned, powerful on his own unit of Legion of Ur` → `as a summoned unit of the Legion of Ur, powerful on his own`
+- 3635 **A**: `suggest that Imp could` → `suggest that the Imp could`
+- 3644 **T**: `with curse makes us` → `with curse make us`
+- 3656 **T**: `suggest the Arcade being inside of the` → `suggest that the Arcade is inside the`
+- 3678 **D**: `most possibly points` → `most likely points`
+- 3700 **T**: `imagery, are predominantly` → `imagery, and the houses are predominantly`
+- 3700 **D**: `spanning across Haven metal pipes` → `metal pipes spanning across Haven`
+- 3710 **A**: `Nomadic lifestyle of` → `The nomadic lifestyle of`
+- 3710 **T**: `population centers to embark` → `population centers embarking`
+- 3710 **A**: `due to disclosed inspiration` → `due to the disclosed inspiration`
+- 3731 **T**: `stoney surface` → `stony surface`
+- 3733 **A**: `leaning to the idea` → `leaning towards the idea`
+- 3736 **T**: `suggest them being the minerals` → `suggest that they are the minerals`
+- 3842 **T**: `but also in the Dreamlands` → `and also in the Dreamlands`
+- 3842 **A**: `an exact, but similar theme` → `an exact, but a similar theme`
+- 3844 **A**: `a trope on its own` → `a trope of its own`
+- 3846 **A**: `central elements to Apocrea's` → `central elements of Apocrea's`
+- 3854 **T**: `canon, and present in` → `canon, and are present in`
+- 3862 **A**: `set in looming threat` → `set in the looming threat`
+- 3879 **A**: `denies natural cycle` → `denies the natural cycle`
+- 3879 **D**: `one-directional purposed annihilation` → `one-directional, purposeful annihilation`
+- 3905 **D**: `oceans, but a location, where` → `oceans, then at least a location where`
+- 3991 **D**: `reach a coastal line` → `reach a coastline`
+- 3995 **A**: `we stand on` → `we stand by`
+- 4013 **D**: `is called here as` → `is referred to here as`
+- 4013 **A**: `same as [Obsidian Shard]` → `the same as [Obsidian Shard]`
+- 4028 **D**: `obsidian's inherent to this universe symbolic, particularly eldritch, quality` → `obsidian's symbolic, particularly eldritch, quality, which is inherent to this universe`
+- 4030 **D**: `it to possess supernatural topology** as the` → `it to possess the same supernatural topology** as the`
+- 4036 **A**: `function to Graviton Bomb` → `function of the Graviton Bomb`
+- 4040 **A**: `transitioning over separate` → `transitioning between separate`
+- 4044 **A**: `Crusher and context of Apocrean realm` → `Crusher and the context of the Apocrean realm`
+- 4057 **T**: `elevator. As lines` → `elevator, as lines`
+- 4059 **A**: `is emanating under the` → `is emanating from under the`
+- 4061 **A**: `For the case of` → `In the case of`
+- 4061 **D**: `as over analysis` → `as our analysis`
+- 4063 **A**: `rest of crowns` → `rest of the crowns`
+- 4079 **A**: `take an idea of` → `take the idea of`
+- 4099 **T**: `we were considering Obsidian Nexus being` → `we have considered Obsidian Nexus to be`
+- 4103 **D**: `because of ambiguous boundary of concepts between geometry` → `because of the ambiguous boundary between the concepts of geometry`
+- 4142 **T**: `It is also here a narrative` → `It is also here that a narrative`
+- 4207 **T**: `which is colloquially being the soul` → `which colloquially is the soul`
+- 4209 **D**: `a tarted by Apocrea state of being` → `a state of being, tainted by Apocrea,`
+- 4237 **T**: `conclude it being either` → `conclude that it is either`
+- 4237 **A**: `such as Apocrean harvester` → `such as the Apocrean harvester`
+- 4247 **A**: `mean _existence of` → `mean _the existence of`
+- 4247 **T**: `past, which had taken` → `past, who had taken`
+- 4255 **T**: `in the [minerals and souls]` → `in the [minerals and souls] section`
+- 4275 **D**: `of this stack it is either` → `of this stack there is either`
+- 4322 **T**: `both to fit a different setting or as` → `either to fit a different setting or as`
+- 4326 **A**: `starting point on the investigation` → `starting point for the investigation`
+
+### Third pass: Chapter VII
+
+- 4340 **A**: `a library of Owlite Academy` → `the library of the Owlite Academy`
+- 4388 **A**: `Almire's Fall lore entry` → `The Almire's Fall lore entry`
+- 4404 **A**: `studying [Almirian Seal]` → `studying the [Almirian Seal]`
+- 4412 **A**: `but data-first approach` → `but the data-first approach`
+- 4434 **A**: `previously proposed identity` → `previously proposed the identity`
+- 4434 **D**: `identify them as, too, Isorans` → `identify them as Isorans, too`
+- 4458 **T**: `while not iron, it will be` → `while not iron, will be`
+- 4476 **A**: `mean symbolic location` → `mean the symbolic location`
+- 4488 **A**: `discuss in greatest` → `discuss in the greatest`
+- 4506 **T**: `a few piercing-related gear` → `a few pieces of piercing-related gear`
+- 4507 **D**: `in the similar in design [Volcanic Demo Suit]` → `in the [Volcanic Demo Suit], which is similar in design`
+- 4531 **D**: `rather fit to them, rather than` → `fit them, rather than`
+- 4535 **A**: `apart from [padded` → `apart from the [padded`
+- 4549 **D**: `lost souls hinting at` → `lost souls as hinting at`
+- 4559 **T**: `mantle lacks those` → `mantle lack those`
+- 4565 **A**: `present for [nature sprite` → `present for the [nature sprite`
+- 4581 **D**: `characteristic as alien to Cradle species` → `characteristic as a species alien to Cradle`
+- 4587 **D**: `It is here we are` → `It is here that we are`
+- 4587 **T**: `It is here we are provided` → `It is here that we are provided`
+- 4595 **A**: `announcement of [Almire Furniture` → `announcement of the [Almire Furniture`
+- 4613 **D**: `More so, if` → `Moreover, if`
+- 4620 **T**: `_why a heavenly, divine realm would not` → `_why would a heavenly, divine realm not`
+- 4626 **D**: `had made them restrained` → `had kept them restrained`
+- 4628 **A**: `given lost soul's` → `given the lost soul's`
+- 4628 **D**: `proves aforementioned belief of their vulnerability to **curse can` → `proves the aforementioned belief in their vulnerability, that **curse can`
+- 4632 **T**: `than any other realm?` → `than any other realm.`
+- 4646 **A**: `last of 3 kingdoms` → `last of the 3 kingdoms`
+- 4650 **D**: `confinements of the setting` → `confines of the setting`
+- 4652 **A**: `case of total lack` → `case of a total lack`
+- 4676 **A**: `and element of storms` → `and the element of storms`
+- 4703 **A**: `and character of being` → `and the character of being`
+- 4703 **T**: `more fundamental, than` → `more fundamental than`
+- 4707 **D**: `in their separated by time existence` → `in their existence, separated by time`
+- 4709 **T**: `consider those lost souls being also` → `consider those lost souls to be also`
+- 4715 **A**: `within [Lucky` → `within the [Lucky`
+- 4752 **T**: `associated with Valkyries nor` → `associated with Valkyries or`
+- 4784 **A**: `a trope of` → `the trope of`
+- 4799 **D**: `mountains, there he spent` → `mountains, where he spent`
+- 4851 **D**: `had regained this knowledge` → `had gained this knowledge`
+- 4870 **A**: `onto which we have` → `on which we have`
+- 4874 **T**: `to exist, the Blackened Shrine` → `to exist, and the Blackened Shrine`
+- 4874 **A**: `before kingdom of Almire` → `before the kingdom of Almire`
+- 4874 **T**: `_magmatic fanatics relating to` → `that _magmatic fanatics relate to`
+- 4891 **A**: `rest of Almirians` → `rest of the Almirians`
+- 4893 **A**: `set possesses identical` → `set possesses an identical`
+- 4893 **A**: `align to the Hail` → `align with the Hail`
+- 4907 **T**: `found in its depth:` → `found in its depths:`
+- 4912 **A**: `Sanctum of Legion of Almire` → `Sanctum of the Legion of Almire`
+- 4916 **A**: `remains of legions of Almire` → `remains of the legions of Almire`
+- 4916 **A**: `specifically, roman god` → `specifically, the Roman god`
+- 4924 **D**: `designs, as [monster` → `designs, such as [monster`
+- 4950 **T**: `party well-aware of locations` → `party well aware of the locations`
+- 4968 **D**: `or whether trojans are Spiral Wardens?` → `or are trojans Spiral Wardens?`
+- 4970 **D**: `[we left off the analysis` → `[in which we left off the analysis`
+- 4976 **A**: `solidifies manpower` → `solidifies the manpower`
+- 4982 **T**: `Oath, defines them` → `Oath, define them`
+- 4988 **T**: `a fully-formed horse` → `a fully formed horse`
+- 5006 **T**: `there is the burning, while` → `there is the burning: while`
+- 5022 **A**: `prior to Undercorp-controlled` → `prior to the Undercorp-controlled`
+- 5042 **A**: `between trojan Legion` → `between the trojan Legion`
+- 5068 **D**: `More so, the` → `Moreover, the`
+- 5068 **A**: `while similarity between trojans` → `while the similarity between trojans`
+- 5086 **D**: `he advised to leave him` → `he advised the knight to leave him`
+- 5118 **A**: `And for the case of` → `And in the case of`
+- 5130 **D**: `it is up for the haunted` → `it is up to the haunted`
+- 5167 **T**: `as howlitzer are` → `as howlitzers are`
+- 5173 **A**: `narrating over the events` → `narrating the events`
+- 5199 **A**: `in the form of ruinous` → `in the form of the ruinous`
+- 5199 **A**: `lens of effects of` → `lens of the effects of`
+- 5201 **T**: `already explored, how` → `already explored how`
+- 5223 **D**: `Dark Matter present, it serves as` → `Dark Matter present, which serves as`
+- 5234 **A**: `purple-pink fires same as Arkus` → `purple-pink fires, the same as Arkus`
+- 5246 **A**: `and has Moonstone-like` → `and has a Moonstone-like`
+- 5246 **A**: `explored], nature of` → `explored], the nature of`
+- 5250 **T**: `appearance of claws strongly suggest` → `appearance of claws strongly suggests`
+- 5262 **D**: `to reflect both onto trojans and tortodrones` → `to reflect on both trojans and tortodrones`
+- 5266 **A**: `component to transformation into` → `component of the transformation into`
+- 5266 **T**: `extension of Underworld malign` → `extension of Underworld's malign`
+- 5307 **T**: `material realm who they are` → `material realm whom they are`
+- 5309 **A**: `through language of` → `through the language of`
+- 5319 **A**: `discussed [presence` → `discussed [the presence`
+- 5335 **A**: `as we noted on the unique` → `as we noted the unique`
+- 5335 **A**: `that _soul itself may` → `that _the soul itself may`
+- 5337 **T**: `body to an immortal prison` → `body an immortal prison`
+- 5356 **T**: `Unless, it is` → `Unless it is`
+- 5368 **T**: `graveyards are as such` → `graveyards are such`
+- 5404 **A**: `specifically _nature of curses` → `specifically _the nature of curses`
+- 5412 **T**: `darkfire in general is created` → `darkfire in general are created`
+- 5412 **A**: `term for Grand Citadel` → `term for the Grand Citadel`
+- 5414 **T**: `and all bearing the` → `and all bear the`
+- 5422 **D**: `does not attribute to any` → `does not refer to any`
+- 5436 **A**: `members of Legion of Almire` → `members of the Legion of Almire`
+- 5452 **D**: `different from a transformative through fire nature, as one seen` → `different from the nature that transforms through fire, as seen`
+- 5454 **D**: `combining both fiery curse of Vog, but also being of color as a curse-bearing element` → `combining both the fiery curse of Vog and the color of a curse-bearing element`
+- 5462 **D**: `devoid of a unique to Vog primarily transformative through fire property` → `devoid of the property unique to Vog, which primarily transforms through fire`
+- 5502 **D**: `similar to orbiting the bearer Flame Souls` → `similar to the Flame Souls that orbit the bearer`
+- 5504 **D**: `More so, when` → `Moreover, when`
+- 5504 **D**: `an act, if taking` → `an act that, if taking`
+- 5508 **A**: `as evident by later` → `as evident from the later`
+- 5515 **D**: `More so, country` → `Moreover, country`
+- 5524 **T**: `concluding on it being` → `concluding that it is`
+- 5532 **A**: `exist in such state` → `exist in such a state`
+
+### Third pass: Chapter VII-S
+
+- 5574 **D**: `Underworld, indirectly even, were` → `Underworld, even indirectly, were`
+- 5588 **A**: `imply that heavenly kingdom` → `imply that the heavenly kingdom`
+- 5635 **A**: `by all aspects corrupted` → `in all aspects corrupted`
+- 5639 **T**: `than higher-grade [Heavenly` → `than that of the higher-grade [Heavenly`
+- 5640 **A**: `aligning to Underworld` → `aligning with Underworld`
+- 5643 **T**: `suggest fire resistance being a result` → `suggest that fire resistance is a result`
+- 5646 **D**: `, as [Grey Feather Mantle], it is` → `, like the [Grey Feather Mantle], is`
+- 5674 **T**: `priests**, which are` → `priests**, who are`
+- 5683 **T**: `we are considering to pair` → `we consider pairing`
+- 5683 **D**: `together not in a set, but _equipment` → `together not as a set, but as _equipment`
+- 5683 **D**: `environment_, a distinct association of` → `environment_, as there exists a distinct association of`
+- 5683 **D**: `[Gunslinger Sash] there exists.` → `[Gunslinger Sash].`
+- 5685 **D**: `light-themed variants to be paired` → `light-themed variants, is to be paired`
+- 5698 **T**: `characters and location, as` → `characters and locations, as`
+- 5708 **D**: `gear, it is [Luminite]` → `gear, which is [Luminite]`
+- 5710 **D**: `which while is included as part of the divine, it exists` → `which, while it is included as part of the divine, exists`
+- 5718 **D**: `celestial manifests in opposition to Underworld is [reminiscent` → `celestial, manifested in opposition to Underworld, is [reminiscent`
+- 5734 **A**: `seems as a major` → `seems like a major`
+- 5746 **T**: `scenarios requires an` → `scenarios require an`
+- 5780 **D**: `The key 2 elements` → `The 2 key elements`
+- 5789 **T**: `same purpose to combat undead` → `same purpose of combating undead`
+- 5791 **T**: `notable, either being created by Owlites, or is` → `notable: either it was created by Owlites, or there is`
+- 5804 **D**: `are identical to Isoran of Spiral Order` → `are identical to the Isoran ones of Spiral Order`
+- 5811 **T**: `forgotten time and seem` → `forgotten time and seems`
+- 5819 **T**: `and both being low-tech` → `and both are low-tech`
+- 5821 **A**: `due to occasional mention` → `due to the occasional mention`
+- 5851 **D**: `of [Trojan Horseshoe] significance to` → `of the significance of [Trojan Horseshoe] to`
+- 5855 **T**: `was relating to presence of` → `was related to the presence of`
+- 5871 **T**: `narrative nor its themes` → `narrative or its themes`
+- 5880 **D**: `the same as above spiral circles` → `the same spiral circles as above`
+- 5897 **A**: `Valkyries are ones to seal` → `Valkyries are the ones to seal`
+- 5899 **T**: `we suggest it being created later` → `we suggest that it was created later`
+- 5899 **A**: `placing them to that period` → `placing them in that period`
+- 5917 **T**: `as priests nor possessing` → `as priests or possessing`
+- 5917 **D**: `upon which modern Spiral Order is still specializing` → `in which modern Spiral Order still specializes`
+- 5921 **D**: `Great Citadel of Almire` → `Grand Citadel of Almire`
+- 5927 **T**: `no evidence of guns were found, so we have placed` → `no evidence of guns was found, we have placed`
+- 5929 **D**: `with a few soon to be covered more magical and anachronistic motifs` → `with a few more magical and anachronistic motifs, soon to be covered`
+- 5950 **T**: `It is Spiral Wardens which were` → `It is Spiral Wardens who were`
+- 5950 **D**: `initialized by the actions` → `initiated by the actions`
+- 5950 **T**: `requires for early` → `requires early`
+- 5958 **D**: `the forgotten time, [Cold Iron Carver]` → `the forgotten time, that [Cold Iron Carver]`
+- 5960 **D**: `it is here we attribute` → `it is here that we attribute`
+- 5960 **T**: `undeath suggest a relatively` → `undeath suggests a relatively`
+- 5966 **D**: `period of time more modern iterations` → `period of time that more modern iterations`
+- 5989 **D**: `pantheon, noted on the ideas` → `pantheon, and noted the ideas`
+- 5991 **A**: `_given most distinct` → `_given the most distinct`
+- 6001 **T**: `located atop of the peaks` → `located atop the peaks`
+- 6001 **D**: `spiritual realm, is representative` → `spiritual realm, and is representative`
+- 6003 **T**: `located atop of` → `located atop`
+- 6021 **D**: `as one other instance` → `as another instance`
+- 6027 **T**: `pattern weaved on` → `pattern woven on`
+- 6050 **T**: `from paradise to be the narrative` → `from paradise -- as the narrative`
+- 6060 **A**: `cosmology, where heavenly` → `cosmology, where the heavenly`
+- 6060 **D**: `, as _to be located` → `, so as _to be located`
+- 6091 **A**: `coincide with [banishment` → `coincide with the [banishment`
+- 6111 **D**: `as **war drums being` → `with **war drums being`
+
+### Third pass: Chapter VIII
+
+- 6142 **A**: `event of banishment of Legion` → `event of the banishment of the Legion`
+- 6173 **D**: `was sealed had eventually led` → `was sealed that had eventually led`
+- 6232 **T**: `_siamese_` → `_Siamese_`
+- 6244 **A**: `Academy, a name of` → `Academy, the name of`
+- 6256 **D**: `Although coincidentally the location of the Academy` → `Coincidentally, the location of the Academy`
+- 6262 **T**: `to remain in-place` → `to remain in place`
+- 6264 **T**: `comparable, and potentially exceeded by the` → `comparable to, and potentially exceeded only by, the`
+- 6285 **D**: `whether the fact **Owlite text` → `whether the **Owlite text`
+- 6287 **T**: `It is here we may connect` → `It is here that we may connect`
+- 6289 **D**: `[other 3 fiendish` → `[3 other fiendish`
+- 6293 **D**: `More so, it` → `Moreover, it`
+- 6293 **T**: `Owlites as much as Devilites, were` → `Owlites, as much as Devilites, were`
+- 6315 **T**: `is being suspended into darkness` → `is suspended in darkness`
+- 6318 **D**: `undeath and darkness present across` → `undeath and darkness are present across`
+- 6328 **D**: `More so, Kat's` → `Moreover, Kat's`
+- 6333 **A**: `What manifests of the ritual` → `What manifests from the ritual`
+- 6363 **T**: `cloak, but also [chaotic` → `cloak, but also because of the [chaotic`
+- 6407 **D**: `The fact that seraphynx in the events` → `Given the fact that seraphynx in the events`
+- 6409 **T**: `Rhendon` → `Rhedon`
+- 6421 **T**: `the Great Citadel of Almire` → `the Grand Citadel of Almire`
+- 6431 **A**: `properties of cursed maelstrom` → `properties of the cursed maelstrom`
+- 6451 **A**: `Ritual circle is used at` → `A ritual circle is used at`
+- 6452 **A**: `As Maelstrom persists` → `As the maelstrom persists`
+- 6523 **T**: `trojans, and resulting in` → `trojans, resulting in`
+- 6531 **T**: `real world counterparts` → `real-world counterparts`
+- 6567 **T**: `whom maskeraiths are meant to embody?` → `whom are maskeraiths meant to embody?`
+- 6575 **T**: `bound to its bones` → `bound to their bones`
+- 6599 **D**: `Chaos Cloak], affirming [motif` → `Chaos Cloak], affirm the [motif`
+- 6626 **D**: `and attributed to them and Valkyries vengefulness` → `and the vengefulness attributed to them and Valkyries`
+- 6629 **D**: `Given that defeated enemies release those orbs, makes` → `The fact that defeated enemies release those orbs makes`
+- 6655 **T**: `contain within its volume` → `contain within their volume`
+- 6657 **D**: `the same transformative through application of energy effect, as the Core` → `the same effect, transformative through the application of energy, as the Core`
+- 6677 **T**: `example of an alchemized equipment` → `example of alchemized equipment`
+- 6681 **T**: `design on its garb` → `design on their garb`
+- 6715 **A**: `in arcane glowing` → `in an arcane glowing`
+- 6735 **A**: `later into the timeline` → `later in the timeline`
+- 6755 **A**: `capable to be countered` → `capable of being countered`
+- 6757 **D**: `It is here a concept of inverted` → `It is here that a concept of inverted`
+- 6761 **D**: `relatively indifferent from its` → `relatively no different from its`
+- 6775 **T**: `makes it to be affiliated` → `makes it affiliated`
+- 6805 **T**: `Earlier, when we have discussed` → `Earlier, when we discussed`
+- 6807 **T**: `in the first place stated to be` → `in the first place, stated to be`
+- 6811 **A**: `near the time exploration of` → `near the time the exploration of`
+- 6833 **D**: `referred to as here as the reason` → `referred to here as the reason`
+- 6835 **T**: `infused with arcane energy, are` → `infused with arcane energy are`
+- 6837 **T**: `motifs_, so we propose` → `motifs_, we propose`
+- 6845 **A**: `due to longevity of the blue` → `due to the longevity of the blue`
+- 6867 **T**: `could there be a time, when` → `could there have been a time when`
+- 6875 **A**: `on tome's front cover` → `on the tome's front cover`
+- 6881 **T**: `as we will discuss` → `as we discuss`
+- 6891 **A**: `tied with Underworld` → `tied to Underworld`
+- 6930 **T**: `material realm, one is` → `material realm: one is`
+- 6938 **D**: `As in the modern times there` → `In the modern times there`
+- 6940 **T**: `there was no living civilizations` → `there were no living civilizations`
+- 6949 **?**: `similar to an arrangement of` → `similar to a range of (check word)`
+- 6967 **D**: `curse, how it may influence` → `curse, how may it influence`
+- 6972 **T**: `divinity and is seen as` → `divinity and seen as`
+- 6977 **D**: `As far as the expanse of possibilities grows` → `As the expanse of possibilities grows`
+
+### Third pass: Chapter VIII-S
+
+- 6993 **T**: `of the topic, its many nuances` → `of the topic and its many nuances`
+- 7012 **D**: `is inflicted by curse` → `is afflicted by curse`
+- 7029 **A**: `by presence of multiple` → `by the presence of multiple`
+- 7041 **T**: `As it was discussed earlier` → `As was discussed earlier`
+- 7041 **T**: `description and setting is fitting` → `description and setting are fitting`
+- 7045 **T**: `counter argument` → `counterargument`
+- 7047 **T**: `within it, the mist does not` → `within it, while the mist does not`
+- 7053 **D**: `how an event from the past would have made` → `how would an event from the past have made`
+- 7072 **A**: `but still tangible physical concept` → `but still a tangible physical concept`
+- 7081 **T**: `makes its source to be Underworld` → `makes its source Underworld`
+- 7138 **A**: `have similar design` → `have a similar design`
+- 7138 **D**: `_whether carnavons are canon, would` → `_if carnavons are canon, would`
+- 7142 **A**: `when lands of all` → `when the lands of all`
+- 7152 **T**: `ones who bear it` → `ones who bear them`
+- 7160 **D**: `which makes the _dread design to belong to Margrel and meant to be` → `which means that the _dread design belongs to Margrel and is meant to be`
+- 7175 **A**: `seems as a benevolent` → `seems like a benevolent`
+- 7175 **T**: `gear -- weapons -- are marked` → `gear -- weapons -- is marked`
+- 7175 **?**: `even both spells have` → `even both seals have (check word)`
+- 7193 **D**: `a regular by now variant` → `a by now regular variant`
+- 7203 **D**: `timeline, followed _after_` → `timeline, following _after_`
+- 7225 **T**: `secured in-place` → `secured in place`
+- 7235 **T**: `a more so unique` → `an even more unique`
+- 7235 **D**: `a more so unique state` → `an even more unique state`
+- 7247 **T**: `visible bolts nor connections` → `visible bolts or connections`
+- 7253 **T**: `outwards extending spikes` → `outward-extending spikes`
+- 7255 **T**: `We suggest it being related` → `We suggest that it is related`
+- 7257 **T**: `found here, is of` → `found here is of`
+- 7263 **A**: `reflective of role and means` → `reflective of the role and means`
+- 7285 **T**: `as all of them do not account for` → `as none of them account for`
+- 7295 **D**: `It requires for _the revival` → `It requires _the revival`
+- 7308 **D**: `extreme means Underworld would go` → `extreme lengths Underworld would go to`
+- 7308 **D**: `may be seen more characteristic` → `may be seen as more characteristic`
+- 7308 **T**: `of their prior action in` → `of its prior actions in`
+- 7308 **A**: `Ur from first generation` → `Ur from the first generation`
+- 7337 **A**: `Evil eye symbol is seen` → `The evil eye symbol is seen`
+- 7342 **T**: `as black kats, their claws` → `as black kats, and their claws`
+- 7343 **T**: `delusional, is cursed by` → `delusional, and is cursed by`
+- 7348 **T**: `have Dark Matter crystal embedded, trojans` → `have a Dark Matter crystal embedded; trojans`
+- 7349 **T**: `[Dark Embers], the latter is related` → `[Dark Embers]; the latter are related`
+- 7352 **T**: `dreadnaughts` → `dreadnoughts`
+- 7356 **T**: `disallows it to inflict` → `prevents it from inflicting`
+- 7363 **A**: `have extended lifespan` → `have an extended lifespan`
+- 7365 **A**: `characterized by the divinity` → `characterized by divinity`
+- 7433 **T**: `It is also here we should` → `It is also here that we should`
+- 7459 **T**: `Sealed Sword, it restricts` → `Sealed Sword; it restricts`
+- 7481 **D**: `Arkus and trojans altered to` → `Arkus and trojans were altered to`
+- 7484 **T**: `grimalkin and Margrel, were` → `grimalkin and Margrel were`
+- 7484 **T**: `black kats in particular bear` → `black kats in particular, bear`
+- 7495 **T**: `primary examples of which being` → `primary examples of which are`
+- 7495 **T**: `and Margrel may symbolize` → `and Margrel, may symbolize`
+- 7499 **T**: `and followed by the heavenly` → `and is followed by the heavenly`
+- 7503 **A**: `a question where the cursed` → `a question of where the cursed`
+- 7512 **T**: `Margrel, also suggest a source` → `Margrel, also suggests a source`
+- 7512 **?**: `with no souls are seen to be animated` → `with no souls are not seen to be animated (check meaning)`
+
+### Third pass: Chapter IX
+
+- 7546 **D**: `or as a historical figure` → `or a historical figure`
+- 7546 **T**: `impression to be created among` → `impression being created among`
+- 7554 **T**: `Crimson Order and supposedly, by` → `Crimson Order and, supposedly, by`
+- 7558 **T**: `leader of Gremlins, may be` → `leader of Gremlins may be`
+- 7568 **D**: `existed not long enough to` → `did not exist long enough to`
+- 7568 **T**: `assumed them being alien` → `assumed them to be alien`
+- 7587 **T**: `following the Iron law` → `following the Iron Law`
+- 7591 **D**: `we assume it is rather the threat of Isorans is one` → `we assume rather that the threat of Isorans is one`
+- 7597 **T**: `It is also here a connection` → `It is also here that a connection`
+- 7609 **A**: `the reason of this mindset` → `the reason for this mindset`
+- 7616 **D**: `the reigned state` → `the reigning state`
+- 7630 **T**: `could harm it, creates` → `could harm it creates`
+- 7641 **T**: `leading to Clockworks to be built later into the timeline` → `leading to Clockworks being built later in the timeline`
+- 7649 **D**: `older than it might be expected` → `older than might be expected`
+- 7666 **D**: `The idea of an assumed to be immortal king` → `The idea of a king assumed to be immortal`
+- 7668 **T**: `battlepod itself suggests` → `battlepod itself suggest`
+- 7668 **A**: `to that point had turned` → `by that point had turned`
+- 7682 **D**: `how ancient are Clockworks` → `how ancient Clockworks are`
+- 7682 **D**: `were implied to be assisted in` → `were implied to have assisted in`
+- 7687 **D**: `More so, as` → `Moreover, as`
+- 7689 **D**: `lack a recount of` → `lack an account of`
+- 7728 **D**: `guess, what was life for Gremlins` → `guess what life was like for Gremlins`
+- 7738 **T**: `are in Haven for a long time` → `have been in Haven for a long time`
+- 7748 **D**: `Seerus, through the mask his eyes can be seen which possess` → `Seerus that, through the mask, his eyes can be seen, which possess`
+- 7756 **T**: `seen its suns to be depicted as` → `seen their suns depicted as`
+- 7756 **A**: `so a greater protection` → `so greater protection`
+- 7762 **T**: `in his goggle's design` → `in his goggles' design`
+- 7762 **T**: `on goggle's configurable` → `on the goggles' configurable`
+- 7766 **T**: `perceive the most of the surrounding` → `perceive the most of the surroundings`
+- 7776 **T**: `very design system, we will leave` → `very design system, but we will leave`
+- 7794 **D**: `leaves us to suggest` → `leads us to suggest`
+- 7796 **T**: `within those skydomes Gremlin facilities` → `within those skydomes that Gremlin facilities`
+- 7802 **A**: `important element to skydomes` → `important element of skydomes`
+- 7814 **T**: `facilities are encountered, those are` → `facilities are encountered; those are`
+- 7828 **T**: `One of such factories` → `One such factory`
+- 7834 **T**: `to be created separate from` → `to be created separately from`
+- 7836 **T**: `appearance, such case for Gremlins` → `appearance, one such case for Gremlins`
+- 7844 **Q**: `_Shocking Sentinel Sentries_` → `"Sentinel" here, "Sentient" in line 7842: one is wrong`
+- 7856 **T**: `framing of Sparkcaster allows` → `framing of Sparkcaster allow`
+- 7862 **T**: `existence of testing polygons` → `existence of testing grounds`
+- 7888 **?**: `later reinstated as such` → `later confirmed as such (check word)`
+- 7892 **A**: `deep into the frozen wasteland` → `deep in the frozen wasteland`
+- 7894 **T**: `depth suggests it being a` → `depth suggests that it is a`
+- 7896 **T**: `in its design suggests it being` → `in its design suggests that it is`
+- 7911 **D**: `had already ordered to burn it` → `had already ordered it to be burned`
+- 7939 **Q**: `Rhendon is waiting` → `Rhedon is waiting`
+- 7947 **T**: `maskeraith's analysis is their location` → `maskeraith's analysis, is their location`
+- 7947 **T**: `seraphynxs were found` → `seraphynxes were found`
+- 7955 **D**: `and of Plague Essence` → `and Plague Essence`
+- 7991 **A**: `distinct by its design` → `distinct in its design`
+- 7994 **T**: `with trees, gun puppy statues, as` → `with trees and gun puppy statues, like`
+- 7994 **T**: `civilization are found` → `civilization, are found`
+- 7998 **D**: `is of the same image of a rocket utilized` → `is the same image of a rocket as the one utilized`
+- 8004 **T**: `of those schematics nor` → `of those schematics or`
+- 8006 **T**: `We believe, it is a no less important matter` → `We believe it is a no less important matter`
+- 8037 **A**: `in the Shadowplay's version` → `in Shadowplay's version`
+- 8045 **T**: `It is also here we may` → `It is also here that we may`
+- 8057 **D**: `More so, earlier` → `Moreover, earlier`
+- 8057 **A**: `More so, earlier mention of` → `Moreover, the earlier mention of`
+- 8079 **T**: `elite mecha-knights could be` → `elite mecha knights, could be`
+- 8087 **A**: `refer to [Production Center] of [Toy Soldiers]` → `refer to the [Production Center] of the [Toy Soldiers]`
+- 8091 **T**: `across the lengths of the bridge` → `across the length of the bridge`
+- 8110 **D**: `among a pair of 2 gears` → `between a pair of gears`
+- 8116 **T**: `we propose _Complex 357 being a` → `we propose that _Complex 357 is a`
+- 8118 **T**: `those schematics nor their` → `those schematics or their`
+- 8134 **D**: `which remains to be a far` → `which remains a far`
+- 8148 **T**: `Those lightnings are` → `Those lightning arcs are`
+- 8148 **D**: `Arkus also in his later stages of the fight has` → `Arkus, in the later stages of his fight, also has`
+- 8152 **A**: `further, of Collector being` → `further, of the Collector being`
+- 8160 **T**: `yet, tapping into` → `yet tapping into`
+- 8168 **Q**: `"thunderstuck"` → `"thunderstruck"`
+- 8168 **A**: `being a 5-star equipment` → `being 5-star equipment`
+- 8168 **A**: `additional material to its recipe` → `additional material in its recipe`
+- 8168 **T**: `seems to us as direct` → `seems to us to be a direct`
+- 8180 **T**: `eye is located on_, also is` → `eye is located on_ is also`
+- 8190 **T**: `across the rails, but, their` → `across the rails, but their`
+- 8193 **T**: `a wall of the facility end with` → `a wall of the facility, end with`
+- 8210 **T**: `south of the throne, it is the one seen first, it also contains` → `south of the throne. It is the one seen first and also contains`
+- 8245 **D**: `due to both identified by` → `due to both being identified by`
+- 8249 **A**: `with a significant structural` → `with significant structural`
+- 8263 **A**: `In the end of the facility's` → `At the end of the facility's`
+- 8269 **D**: `In the final depth of the facility` → `The final depth of the facility`
+- 8277 **A**: `The reference towards Isorans` → `The reference to Isorans`
+- 8277 **T**: `one of those speakers to be Seerus` → `one of those speakers being Seerus`
+- 8294 **T**: `finalizing in, by far, more` → `culminating in by far more`
+- 8300 **D**: `we can discover the scope` → `that we can discover the scope`
+- 8304 **T**: `in its purpose is reminiscent` → `in its purpose, is reminiscent`
+- 8304 **D**: `either being the generator` → `being either the generator`
+- 8310 **T**: `tone of other descriptions that` → `tone of the other descriptions, that`
+- 8312 **T**: `It is also here [oilers]` → `It is also here that [oilers]`
+- 8316 **T**: `It is here we should` → `It is here that we should`
+- 8322 **D**: `context of Roarmulus Twins Ironwood` → `context of Roarmulus Twins that Ironwood`
+- 8328 **A**: `_most of regions within` → `_most of the regions within`
+- 8345 **A**: `both wyrm and a worm` → `both a wyrm and a worm`
+- 8347 **A**: `is a name of a _star_` → `is the name of a _star_`
+- 8359 **A**: `Considering a more fantastic setting` → `Considering the more fantastic setting`
+- 8373 **T**: `rocket puppies. Specifically in the form` → `rocket puppies, specifically in the form`
+- 8375 **A**: `is on the same primitive` → `is of the same primitive`
+- 8375 **D**: `even this argument considered` → `even with this argument considered`
+- 8389 **T**: `through gun puppies we can` → `through gun puppies that we can`
+- 8413 **T**: `function identically, _as` → `functioning identically, _as`
+- 8417 **D**: `having many of _common design` → `having many _common design`
+- 8426 **T**: `role is likely of guards` → `role is likely that of guards`
+- 8428 **T**: `main entrance as it was seen is common` → `main entrance, as we saw, is common`
+- 8430 **T**: `It is also here we are` → `It is also here that we are`
+- 8462 **T**: `We can suggest those being the heavy` → `We can suggest that those are the heavy`
+- 8476 **D**: `These cores demonstrate color variation` → `These cores demonstrate not only color variation`
+- 8481 **D**: `a property of not lichens, but of` → `a property not of lichens, but of`
+- 8483 **T**: `we consider both being alien` → `we consider both to be alien`
+- 8485 **D**: `line of trinkets specifies as being` → `line of trinkets is specified as being`
+- 8489 **T**: `ambiguous, how creatures` → `ambiguous how creatures`
+- 8508 **D**: `More so, the` → `Moreover, the`
+- 8532 **T**: `important to establish, which slimes` → `important to establish which slimes`
+- 8538 **D**: `explored and an established link` → `explored and established link`
+- 8544 **D**: `an established so far element of` → `so far an established element of`
+- 8552 **T**: `function very similar to` → `function very similarly to`
+- 8556 **D**: `` At the `Rampants` `` → ``At the `Ramparts` (check the map name)``
+- 8556 **D**: `coupled with Rampants` → `coupled with Ramparts (check the map name)`
+- 8556 **T**: `or, those are built later by` → `or of those being built later by`
+- 8562 **D**: `More so, the` → `Moreover, the`
+- 8580 **D**: `oil-like mixture are found` → `oil-like mixture found`
+- 8592 **T**: `it being true, as quicksilver` → `that this is true, as quicksilver`
+- 8594 **T**: `self healing of those` → `self-healing of those`
+- 8618 **A**: `or general strategic role` → `or the general strategic role`
+- 8624 **D**: `rather vague to be` → `too vague to be`
+- 8659 **T**: `does not glow as the node` → `does not glow like the node`
+- 8661 **T**: `We believe, there is` → `We believe there is`
+- 8679 **A**: `lacks an assistance of` → `lacks the assistance of`
+- 8685 **T**: `Aurora Isles, it is distinguished` → `Aurora Isles, is distinguished`
+- 8687 **T**: `more so interesting` → `even more interesting`
+- 8687 **D**: `is more so interesting` → `is even more interesting`
+- 8689 **T**: `at Meteor Mile 2, we can see` → `at Meteor Mile 2, that we can see`
+- 8691 **T**: `trojans of the legion of Ur` → `trojans of the Legion of Ur`
+- 8703 **D**: `decision for both explaining` → `decision both to explain`
+- 8707 **D**: `the place of Ironwood to be harvested` → `the place where Ironwood is harvested`
+- 8750 **?**: `is also detrimental to sleep` → `is also vulnerable to the sleep (check word)`
+- 8756 **T**: `we believe, this naming` → `we believe this naming`
+- 8758 **T**: `may be inflicted similar to` → `may be inflicted similarly to`
+- 8760 **T**: `leaning into, what we consider` → `leaning into what we consider`
+- 8768 **D**: `as no other than` → `as nothing other than`
+- 8770 **D**: `freezing of Royal Jelly Palace being of Ice Queen's` → `freezing of Royal Jelly Palace is the result of Ice Queen's`
+- 8770 **A**: `on their own will` → `of their own will`
+- 8786 **A**: `comedic element to the location` → `comedic element of the location`
+- 8790 **T**: `by geoknights` → `by geo knights`
+- 8796 **T**: `incorporating cores to be not the only` → `incorporating cores being not the only`
+- 8815 **T**: `an emblem, is of the` → `an emblem, is that of the`
+- 8833 **T**: `background, those menders` → `background; those menders`
+- 8835 **T**: `clan is purple, menders` → `clan is purple; menders`
+- 8837 **T**: `to living entities as well as constructs` → `to living entities and to constructs`
+- 8837 **T**: `shimmers as the dread` → `shimmers like the dread`
+- 8839 **T**: `had began putting` → `had begun putting`
+- 8852 **D**: `Could it be, this` → `Could it be that this`
+- 8866 **D**: `We must point out, Ku` → `We must point out that Ku`
+- 8866 **T**: `Dark matter is described` → `Dark Matter is described`
+- 8876 **D**: `what then the emblem is meant` → `what then is the emblem meant`
+- 8880 **T**: `Gremlin Civilization Iron` → `Gremlin civilization Iron`
+- 8894 **D**: `for currently unknown means` → `for currently unknown purposes`
+- 8896 **D**: `We propose, the observed` → `We propose that the observed`
+- 8938 **A**: `through specific configuration of` → `through a specific configuration of`
+- 8944 **D**: `bear each separate aspects` → `each bear separate aspects`
+- 8962 **T**: `minerals application_` → `mineral application_`
+- 8968 **T**: `of Cradle, as Owlites` → `of Cradle, such as Owlites`
+- 8976 **Q**: `"thunderstuck"` → `"thunderstruck"`
+- 9000 **D**: `visible patterns as of breakable` → `visible patterns like those of the breakable`
+- 9018 **T**: ``essence of ice,` it is an`` → ``essence of ice.` It is an``
+- 9020 **D**: `part of a similar in description line of 4-star brandishes` → `part of a line of 4-star brandishes with similar descriptions`
+- 9022 **T**: `brandishes, ones are [Thunderball]` → `brandishes. These are [Thunderball]`
+- 9032 **T**: `Despite it, the technology` → `Despite this, the technology`
+- 9032 **D**: `it may imply the _ability` → `which may imply the _ability`
+- 9034 **T**: `utilizes its symbolic role` → `utilizes their symbolic role`
+- 9050 **T**: `are not glowing, nor pulsing` → `are not glowing or pulsing`
+- 9050 **T**: `concluded it being of Gremlin` → `concluded it to be of Gremlin`
+- 9050 **A**: `similar to ones orbiting` → `similar to the ones orbiting`
+- 9052 **D**: `[Shivermist Buster], [Ash of Agni]` → `[Ash of Agni] ("[Shivermist Buster]" is in this list two times)`
+- 9052 **T**: `characteristic of those bombs seem to suggest those weapons stemming from` → `characteristic of those bombs seems to suggest that those weapons stem from`
+- 9054 **A**: `_one of more grim Spiral` → `_one of the more grim Spiral`
+- 9056 **D**: `utmost demonstrated by` → `best demonstrated by`
+- 9096 **T**: `outside of skydomes, is a valid` → `outside of skydomes is a valid`
+- 9100 **T**: `it is referred as such` → `it is referred to as such`
+- 9104 **T**: `empty horizontal space pierced` → `empty horizontal spaces pierced`
+- 9110 **T**: `[The Journey to Haven] happens` → `[The Journey to Haven] happen`
+- 9110 **T**: `have to descend only recently` → `must have descended only recently`
+- 9116 **T**: `tunnels and an intruder, has one` → `tunnels and an intruder, have one`
+- 9122 **T**: `Underworld, while affirming that` → `Underworld and affirms that`
+- 9132 **T**: `more of a gimmick, the dreadnoughts` → `more of a gimmick, while the dreadnoughts`
+- 9136 **D**: `potentially of the same Iron Hulk` → `potentially at the same Iron Hulk`
+- 9151 **T**: `arm guards same as other` → `arm guards, the same as other`
+- 9153 **D**: `More so, pulsars'` → `Moreover, pulsars'`
+- 9179 **D**: `More so, the` → `Moreover, the`
+- 9188 **T**: `corporeal form, as elemental` → `corporeal form, such as elemental`
+- 9206 **D**: `An application of a pop-cultural` → `There is an application of a pop-cultural`
+- 9208 **D**: `we suggest it being of the same phenomenon` → `we suggest that it is the same phenomenon`
+- 9216 **T**: `We propose, this exact` → `We propose that this exact`
+- 9218 **T**: `multiple souls, it is the explanation` → `multiple souls, is the explanation`
+- 9224 **T**: `single Dreadnaught` → `single dreadnought`
+- 9234 **T**: `appearances of the eye to be related` → `appearances of the eye as being related`
+- 9236 **T**: `We propose, this relation` → `We propose that this relation`
+- 9236 **T**: `associated with curse, is relevant` → `associated with curse is relevant`
+- 9238 **D**: `Presence of the eye while may be` → `The presence of the eye, while it may be seen as`
+- 9262 **T**: `As it was stated earlier` → `As was stated earlier`
+- 9262 **T**: `in general is regarded` → `in general are regarded`
+- 9262 **T**: `presence as lightnings above` → `presence as lightning above`
+- 9266 **T**: `and achieving immortality` → `and of achieving immortality`
+- 9270 **A**: `characterized by **two-layered` → `characterized by a **two-layered`
+- 9280 **A**: `Valkyries from a time of dragons` → `Valkyries from the time of dragons`
+- 9292 **D**: `ruled out to be not related` → `ruled out as unrelated`
+- 9314 **D**: `fitting technology is, the similarity` → `fitting technology goes, the similarity`
+- 9318 **T**: `Mysterious Alchemy Station as the` → `Mysterious Alchemy Stations as the`
+- 9328 **D**: `More so, it` → `Moreover, it`
+- 9328 **D**: `serve an important part to` → `play an important part in`
+- 9328 **T**: `highly-advanced` → `highly advanced`
+- 9328 **D**: `across Grand Arsenal Knights had seen` → `across Grand Arsenal that knights had seen`
+- 9350 **A**: `from top and bottom` → `from the top and bottom`
+- 9360 **A**: `included into the relation` → `included in the relation`
+- 9368 **T**: `idea of Gremlin king to exist` → `idea of a Gremlin king existing`
+- 9378 **D**: `perspective of not an abstract entity, but Isorans` → `perspective not of an abstract entity, but of Isorans`
+- 9395 **T**: `9 tiles depth, Whitespace version` → `9 tiles depth. The Whitespace version`
+- 9396 **D**: `4 by 4 tiled 4 Clockworks tunnel pillars` → `4 Clockworks tunnel pillars of 4 by 4 tiles`
+- 9399 **A**: `by the different material` → `by a different material`
+- 9400 **A**: `one by each side` → `one on each side`
+- 9403 **T**: `was destroyed, Whitespace forms` → `was destroyed, and Whitespace forms`
+- 9405 **A**: `written off as an asset reuse` → `written off as asset reuse`
+- 9409 **D**: `Now, keeping this paradigm in mind, as proper` → `We now keep this paradigm in mind, as the proper (the sentence has no main verb)`
+- 9429 **T**: `found in Whitespace is of the` → `found in Whitespace is that of the`
+- 9432 **D**: `square spirals present on the gates` → `square spirals are present on the gates`
+- 9434 **A**: `present on the arena` → `present in the arena`
+- 9434 **D**: `cardinally different` → `fundamentally different`
+- 9436 **D**: `It will be the point of the further analysis` → `It will be the subject of further analysis`
+- 9444 **A**: `is a solid proof` → `is solid proof`
+- 9454 **D**: `More so, the` → `Moreover, the`
+- 9454 **D**: `yet being thematic opposites both evoke` → `which, despite being thematic opposites, both evoke`
+- 9456 **A**: `display itself and slot for` → `display itself and the slot for`
+- 9468 **T**: `during its activation, they are painted` → `during its activation. They are painted`
+- 9472 **T**: `The prior case of identifying` → `The former case of identifying`
+- 9479 **T**: `empty frame, we can suggest` → `empty frame. We can suggest`
+- 9513 **T**: `upon which it is read is incorrect` → `upon which it is read -- is incorrect`
+- 9529 **D**: `the only symbol possible to fit` → `the only symbol that can fit`
+- 9541 **A**: `as in case of` → `as in the case of`
+- 9553 **D**: `are located being Complex 357` → `are located: Complex 357`
+- 9561 **D**: `How those objects relate to Gremlins` → `How do those objects relate to Gremlins`
+- 9565 **D**: `operation of Clockworks, seem to be` → `operation of Clockworks, they seem to be`
+- 9572 **T**: `we can suggest those being written` → `we can suggest that those were written`
+- 9572 **D**: `Apart from being not` → `Apart from not being`
+- 9587 **A**: `distinct element to the architecture` → `distinct element of the architecture`
+- 9589 **D**: `_how Gremlins have discovered Whitespace` → `_how did Gremlins discover Whitespace`
+- 9589 **D**: `how this greater relation with Sleeper within the Core had begun` → `how did this greater relation with Sleeper within the Core begin`
+- 9589 **T**: `to be a deity same as Spirit Mother` → `to be a deity, the same as Spirit Mother`
+- 9593 **T**: `yet to understand, what` → `yet to understand what`
+- 9595 **T**: `directly applied nor observed` → `directly applied or observed`
+- 9601 **D**: `gain control or predict` → `gain control of or predict`
+- 9609 **A**: `as evident by Herex` → `as evident from Herex`
+- 9616 **D**: `is made known of in` → `is made known in`
+- 9620 **T**: `source of power, conflicts` → `source of power conflicts`
+- 9620 **D**: `with the earlier Herex's quote` → `with Herex's earlier quote`
+- 9624 **T**: `confrontation with the knights, is also` → `confrontation with the knights is also`
+- 9626 **D**: `warned off Razwog` → `warned Razwog`
+- 9647 **A**: `throughout rank missions Core was` → `throughout rank missions that the Core was`
+- 9661 **D**: `opening and only after which` → `opening, and only after that do`
+- 9666 **T**: `not aware, whether` → `not aware whether`
+- 9668 **D**: `what were the contents of the previous report which was` → `what the contents were of the previous report, which was`
+- 9668 **D**: `But, as it is was stated that` → `But it was stated that`
+- 9668 **D**: `receiving a report, which can be interpreted` → `receiving a report, this can be interpreted`
+- 9673 **T**: `We are unaware how much` → `We are unaware of how much`
+- 9685 **?**: `as it was meant to be Vaelyn's message` → `unclear: perhaps "as Vaelyn's message was meant to say"`
+- 9701 **T**: `captured prior and up to` → `captured prior to and up to`
+- 9703 **A**: `The first time Artifact was` → `The first time the Artifact was`
+- 9713 **T**: `A New Threat this would` → `A New Threat, this would`
+- 9716 **D**: `Why the _console at Royal Jelly Palace was emitting` → `Why was the _console at Royal Jelly Palace emitting`
+- 9725 **A**: `identical to Artifact being` → `identical to the Artifact being`
+- 9735 **A**: `idea of Artifact remaining` → `idea of the Artifact remaining`
+- 9737 **A**: `allowing for Artifact to be` → `allowing for the Artifact to be`
+- 9749 **A**: `we consider Artifact being tracked` → `we consider the Artifact being tracked`
+- 9773 **T**: `nature, but to utilize multiple` → `nature, then to utilize multiple`
+- 9773 **A**: `that _signal jamming property` → `that _the signal jamming property`
+- 9775 **D**: `More so, we` → `Moreover, we`
+- 9779 **T**: `at the Core terminal` → `at the Core Terminal`
+- 9781 **T**: `reached the Core terminal` → `reached the Core Terminal`
+- 9787 **Q**: `Its not Isora, but its home` → `It's not Isora, but it's home`
+- 9789 **Q**: `be sure its still even there` → `be sure it's still even there`
+- 9792 **A**: `events of Shadowplay Artifact had` → `events of Shadowplay the Artifact had`
+- 9792 **D**: `Parma had stated to be followed by` → `Parma had stated that they were followed by`
+- 9792 **A**: `temporarily the exact moment` → `temporarily at the exact moment`
+- 9808 **D**: `it is a question, why would Herex do this` → `it is a question of why Herex would do this`
+- 9816 **T**: `charged the artifact at` → `charged the Artifact at`
+- 9821 **D**: `into the first console would mean` → `into the first console, which would mean`
+- 9843 **T**: `excessive amount of monitors` → `excessive number of monitors`
+- 9843 **A**: `elevator icon of Shadow Lairs` → `the elevator icon of Shadow Lairs`
+- 9845 **A**: `_monitors are a Gremlin technology` → `_monitors are Gremlin technology`
+- 9853 **T**: `placed nearby the tunnels'` → `placed near the tunnels'`
+- 9855 **T**: `5-tile width road` → `5-tile-wide road`
+- 9855 **T**: `3-tile width roads` → `3-tile-wide roads`
+- 9855 **A**: `on a single line of sight` → `in a single line of sight`
+- 9865 **A**: `depicted at the mission card` → `depicted on the mission card`
+- 9881 **A**: `of the depth 29` → `of depth 29`
+- 9883 **D**: `distinct features fitting well the scale` → `distinct features that fit the scale`
+- 9885 **T**: `We suggest, this design element` → `We suggest that this design element`
+- 9885 **D**: `This indicates, despite an` → `This indicates that, despite an`
+- 9893 **T**: `and its center, monitors stacked` → `and its center, and monitors stacked`
+- 9893 **D**: `As other Clockwork Terminals` → `Like other Clockwork Terminals`
+- 9897 **A**: `intent derived of the` → `intent derived from the`
+- 9899 **T**: `had intentionally hid` → `had intentionally hidden`
+- 9926 **T**: `During the event of` → `During the events of`
+- 9928 **T**: `Shadow Lairs, those elevators'` → `Shadow Lairs; those elevators'`
+- 9932 **A**: `with presence of the Swarm` → `with the presence of the Swarm`
+- 9932 **T**: `on the gate Map` → `on the Gate Map`
+- 9942 **T**: `volume, but either alien` → `volume, but are either alien`
+- 9944 **T**: `only the prior has` → `only the former has`
+- 9948 **T**: `can not identify` → `cannot identify`
+- 9955 **T**: `we can suggest the elevator icon being overtaken` → `we can suggest that the elevator icon is overtaken`
+- 9957 **D**: `More so, as` → `Moreover, as`
+- 9972 **A**: `an idea of **console requiring preemptive` → `an idea of **the console requiring preemptive`
+- 9972 **A**: `which allows Artifact to be` → `which allows the Artifact to be`
+- 9972 **D**: `of inhabiting megastructure's tiers ecosystems` → `of the ecosystems that inhabit the megastructure's tiers`
+- 9974 **D**: `only one signal was received by Spiral Order of an energy surge` → `only one signal of an energy surge was received by Spiral Order`
+- 9986 **A**: `within entire timeline` → `within the entire timeline`
+- 9988 **T**: `we suggested it being the evidence` → `we suggested that it was the evidence`
+- 9990 **T**: `purple color to be created by` → `purple color being created by`
+- 9990 **T**: `Artifact within, it was reforged` → `Artifact within, was reforged`
+- 10008 **T**: `, so were [ice cubes` → `, and so were [ice cubes`
+- 10018 **T**: `during operation Crimson Hammer` → `during Operation Crimson Hammer`
+- 10020 **T**: `Red Roarmulus Twins existence` → `Red Roarmulus Twins' existence`
+- 10024 **T**: `Dry Docks, as we have seen, the state` → `Dry Docks. As we have seen, the state`
+- 10024 **A**: `examples of such case being` → `examples of such a case being`
+- 10034 **A**: `transition to near-unnatural` → `transition to the near-unnatural`
+- 10044 **T**: `Shadow Lairs existence` → `Shadow Lairs' existence`
+- 10044 **T**: `had remained not discussed` → `had remained undiscussed`
+- 10058 **D**: `Judging by the fact Swarm is present` → `The fact that the Swarm is present`
+- 10060 **T**: `northern location of a few knights` → `northern location with a few knights`
+- 10062 **T**: `We assume, there is` → `We assume there is`
+- 10080 **A**: `the feedback to threat of the Swarm` → `the feedback on the threat of the Swarm`
+- 10080 **D**: `within both rank missions and outside` → `both within rank missions and outside`
+- 10092 **A**: `identified in knight's HUD` → `identified in the knight's HUD`
+- 10111 **T**: `assume this being a case` → `assume this to be a case`
+- 10111 **T**: `does not confirm nor deny` → `does not confirm or deny`
+- 10113 **T**: `Shadow Lairs icon, are set` → `Shadow Lairs icon are set`
+- 10115 **T**: `currently established location, each` → `currently established locations, each`
+- 10117 **D**: `proper locations and with involvement` → `proper locations with the involvement`
+- 10117 **A**: `of Underworld actor` → `of an Underworld actor`
+
+### Third pass: Chapter IX-S
+
+- 10143 **D**: `as means of its construction were regarding` → `as the purpose of its construction was related to (garbled)`
+- 10151 **D**: `By that time Kora discovers` → `By the time Kora discovers`
+- 10151 **D**: `Kora states to attempt to track` → `Kora states that they will attempt to track`
+- 10153 **T**: `this range of mission was one when` → `this range of missions was the one when`
+- 10171 **D**: `Suggested by the abandoned state` → `As suggested by the abandoned state`
+- 10175 **D**: `a monitored for several weeks by Spiral Order Complex 357 of Crimson Order is` → `Complex 357 of Crimson Order, monitored for several weeks by Spiral Order, is`
+- 10183 **T**: `Shadow Lairs' expeditions to take place` → `Shadow Lairs' expeditions taking place`
+- 10183 **D**: `premonition or hunch right from` → `premonition or hunch about right from`
+- 10183 **D**: `Underworld being involved, we have` → `Underworld being involved that we have`
+- 10189 **T**: `Shadow Lair variants to be ones which` → `Shadow Lair variants being the ones which`
+- 10204 **D**: `**how the Swarm was able to feed` → `**how was the Swarm able to feed`
+- 10204 **D**: `in the most active to date state` → `in its most active state to date`
+- 10210 **D**: `establish Shadow Lairs as the location of most presence of the Swarm to be in` → `establish that Shadow Lairs, the location with the most presence of the Swarm, are in`
+- 10210 **D**: `we suggest it being the prime reason for serving as` → `we suggest that it serves as`
+- 10210 **D**: `this would require for Sanctuary to be` → `this would require the Sanctuary to be`
+- 10216 **D**: `elevator platform, as the Core Terminal` → `elevator platform, as in the Core Terminal`
+- 10218 **T**: `[position below the Core` → `[positioned below the Core`
+- 10220 **D**: `pure white, nowhere else we find such` → `pure white. Nowhere else do we find such`
+- 10222 **D**: `with an accompanied environment` → `with an accompanying environment`
+- 10224 **D**: `The later Sleeper's statement` → `Sleeper's later statement`
+- 10224 **T**: `it possessing a limited` → `that it possesses a limited`
+- 10232 **D**: `name reveal in comparison, as` → `name reveal, as`
+- 10240 **A**: `for such change of pace` → `for such a change of pace`
+- 10242 **D**: `More so, the` → `Moreover, the`
+- 10242 **T**: `as a statement, rather a passing` → `as a statement, but rather as a passing`
+- 10252 **A**: `similar to one the knight finds` → `similar to the one the knight finds`
+- 10252 **T**: `as it is there Echo Stones` → `as it is there that Echo Stones`
+- 10258 **D**: `Then it is the proposal of` → `Then there is the proposal of`
+- 10264 **T**: `as we explore them in` → `as we explore it in`
+- 10264 **D**: `**why the Sanctuary has a different` → `**why does the Sanctuary have a different`
+- 10272 **T**: `concept referred by the Sleeper` → `concept referred to by the Sleeper`
+- 10278 **?**: `Descend into Darkness` → `Descent into Darkness (check the official title first)`
+- 10307 **T**: `Seen the void to be opened` → `Seen the Void being opened`
+- 10308 **T**: `Seen the void to be opened` → `Seen the Void being opened`
+- 10317 **T**: `whether the void possesses` → `whether the Void possesses`
+- 10321 **T**: `Despite it, the Dream's` → `Despite this, the Dream's`
+- 10323 **D**: `states that it is the Sanctuary which` → `it is stated that it is the Sanctuary which`
+- 10340 **A**: `There is a space for` → `There is space for`
+- 10361 **D**: `But how they were drawn to shield` → `But how were they drawn to shield`
+- 10361 **T**: `itself as the World, _is positioned` → `itself, as the World, _is positioned`
+- 10369 **A**: `the question of plausibility of` → `the question of the plausibility of`
+- 10380 **T**: `makes the Dream to be the` → `makes the Dream the`
+- 10416 **D**: `what it is, and then, where` → `what is it, and then, where`
+- 10430 **Q**: `think its like a cat` → `think it's like a cat`
+- 10432 **D**: `could not be built momentarily` → `could not be built instantly`
+- 10432 **A**: `with the Cradle. But now` → `with Cradle. But now`
+- 10436 **D**: `makes itself seem that` → `makes it seem that`
+- 10440 **?**: `if interpreted, would mean` → `if interpreted literally, would mean (check meaning)`
+- 10440 **T**: `confinement being only the Whitespace` → `confinement is only the Whitespace`
+- 10442 **A**: `related by a lack` → `related through a lack`
+- 10453 **T**: `Sanctuary, and entities within it are` → `Sanctuary and the entities within it are`
+- 10453 **A**: `by a small capacity` → `in a small capacity`
+- 10455 **T**: `which led it to breaching it` → `which led it to breach it`
+- 10457 **T**: `in the same manner, as the variations` → `in the same manner as the variations`
+- 10467 **D**: `term for not specifically multiplication, but creation` → `term not specifically for multiplication, but for creation`
+- 10469 **T**: `we suggest it being the metaphor` → `we suggest that it is a metaphor`
+- 10477 **T**: `of Core being Sealed` → `of the Core being sealed`
+- 10481 **D**: `We suggest it also being form Gremlins' perspective known` → `We suggest that it is also, from Gremlins' perspective, known`
+- 10481 **A**: `by supposed falsehood` → `by the supposed falsehood`
+- 10483 **D**: `of the Pact, of ones upholding it` → `of the Pact, by the ones upholding it`
+- 10483 **D**: `should not be present in proximity` → `must not be present in proximity`
+- 10485 **D**: `which was an above topic of discussion` → `which was a topic of discussion above`
+- 10487 **T**: `prevent Swarm from escaping_ either` → `prevent the Swarm from escaping_, either`
+- 10487 **A**: `or using its energy to expand` → `or from using its energy to expand`
+- 10492 **T**: `during the Pact breakage` → `during the breakage of the Pact`
+- 10499 **D**: `which did not seemingly change` → `which seemingly did not change`
+- 10501 **D**: `the nature of Creation is one also vaguely defined` → `the nature of Creation is also one vaguely defined`
+- 10507 **D**: `It is then the entity suspected` → `Then the entity suspected`
+- 10509 **D**: `Its nature, shared with the Whitespace` → `Its nature is shared with the Whitespace`
+- 10511 **D**: `a concept of infinity to be common with` → `that the concept of infinity is common with`
+- 10516 **T**: `The prior scenario seems` → `The former scenario seems`
+- 10516 **T**: `power itself and then escape_` → `power itself and then escaping_`
+- 10518 **A**: `at a current` → `at the current`
+- 10546 **D**: `coincides with the soul deeply related` → `coincides with the soul being deeply related`
+- 10546 **D**: `furthermore found in the Core` → `further found in the Core`
+- 10548 **A**: `what those species search and how` → `what those species search for and how`
+- 10550 **D**: `their focused power as Crimsonite and detrimentally chaotic as` → `their focused power as Crimsonite and their detrimentally chaotic power as`
+- 10562 **D**: `material realm, is shown by` → `material realm, as shown by`
+- 10562 **D**: `up to if not limited to` → `up to but not limited to`
+- 10574 **D**: `as the phenomenon of alchemy, as preceding` → `that as the phenomenon of alchemy, preceding`
+- 10574 **T**: `of subjective to explain` → `of the subjective, to explain`
+- 10594 **A**: `the explanation to the operational` → `the explanation of the operational`
+- 10614 **T**: `by knights which start to feel` → `by knights who start to feel`
+- 10616 **T**: `Dreams And Nightmares` → `Dreams and Nightmares`
+- 10616 **D**: `as the greatest so far threat physically` → `as the greatest threat so far physically`
+- 10618 **T**: `The three prior materials` → `The first three materials`
+- 10637 **A**: `misleading, component to this proposal` → `misleading, component of this proposal`
+- 10642 **T**: `The deities of the paradise` → `the deities of the paradise`
+- 10642 **T**: `we suggest the Sleeper taking that role` → `we suggest that the Sleeper takes that role`
+- 10644 **T**: `civilization of guardians which` → `civilization of guardians who`
+- 10646 **A**: `had allowed us to answer a question` → `had allowed us to answer the question`
+- 10648 **A**: `Sleeper's Dream and a World` → `Sleeper's Dream and the World`
+- 10652 **D**: `is of literal white with an entity` → `is literally white with the entity`
+- 10658 **D**: `we now are required to analyze` → `we are now required to analyze`
+- 10666 **T**: `and 20th century physics` → `and 20th-century physics`
+- 10666 **D**: `fantastic and medievalistic` → `fantastical and medievalistic`
+- 10668 **T**: `by the nature of being named knights, have` → `by the nature of being named knights have`
+- 10674 **D**: `from Sleeper's quotes analysis` → `from the analysis of Sleeper's quotes`
+- 10676 **D**: `as little directly is known` → `as little is directly known`
+- 10683 **T**: `can not be discussed` → `cannot be discussed`
+- 10687 **T**: `a variation of the prior` → `a variation of the former`
+- 10695 **T**: `void exists mostly separate from` → `the Void exists mostly separately from`
+- 10710 **A**: `with previous _alchemical` → `with the previous _alchemical`
+- 10716 **D**: `suspected for Apocrean realm and Underworld to be` → `suspected the Apocrean realm and Underworld to be`
+- 10716 **A**: `being a carrier for a` → `being a carrier of a`
+- 10718 **A**: `Cradle is a creation of the Architect` → `Cradle is the creation of the Architect`
+- 10720 **T**: `suggest _that an initial factor` → `suggest that _an initial factor`
+- 10727 **A**: `This ties with the prior idea` → `This ties in with the prior idea`
+- 10741 **T**: `[Apocrean engines], now their context` → `[Apocrean engines]. Now their context`
+- 10743 **A**: `loosely attributed eldritch nature` → `loosely attributed the eldritch nature`
+- 10751 **A**: `The means Apocrea achieves this is` → `The means by which Apocrea achieves this is`
+- 10753 **D**: `, finalizing in Azathoth` → `, culminating in Azathoth`
+- 10753 **T**: `most known example` → `best-known example`
+- 10769 **A**: `a metaphysical state within which it had` → `a metaphysical state in which it had`
+- 10773 **T**: `within the Core, which are` → `within the Core which are`
+- 10775 **D**: `follow with this concept further` → `follow this concept further`
+- 10775 **A**: `the matter they are constructed is` → `the matter they are constructed of is`
+- 10781 **T**: `nor grass` → `or of the grass`
+- 10783 **D**: `can only be distinguished so far from` → `can so far only be distinguished from`
+- 10785 **T**: `**while the Divine Clockworks tunnels` → `**while the Divine Clockwork Tunnels`
+- 10798 **D**: `forms of energy, as souls_` → `forms of energy, such as souls_`
+- 10804 **T**: `which _evidently characterizes the Swarm_` → `which _evidently characterize the Swarm_`
+- 10806 **T**: `and Apocrean, we have` → `and Apocrea, we have`
+- 10814 **T**: `[manifests special matter` → `[manifest special matter`
+- 10814 **A**: `one dreamt by Apocrea` → `the one dreamt by Apocrea`
+- 10824 **T**: `An event had happened, which` → `An event had happened which`
+- 10824 **T**: `` `mechanical genius` which also `` → `` `mechanical genius` who also ``
+- 10828 **T**: `had reminded us of Herex` → `reminds us of Herex`
+- 10830 **D**: `positions, whose individual` → `positions, where their individual`
+- 10832 **A**: `and principle of hunger` → `and the principle of hunger`
+- 10834 **T**: `The notion of past civilization at their` → `The notion of past civilizations at their`
+- 10834 **D**: `has no similarities across` → `has no parallels across`
+- 10838 **D**: `], as [fiendish circles of art]` → `] as the [fiendish circles of art]`
+- 10840 **T**: `operating by principles, which are` → `operating by principles which are`
+- 10840 **T**: `times, but now with the addition` → `times. But now, with the addition`
+- 10842 **T**: `As The Book of Grey` → `As the Book of Grey`
+- 10842 **T**: `a narrative, where _prime` → `a narrative where _prime`
+- 10848 **A**: `of Kat Tribe` → `of the Kat Tribe`
+- 10848 **T**: `in their undeath` → `in its undeath`
+- 10850 **A**: `brought Underworld to material realm for` → `brought Underworld to the material realm for`
+- 10858 **T**: `as in _both cases` → `as _in both cases`
+- 10858 **T**: `power to consume is what` → `power to consume are what`
+- 10864 **D**: `ambiguous nature, which not only is framed` → `ambiguous nature: not only is it framed`
+- 10864 **A**: `as entity's name` → `as the entity's name`
+- 10866 **T**: `had their own experiences` → `had its own experiences`
+- 10866 **T**: `it becomes a term, derived from` → `it becomes a term derived from`
+- 10868 **A**: `also noted on the remote` → `also noted the remote`
+- 10868 **T**: `adjacent to if not the Sanctuary itself` → `adjacent to, if not, the Sanctuary itself`
+- 10870 **T**: `its result being physical` → `its result is physical`
+- 10872 **T**: `physical effects which given further framing seem` → `physical effects which, given the further framing, seem`
+- 10880 **T**: `have started to look` → `started to look`
+- 10882 **D**: `which had not seemingly intervened with` → `which seemingly had not intervened in`
+- 10888 **T**: `Shadow Firestorm Citadel, seems` → `Shadow Firestorm Citadel seems`
+- 10888 **A**: `to one connected with the Swarm` → `with one connected with the Swarm`
+- 10890 **A**: `Due to narrative of` → `Due to the narrative of`
+- 10892 **D**: `If we develop further this idea` → `If we develop this idea further`
+- 10892 **D**: `then souls of king's people is, likely, the state` → `then the souls of the king's people are, likely, in the state`
+- 10894 **T**: `appearing as in this context zombies` → `appearing as, in this context, zombies`
+- 10894 **A**: `the void or Swarm over undead state` → `the Void or Swarm over the undead state`
+- 10898 **D**: `disregarding its mechanical or cursed state appears` → `regardless of its mechanical or cursed state, appears`
+- 10900 **T**: `a single king, whose heart` → `a single king whose heart`
+- 10900 **T**: `of Gremlin's downfall` → `of Gremlins' downfall`
+- 10908 **D**: `As far as we can attempt to link` → `As far as we can link`
+- 10908 **T**: `Underworld. A narrative that is` → `Underworld -- a narrative that is`
+- 10920 **D**: `had its effect of Firestorm Citadel's souls` → `had the effect of the Firestorm Citadel's souls`
+- 10922 **A**: `to be returned into the system` → `to be returned to the system`
+- 10928 **D**: `As concepts of the hunger` → `As the concepts of hunger`
+- 10938 **D**: `benediction, as Spirit Mother, and` → `benediction, such as Spirit Mother and`
+- 10956 **D**: `by the fact of all of those concepts being vaguely connected` → `from the fact that all of those concepts are vaguely connected`
+- 10964 **A**: `the most present theme here is of the parity` → `the most present theme here is the parity`
+- 10966 **A**: `assault on the sentience` → `assault on sentience`
+- 10968 **T**: `Shadows is also the term` → `"Shadows" is also the term`
+- 10978 **A**: `Metaphysically, Void lacks energy. Void can` → `Metaphysically, the Void lacks energy. The Void can`
+- 10980 **?**: `as they leave it, metaphorically` → `as they leave it behind, metaphorically (check meaning)`
+- 10982 **A**: `Totem rebinds one's` → `A totem rebinds one's`
+- 10982 **A**: `haunting of the said body` → `haunting of said body`
+- 10984 **D**: `void monsters only meant to imitate life which` → `void monsters are only meant to imitate life, which`
+- 10986 **D**: `of Whitespace origin, how its pink color and pink glow of void monsters could be explained` → `of Whitespace origin, how could its pink color and the pink glow of void monsters be explained`
+- 10990 **A**: `characterized by the black and pink` → `characterized by black and pink`
+- 10992 **A**: `bring Swarm's nature to 3 essentials` → `bring Swarm's nature down to 3 essentials`
+- 11002 **D**: `Swarm, here it is observed as to be devoid` → `Swarm. Here it is observed to be devoid`
+- 11002 **D**: `gains an accent pink color` → `gains a pink accent color`
+- 11014 **T**: `has many forms, but, all of them` → `has many forms, but all of them`
+- 11016 **D**: `Core from an unseen threat` → `Core as protection from an unseen threat`
+- 11020 **D**: `leading to an entity of greater complexity to emerge` → `leading to the emergence of an entity of greater complexity`
+- 11020 **A**: `curse onto such being` → `curse on such a being`
+- 11022 **D**: `do not see other leads other than` → `do not see any leads other than`
+- 11022 **D**: `discuss its plausibility to exist` → `discuss how plausible it is that it exists`
+- 11030 **D**: `We noted on uniform` → `We noted the uniform`
+- 11030 **D**: `to an extent of the state` → `to the state`
+- 11032 **T**: `[Celestial kingdom] might be` → `[Celestial kingdom], might be`
+- 11034 **T**: `This idea also is similar` → `This idea is also similar`
+- 11036 **D**: `_Genesis of Christian Theology_, as` → `_Genesis of Christian Theology_,`
+- 11038 **A**: `same as Primordial Blackness` → `the same as Primordial Blackness`
+- 11040 **T**: ``alchemical process of `The precious`` → ``alchemical process: `The precious``
+- 11058 **Q**: `The Nine are quite but` → `The Nine are quiet but`
+- 11058 **Q**: `The Knights persue but` → `The Knights pursue but`
+- 11060 **T**: `metaphor of a beating heart, with which among existing entities, only the Core` → `metaphor of a beating heart, with which, among existing entities, only the Core`
+- 11064 **A**: `_Attributed to the Swarm_: of eyes, arms, mouths, hunger` → `_Attributed to the Swarm_: eyes, arms, mouths, hunger`
+- 11065 **A**: `_Attributed to the Core_: of heart` → `_Attributed to the Core_: heart`
+- 11067 **D**: `Due to the term of resonance to be able to beat` → `Because the term "resonance" implies something able to beat`
+- 11067 **D**: `we are questioned whether` → `we must question whether`
+- 11067 **T**: `due to them being unable` → `due to it being unable`
+- 11069 **A**: `of Architect's madness` → `of the Architect's madness`
+- 11069 **A**: `the truth from a sealed or otherwise decoupled state` → `the truth by a sealed or otherwise decoupled state`
+- 11071 **T**: `Architect's madness. Which, through` → `Architect's madness, which, through`
+- 11073 **D**: `pose a question, whether Herex and Architect were` → `pose the question of whether Herex and the Architect were`
+- 11075 **D**: `for them to turn against` → `, which made them turn against`
+- 11077 **T**: `by lovecraftian horror` → `by Lovecraftian horror`
+- 11087 **D**: `entrance to heavenly kingdom, this divine nature primarily is manifested` → `entrance to the heavenly kingdom, this divine nature is primarily manifested`
+- 11087 **D**: `color of eye of rage is different` → `color of the Eye of Fury are different`
+- 11087 **T**: `light of divine and celestial being]` → `light of divine and celestial beings]`
+- 11095 **?**: `The motor, interfacing` → `The motor (?), interfacing (unclear word: perhaps "The capacity of interfacing")`
+- 11095 **D**: `outside of the Core in proper` → `outside of the Core proper`
+- 11097 **D**: `As we suggested the Swarm to be present as a result` → `That we suggested the Swarm to be present as a result`
+- 11097 **T**: `a scenario, where the fullest` → `a scenario where the fullest`
+- 11097 **A**: `can be extrapolated on direct manipulation` → `can be extrapolated to the direct manipulation`
+- 11099 **D**: `the unique property of Swarm being associated with all monsters with presence of the void remains unique` → `the property of the Swarm being associated with all monsters with the presence of the void remains unique`
+- 11101 **T**: `as [not god nor beast]` → `as [neither god nor beast]`
+- 11101 **D**: `If it were a native to this cosmology entity` → `If it were an entity native to this cosmology`
+- 11111 **T**: `that it opposes Sleeper and it was brought` → `that it opposes Sleeper and that it was brought`
+- 11113 **A**: `seized each of known civilizations` → `seized each of the known civilizations`
+- 11113 **D**: `we then can extrapolate` → `we can then extrapolate`
+- 11119 **D**: `In this alchemical connotation of Cradle` → `This alchemical connotation of Cradle`
+- 11119 **T**: `seen as Gremlin's Great Work` → `seen as the Gremlins' Great Work`
+- 11121 **T**: `unity of Core's components with one` → `unity of Core's components, with one`
+- 11123 **?**: `For titans that were tortodrones remaining in a long migration` → `For Tortomega, the titans that were tortodrones, remaining in a long migration (check meaning)`
+- 11126 **T**: `the Great Citadel, their` → `the Grand Citadel, their`
+- 11126 **D**: `and the Great Citadel, their capital, the powerful figure` → `and the Grand Citadel was their capital. The powerful figure`
+- 11129 **A**: `through the Gremlin infrastructure` → `through Gremlin infrastructure`
+- 11129 **A**: `is the one used to be carved on` → `is the one that used to be carved on`
+- 11129 **D**: `[through native to material realm methods of imitating` → `[through methods, native to the material realm, of imitating`
+- 11131 **D**: `as it was for Tortomega developing` → `as it was when Tortomega developed`
+- 11133 **D**: `behave as it was for the appearances` → `behave as it did for the appearance`
+- 11135 **D**: `to the point of inability to recognize` → `to the point where it is impossible to recognize`
+- 11141 **D**: `Due to the rest of Swarm's design, apart from its blackness derived from the Void, pink color and eye symbolism we have attributed to curse` → `As for the rest of Swarm's design, apart from its blackness derived from the Void, we have attributed the pink color and eye symbolism to curse`
+- 11143 **T**: `behave differently, their physiology` → `behave differently. Their physiology`
+- 11147 **A**: `a direct upgrade to less` → `a direct upgrade from less`
+- 11149 **D**: `Otherwise, void gels are if not replicated, they could be consumed` → `Otherwise, void gels, if not replicated, could be consumed`
+- 11151 **T**: `_combat oriented aspects_` → `_combat-oriented aspects_`
+- 11153 **A**: `as internals of their skulls` → `as the internals of their skulls`
+- 11157 **D**: `- Such as Swarm turrets, which, contrary to the pattern, depict` → `- Swarm turrets, contrary to the pattern, depict`
+- 11162 **T**: `may be lethal, **it burns` → `may be lethal: **it burns`
+- 11168 **T**: `consumed by the Void, it does` → `consumed by the Void, but it does`
+- 11170 **T**: `in the past, this process` → `in the past. This process`
+- 11172 **A**: `**depending on the degree this plot` → `**depending on the degree to which this plot`
+- 11174 **A**: `wide open eyes on the foreground` → `wide-open eyes in the foreground`
+- 11194 **T**: `greater mass below to which sources` → `greater mass below, to which sources`
+- 11202 **T**: `to be formed, it bears` → `to be formed. It bears`
+- 11204 **D**: `ties with an unidentified depths` → `ties in with the unidentified depths`
+- 11204 **D**: `outside of an established by Clockworks common architecture paradigm` → `outside of the common architecture paradigm established by Clockworks`
+- 11205 **A**: `ties with the framing` → `ties in with the framing`
+- 11205 **T**: `to be understood nor defeated` → `to be understood or defeated`
+- 11206 **A**: `is tied with this concept` → `is tied to this concept`
+- 11208 **A**: `reminiscent of Hidden Hideout which` → `reminiscent of the Hidden Hideout, which`
+- 11208 **D**: `And, as the hideout, the path` → `And, like the hideout, the path`
+- 11208 **D**: `how the path was attempted to be sealed with other at hand means` → `how an attempt was made to seal the path with other means at hand`
+- 11210 **T**: `in hidden hideout and` → `in the Hidden Hideout and`
+- 11212 **D**: `could have been blown off` → `could have been blown up`
+- 11214 **A**: `it is peculiar those **Gremlins` → `it is peculiar that those **Gremlins`
+- 11214 **?**: `one Gremlin with a hatch, located` → `one Gremlin with a hatchet, located (check: "tool" and "demolition" follow)`
+- 11218 **A**: `seem as another` → `seem like another`
+- 11218 **A**: `defense derived of Underworld` → `defense derived from Underworld`
+- 11218 **T**: `The amount of monster gates` → `The number of monster gates`
+- 11218 **A**: `derived of Underworld technology` → `derived from Underworld technology`
+- 11218 **?**: `unbreakable, and then they can be` → `unbreakable, and they can only be (check meaning)`
+- 11220 **D**: `More so, this` → `Moreover, this`
+- 11226 **D**: `snapshot of a followed up location_` → `snapshot of the location that follows_`
+- 11230 **D**: `design of its spanning, _pulsing outwards root-like network_` → `design of its spanning, _root-like network that pulses outwards_`
+- 11232 **D**: `it, same as Swarm Portal` → `it, like the Swarm Portal`
+- 11234 **T**: `at the end of The Path Is Revealed` → `at the end of The Path is Revealed`
+- 11236 **A**: `as result, one Crimson Order` → `as a result, one that Crimson Order`
+- 11238 **D**: `that the Swarm, _the region of Shadow Lairs has started from the Unknown Passage_` → `that _the region of Shadow Lairs started from the Unknown Passage_ (stray "the Swarm,")`
+- 11238 **A**: `marking it the epicenter` → `marking it as the epicenter`
+- 11242 **D**: `the reason why the symbol` → `why the symbol`
+- 11256 **D**: `For the first time we have mentioned pink lightning` → `We first mentioned pink lightning`
+- 11262 **T**: `which, in this context can finally` → `which, in this context, can finally`
+- 11272 **T**: `as equal to energy, and one, potentially` → `as equal to energy, and as one potentially`
+- 11274 **D**: `one-time usable Callers` → `single-use Callers`
+- 11276 **A**: `summons a yellow lightning` → `summons yellow lightning`
+- 11277 **A**: `summons a _purple lightning_` → `summons _purple lightning_`
+- 11278 **A**: `summons a _red lightning_` → `summons _red lightning_`
+- 11280 **T**: `All of the callers describe` → `All of the Callers describe`
+- 11280 **D**: `prize boxes of according themes` → `prize boxes of corresponding themes`
+- 11282 **D**: `Callers allow us also to develop` → `Callers also allow us to develop`
+- 11282 **T**: `we assume the lightning originate either from there, or, from` → `we assume that the lightning originates either from there or from`
+- 11286 **A**: `the divine intervention and a consequent` → `divine intervention and a consequent`
+- 11302 **D**: `followed by falling state` → `followed by the fallen state`
+- 11316 **A**: `had taken Void, a chaos, and integrated it` → `had taken the Void, a chaos, and integrated it`
+- 11316 **T**: `all-consuming nature, we interpret` → `all-consuming nature. We interpret`
+- 11324 **T**: `according to which Gremlins will build` → `according to which Gremlins would build`
+- 11324 **A**: `Sleeper until it wakes up` → `the Sleeper until it wakes up`
+- 11327 **D**: `is either trapped both within and outside` → `is trapped either both within and outside`
+- 11327 **A**: `with a key made of Void` → `with a key made of the Void`
+- 11330 **A**: `events began from Architect's madness` → `events began with Architect's madness`
+- 11336 **?**: `[Greek key relate to` → `[Greek key] relate to (check the link brackets)`
+- 11344 **A**: `being derived of the` → `being derived from the`
+- 11344 **A**: `as being derived of the myth` → `being derived from the myth`
+- 11344 **D**: `coincidentally, refer to the Roman` → `refer to the Roman (doubled "coincidentally")`
+- 11358 **T**: `An empire, which had` → `An empire which had`
+- 11361 **T**: `A Gremlin king, who leads` → `A Gremlin king who leads`
+- 11362 **D**: `is inflicted by madness` → `is afflicted by madness`
+- 11362 **A**: `Architect of the protective` → `The Architect of the protective`
+- 11367 **D**: `As previously, we will follow with` → `As before, we will follow`
+- 11393 **D**: `the lingering, an in that regard slowly` → `the lingering, and in that regard slowly`
+- 11395 **A**: `of protection of Cradle` → `of protecting Cradle`
+- 11397 **?**: ``With `VULNERABLE IN SLUMBER`` → ``From `VULNERABLE IN SLUMBER (the sentence is garbled: "With ... and followed by the definitive name of the megastructure the name of the planet being Cradle allows us")``
+- 11397 **D**: `of the deity once it awakes` → `of the deity once it awakens`
+- 11403 **A**: `nuance and moral greys to the perception` → `nuance and moral greys in the perception`
+- 11405 **D**: `2 notably unreliable recounts of` → `2 notably unreliable accounts of`
+- 11410 **A**: `that the kingdom Tinkinzar` → `that the kingdom of Tinkinzar`
+- 11412 **D**: `Given both the megastructure, a possession of technology` → `Given the megastructure and the possession of the technology`
+- 11412 **A**: `which Architect possesses` → `which the Architect possesses`
+- 11412 **T**: `causal explanation nor reason` → `causal explanation or reason`
+- 11418 **T**: `fitting entities, which can` → `fitting entities which can`
+- 11418 **A**: `to a concept of madness` → `to the concept of madness`
+- 11420 **A**: `Undercorp's prime reason for expansion` → `the Undercorp's prime reason for expansion`
+- 11422 **T**: `of a pattern, resembling madness, are` → `of a pattern resembling madness are`
+- 11424 **A**: `and supposedly Void` → `and supposedly the Void`
+- 11426 **T**: `can not recover completely` → `cannot recover completely`
+- 11428 **D**: `it is due to shared presence` → `due to the shared presence`
+- 11428 **D**: `rather than concrete, relatively defined history of Underworld` → `compared to the concrete, relatively defined history of Underworld`
+- 11430 **D**: `unchanging, opposing to` → `unchanging, opposed to`
+- 11430 **D**: `characterized as one to be in a few instances vulnerable` → `characterized as vulnerable in a few instances`
+- 11430 **A**: `case of Legion of Ur` → `case of the Legion of Ur`
+- 11432 **A**: `can be interpreted as a cruel god` → `can be interpreted as that of a cruel god`
+- 11432 **A**: `come from within current framework` → `come from within the current framework`
+- 11432 **A**: `an essential need in the resource of energy` → `an essential need for the resource of energy`
+- 11436 **T**: `every time they leave their` → `every time it leaves its`
+- 11436 **A**: `are not the exception` → `are not an exception`
+- 11436 **D**: `related to one of Undercorp` → `related to that of Undercorp`
+- 11436 **T**: `allows for their own technology` → `allows for its own technology`
+- 11438 **T**: `thematic elements for Apocrea as dreams` → `thematic elements for Apocrea, as dreams`
+- 11445 **D**: `as Lord Vanaduke's relation to Almire, as Arkus's` → `such as Lord Vanaduke's relation to Almire, Arkus's`
+- 11453 **T**: `was further proved by` → `was further proven by`
+- 11453 **A**: `statement of Gremlins being` → `statement about Gremlins being`
+- 11455 **D**: `We proposed a change to happen from` → `We proposed that a change happened from`
+- 11457 **A**: `essentials of Swarm: curse` → `essentials of the Swarm: curse`
+- 11457 **A**: `potentially curse-derived madness of Architect` → `the potentially curse-derived madness of the Architect`
+- 11459 **T**: `a time, where Undercorp` → `a time when Undercorp`
+- 11463 **D**: `towards whom Gremlins outsource their work to` → `to whom Gremlins outsource their work`
+- 11463 **T**: `fiendish imagery, exists by the time` → `fiendish imagery, exist by the time`
+- 11469 **D**: `Why the Void was not opened before?` → `Why was the Void not opened before?`
+- 11469 **A**: `reasoning for Void being` → `reasoning for the Void being`
+- 11477 **D**: `Cradle, as Vanaduke's army` → `Cradle, such as Vanaduke's army`
+- 11477 **D**: `a most powerful and promising to date method` → `the most powerful and promising method to date`
+- 11479 **T**: `a hindrance to achieve Great Work` → `a hindrance to achieving the Great Work`
+- 11479 **D**: `to one of Tinkinzar` → `to that of Tinkinzar`
+- 11485 **D**: `a later rank missions transition` → `a later transition of the rank missions`
+- 11489 **A**: `was not unforgivable by Sleeper` → `was unforgivable to Sleeper`
+- 11493 **D**: `Then, the last component, due to which, mainly, the entire timeline gains a theme, the pattern` → `Then, the last component, mainly due to which the entire timeline gains a theme, is the pattern`
+- 11493 **A**: `as containing an access to paradise` → `as containing access to paradise`
+- 11495 **A**: `as both literal and metaphorical carrier` → `as both a literal and a metaphorical carrier`
+- 11497 **T**: `Tortomega were set in the woods` → `Tortomega was set in the woods`
+- 11497 **D**: `encompassing all of the prior, while capturing` → `encompassing all of the prior ones and capturing`
+- 11499 **T**: `struck with the Sleeper is due to` → `struck with the Sleeper, is due to`
+- 11517 **D**: `were relatively covered, but the nature of Architect's madness remains` → `were relatively covered, the nature of the Architect's madness remains`
+- 11523 **?**: `the act of opening the Void` → `through the act of opening the Void`
+- 11525 **A**: `It has capacity for` → `It has the capacity for`
+- 11536 **D**: `have to discuss now with the knowledge of other periods of time the events` → `now have to discuss, with the knowledge of other periods of time, the events`
+- 11542 **D**: `Entrance to the Nexus is done through` → `Entrance to the Nexus is made through`
+- 11544 **T**: `suggests it being a location, which provides` → `suggests that it is a location which provides`
+- 11544 **A**: `material realm and Apocrean realm. And` → `the material realm and the Apocrean realm. And`
+- 11546 **A**: `summoning of Legion of Ur` → `summoning of the Legion of Ur`
+- 11546 **T**: `Kataclysm, all of those events` → `Kataclysm -- all of those events`
+- 11548 **A**: `reiterate only on the design pattern` → `reiterate only the design pattern`
+- 11556 **D**: `presents itself among irregularly placed obsidian peaks and obelisks is now replaced` → `which presents itself among irregularly placed obsidian peaks and obelisks is now replaced`
+- 11558 **T**: `It is also there a discrete` → `It is also there that a discrete`
+- 11558 **D**: `Both near surface of the cube and top surfaces of the pillars possess` → `Both the near surface of the cube and the top surfaces of the pillars possess`
+- 11562 **D**: `gear indistinguishable from Alchemy Stations` → `gear indistinguishable from that of Alchemy Stations`
+- 11576 **D**: `to one of Apocrea, which` → `to that of Apocrea, which`
+- 11583 **D**: `identifying distinct in color energy of souls` → `identifying the distinctly colored energy of souls`
+- 11585 **D**: `the Void possesses, also is found in` → `the Void possesses, and which is also found in`
+- 11589 **D**: `eternal energy, as the obelisk, is similar` → `eternal energy, such as the obelisk, is similar`
+- 11591 **A**: `[derived of curse` → `[derived from curse`
+- 11591 **A**: `same as one integrated` → `the same as the one integrated`
+- 11599 **T**: `souls, minerals, auras, and crystal` → `souls, minerals, auras, and crystals`
+- 11601 **D**: `How eternal energy fits into this framework?` → `How does eternal energy fit into this framework?`
+- 11605 **T**: `it can not dissipate` → `it cannot dissipate`
+- 11611 **D**: `We link concepts of Dark Matter` → `If we link concepts of Dark Matter`
+- 11644 **A**: `potential scenario of maddening revelation narrative` → `potential scenario of a maddening revelation narrative`
+- 11644 **A**: `with an accent on speed of the action` → `with an accent on the speed of the action`
+- 11648 **D**: `the possibility of Architect being exposed to the darkness Sleeper warned of is a tangible possibility` → `the Architect being exposed to the darkness Sleeper warned of is a tangible possibility (doubled "possibility")`
+- 11650 **D**: `history of striking in most vulnerable` → `history of striking at the most vulnerable`
+- 11662 **T**: `which then would tie this instance to the Sanctuary in their` → `which would then tie this instance to the Sanctuary in its`
+- 11668 **D**: `Exhausting other options during` → `Having exhausted other options during`
+- 11670 **D**: `timeline nor they had any registered` → `timeline, nor did they have any registered`
+- 11672 **A**: `to its fullest realization opposed to` → `in its fullest realization, opposed to`
+- 11676 **D**: `inhabitants of material realm yet serving` → `inhabitants of the material realm that serve`
+- 11678 **D**: `constitutes that the material realm` → `implies that the material realm`
+- 11682 **D**: `Wherein Sleeper slumbers` → `Where Sleeper slumbers`
+- 11688 **Q**: `` `With great practice `` → `` `'With great practice (missing opening quote mark) ``
+- 11701 **A**: `describe a character of one` → `describe the character of the one`
+- 11703 **A**: `care derived of one` → `care derived from one`
+- 11703 **A**: `an attentiveness as care derived of one` → `an attentiveness, as care derived from the one`
+- 11705 **T**: `familiar with it, and consequently, aware` → `familiar with it and, consequently, aware`
+- 11708 **D**: `of one to inhabit` → `of one who inhabits`
+- 11714 **A**: `context of Legion of Ur` → `context of the Legion of Ur`
+- 11718 **T**: `referring to an emotional state` → `refer to an emotional state`
+- 11728 **T**: `we consider the stone being the tool` → `we consider the stone to be the tool`
+- 11736 **D**: `This is a metaphor for a concrete act of resiliency` → `This is a metaphor for a concrete act of resilience`
+- 11738 **T**: `given lovecraftian motifs` → `given the Lovecraftian motifs`
+- 11746 **T**: `we suggest the night being` → `we suggest that the night is`
+- 11750 **T**: `an individual the act` → `an individual, the act`
+- 11754 **D**: `as in existential oppositions to each other` → `as being in existential opposition to each other`
+- 11756 **D**: `explain his act as treacherous` → `explain why his act is treacherous`
+- 11762 **D**: `The belonging of a cup to kings` → `That the cup belongs to kings`
+- 11762 **T**: `outside of eldritch context becomes` → `outside of the eldritch context, becomes`
+- 11766 **D**: `Margrel or Tinkinzar is absent` → `Margrel or Tinkinzar to that point is absent`
+- 11768 **D**: `betrayal -- as far as gather information allows to speculate, the affliction` → `betrayal. As far as the gathered information allows us to speculate, the affliction`
+- 11774 **A**: `As Sleeper and Architect were` → `As Sleeper and the Architect were`
+- 11774 **D**: `creation of Cradle, finalizing in` → `creation of Cradle, culminating in`
+- 11776 **D**: `Great Work finalizing in` → `Great Work culminating in`
+- 11778 **A**: `among most loyal Apocrean following` → `among the most loyal Apocrean following`
+- 11780 **D**: `both deities as evoking` → `both deities, which evokes`
+
+### Third pass: Chapter X
+
+- 11806 **A**: `In a general premise` → `In its general premise`
+- 11806 **T**: `falls to a threat, born` → `falls to a threat born`
+- 11806 **A**: `from a plot of stranded expedition` → `from the plot of a stranded expedition`
+- 11808 **D**: `a _reoccurring, multi` → `a _recurring, multi`
+- 11808 **D**: `realm, and actions, which had caused` → `realm, and to the actions which had caused`
+- 11810 **A**: `with energy accumulated in the positive chaos` → `with the energy accumulated in the positive chaos`
+- 11814 **T**: `According to it all supernatural` → `According to it, all supernatural`
+- 11816 **A**: `before Universe is created` → `before the Universe is created`
+- 11819 **A**: `absolute realm of Universe` → `absolute realm of the Universe`
+- 11819 **A**: `paradise, Underworld, Blinding Abyss` → `paradise, Underworld, the Blinding Abyss`
+- 11823 **T**: `souls, subtle bodies, with later attained` → `souls -- subtle bodies with later-attained`
+- 11833 **D**: `Valkyries of the heavenly kingdom, later to be known as Owlites` → `Valkyries of the heavenly kingdom, and still later as Owlites`
+- 11834 **T**: `species of kats emerges, they would` → `species of kats emerges. They would`
+- 11840 **D**: `shaped with those powers a landscape` → `shaped a landscape with those powers`
+- 11852 **T**: `the space, from which` → `the space from which`
+- 11854 **T**: `have evolved` → `evolve`
+- 11856 **D**: `Tortoises, as griffins, had` → `Tortoises, like griffins, had`
+- 11860 **D**: `souls of perishing within material realm creatures` → `souls of creatures perishing within the material realm`
+- 11864 **D**: `develops from souls an energy-based economy` → `develops an energy-based economy from souls`
+- 11866 **T**: `Nefarious Imp possess the` → `Nefarious Imp possesses the`
+- 11868 **A**: `which arrive from material realm as` → `which arrive from the material realm as`
+- 11872 **T**: `Isorans, which shaped` → `Isorans, who shaped`
+- 11874 **T**: `became a spacefaring civilization` → `become a spacefaring civilization`
+- 11893 **T**: `modified across dark cities` → `modified across Dark Cities`
+- 11893 **D**: `to initialize the onslaught` → `to initiate the onslaught`
+- 11893 **D**: `onslaught of titans` → `onslaught on the titans`
+- 11899 **D**: `into material realm, but native to Underworld` → `native to Underworld into the material realm`
+- 11901 **T**: `The wood would become` → `The woods would become`
+- 11905 **D**: `of Aurora Isles` → `as Aurora Isles`
+- 11911 **T**: `Spiral Order. Those spacefaring vessels came` → `Spiral Order. These spacefaring vessels came`
+- 11911 **A**: `One of such vessels falls` → `One such vessel falls`
+- 11914 **T**: `It is here Underworld is` → `It is here that Underworld is`
+- 11914 **D**: `inherited from titans heavy swords with an amount of` → `heavy swords inherited from the titans with an amount of`
+- 11914 **T**: `swords, designed specifically` → `swords designed specifically`
+- 11915 **T**: `of Almire, there they` → `of Almire. There they`
+- 11916 **T**: `beast-deity Vog, they build` → `beast-deity Vog. They build`
+- 11916 **T**: `to the Underworld, a magmatic cult` → `to the Underworld. A magmatic cult`
+- 11917 **D**: `undeath finalized in the` → `undeath culminated in the`
+- 11918 **T**: `volcanic mountains and kingdom` → `volcanic mountains, and the kingdom`
+- 11919 **A**: `Prior to this, Fallen Valkyrian` → `Prior to this, the Fallen Valkyrian`
+- 11919 **D**: `front gates, failing` → `front gates and failed`
+- 11922 **A**: `Due to those actions Fallen` → `Due to those actions, the Fallen`
+- 11924 **T** (in comment): `had began` → `had begun`
+- 11934 **T**: `myths, inherited` → `myths inherited`
+- 11934 **A**: `before Legion of Ur was formed` → `before the Legion of Ur was formed`
+- 11934 **T**: `an Oni, which was guarding` → `an Oni who was guarding`
+- 11938 **A**: `Empire. Legion of Ur returns into` → `Empire. The Legion of Ur returns to`
+- 11940 **A**: `to seal Legion of Ur` → `to seal the Legion of Ur`
+- 11946 **A**: `Underworld and of undead` → `Underworld and the undead`
+- 11953 **A**: `goal of reaching Owlite Academy` → `goal of reaching the Owlite Academy`
+- 11953 **T**: `in the tower of Grey Feather, secured` → `in the Grey Feather tower, secured`
+- 11955 **A**: `tower of Owlite Academy` → `tower of the Owlite Academy`
+- 11973 **T**: `, their skills at natural` → `, and their skills at natural`
+- 11981 **A**: `Core is built to secure` → `The Core is built to secure`
+- 11981 **D**: `connecting the two, with introduced technology, became` → `connecting the two, which, with the introduced technology, became`
+- 11985 **?**: `The energy produced manifests` → `The energy produced manifests (check: "crystal energy forming cross matter, forming minerals" -- perhaps "crystal energy, cross matter, minerals")`
+- 11987 **A**: `the practical infinity of Whitespace` → `the practical infinity of the Whitespace`
+- 11987 **D**: `a skydome, as ones used` → `a skydome, like the ones used`
+- 11991 **D**: `case of all of Clockworks would fall` → `case all of Clockworks would fall`
+- 11991 **D**: `and control through them access` → `and through them control access`
+- 11993 **T**: `castle and Great Citadel of Almire` → `castle and the Grand Citadel of Almire`
+- 11993 **D**: `hearts of previously fallen to Underworld guardian-civilizations` → `hearts of the guardian civilizations which had previously fallen to Underworld`
+- 11993 **D**: `also being known as` → `also known as`
+- 11995 **T**: `by Gremlins, it approaches Gremlins and offers their technology` → `by Gremlins. It approaches Gremlins and offers its technology`
+- 11997 **D**: `It is due to Undercorp reemerging, as Gremlins` → `This is due to Undercorp reemerging, as Gremlins`
+- 12000 **D**: `Through those means, as trojans` → `Through those means, just as trojans`
+- 12004 **A**: `entity, derived of the` → `entity, derived from the`
+- 12004 **A**: `entity, derived of the energy-based` → `entity derived from the energy-based`
+- 12006 **A**: `Initial Gremlin clans` → `The initial Gremlin clans`
+- 12012 **T**: `everywhere -- from structural engineering, to` → `everywhere -- from structural engineering to`
+- 12012 **T**: `near impenetrable shielding` → `near-impenetrable shielding`
+- 12014 **T**: `are established, they are used` → `are established. They are used`
+- 12018 **T**: `leading to a prolonged conflict, known` → `leading to a prolonged conflict known`
+- 12020 **T**: `in their search for energy, stumbles` → `, in its search for energy, stumbles`
+- 12020 **D**: `forbidding proper departure` → `preventing the proper departure`
+- 12023 **D**: `is inflicted with madness` → `is afflicted with madness`
+- 12023 **D**: `is inflicted with` → `is afflicted with`
+- 12028 **A**: `as a crisis control measure of containing` → `as a crisis-control measure for containing`
+- 12028 **D**: `which had Sleeper imprisoned` → `which imprisoned Sleeper`
+- 12030 **T**: `the location, where` → `the location where`
+- 12030 **T**: `from the outside, it would` → `from the outside. It would`
+- 12036 **A**: `same madness as one afflicting` → `same madness as the one afflicting`
+- 12039 **D**: `with means of opposing` → `as a means of opposing`
+- 12041 **A**: `Artifact is recovered` → `The Artifact is recovered`
+- 12049 **T**: `For all sprites, to fully manifest` → `For all sprites to fully manifest`
+- 12051 **D**: `facility with most of retrieved artifacts/boss trophies nearby a reinforced` → `facility, with most of the retrieved artifacts/boss trophies, near a reinforced`
+- 12056 **A**: `Swarm senses it and approaches a soon-to-be-open` → `the Swarm senses it and approaches the soon-to-be-open`
+- 12058 **D**: `turn of events, the Core` → `turn of events that the Core`
+- 12058 **A**: `as, subsequently, Swarm felt` → `as, subsequently, the Swarm felt`
+- 12065 **A**: `bringing back Legion of Ur` → `to bring back the Legion of Ur`
+- 12065 **T**: `of cursed miasma, summoning of black kats` → `of cursed miasma, and summoning black kats`
+- 12067 **T**: `Undercorp influences Swarm to act, by reaching for lower` → `Undercorp influences the Swarm to act by reaching for the lower`
+- 12070 **A**: `as inaccessible by Gremlins` → `as inaccessible to Gremlins`
+- 12070 **D**: `, of Spiral Order acquiring Grand Arsenal, forces` → ` and of Spiral Order acquiring the Grand Arsenal, forces`
+- 12074 **D**: `Through the means of locked in the console Artifact` → `By means of the Artifact locked in the console`
+- 12076 **T**: `create Ice Queen, which reclaims` → `create the Ice Queen, who reclaims`
+- 12079 **D**: `As now curse is required to tether already left souls to bodies` → `As curse is now required to tether already departed souls to bodies`
+- 12081 **T**: `are pulled in proximity` → `are pulled into the proximity`
+- 12083 **A**: `due to Core now remaining` → `due to the Core now remaining`
+- 12091 **T**: `Now within this alchemical mythology-based framework, prime parties` → `Now, within this alchemical, mythology-based framework, the prime parties`
+- 12093 **D**: `Rider gods followed up by Valkyries` → `Rider gods, followed by Valkyries`
+- 12093 **D**: `Valkyries and Owlites, this lineage being far descendants` → `Valkyries and Owlites, this lineage being distant descendants`
+- 12095 **T**: `had used to protect themselves` → `used to protect themselves`
+- 12095 **D**: `was through assignment of a civilization` → `was the assignment of a civilization`
+- 12095 **D**: `material realm, and entrance which` → `material realm, an entrance which`
+- 12097 **D**: `For the protection the guardian` → `For this protection the guardian`
+- 12097 **A**: `From the perspective of civilization of guardians` → `From the perspective of the civilization of guardians`
+- 12097 **A**: `and Great Colony of` → `and the Great Colony of`
+- 12099 **A**: `as ecosystems existing in transfer` → `as ecosystems existing on the transfer`
+- 12099 **T**: `due to nature of the prior` → `due to the nature of the former`
+- 12101 **D**: `presents a case of putting` → `which presents a case of putting`
+- 12107 **D**: `representing a failed unity` → `which represents a failed unity`
+- 12107 **T**: `in a state, reminiscent` → `in a state reminiscent`
+- 12109 **A**: `unnatural proximity of each other` → `unnatural proximity to each other`
+- 12109 **D**: `opposing forces of affirmation of life opposed to its complete negation` → `opposing forces: the affirmation of life and its complete negation`
+
+### Third pass: Final Chapter
+
+- 12119 **D**: `as precisely as it may be possible -- what is` → `as precisely as possible -- what is`
+- 12119 **T**: `which provides it its power` → `which gives it its power`
+- 12121 **A**: `within Universe of Spiral Knights` → `within the Universe of Spiral Knights`
+- 12129 **D**: `their goals unimportant in this context` → `goals which are unimportant in this context`
+- 12141 **T**: `motifs and appearances, while exploring` → `motifs, and appearances, while exploring`
+- 12143 **T**: `a magitech technology_` → `magitech_`
+- 12148 **T**: `those states of Cradle metaphysics` → `those states of Cradle's metaphysics`
+- 12154 **D**: `confined to Cradle regions such as` → `regions confined to Cradle such as`
+- 12154 **T**: `one can choose to be invested into their` → `one can choose to be invested in their`
+- 12158 **A**: `through which this Universe and setting are experienced` → `through which this Universe and its setting are experienced`
+- 12167 **T**: `its art, music, etc., all of those` → `its art, music, etc. All of those`
+- 12167 **T**: `activity of traversing Clockworks, exists separately` → `activity of traversing Clockworks -- exists separately`
+- 12167 **D**: `confined to a game required to be played` → `confined to a game which must be played`
+- 12171 **T**: `On the other side there are` → `On the other side, there are`
+- 12178 **T**: `_emotionally rich, expressive and distinct_, than` → `_emotionally rich, expressive and distinct_ than`
+- 12186 **Q**: `enormous parches of disparate` → `enormous patches of disparate (check the game text)`
+- 12230 **D**: `propel us forwards beyond` → `propel us forward beyond`
+- 12246 **A**: `setting with **utilitarian` → `setting with a **utilitarian`
+- 12252 **D**: `their context as a kingdom, also is important` → `their context as a kingdom, is also important`
+- 12252 **T**: `wherein each possesses their own` → `where each possesses its own`
+- 12254 **D**: `found within Cradle as Owlite and` → `found within Cradle in the Owlite and`
+- 12261 **D**: `with _tied to them symbolic and emotional value_` → `with _symbolic and emotional value tied to them_`
+- 12261 **T**: `evoking western and eastern beliefs` → `evoking Western and Eastern beliefs`
+- 12261 **A**: `in respective interpretations` → `in the respective interpretations`
+- 12263 **A**: `collision of traditional and industrial` → `collision of the traditional and the industrial`
+- 12263 **D**: `as also part of that system` → `also as part of that system`
+- 12269 **A**: `Most of equipment` → `Most equipment`
+- 12271 **D**: `is made not of purposed construction materials, as the prime aspect` → `is made not of dedicated construction materials as the prime aspect`
+- 12271 **A**: `is the showcase of the limits _magitech` → `is the showcase of the limits to which _magitech`
+- 12274 **A**: `is a spirit and a power source` → `is a spirit and the power source`
+- 12278 **D**: `Almirian gear which allows for, despite being a single arc across Isoran progression, to emotionally resonate` → `Almirian gear, which, despite being a single arc across the Isoran progression, manages to resonate emotionally`
+- 12280 **A**: `to its greater characterization it attains` → `to its greater characterization that it attains`
+- 12284 **D**: `the respective narratives are built with` → `with which the respective narratives are built`
+- 12290 **D**: `containing fantasy lost kingdoms` → `containing lost fantasy kingdoms`
+- 12294 **D**: `[purposed "kitchen sink"` → `[purposeful "kitchen sink"`
+- 12294 **D**: `in the very beginning denoted **all` → `which in the very beginning we denoted as **all`
+- 12296 **D**: `yet both are present nearby` → `yet both are present near each other`
+- 12298 **D**: `devoid in varying degree of` → `devoid, to a varying degree, of`
+- 12304 **?**: `` `Blame!`, this period of time `` → `` `Blame!`, this period of time (the sentence lost "works of ... such as") ``
+- 12306 **D**: `between the material and Gremlins, and the divine` → `between the material -- Gremlins -- and the divine`
+- 12308 **D**: `what it has the potential to be framed into with other` → `what it has the potential to be framed as, with other`
+- 12308 **T**: `granting the work it is set in a _symbolic` → `granting the work it is set in, a _symbolic`
+- 12308 **A**: `to the same extent alchemy provides` → `to the same extent that alchemy provides`
+- 12314 **T**: `a third element, a preestablished genre` → `a third element -- a preestablished genre`
+- 12314 **D**: `and magnitudes more tangible and physical` → `and a far more tangible and physical`
+- 12314 **D**: `and such way articulate` → `and in such a way articulate`
+- 12316 **T**: `as their window, it is the very medium` → `as their window. It is the very medium`
+- 12320 **T**: `point out only a few elements which we suggest are` → `point out only a few elements which, we suggest, are`
+- 12328 **D**: `Both unconnected, diverse narratives from megastructure and settings' designs` → `Both the unconnected, diverse narratives of the megastructure and the settings' designs`
+- 12328 **D**: `settings' designs evoke a bi-directional` → `settings' designs exert a bi-directional`
+- 12330 **?**: `separated from the designs of the setting of a rank mission progression` → `separated from the design of the setting by the rank missions' progression (check meaning)`
+- 12332 **A**: `is positioned in a sliding scale` → `is positioned on a sliding scale`
+- 12334 **T**: `dynamics as the shorthand` → `dynamics, as the shorthand`
+- 12334 **D**: `and the accompanied stories` → `and the accompanying stories`
+- 12342 **T**: `We suggest, Clockworks' scale` → `We suggest that Clockworks' scale`
+- 12342 **A**: `rather than exploration of its fronts, i.e. lives` → `rather than the exploration of its fronts, i.e. the lives`
+- 12344 **T**: `application of gears in designs but its` → `application of gears in designs, but its`
+- 12348 **T**: `each of which _correspond to` → `each of which _corresponds to`
+- 12354 **D**: `is prevalent and common` → `is prevalent`
+- 12355 **D**: `primordial void and alike` → `primordial void and the like`
+- 12356 **D**: `which extends from a different set` → `which stems from a different set`
+- 12356 **T**: `allowing both for magic, occult symbolism` → `allowing both for magic and occult symbolism`
+- 12368 **T**: `considered, otherwise it is` → `considered; otherwise it is`
+- 12371 **A**: `Tortomega possess means to be considered` → `Tortomega possess the means to be considered`
+- 12372 **T**: `accenting the subjugation of life narrative for Undercorp` → `accenting the subjugation-of-life narrative of Undercorp`
+- 12378 **D**: `Due to presence of Dark Matter, can be` → `Due to the presence of Dark Matter, it can be`
+- 12381 **D**: `Undercorp, as Underworld, developed` → `Undercorp, like Underworld, developed`
+- 12381 **D**: `occult aesthetics to one of magitech` → `occult aesthetics to those of magitech`
+- 12382 **A**: `"Hell as corporation"` → `"Hell as a corporation"`
+- 12400 **A**: `both in relation to the undeath` → `both in relation to undeath`
+- 12402 **A**: `without need of elaborate` → `without the need for elaborate`
+- 12412 **D**: `Orbs of Alchemy work as the catalyst` → `Orbs of Alchemy serve as the catalyst`
+- 12420 **D**: `of Almire is a merge of` → `of Almire is a merger of`
+- 12422 **D**: `Praising recounts of this Almire` → `Praising accounts of this Almire`
+- 12424 **D**: `in its poisonous to natural order existence` → `in its existence, poisonous to the natural order`
+- 12424 **D**: `but possessing no aggressive intent, instead being replaced with` → `but possessing no aggressive intent, which is instead replaced with`
+- 12426 **A**: `investment into this narrative` → `investment in this narrative`
+- 12432 **A**: `Kats, divine species, are` → `Kats, a divine species, are`
+- 12432 **T**: `existences and their own downfall` → `existence, and their own downfall`
+- 12433 **D**: `possesses extensive knowledge of shadow damage through bearing its evil eye` → `possesses extensive knowledge of shadow damage, bearing its evil eye`
+- 12435 **T**: `Kat Tribe, contrary to Kats, proper citizens` → `Kat Tribe, contrary to Kats -- proper citizens`
+- 12441 **D**: `so too does it apply to the Swarm` → `it also applies to the Swarm`
+- 12441 **A**: `removal of observed certainty` → `removal of the observed certainty`
+- 12441 **A**: `Shrouded Plateau of Shroud of Apocrea` → `Shrouded Plateau of the Shroud of Apocrea`
+- 12449 **D**: `their motivations can be in reality deduced` → `their motivations can in reality be deduced`
+- 12450 **D**: `makes them more alienating from designs` → `makes them more alien to the designs`
+- 12456 **A**: `their contrast to each other and the Clockworks` → `their contrast with each other and the Clockworks`
+- 12458 **A**: `allow for a possibility of more descriptive` → `allow for the possibility of more descriptive`
+- 12462 **D**: `first and more widespread example are the compounds` → `first and most widespread example is the compounds`
+- 12464 **D**: `In the same notion other regions` → `In the same vein, other regions`
+- 12474 **D**: `with research taking place across it, such being the Eternal Study` → `with research taking place across it, such as in the Eternal Study`
+- 12476 **T**: `but they are not as integrated` → `but it is not as integrated`
+- 12476 **D**: `by the fact of being uncontained within a skydome` → `by the fact of not being contained within a skydome`
+- 12478 **T**: `Most importantly, as we pointed out the aspect of royalty, the other` → `Most importantly, as we have pointed out the aspect of royalty, the other`
+- 12480 **D**: `comparable to a megastructure, despite the continuously rearranging nature of the latter, _remains` → `comparable to a megastructure. Despite the continuously rearranging nature of the latter, it _remains`
+- 12484 **T**: `which was spreading across the megastructure and by that time was utilized` → `which had been spreading across the megastructure and by that time was utilized`
+- 12486 **D**: `The alien life form, as the Royal Jelly, and` → `The alien life form, such as the Royal Jelly, and`
+- 12492 **D**: `to the palace, which now we know is supposed` → `to the palace, which we now know is supposed`
+- 12492 **A**: `identical to Scarlet Fortress` → `identical to the Scarlet Fortress`
+- 12494 **D**: `which furthermore contrasts the medievalistic` → `which further contrasts with the medievalistic`
+- 12496 **T**: `for the Firestorm Citadel which in relation to its plot was` → `for the Firestorm Citadel, which, in relation to its plot, was`
+- 12502 **A**: `for Scarlet Fortress this stasis is of its conflict` → `for the Scarlet Fortress this stasis is that of its conflict`
+- 12502 **D**: `by supernaturality of curse` → `by the supernatural nature of the curse`
+- 12506 **D**: `Clockworks to be present, being the elevators` → `Clockworks' presence, being the elevators`
+- 12508 **A**: `in respect to specifics` → `with respect to the specifics`
+- 12518 **A**: `outside of Isoran perspective` → `outside of the Isoran perspective`
+- 12520 **D**: `locations, i.e. the preparations` → `locations, e.g. the preparations`
+- 12522 **D**: `don't get exceptional focus by the characters, accepted as` → `don't get an exceptional focus from the characters and are accepted as`
+- 12524 **A**: `we should start from Clockworks` → `we should start with Clockworks`
+- 12527 **T**: `semi-hazard nature of their` → `semi-hazardous nature of their`
+- 12528 **D**: `transitioning from if not occult, then magic-powered` → `transitioning from, if not occult, then magic-powered ones`
+- 12528 **T**: `supernatural essences, it is a magic-powered` → `supernatural essences. It is a magic-powered`
+- 12540 **D**: `which at that point are more understood` → `which at that point is better understood`
+- 12548 **D**: `which allows now for megastructure` → `which now allows for the megastructure`
+- 12548 **T**: `antagonistic, it is always present` → `antagonistic. It is always present`
+- 12550 **D**: `megastructures being central to the plot` → `megastructures which are central to the plot`
+- 12550 **A**: `similar to one presented in` → `similar to the one presented in`
+- 12552 **A**: `go further with drawing parallels` → `go further in drawing parallels`
+- 12554 **D**: `while both have no access` → `as both have no access`
+- 12555 **T**: `reality of the Megastructure, is most` → `reality of the megastructure, is most`
+- 12558 **T**: `manifested in plain space, it has created` → `manifested in plain space, it created`
+- 12560 **D**: `the direction Gremlins in-Universally had chosen` → `the direction in which Gremlins had chosen, in-Universe,`
+- 12565 **T**: `natural part of souls' lifecycle, it is not` → `natural part of the souls' lifecycle. It is not`
+- 12565 **D**: `reoccurring design patterns of Underworld total` → `recurring design patterns of the Underworld in total`
+- 12566 **T**: `beyond material realm, this places` → `beyond the material realm. This places`
+- 12578 **A**: `is the curse and eye symbolism` → `is the curse and its eye symbolism`
+- 12580 **D**: `Undercorp is not addressed directly to the same extent Swarm was not acknowledged up to most direct confrontation` → `Undercorp is not addressed directly, to the same extent that the Swarm was not acknowledged until the most direct confrontation`
+- 12580 **T**: `this indirectly frames them as` → `this indirectly frames it as`
+- 12582 **D**: `requires in that regard more elaboration` → `requires more elaboration in that regard`
+- 12584 **A**: `separate eldritch horrors` → `separate the eldritch horrors`
+- 12586 **D**: `specifically undeath, wherein it is more present` → `specifically undeath, which is more present`
+- 12586 **D**: `examples of the prior reframed` → `examples of the former being reframed`
+- 12588 **A**: `as we discussed regions, portions` → `as we have discussed the regions, portions`
+- 12588 **T**: `being a case of a pattern of undeath-themed levels: tunnels, arenas, and so on being part` → `-- a case of a pattern of undeath-themed levels: tunnels, arenas, and so on -- being part`
+- 12592 **D**: `and one to be the goal` → `and one that is the goal`
+- 12592 **A**: `in prior case being used` → `in the prior case being used`
+- 12594 **D**: `with the history of subverted Underworld sieging` → `with a history of a subverted Underworld besieging`
+- 12599 **D**: `a significant threat as much as the original` → `as significant a threat as the original`
+- 12600 **T**: `is established, the kingdom approaches` → `is established. The kingdom approaches`
+- 12603 **T**: `distinct motivation nor identification` → `distinct motivation or the identification`
+- 12609 **T**: `presence of Undercorp through their technology was seeping` → `presence of Undercorp through its technology was seeping`
+- 12615 **D**: `yet with antique evil eye designs integrated` → `yet with integrated antique evil-eye designs`
+- 12615 **D**: `such being grimalkin` → `such as grimalkin`
+- 12615 **D**: `most infused with curse beings` → `most curse-infused beings`
+- 12619 **D**: `with addition of specific to Tortomega power over gravity` → `with the addition of a power over gravity specific to Tortomega`
+- 12632 **D**: `Gremlins, as Titans and Kats, also possess` → `Gremlins, like Titans and Kats, also possess`
+- 12632 **T**: `examples of which being Seerus` → `examples of which are Seerus`
+- 12638 **A**: `as long as the construction goes and beyond` → `as long as the construction goes on, and beyond`
+- 12640 **A**: `exist in a plane, which` → `exist on a plane which`
+- 12642 **T**: `well defined instance` → `well-defined instance`
+- 12646 **T**: `in order to uncover it, leading` → `in order to uncover them, leading`
+- 12648 **?**: `this entity reinstates itself` → `this entity establishes itself (check meaning)`
+- 12650 **D**: `the mentioned earlier trope` → `the earlier-mentioned trope`
+- 12650 **T**: `does not diminish the Swarm nor` → `does not diminish the Swarm or`
+- 12654 **T**: `within the megastructure, this narrative` → `within the megastructure. This narrative`
+- 12658 **T**: `the course of the campaigns culminates` → `the course of the campaigns, culminates`
+- 12664 **T**: `mimicry of respective entities allows` → `mimicry of respective entities that allow`
+- 12664 **T**: `as much as the Rot prior to Watcher's campaign is initially framed` → `as much as the Rot prior to the Watcher's campaign, is initially framed`
+- 12668 **T**: `to Whitespace, in both instances the latter is` → `to Whitespace. In both instances the latter is`
+- 12668 **D**: `appearance contrary to the almost uniform` → `appearance, in contrast to the almost uniform`
+- 12670 **D**: `is as much symbolic as` → `is as symbolic as`
+- 12670 **D**: `eye of the Swarm, in prior case may` → `eye of the Swarm, and in the former case may`
+- 12672 **D**: `as it is found for the Swarm` → `as it is for the Swarm`
+- 12672 **D**: `with the closest in its complexity species beings emergent` → `with the species closest in complexity being the beings emergent`
+- 12676 **A**: `such instance being` → `such an instance being`
+- 12676 **A**: `such instance being Eros` → `one such instance being Eros`
+- 12678 **A**: `While it results in creating` → `While it results in the creation`
+- 12680 **D**: `which was in part representative of the detective, also was a later` → `, which was in part representative of the detective, was also a later`
+- 12686 **D**: `The Mass is driven to ascent the substructure` → `The Mass is driven to ascend through the substructure`
+- 12688 **D**: `on the proposed for Spiral Knights timeline` → `on the timeline proposed for Spiral Knights`
+- 12688 **T**: `being pulled in proximity` → `being pulled into the proximity`
+- 12694 **D**: `As the Swarm, entities of` → `Like the Swarm, the entities of`
+- 12694 **D**: `of only beings of void physiology being antagonistic` → `that only beings of void physiology are antagonistic`
+- 12700 **D**: `Swarm and in lesser manner Apocrea can exist` → `Swarm and, to a lesser degree, Apocrea can exist`
+- 12702 **A**: `As were discussing eldritch nature` → `As we were discussing the eldritch nature`
+- 12702 **D**: `it is only the latter, we believe, is depicted` → `it is only the latter, we believe, that is depicted`
+- 12702 **A**: `to evoke most unease` → `to evoke the most unease`
+- 12708 **A**: `Swarm's name was justified` → `the Swarm's name was justified`
+- 12708 **D**: `once all other obstacles to the Core were passed through` → `once all other obstacles to the Core have been passed`
+- 12710 **D**: `greater screen obfuscation by the mist` → `greater obfuscation of the screen by the mist`
+- 12712 **T**: `as far more fundamental in its influence and therefore nature` → `as far more fundamental in its influence and, therefore, its nature`
+- 12714 **D**: `one which so much surpasses everything encountered` → `one which surpasses so much of everything encountered`
+- 12716 **T**: `it is here _Apocrea is` → `it is here that _Apocrea is`
+- 12716 **A**: `Notably, it is here _Apocrea is framed` → `Notably, it is here that _Apocrea is framed`
+- 12716 **D**: `despite a somber, as evident by framing of the Departure, resolution` → `despite a somber resolution, as evident from the framing of the Departure,`
+- 12718 **D**: `Swarm's scale as insurmountable but concealed` → `Swarm's scale being insurmountable but concealed`
+- 12732 **A**: `to which it may bring the living beings` → `to which it may bring all living beings`
+- 12736 **?**: `without acknowledgement of self as the single entity` → `without acknowledgement of anything but itself as the single entity (check meaning)`
+- 12744 **D**: `But, in the speculative fiction` → `But, in speculative fiction`
+- 12744 **T**: `tangible substance, which does` → `tangible substance which does`
+- 12746 **D**: `The case of Void in Spiral Knights is this exact case` → `The Void in Spiral Knights is this exact case`
+- 12748 **D**: `allows for, across mythology, a specifically deep water, to be associated` → `allows, across mythology, specifically deep water to be associated`
+- 12750 **D**: `As we get Unknown Passage as the definitive unknown location of at that point largely explored Clockworks` → `As we get the Unknown Passage as the definitive unknown location of the Clockworks, largely explored at that point`
+- 12752 **D**: `compare those qualities to an arrangement` → `compare those qualities to an array`
+- 12754 **D**: `bottom of the world, its twisting nature` → `bottom of the world, with its twisting nature`
+- 12754 **D**: `In a similar notion the Void of Hollow Knight` → `In a similar vein, the Void of Hollow Knight`
+- 12754 **A**: `In this case Void is more` → `In this case the Void is more`
+- 12764 **D**: `the anachronistic, medievalistic theming, they suggest` → `the anachronistic, medievalistic theming suggests (check sentence)`
+- 12764 **D**: `close combat through cold arms` → `close combat with melee weapons ("cold arms" is a calque)`
+- 12768 **A**: `or magic, those being Devilites` → `or through magic, those being Devilites`
+- 12777 **T**: `, and, this battlepod often` → `, and this battlepod often`
+- 12780 **D**: `- Increasing across tiers of Clockworks firing patterns of gun puppies and howlitzers` → `- The firing patterns of gun puppies and howlitzers, which increase across the tiers of Clockworks`
+- 12782 **A**: `on the arena of Big Iron` → `in the arena of Big Iron`
+- 12782 **T**: `a few arenas, where projectiles` → `a few arenas where projectiles`
+- 12783 **D**: `finalizing in Margrel` → `culminating in Margrel`
+- 12784 **D**: `a well as presence of Void Souls requires` → `and the presence of Void Souls requires`
+- 12789 **D**: `in its most complex to date form` → `in its most complex form to date`
+- 12791 **A**: `but also a broader notion` → `but also of a broader notion`
+- 12793 **A**: `parallel to magic-themed` → `parallel to the magic-themed`
+- 12803 **D**: `Gremlins exist not in a secondary` → `Gremlins do not exist in a secondary`
+- 12803 **T**: `system (due to unfinished state of the story) as` → `system (due to the unfinished state of the story), as`
+- 12813 **D**: `while being the underlying narrative` → `while forming the underlying narrative`
+- 12815 **D**: `one of depicted failure to be an actualized threat` → `that of a depicted failure to be an actualized threat`
+- 12815 **D**: `remain relatively on the same level` → `remain at relatively the same level`
+- 12817 **D**: `This larger in comparison plot is framed` → `This comparatively larger plot is framed`
+- 12819 **D**: `central to the story followed after other` → `central to the story, following the other`
+- 12819 **?**: `marginally contrasts` → `markedly contrasts (check: "marginally" = "slightly")`
+- 12821 **T**: `un-disrupted successes` → `undisrupted successes`
+- 12827 **D**: `_animalistic, sharp and jagged through fur-bearing and carnivore features appearance_` → `_animalistic appearance, sharp and jagged through fur-bearing and carnivorous features_,`
+- 12827 **T**: `of builders, it is juxtaposed` → `of builders. It is juxtaposed`
+- 12829 **D**: `hierarchy with depicted ill-organization` → `a hierarchy depicted as poorly organized`
+- 12831 **D**: `Although later throughout the story danger and tone of Gremlins changes` → `Although later in the story the danger and tone of Gremlins change`
+- 12841 **T**: `on this stage, which shape image` → `on this stage which shape the image`
+- 12851 **A**: `ones to build the megastructure, and ones to be trapped` → `the ones to build the megastructure and the ones to be trapped`
+- 12851 **T**: `under third-party's control` → `under a third party's control`
+- 12851 **T**: `while most of it by the time Spiral Order arrives, had remained` → `while most of it, by the time Spiral Order arrives, had remained`
+- 12857 **A**: `Grand Arsenal, designs of Crimson Order contrast` → `the Grand Arsenal, and the designs of Crimson Order, contrast`
+- 12857 **D**: `apart from the consoles, we propose, reveal` → `apart from the consoles and, we propose, reveal`
+- 12859 **D**: `the unique to rank missions only reveal of the Swarm` → `the reveal of the Swarm, unique to rank missions,`
+- 12859 **D**: `does not appear as out of place` → `does not appear out of place`
+- 12861 **D**: `throughout prior unrelated to the endgame plot narratives` → `throughout prior narratives unrelated to the endgame plot`
+- 12865 **T**: `character of Gremlins is juxtaposed` → `character of Gremlins are juxtaposed`
+- 12873 **A**: `by the means of comparison` → `by means of comparison`
+- 12873 **A**: `observed in Gremlin narrative` → `observed in the Gremlin narrative`
+- 12875 **T**: `The scale of Clockwork as` → `The scale of Clockworks as`
+- 12875 **D**: `demands from Gremlins as its assumed builders to be expected to be capable` → `demands that Gremlins, as its assumed builders, be capable`
+- 12875 **A**: `such role appears` → `such a role appears`
+- 12875 **D**: `framed by multiple recounts before` → `framed by multiple accounts of the time before`
+- 12889 **D**: `existing within the culturally same environment` → `existing within the same cultural environment`
+- 12891 **D**: `While we will not iterate on the prior points` → `While we will not reiterate the prior points`
+- 12891 **A**: `such example being Herex` → `one such example being Herex`
+- 12891 **D**: `such instances being Punch and Vise` → `such as Punch and Vise`
+- 12893 **D**: `design of consoles, unique to them technology` → `design of consoles, the technology unique to them`
+- 12893 **A**: `_white, blue and yellow colors_, opposed to` → `_white, blue and yellow colors_, as opposed to`
+- 12907 **D**: `we can make a suggestion that` → `we can suggest that`
+- 12919 **?**: `are then truncated through the medium` → `are then condensed through the medium (check meaning)`
+- 12921 **D**: `While the larger narrative indeed is` → `While the larger narrative is indeed`
+- 12921 **D**: `it is itself is assembled of` → `it is itself assembled from`
+- 12925 **D**: `gradient of substance to grip onto` → `gradient of substance to grip`
+- 12945 **T**: `had been in part in their appearances` → `had been, in part, in their appearance`
+- 12955 **A**: `then _relation to technology becomes` → `then the _relation to technology becomes`
+- 12959 **T**: `The 20th century industrial designs` → `The 20th-century industrial designs`
+- 12965 **T**: `exists in the idea of` → `exist in the idea of`
+- 12965 **A**: `explain the concept of unknown` → `explain the concept of the unknown`
+- 12965 **A**: `_part of greater sphere of unknown` → `_part of a greater sphere of the unknown`
+- 12967 **A**: ``a Christmas-themed `Gremlins` movie`` → ``the Christmas-themed `Gremlins` movie``
+- 12975 **A**: `to emphasize that we do not possess the knowledge` → `to emphasize that we do not possess knowledge`
+- 12975 **D**: `were there at a certain point an influence to be found in Spiral Knights Gremlins of their movie predecessors` → `whether at a certain point there was an influence of the movie predecessors on the Spiral Knights Gremlins`
+- 12977 **T**: `from a perspective, wherein` → `from a perspective wherein`
+- 12977 **D**: `_do reinvent the idea` → `_reinvent the idea`
+- 12979 **A**: `compared to plantigrade anatomy` → `compared to the plantigrade anatomy`
+- 12979 **D**: `as a fully-developed interstellar` → `as that of a fully-developed interstellar`
+- 12981 **A**: `which contrasts their human-like intelligence` → `which contrasts with their human-like intelligence`
+- 12981 **T**: `skills of organization and cooperation` → `and skills of organization and cooperation`
+- 12984 **T**: `` `Gremlins` Gremlins both `` → `` `Gremlins`' Gremlins both ``
+- 12986 **D**: `The behavioral aspect and folklore nudge to relation` → `The behavioral aspect and the folklore nudge towards the relation`
+- 12988 **D**: `If we take in prior inspirations` → `If we take into account the prior inspirations`
+- 12992 **T**: `we do not know, whether` → `we do not know whether`
+- 12993 **T**: `with machinery, or;` → `with machinery; or`
+- 12994 **D**: `_the design of a species was labeled later` → `_the design of the species was later labeled`
+- 12996 **D**: `a Gremlin of Cradle, which managed to incorporate an environmental aspect, behavioral, and an anatomical` → `a Gremlin of Cradle, who managed to incorporate environmental, behavioral, and anatomical aspects`
+- 13000 **A**: `medium of a video game and culture it possesses` → `medium of a video game and the culture it possesses`
+- 13006 **D**: `folklore Gremlins had settled in machinery due to their habitation` → `folklore Gremlins had settled in machinery due to their habitat`
+- 13008 **D**: `This change of habitation` → `This change of habitat`
+- 13008 **A**: `potential of Spiral Knights universe` → `potential of the Spiral Knights Universe`
+- 13010 **T**: `his mythologization and highly symbolic` → `his mythologization, and the highly symbolic`
+- 13020 **A**: `in greater capacity due to how` → `in a greater capacity due to how`
+- 13022 **T**: `going beyond the alchemical aesthetics of minerals, existing separate from` → `going beyond the alchemical aesthetics of minerals, and existing separately from`
+- 13024 **A**: `we will reiterate on the initial` → `we will reiterate the initial`
+- 13026 **?**: `tier 2 and 3 Gremlins, as friendly Gremlins` → `tier 2 and 3 Gremlins, like friendly Gremlins (check: tier 3 is contrasted later)`
+- 13026 **D**: `while may convey depending on the context the mischievous` → `while it may convey, depending on the context, the mischievous`
+- 13028 **T**: `design which independent of lore can` → `design, which, independent of lore, can`
+- 13030 **D**: `as other Void monsters` → `like other Void monsters`
+- 13031 **D**: `which while may not be as important` → `which, while it may not be as important`
+- 13032 **A**: `Darkfang Gremlins, as tier changes` → `Darkfang Gremlins, as the tier changes`
+- 13035 **T**: `with circular burning eyes as also representative` → `with circular burning eyes, as also representative`
+- 13043 **D**: `the only Gremlin with visible eyes` → `that of the only Gremlin with visible eyes`
+- 13043 **D**: `of native to Haven Strangers` → `of the Strangers native to Haven`
+- 13043 **D**: `Such example being Gremlin sharp designs` → `One such example is the sharp Gremlin designs`
+- 13049 **D**: `This considered, we present` → `With this considered, we present`
+- 13054 **T**: `origins of its ancestor` → `origins of their ancestor`
+- 13056 **D**: `beyond causing strictly the technology to malfunction` → `beyond strictly causing the technology to malfunction`
+- 13058 **A**: `took as foundation furred anatomy reminiscent of mogwai` → `took as a foundation the furred anatomy reminiscent of mogwai`
+- 13060 **D**: `As a mechanical habitat, it is expanded` → `The mechanical habitat is expanded`
+- 13062 **T**: `long-present across works identified` → `long present across works identified`
+- 13066 **D**: `The magitech which given already lovecraftian narrative of the endgame is integrated` → `The magitech, given the already Lovecraftian narrative of the endgame, is integrated`
+- 13066 **A**: `to the same degree Isorans do` → `to the same degree that Isorans do`
+- 13070 **D**: `a concrete case of encoded into game's aesthetics capacity to exercise horror` → `a concrete case of the capacity to exercise horror, encoded into the game's aesthetics`
+- 13078 **A**: `megastructure's connection with the setting` → `the megastructure's connection with the setting`
+- 13078 **D**: `narratives into the setting of Clockworks` → `narratives in the setting of Clockworks`
+- 13078 **T**: `Without given themes nor Gremlins` → `Without the given themes or Gremlins`
+- 13080 **T**: `solidifying a new darker tone` → `solidifying a new, darker tone`
+- 13082 **A**: `by being a different culture and different species` → `by being a different culture and a different species`
+- 13084 **A**: `such as cases of Lord Vanaduke` → `such as the cases of Lord Vanaduke`
+- 13086 **A**: `from a defined consciousness to a memory, and a container of energy` → `from a defined consciousness to a memory, and as a container of energy`
+- 13088 **T**: `world while different between Gremlins and Isorans still allows` → `world, while different between Gremlins and Isorans, still allows`
+- 13090 **D**: `inherently critiques the industrialization` → `inherently critiques industrialization`
+- 13090 **D**: `Gremlins become also a self-conscious` → `Gremlins also become a self-conscious`
+- 13092 **T**: `technologically developed, their culture` → `technologically developed. Their culture`
+- 13094 **D**: `Gremlin's body -- from human` → `The Gremlin body -- from a human`
+- 13094 **D**: `is given by a matter of fact a complex role` → `is given, as a matter of fact, a complex role`
+- 13094 **A**: `as it is observed in-game: of a contrast of the alien` → `as it is observed in-game: a contrast of the alien`
+- 13096 **T**: `with consideration of metaphysics of Cradle the weakness` → `with consideration of the metaphysics of Cradle, the weakness`
+- 13102 **T**: `essentials which would formulate the experience` → `essentials which formulate the experience`
+- 13102 **A**: `through a perspective of an Isoran` → `through the perspective of an Isoran`
+- 13108 **A**: `change in pace of narration` → `change in the pace of narration`
+- 13118 **A**: `Yet, since tutorial is much shorter` → `Yet, since the tutorial is much shorter`
+- 13120 **D**: `For Isorans it is catastrophic arrival to the surface` → `For Isorans it is the catastrophic arrival on the surface`
+- 13121 **D**: `Encounter of a mentor being the aid, an assistance` → `The encounter with a mentor is the aid, the assistance`
+- 13126 **D**: `wherein a transformation of the hero follows` → `where the transformation of the hero follows`
+- 13129 **A**: `due to presence of the Spiral Order` → `due to the presence of the Spiral Order`
+- 13129 **A**: `located atop of the unknown` → `located atop the unknown`
+- 13131 **?**: `rank mission comprise a sequence of enclosing narratives` → `rank missions comprise a sequence of enclosing narratives (check: "enclosed"?)`
+- 13131 **T**: `leading to the boss arcs as investigations` → `leading to the boss arcs, as investigations`
+- 13131 **T**: `past the King of Ashes mission as in Shadowplay` → `past the King of Ashes mission, as in Shadowplay`
+- 13133 **D**: `allows for a different perspective rooted in the gameplay itself to emerge` → `allows a different perspective, rooted in the gameplay itself, to emerge`
+- 13133 **A**: `followed by eldrich appearance` → `followed by the eldritch appearance`
+- 13135 **D**: `of a greater scope narrative` → `for a narrative of greater scope`
+- 13137 **A**: `elaboration on cessation of Owlites` → `the elaboration on the cessation of Owlites`
+- 13139 **D**: `as one denoting, as Herex, its scope` → `as one denoting, like Herex, its scope`
+- 13145 **D**: `was flawed by magnitudes` → `was flawed by orders of magnitude`
+- 13164 **D**: `As Isorans were driven by a need` → `Whether it is how Isorans were driven by a need`
+- 13174 **A**: `within an established cosmology` → `within the established cosmology`
+- 13174 **D**: `but a more metaphorical one, confrontation with a shadow and self` → `but on a more metaphorical one: the confrontation with a shadow and the self`
+- 13191 **T**: `complete mastery of skill within the rest` → `complete mastery of skills within the rest`
+- 13219 **D**: `positions Isorans as an most important faction` → `positions Isorans as the most important faction`
+- 13219 **D**: `Cradle as we have proposed them being` → `Cradle, as we have proposed them to be`
+- 13221 **D**: `Nightmare, while are located deeper into the Clockworks by the fact of being inside the Core, they exist after` → `Nightmares, while located deeper in the Clockworks by the fact of being inside the Core, exists after`
+- 13223 **T**: `If we are to introduce even without the lore of artifacts` → `If we are to introduce, even without the lore of artifacts,`
+- 13231 **T**: `they are framed as lost yet they are not` → `they are framed as lost, yet they are not`
+- 13233 **A**: `revolving around builders, megastructure itself` → `revolving around the builders, the megastructure itself`
+- 13249 **T**: `Now with those notions in mind we can` → `Now, with those notions in mind, we can`
+- 13255 **D**: `existing past Clockworks` → `existing beyond Clockworks`
+- 13255 **D**: `reaches the bottom, by reaching which a new perspective` → `reaches the bottom, upon which a new perspective`
+- 13261 **D**: `Made in Abyss, as Spiral Knights, utilizes` → `Made in Abyss, like Spiral Knights, utilizes`
+- 13263 **D**: `where Made in Abyss places within it depictions of body horror at its front which resonate` → `where Made in Abyss places depictions of body horror at its front, which resonate`
+- 13267 **D**: `allows for an emotional response by outsourcing it to the player to discover for themselves or to resonate` → `allows for an emotional response by leaving it to the player to discover for themselves, or to resonate`
+- 13273 **A**: `Haven exist atop of the fantastical unknowns` → `Haven exist atop the fantastical unknowns`
+- 13275 **T**: `access either from the City or` → `accessed either from the City or`
+- 13279 **D**: `the supernaturality of the Ring of Light` → `the supernatural nature of the Ring of Light`
+- 13285 **D**: `There are stratums of Clockworks` → `There are strata of Clockworks`
+- 13287 **A**: `no curse of the Abyss and repercussions from an ascent` → `no curse of the Abyss and no repercussions from an ascent`
+- 13289 **D**: `They are the result of overpowering` → `They are the result of overcoming`
+- 13295 **D**: `offer materials and rarity items` → `offer materials and rare items`
+- 13297 **D**: `embark on expeditions, they ascent and descend` → `embark on expeditions. They ascend and descend`
+- 13297 **D**: `irreversible descend with currently no ability to return` → `irreversible descent, with currently no ability to return`
+- 13297 **T**: `by the Alpha Squad and the protagonist, while not irreversible, it is a significant milestone` → `by the Alpha Squad and the protagonist. While not irreversible, it is a significant milestone`
+- 13301 **A**: `best of the best respective factions formally possess` → `best of the best that the respective factions formally possess`
+- 13301 **D**: `As Alpha Squad descended the Clockworks to the Core in a single expedition, White Whistles'` → `Just as Alpha Squad descended the Clockworks to the Core in a single expedition, White Whistles'`
+- 13309 **T**: `It is also here we note` → `It is also here that we note`
+- 13311 **D**: `metaphysics can be also found in` → `metaphysics can also be found in`
+- 13315 **T**: `On the notions of origins` → `On the notion of origins`
+- 13315 **T**: `on a smaller scale, as the village, and on a larger scale as the Abyss present` → `on a smaller scale, as the village, and on a larger scale, as the Abyss, presents`
+- 13316 **D**: `Clockworks' depths rotation, it is a fortress` → `Clockworks' depths rotation, is a fortress`
+- 13316 **T**: `If there was no statement` → `If there were no statement`
+- 13317 **D**: `Ido Front of the Abyss while is of ancient origin, it is utilized` → `Ido Front of the Abyss, while of ancient origin, is utilized`
+- 13317 **D**: `The facility can be comparable to` → `The facility can be compared to`
+- 13317 **T**: `seat of authority as Ido Front` → `seat of authority, as Ido Front`
+- 13318 **D**: `are on their own unique` → `are unique on their own`
+- 13319 **T**: `with minerals as now essential keys` → `with minerals, as now essential keys`
+- 13321 **A**: `hinting and elaborating on the actual` → `hinting at and elaborating on the actual`
+- 13336 **D**: `due to their nature tied to the Abyss` → `due to her nature tied to the Abyss`
+- 13338 **T**: `purpose of Killy as a safeguard` → `purpose of Killy as a Safeguard`
+- 13338 **D**: `with an alliance with the Authority` → `in an alliance with the Authority`
+- 13338 **A**: `as one inhabiting the current megastructure` → `as the one inhabiting the current megastructure`
+- 13346 **A**: `in a set of aesthetically unique` → `into a set of aesthetically unique`
+- 13352 **T**: `a world, whose existence` → `a world whose existence`
+- 13352 **D**: `rooted in the speculative fiction` → `rooted in speculative fiction`
+- 13352 **A**: `magic, and occult, where` → `magic, and the occult, where`
+- 13354 **T**: `realistic, etc. which` → `realistic, etc., which`
+- 13354 **D**: `which creates contrast to them` → `which create contrast between them`
+- 13360 **T**: `its wiring, the bidirectional relations between tyhose essentials are` → `its wiring, the bidirectional relations between those essentials, are`
+- 13362 **D**: `literal, aesthetical and metaphysical` → `literal, aesthetic and metaphysical`
+- 13364 **A**: `method this schematic, being` → `method by which this schematic, being`
+- 13366 **D**: `systemically explicable` → `systematically explicable`
+- 13366 **D**: `aesthetical system to be instinctually` → `aesthetic system to be instinctively`
+
+### Third pass: Sources and Credits
+
+- 13446 **A**: `Font Newton Sans` → `The font Newton Sans`
+- 13450 **A**: `Spiral Knights is property of` → `Spiral Knights is the property of`
+
+### Third pass: HTML comments
+
+- 918 **D** (in comment): `though gear star upgrades` → `through gear star upgrades`
+- 918 **T** (in comment): `Taking this in account` → `Taking this into account`
+- 918 **T** (in comment): `both dragons and tortoise` → `both dragons and tortoises`
+- 1327 **A** (in comment): `crash-landed to Cradle` → `crash-landed on Cradle`
+- 1339 **T** (in comment): `chess theme to be considered` → `chess theme is to be considered`
+- 2243 **A** (in comment): `arriving to Cradle` → `arriving at Cradle`
+- 3208 **T** (in comment): `binding element of other, similar` → `binding element of others, similar`
+- 3208 **A** (in comment): `binding other two of 3 Primes` → `binding the other two of the 3 Primes`
+- 3210 **A** (in comment): `But, based of` → `But, based on`
+- 3212 **T** (in comment): `far more literal, than` → `far more literal than`
+- 3218 **D** (in comment): `in also literal sense` → `also in a literal sense`
+- 3220 **D** (in comment): `which sounds a drive for life` → `which sounds like a drive for life`
+- 3224 **D** (in comment): `Valestone and Crimsonite accordingly` → `Valestone and Crimsonite respectively`
+- 3224 **D** (in comment): `_a body, than a binding agent_` → `_a body, rather than a binding agent_`
+- 3224 **T** (in comment): `until more elements will be revealed` → `until more elements are revealed`
+- 3226 **T** (in comment): `more of a characteristics and qualities reflected in its` → `more of characteristics and qualities reflected in their`
+- 3228 **T** (in comment): `of the setting, it will be` → `of the setting. It will be`
+- 3331 **T** (in comment): `motif, they are similar` → `motif, is similar`
+- 4223 **T** (in comment): `the Architect, which is stated` → `the Architect, who is stated`
+- 4658 **D** (in comment): `seems particular;odd to us` → `seems particularly odd to us`
+- 4680 **D** (in comment): `leaning forwards ears are` → `ears leaning forwards are`
+- 4680 **D** (in comment): `an eight-legged Odin's horse` → `Odin's eight-legged horse`
+- 4680 **D** (in comment): `Sleipnir he was capable` → `Sleipnir was capable`
+- 4725 **D** (in comment): `deposed by High King of Ireland king of Leinster, Dermot MacMurrough, sought` → `the king of Leinster, Dermot MacMurrough, deposed by the High King of Ireland, sought`
+- 4727 **D** (in comment): `rather than internal to Ireland events` → `rather than events internal to Ireland`
+- 4727 **T** (in comment): `we will conclude this a false lead` → `we will conclude that this is a false lead`
+- 4760 **A** (in comment): `being involved into the conflict` → `being involved in the conflict`
+- 4764 **D** (in comment): `then for it being used is common` → `which is then used, is common`
+- 4768 **D** (in comment): `does not completely suffice the setting` → `does not completely suit the setting`
+- 4768 **?** (in comment): `Devil's Bit does not seem to parallel ours,` → `Devil's Bit do not seem to parallel ours (the sentence stops at a comma)`
+- 4772 **D** (in comment): `being detrimental even` → `even being detrimental`
+- 4774 **D** (in comment): `though accompanying it motifs` → `through the motifs that accompany it`
+- 4778 **A** (in comment): `the citadel Lord Vanaduke was located was` → `the citadel Lord Vanaduke was located in was`
+- 4792 **Q** (in comment): `A helm worm by` → `A helm worn by`
+- 4895 **Q** (in comment): `A helm worm by` → `A helm worn by`
+- 4895 **A** (in comment): `the blackened shrine is located?` → `the blackened shrine is located on?`
+- 4901 **T** (in comment): `haven't intervene` → `haven't intervened`
+- 4928 **D** (in comment): `to the perceived through retellings legend` → `to the legend, perceived through retellings`
+- 4942 **D** (in comment): `the occult from those means` → `the occult by those means`
+- 4944 **T** (in comment): `take in consideration` → `take into consideration`
+- 4944 **D** (in comment): `sought after the mountains` → `sought out the mountains`
+- 4992 **D** (in comment): `transformation while is rare, exists` → `transformation, while rare, exists`
+- 5060 **A** (in comment): `involvement of Gremlins into presence` → `involvement of Gremlins in the presence`
+- 5060 **A** (in comment): `indirectly involved both into the citadel` → `indirectly involved both in the citadel`
+- 5179 **D** (in comment): `_greavers serve non-violent means` → `_greavers serve as non-violent means`
+- 5179 **D** (in comment): `refusing of depart_` → `refusing to depart_`
+- 5181 **T** (in comment): `transformation to a trojans` → `transformation into a trojan`
+- 5299 **T** (in comment): `Among those description` → `Among those descriptions`
+- 5327 **T** (in comment): `what have happened` → `what had happened`
+- 5472 **T** (in comment): `More connection to Spiral Wardens emerge` → `More connections to Spiral Wardens emerge`
+- 5472 **?** (in comment): `a prismatic back crystal` → `a prismatic back crystal (check: "back" or "black")`
+- 5472 **A** (in comment): `called with an odd name` → `called by an odd name`
+- 5474 **D** (in comment): `are called here as colossi, reminding of` → `are called colossi here, which reminds us of`
+- 5478 **D** (in comment): `them being falling under` → `them falling under`
+- 5478 **D** (in comment): `as it does explicitly the reason` → `as it does not explicitly state the reason`
+- 5478 **T** (in comment): `This directly characterized` → `This directly characterizes`
+- 5484 **D** (in comment): `seems to thin` → `seems too thin`
+- 5488 **D** (in comment): `Lastly, there the [Warden Armor]` → `Lastly, the [Warden Armor]`
+- 5931 **T** (in comment): `the undeath nor shadow damage` → `undeath or shadow damage`
+- 5933 **A** (in comment): `expand onto the suggested roster` → `expand on the suggested roster`
+- 5944 **D** (in comment): `Only later proper gunslinger priests would be` → `Only later would proper gunslinger priests be`
+- 5946 **D** (in comment): `this time though Isorans` → `this time through Isorans`
+- 5977 **?** (in comment): `and one, which, but on a different matter would serve` → `unclear: words are missing or in the wrong order`
+- 5981 **A** (in comment): `make it seem for us` → `make it seem to us`
+- 6029 **?** (in comment): `and a [latter]` → `unclear: the sentence has no verb`
+- 6367 **D** (in comment): `is by itself is a mystery` → `is by itself a mystery`
+- 6385 **D** (in comment): `where precisely is the original book of Grey Feather located` → `where precisely the original Book of Grey Feathers is located`
+- 6385 **D** (in comment): `which had Margrel read through` → `which Margrel had read through`
+- 6393 **D** (in comment): `it is either was used` → `it either was used`
+- 6393 **D** (in comment): `Even more important the possibility` → `Even more important is the possibility`
+- 6471 **D** (in comment): `we will suffice with the conclusion that` → `it will suffice to conclude that`
+- 6517 **D** (in comment): `Kingdom or Almire` → `Kingdom of Almire`
+- 6517 **T** (in comment): `it is more so likely` → `it is even more likely`
+- 6519 **D** (in comment): `it can plausible trace` → `it can plausibly trace`
+- 6535 **T** (in comment): `howlitzer partially behave` → `howlitzers partially behave`
+- 6553 **D** (in comment): `for Sleepers need in protection` → `for Sleeper's need for protection`
+- 6793 **D** (in comment): `provides the strongest so far, _as it inherently stems from myths_, foundation` → `provides the strongest foundation so far, _as it inherently stems from myths_,`
+- 6797 **A** (in comment): `us most of the one other concept` → `us most of one other concept`
+- 6799 **T** (in comment): `in regards to` → `in regard to`
+- 6889 **A** (in comment): `entity referred by the` → `entity referred to by the`
+- 7189 **D** (in comment): `it is the only this distinct evidence` → `this is the only distinct evidence`
+- 7291 **D** (in comment): `This still seems as an unfulfilling` → `This still seems like an unfulfilling`
+- 7291 **T** (in comment): `metaphysic system` → `metaphysical system`
+- 8298 **T** (in comment): `possess shadow-damage` → `possess shadow damage`
+- 8361 **T** (in comment): `due to those motif` → `due to those motifs`
+- 8361 **D** (in comment): `Sleeper seems us to fit` → `Sleeper seems to us to fit`
+- 8361 **T** (in comment): `logic, explain a theme` → `logic, explains a theme`
+- 8677 **T** (in comment): `It is also here a distinction` → `It is also here that a distinction`
+- 8677 **A** (in comment): `We arrive to such conclusion` → `We arrive at such a conclusion`
+- 8721 **D** (in comment): `are some of other way relate to Underworld, we believe this case, sleep is` → `in some way or other relate to Underworld, we believe that in this case sleep is`
+- 8927 **D** (in comment): `where would those properties could have been applied` → `where could those properties have been applied`
+- 8946 **T** (in comment): `to exists` → `to exist`
+- 8948 **T** (in comment): `It is also here we can` → `It is also here that we can`
+- 9068 **D** (in comment): `seems as a definitive` → `seems like a definitive`
+- 9171 **T** (in comment): `passes nearby them` → `passes near them`
+- 9171 **D** (in comment): `[ones the souls are released` → `[once the souls are released`
+- 9173 **T** (in comment): `in regards to` → `in regard to`
+- 9618 **T** (in comment): `It is there both Cradle` → `It is there that both Cradle`
+- 9618 **T** (in comment): `what consoles operates with` → `what consoles operate with`
+- 9800 **D** (in comment): `was explained though Undercorp` → `was explained through Undercorp`
+- 9831 **D** (in comment): `As much of those locations` → `As many of those locations`
+- 9877 **D** (in comment): `angle which , depicting an opened hatch as light emanates from it. itself has` → `angle, depicting an opened hatch as light emanates from it, which itself has`
+- 9891 **?** (in comment): `platform's center, are mounted with` → `unclear: "The rest of the Core Terminal platform, its sides are protected ..., are mounted" is garbled`
+- 10066 **D** (in comment): `We point those out due to a reason` → `We point those out for a reason`
+- 10070 **D** (in comment): `seems to vulnerable of a location` → `seems too vulnerable a location`
+- 10070 **T** (in comment): `right nearby the exit` → `right by the exit`
+- 10072 **D** (in comment): `due lack of the Swarm` → `due to the lack of the Swarm`
+- 10123 **A** (in comment): `we arrive to the idea` → `we arrive at the idea`
+- 10344 **D** (in comment): `entering proper into the Core` → `properly entering the Core`
+- 10346 **T** (in comment): `Dream and Nightmares` → `Dreams and Nightmares`
+- 10404 **D** (in comment): `would be present if they were not` → `would be present is if they were not`
+- 10408 **D** (in comment): `a distinct, looking down eye` → `a distinct eye that looks down`
+- 10408 **T** (in comment): `Dream and Nightmares` → `Dreams and Nightmares`
+- 10408 **T** (in comment): `we do not know, from where` → `we do not know from where`
+- 10945 **D** (in comment): `to keep the in mind` → `to keep them in mind`
+- 10947 **D** (in comment): `has also ties` → `also has ties`
+- 10947 **T** (in comment): `Shadow Lairs' and themes` → `Shadow Lairs and the themes`
+- 10951 **T** (in comment): `Gremlins', Architects, creation` → `Gremlins', the Architect's, creation`
+- 10954 **D** (in comment): `Maiden's Tear, it a symbolic` → `Maiden's Tear, it is a symbolic`
+- 11046 **T** (in comment): `introduced, is deepen` → `introduced, is deepened`
+- 11048 **D** (in comment): `must be reinstated` → `must be restated`
+- 11079 **D** (in comment): `seems as justified` → `seems justified`
+- 11103 **D** (in comment): `at this disposal` → `at its disposal`
+- 11182 **T** (in comment): `As both of those statements so far fit to` → `Both of those statements so far fit`
+- 11184 **D** (in comment): `This specific souls has a design is different` → `This specific soul has a design which is different`
+- 11188 **A** (in comment): `we arrive to Void Souls` → `we arrive at Void Souls`
+- 11188 **D** (in comment): `the consumed souls of living being by the Swarm` → `the souls of living beings consumed by the Swarm`
+- 11200 **D** (in comment): `also is worth discussion` → `is also worth discussion`
+- 11290 **T** (in comment): `So what happens, __when` → `So what happens __when`
+- 11294 **D** (in comment): `as we concluded being the symptom, rather that the reason` → `as we concluded, is the symptom rather than the reason`
+- 11296 **D** (in comment): `nor entire premise of Undercorp would not have worked` → `and the entire premise of Undercorp would not have worked`
+- 11505 **T** (in comment): `entity which lack will` → `entity which lacks will`
+- 11603 **D** (in comment): `Why engines would not be powered` → `Why would engines not be powered`
+- 11619 **D** (in comment): `While formation of minerals, nor nature of curse are not discretely explained as phenomenons` → `While neither the formation of minerals nor the nature of curse is discretely explained as a phenomenon`
+- 11619 **T** (in comment): `of colors seem for us` → `of colors seems to us`
+- 11627 **T** (in comment): `those are different location, rotating` → `those are different locations, rotating`
+- 11627 **T** (in comment): `CLockworks` → `Clockworks`
+- 11627 **D** (in comment): `we arrive to the ide of it` → `we arrive at the idea of it`
+- 11632 **D** (in comment): `First of, the presence` → `First off, the presence`
+- 11632 **T** (in comment): `at some point Owlite had to` → `at some point Owlites had to`
+- 11634 **D** (in comment): `confirm ine of the sources` → `confirm one of the sources`
+- 11636 **T** (in comment): `the Shroud can exists` → `the Shroud can exist`
+- 11638 **D** (in comment): `makes also its appearance` → `also makes its appearance`
+- 11652 **T** (in comment): `Return briefly to the themes` → `Returning briefly to the themes`
+- 11722 **D** (in comment): `still, we believe, related` → `is still, we believe, related`
+- 11928 **D** (in comment): `later be known as Vog` → `later to be known as Vog`
+- 11961 **D** (in comment): `cabal of repelling` → `capable of repelling`
+- 11989 **D** (in comment): `is build by` → `is built by`
+- 12724 **T** (in comment): `the Swarm's present a new physicality` → `the Swarm presents a new physicality`
+- 12729 **D** (in comment): `is reminisce of` → `is reminiscent of`
+- 12730 **D** (in comment): `lack of malevolent of the latter` → `lack of malevolence of the latter`
+- 13141 **D** (in comment): `less illusive actor` → `less elusive actor`
+- 13143 **D** (in comment): `similar in tone appearances` → `appearances similar in tone`
+- 13157 **A** (in comment): `in the same degree as` → `to the same degree as`
+- 13180 **T** (in comment): `for th player` → `for the player`
+- 13180 **T** (in comment): `enemies assumes familiarity` → `enemies assume familiarity`
